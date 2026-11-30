@@ -655,7 +655,7 @@
   {
     "id": "br:speaking:x1",
     "prompt": "Anvit tri objed eus ho kambr hag evit da belec'h emaint: war an daol, dindan an daol, e-kichen ar werenn.",
-    "topic": "deskrivadur ur skeudenn",
+    "topic": "traoù ar gambr",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -679,7 +679,7 @@
   {
     "id": "br:speaking:x2",
     "prompt": "Kontait ur gontadenn verr en amzer-vremañ: unan bennak a zigor un nor, a wel un dra dic'hortoz ha a ziviz petra ober. Piv zo er gontadenn, petra a ra ha penaos e echuiñ?",
-    "topic": "kontadenn gant skeudennoù",
+    "topic": "kontadenn verr",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -750,8 +750,8 @@
   },
   {
     "id": "br:speaking:x5",
-    "prompt": "Ho klas en deus un endervezh dieub. Komzit diwar-benn pevar oberenn ha dibabit asambles ar gwellañ.",
-    "topic": "diviz asambles",
+    "prompt": "Ho klas en deus un endervezh dieub. Dibabit ar gwellañ eus pevar oberenn ha displegit ho tibab.",
+    "topic": "dibab",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -1115,8 +1115,8 @@
   },
   {
     "id": "br:speaking:gy1",
-    "prompt": "Divizet hon eus gant ur mignon aozañ lein asambles. Petra a zebrimp, piv a zegaso petra, ha da bet eur e kejimp?",
-    "topic": "Ober ur steuñv asambles",
+    "prompt": "Lakaat da soñjal: divizet hoc'h eus gant ur mignon aozañ lein asambles. Petra a aozot, piv a zegaso petra, ha da bet eur e kejoc'h?",
+    "topic": "Steuñv ur pred",
     "level": "A0-A1",
     "curated": true,
     "track": "general",
@@ -1138,7 +1138,7 @@
   },
   {
     "id": "br:speaking:gy2",
-    "prompt": "Gant ur mignon, steuñvit ur veaj un devezh: da belec'h ez eomp, penaos, petra a gasimp ganeomp ha penaos e tremenimp an deiz?",
+    "prompt": "Lakaat da soñjal: gant ur mignon e steuñvit ur veaj un devezh. Da belec'h ez it, penaos, petra a gasit ganeoc'h ha penaos e tremenit an deiz?",
     "topic": "Steuñviñ ur veaj",
     "level": "A2",
     "curated": true,

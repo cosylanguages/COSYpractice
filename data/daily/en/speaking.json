@@ -1521,7 +1521,7 @@
     "follow_ups": [
       "How many cups are on the table?",
       "What colour is the bag?",
-      "What would you do if it went wrong?"
+      "Where is the book?"
     ]
   },
   {
@@ -1544,7 +1544,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "How do the people feel at the end?",
-      "Why is that important to you?",
+      "What would you change in the story?",
       "What would you say next?"
     ]
   },
@@ -2079,7 +2079,6 @@
     "activity": "present",
     "topic": "A small proposal",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -2094,13 +2093,13 @@
   },
   {
     "id": "en:speaking:g19",
-    "prompt": "Should public spaces stay free of advertising? Defend your position, then answer the strongest objection to it.",
+    "prompt": "Should historic city centres limit the number of tourists? Argue your position, then answer the strongest objection to it.",
     "level": "C1-C2",
     "curated": true,
     "track": "general",
-    "task": "Public space",
+    "task": "Tourism limits",
     "activity": "discuss",
-    "topic": "Public space",
+    "topic": "Tourism limits",
     "audience": [
       "teen",
       "adult",
@@ -2109,14 +2108,14 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who pays for public space if not advertisers?",
-      "Where would you draw the line?",
-      "Does your answer change for schools or hospitals?"
+      "What would the limit look like in practice?",
+      "Who would be hurt by a limit?",
+      "Does your answer change for residents who work in tourism?"
     ]
   },
   {
     "id": "en:speaking:c63",
-    "prompt": "Imagine a family in a garden. Talk about who you can see, what they are doing and what the weather is like.",
+    "prompt": "Imagine a family in a garden. Talk about who is there, what they are doing and what the weather is like.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -2132,9 +2131,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "How many people are in the picture?",
-      "What is the dog doing?",
-      "What would you say next?"
+      "Who is in the garden?",
+      "What are they doing?",
+      "What is the weather like?"
     ]
   },
   {

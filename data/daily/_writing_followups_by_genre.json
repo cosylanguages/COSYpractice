@@ -1,0 +1,659 @@
+{
+  "hy": {
+    "form": [
+      "Ո՞ր տվյալն է ամենակարևորը դպրոցի համար։",
+      "Ի՞նչ կգրեք վերջին վանդակում։",
+      "Ինչո՞ւ է դպրոցին անհրաժեշտ ձեր հասցեն։",
+      "Ո՞ր տվյալը ամենադժվարն էր գրել։"
+    ],
+    "message": [
+      "Ո՞ւմ համար է հաղորդագրությունը։",
+      "Ո՞րն է գլխավոր բանը, որ ուզում եք ասել։",
+      "Ո՞ր մանրամասնը պետք է հիշի մարդը։",
+      "Ինչպե՞ս կավարտեք հաղորդագրությունը քաղաքավարի։",
+      "Ինչպե՞ս կզգա մարդը ձեր հաղորդագրությունը կարդալուց հետո։"
+    ],
+    "postcard": [
+      "Որտեղի՞ց եք գրում։",
+      "Ի՞նչ արեցիք երեկ։",
+      "Ի՞նչ կանեք վաղը։",
+      "Ինչպիսի՞ն է եղանակը։"
+    ],
+    "intro": [
+      "Ի՞նչ եք անում ամեն օր։",
+      "Ի՞նչ եք սիրում անել ազատ ժամանակ։",
+      "Ի՞նչ կուզենայիք փորձել հաջորդիվ։",
+      "Ու՞մ հետ եք ամենաշատ ժամանակ անցկացնում։"
+    ],
+    "description": [
+      "Ո՞ր մանրամասն է ամենակարևորը։",
+      "Ինչո՞ւ է այս վայրը կամ մարդը կարևոր ձեզ համար։",
+      "Ի՞նչը կօգնի ընթերցողին պատկերացնել այն։",
+      "Ո՞րն է ձեր ամենասիրելի մասը։"
+    ],
+    "story": [
+      "Ի՞նչ եղավ առաջինը։",
+      "Ինչպե՞ս էր զգում գլխավոր հերոսը։",
+      "Ի՞նչ եղավ վերջում։",
+      "Ի՞նչ կփոխեիք պատմության մեջ։"
+    ],
+    "letter": [
+      "Ու՞մ եք գրում։",
+      "Ի՞նչ եք ուզում, որ նա անի։",
+      "Ո՞ր մանրամասն է ամենակարևորը։",
+      "Ինչպե՞ս կավարտեք նամակը քաղաքավարի։"
+    ],
+    "diary": [
+      "Ի՞նչ արեցիք առաջինը այսօր։",
+      "Ի՞նչ կերաք։",
+      "Ինչպե՞ս եք զգում հիմա։",
+      "Ի՞նչ կանեք վաղը։"
+    ],
+    "instructions": [
+      "Ո՞րն է առաջին քայլը։",
+      "Ի՞նչ եք անում հետո։",
+      "Ինչպե՞ս հասկանաք, որ պատրաստ է։",
+      "Ի՞նչ սխալ են հաճախ անում մարդիկ։"
+    ],
+    "review": [
+      "Ի՞նչ պատվիրեցիք կամ տեսաք։",
+      "Ինչպիսի՞ն էր սպասարկումը կամ փորձը։",
+      "Կվերադառնա՞ք, և ինչո՞ւ։",
+      "Ո՞վ կհավանի այն։"
+    ],
+    "directions": [
+      "Ո՞րն է առաջին կողմնորոշիչը։",
+      "Որտե՞ղ եք թեքվում։",
+      "Ի՞նչ կտեսնեք վերջում։",
+      "Որքա՞ն է տևում ճանապարհը։"
+    ]
+  },
+  "ka": {
+    "form": [
+      "რომელი მონაცემია ყველაზე მნიშვნელოვანი სკოლისთვის?",
+      "რას დაწერთ ბოლო უჯრაში?",
+      "რატომ სჭირდება სკოლას თქვენი მისამართი?",
+      "რომელი მონაცემის დაწერა იყო ყველაზე რთული?"
+    ],
+    "message": [
+      "ვისთვის არის შეტყობინება?",
+      "რა არის მთავარი, რისი თქმაც გსურთ?",
+      "რომელი დეტალი უნდა გაიხსენოს ადამიანმა?",
+      "როგორ დაასრულებთ შეტყობინებას თავაზიანად?",
+      "როგორ იგრძნობს თავს ადამიანი თქვენი შეტყობინების წაკითხვის შემდეგ?"
+    ],
+    "postcard": [
+      "საიდან წერთ?",
+      "რა გააკეთეთ გუშინ?",
+      "რას გააკეთებთ ხვალ?",
+      "როგორია ამინდი?"
+    ],
+    "intro": [
+      "რას აკეთებთ ყოველდღე?",
+      "რა მოგწონთ თავისუფალ დროს?",
+      "რისი გამოცდა გსურთ შემდეგ?",
+      "ვისთან ატარებთ ყველაზე მეტ დროს?"
+    ],
+    "description": [
+      "რომელი დეტალია ყველაზე მნიშვნელოვანი?",
+      "რატომ არის ეს ადგილი ან ადამიანი თქვენთვის მნიშვნელოვანი?",
+      "რა დაეხმარება მკითხველს მის წარმოდგენაში?",
+      "რომელია თქვენი საყვარელი ნაწილი?"
+    ],
+    "story": [
+      "რა მოხდა პირველად?",
+      "როგორ გრძნობდა თავს მთავარი გმირი?",
+      "რა მოხდა ბოლოს?",
+      "რას შეცვლიდით ამბავში?"
+    ],
+    "letter": [
+      "ვის წერთ?",
+      "რა გსურთ, რომ მან გააკეთოს?",
+      "რომელი დეტალია ყველაზე მნიშვნელოვანი?",
+      "როგორ დაასრულებთ წერილს თავაზიანად?"
+    ],
+    "diary": [
+      "რა გააკეთეთ პირველად დღეს?",
+      "რა შეჭამეთ?",
+      "როგორ გრძნობთ თავს ახლა?",
+      "რას გააკეთებთ ხვალ?"
+    ],
+    "instructions": [
+      "რომელია პირველი ნაბიჯი?",
+      "რას აკეთებთ შემდეგ?",
+      "როგორ გაიგებთ, რომ მზადაა?",
+      "რა შეცდომას უშვებენ ხოლმე ადამიანები?"
+    ],
+    "review": [
+      "რა შეუკვეთეთ ან რა ნახეთ?",
+      "როგორი იყო მომსახურება ან გამოცდილება?",
+      "დაბრუნდებით, და რატომ?",
+      "ვის მოეწონება?"
+    ],
+    "directions": [
+      "რომელია პირველი ნიშნული?",
+      "სად უხვევთ?",
+      "რას დაინახავთ ბოლოს?",
+      "რამდენ ხანს გრძელდება გზა?"
+    ]
+  },
+  "tt": {
+    "form": [
+      "Мәктәп өчен кайсы мәгълүмат иң мөһим?",
+      "Соңгы кырга нәрсә язасыз?",
+      "Мәктәпкә сезнең адресыгыз ни өчен кирәк?",
+      "Кайсы мәгълүматны язу иң кыен булды?"
+    ],
+    "message": [
+      "Хәбәр кемгә?",
+      "Әйтергә теләгән төп нәрсә нинди?",
+      "Кеше нинди детальне истә тотарга тиеш?",
+      "Хәбәрне ничек әдәпле тәмамлыйсыз?",
+      "Кеше сезнең хәбәрегезне укыгач үзен ничек хис итәчәк?"
+    ],
+    "postcard": [
+      "Кайдан язасыз?",
+      "Кичә нәрсә эшләдегез?",
+      "Иртәгә нәрсә эшләячәксез?",
+      "Һава торышы нинди?"
+    ],
+    "intro": [
+      "Көн саен нәрсә эшлисез?",
+      "Буш вакытта нәрсә эшләргә яратасыз?",
+      "Аннары нәрсәне сынап карарга телисез?",
+      "Кем белән иң күп вакыт үткәрәсез?"
+    ],
+    "description": [
+      "Кайсы деталь иң мөһим?",
+      "Бу урын яки кеше сезнең өчен ни өчен мөһим?",
+      "Укучыга аны күз алдына китерергә нәрсә ярдәм итә?",
+      "Сезнең иң яраткан өлешегез нинди?"
+    ],
+    "story": [
+      "Башта нәрсә булды?",
+      "Төп герой үзен ничек хис итте?",
+      "Ахырда нәрсә булды?",
+      "Хикәядә нәрсәне үзгәртер идегез?"
+    ],
+    "letter": [
+      "Кемгә язасыз?",
+      "Ул нәрсә эшләсен телисез?",
+      "Кайсы деталь иң мөһим?",
+      "Хатны ничек әдәпле тәмамлыйсыз?"
+    ],
+    "diary": [
+      "Бүген башта нәрсә эшләдегез?",
+      "Нәрсә ашадыгыз?",
+      "Хәзер үзегезне ничек хис итәсез?",
+      "Иртәгә нәрсә эшләячәксез?"
+    ],
+    "instructions": [
+      "Беренче адым нинди?",
+      "Аннары нәрсә эшлисез?",
+      "Әзер булганын ничек беләсез?",
+      "Кешеләр еш нинди хата ясый?"
+    ],
+    "review": [
+      "Нәрсә заказ иттегез яки нәрсә күрдегез?",
+      "Хезмәт яки тәҗрибә нинди иде?",
+      "Кире кайтачаксызмы, һәм ни өчен?",
+      "Кемгә ошаячак?"
+    ],
+    "directions": [
+      "Беренче ориентир нинди?",
+      "Кайда борыласыз?",
+      "Ахырда нәрсә күрәчәксез?",
+      "Юл күпме вакыт ала?"
+    ]
+  },
+  "ba": {
+    "form": [
+      "Мәктәп өсөн ҡайһы мәғлүмәт иң мөһим?",
+      "Һуңғы яланға нимә яҙаһығыҙ?",
+      "Мәктәпкә һеҙҙең адресығыҙ ни өсөн кәрәк?",
+      "Ҡайһы мәғлүмәтте яҙыу иң ҡыйын булды?"
+    ],
+    "message": [
+      "Хәбәр кемгә?",
+      "Әйтергә теләгән төп нәмә ниндәй?",
+      "Кеше ниндәй деталде иҫтә тоторға тейеш?",
+      "Хәбәрҙе нисек әҙәпле тамамлайһығыҙ?",
+      "Кеше һеҙҙең хәбәрегеҙҙе уҡығас үҙен нисек хис итәсәк?"
+    ],
+    "postcard": [
+      "Ҡайҙан яҙаһығыҙ?",
+      "Кисә нимә эшләнегеҙ?",
+      "Иртәгә нимә эшләйәсәгеҙ?",
+      "Һауа торошо ниндәй?"
+    ],
+    "intro": [
+      "Көн һайын нимә эшләйһегеҙ?",
+      "Буш ваҡытта нимә эшләргә яратаһығыҙ?",
+      "Артабан нимәне һынап ҡарарға теләйһегеҙ?",
+      "Кем менән иң күп ваҡыт үткәрәһегеҙ?"
+    ],
+    "description": [
+      "Ҡайһы деталь иң мөһим?",
+      "Был урын йәки кеше һеҙҙең өсөн ни өсөн мөһим?",
+      "Уҡыусыға уны күҙ алдына килтерергә нимә ярҙам итә?",
+      "Һеҙҙең иң яратҡан өлөшөгөҙ ниндәй?"
+    ],
+    "story": [
+      "Башта нимә булды?",
+      "Төп герой үҙен нисек хис итте?",
+      "Аҙаҡта нимә булды?",
+      "Хикәйәлә нимәне үҙгәртер инегеҙ?"
+    ],
+    "letter": [
+      "Кемгә яҙаһығыҙ?",
+      "Ул нимә эшләһен теләйһегеҙ?",
+      "Ҡайһы деталь иң мөһим?",
+      "Хатты нисек әҙәпле тамамлайһығыҙ?"
+    ],
+    "diary": [
+      "Бөгөн башта нимә эшләнегеҙ?",
+      "Нимә ашанығыҙ?",
+      "Хәҙер үҙегеҙҙе нисек хис итәһегеҙ?",
+      "Иртәгә нимә эшләйәсәгеҙ?"
+    ],
+    "instructions": [
+      "Беренсе аҙым ниндәй?",
+      "Артабан нимә эшләйһегеҙ?",
+      "Әҙер булғанын нисек беләһегеҙ?",
+      "Кешеләр йыш ҡайһы хата яһай?"
+    ],
+    "review": [
+      "Нимә заказ иттегеҙ йәки нимә күрҙегеҙ?",
+      "Хеҙмәт йәки тәжрибә ниндәй ине?",
+      "Кире ҡайтасаҡһығыҙмы, һәм ни өсөн?",
+      "Кемгә ошаясаҡ?"
+    ],
+    "directions": [
+      "Беренсе ориентир ниндәй?",
+      "Ҡайҙа боролаһығыҙ?",
+      "Аҙаҡта нимә күрәсәгеҙ?",
+      "Юл күпме ваҡыт ала?"
+    ]
+  },
+  "cv": {
+    "form": [
+      "Шкул валли хӑш информаци чи пӗлтерӗшлӗ?",
+      "Юлашки уйа мӗн ҫырӑр?",
+      "Шкула сирӗн адреса мӗншӗн кирлӗ?",
+      "Хӑш информацие ҫырма чи йывӑр пулчӗ?"
+    ],
+    "message": [
+      "Хыпар кам валли?",
+      "Калас тӗп шухӑш мӗнле?",
+      "Ҫын мӗнле детале асра тытмалла?",
+      "Хыпара мӗнле тивӗҫлӗ вӗҫлетӗр?",
+      "Ҫын сирӗн хыпара ҫырӑннӑ хыҫҫӑн хӑйне мӗнле туяссӑн?"
+    ],
+    "postcard": [
+      "Ӑҫтан ҫырӑр?",
+      "Ӗнер мӗн турӑр?",
+      "Ыран мӗн тӑвӑр?",
+      "Ҫанталӑк мӗнле?"
+    ],
+    "intro": [
+      "Кунсерен мӗн тӑватӑр?",
+      "Ирӗклӗ вӑхӑтра мӗн тума юрататӑр?",
+      "Малашне мӗн тӗрӗнме килет?",
+      "Кампа чи нумай вӑхӑт ирттеретӗр?"
+    ],
+    "description": [
+      "Хӑш деталь чи пӗлтерӗшлӗ?",
+      "Ку вырӑн е ҫын сирӗн валли мӗншӗн пӗлтерӗшлӗ?",
+      "Вулаканӑн ӑна куҫ умне кӑларма мӗн пулӑшать?",
+      "Сирӗн чи юратнӑ пайӗ мӗнле?"
+    ],
+    "story": [
+      "Малтан мӗн пулчӗ?",
+      "Тӗп герой хӑйне мӗнле туйрӗ?",
+      "Вӗҫӗнче мӗн пулчӗ?",
+      "Калавра мӗне улӑштарӑттӑр?"
+    ],
+    "letter": [
+      "Кама ҫырӑр?",
+      "Вӑл мӗн тусассӑн килет?",
+      "Хӑш деталь чи пӗлтерӗшлӗ?",
+      "Ҫырӑва мӗнле тивӗҫлӗ вӗҫлетӗр?"
+    ],
+    "diary": [
+      "Паян малтан мӗн турӑр?",
+      "Мӗн ҫирӗр?",
+      "Халӗ хӑвӑра мӗнле туятӑр?",
+      "Ыран мӗн тӑвӑр?"
+    ],
+    "instructions": [
+      "Пӗрремӗш утӑм мӗнле?",
+      "Унтан мӗн тӑватӑр?",
+      "Хатӗр пулнине мӗнле пӗлетӗр?",
+      "Ҫынсем час-часах мӗнле йӑнӑш тӑваҫҫӗ?"
+    ],
+    "review": [
+      "Мӗн заказ турӑр е мӗн курӑр?",
+      "Хӗсмет е тӗрӗслӗх мӗнле пулчӗ?",
+      "Таврӑнӑр-и, тата мӗншӗн?",
+      "Кама килӗшӗ?"
+    ],
+    "directions": [
+      "Пӗрремӗш паллӑ мӗнле?",
+      "Ӑҫта пӑрӑнатӑр?",
+      "Вӗҫӗнче мӗн куратӑр?",
+      "Ҫул миҫе вӑхӑт илет?"
+    ]
+  },
+  "br": {
+    "form": [
+      "Pe ditour zo pouezusañ evit ar skol?",
+      "Petra a skrivit er voest diwezhañ?",
+      "Perak ez eus ezhomm eus ho chomlec'h gant ar skol?",
+      "Pe ditour a oa diaesañ da skrivañ?"
+    ],
+    "message": [
+      "Da biv eo ar gemennadenn?",
+      "Petra eo ar pezh pennañ a fell deoc'h lavarout?",
+      "Pe munud a rankfe an den da zerc'hel en e soñj?",
+      "Penaos e klozit ar gemennadenn en un doare seven?",
+      "Penaos en em santo an den goude lenn ho kemennadenn?"
+    ],
+    "postcard": [
+      "Eus pelec'h e skrivit?",
+      "Petra hoc'h eus graet dec'h?",
+      "Petra a rit warc'hoazh?",
+      "Penaos eo an amzer?"
+    ],
+    "intro": [
+      "Petra a rit bemdez?",
+      "Petra a blij deoc'h ober en ho tamm amzer vak?",
+      "Petra a fell deoc'h klask goude?",
+      "Gant piv e tremenit ar muiañ a amzer?"
+    ],
+    "description": [
+      "Pe munud zo pouezusañ?",
+      "Perak eo pouezus al lec'h pe an den-se evidoc'h?",
+      "Petra a sikouro al lenner da faltaziñ anezhañ?",
+      "Pe lodenn a blij ar muiañ deoc'h?"
+    ],
+    "story": [
+      "Petra a c'hoarvezas da gentañ?",
+      "Penaos en em santas an tudenn bennañ?",
+      "Petra a c'hoarvezas er fin?",
+      "Petra a cheñchfec'h en istor?"
+    ],
+    "letter": [
+      "Da biv e skrivit?",
+      "Petra a fell deoc'h dezhañ ober?",
+      "Pe munud zo pouezusañ?",
+      "Penaos e klozit al lizher en un doare seven?"
+    ],
+    "diary": [
+      "Petra hoc'h eus graet da gentañ hiziv?",
+      "Petra hoc'h eus debret?",
+      "Penaos en em santit bremañ?",
+      "Petra a rit warc'hoazh?"
+    ],
+    "instructions": [
+      "Pezh eo ar c'hentañ pazenn?",
+      "Petra a rit goude?",
+      "Penaos e ouzoc'h ez eo prest?",
+      "Pe fazi a reer alies?"
+    ],
+    "review": [
+      "Petra hoc'h eus urzhiet pe gwelet?",
+      "Penaos e oa ar servij pe an erva?",
+      "Ha distreiñ a rafec'h, ha perak?",
+      "Da biv e plijo?"
+    ],
+    "directions": [
+      "Pezh eo ar c'hentañ merkoù?",
+      "Pelec'h e troit?",
+      "Petra a welot er fin?",
+      "Pegoulz e pad an hent?"
+    ]
+  },
+  "de": {
+    "form": [
+      "Welche Angabe ist für die Schule am wichtigsten?",
+      "Was schreiben Sie in das letzte Feld?",
+      "Warum braucht die Schule Ihre Adresse?",
+      "Welche Angabe war am schwierigsten zu schreiben?"
+    ],
+    "message": [
+      "Für wen ist die Nachricht?",
+      "Was ist die Hauptsache, die Sie sagen möchten?",
+      "Welches Detail soll die Person behalten?",
+      "Wie beenden Sie die Nachricht höflich?",
+      "Wie wird sich die Person nach Ihrer Nachricht fühlen?"
+    ],
+    "postcard": [
+      "Von wo schreiben Sie?",
+      "Was haben Sie gestern gemacht?",
+      "Was machen Sie morgen?",
+      "Wie ist das Wetter?"
+    ],
+    "intro": [
+      "Was machen Sie jeden Tag?",
+      "Was machen Sie in Ihrer Freizeit gern?",
+      "Was möchten Sie als Nächstes ausprobieren?",
+      "Mit wem verbringen Sie die meiste Zeit?"
+    ],
+    "description": [
+      "Welches Detail ist am wichtigsten?",
+      "Warum ist dieser Ort oder diese Person wichtig für Sie?",
+      "Was hilft dem Leser, ihn sich vorzustellen?",
+      "Welcher Teil gefällt Ihnen am besten?"
+    ],
+    "story": [
+      "Was ist zuerst passiert?",
+      "Wie hat sich die Hauptfigur gefühlt?",
+      "Was ist am Ende passiert?",
+      "Was würden Sie an der Geschichte ändern?"
+    ],
+    "letter": [
+      "An wen schreiben Sie?",
+      "Was soll die Person tun?",
+      "Welches Detail ist am wichtigsten?",
+      "Wie beenden Sie den Brief höflich?"
+    ],
+    "diary": [
+      "Was haben Sie heute zuerst gemacht?",
+      "Was haben Sie gegessen?",
+      "Wie fühlen Sie sich jetzt?",
+      "Was machen Sie morgen?"
+    ],
+    "instructions": [
+      "Was ist der erste Schritt?",
+      "Was machen Sie danach?",
+      "Woran merken Sie, dass es fertig ist?",
+      "Welchen Fehler machen viele Leute?"
+    ],
+    "review": [
+      "Was haben Sie bestellt oder gesehen?",
+      "Wie war der Service oder das Erlebnis?",
+      "Würden Sie wiederkommen, und warum?",
+      "Wem würde es gefallen?"
+    ],
+    "directions": [
+      "Was ist der erste Orientierungspunkt?",
+      "Wo biegen Sie ab?",
+      "Was sehen Sie am Ende?",
+      "Wie lange dauert der Weg?"
+    ]
+  },
+  "es": {
+    "form": [
+      "¿Qué dato es más importante para la escuela?",
+      "¿Qué escribirías en la última casilla?",
+      "¿Por qué necesita la escuela tu dirección?",
+      "¿Qué dato fue más difícil de escribir?"
+    ],
+    "message": [
+      "¿Para quién es el mensaje?",
+      "¿Cuál es lo principal que quieres decir?",
+      "¿Qué detalle debe recordar la persona?",
+      "¿Cómo terminarás el mensaje con educación?",
+      "¿Cómo se sentirá la persona después de leer tu mensaje?"
+    ],
+    "postcard": [
+      "¿Desde dónde escribes?",
+      "¿Qué hiciste ayer?",
+      "¿Qué harás mañana?",
+      "¿Qué tiempo hace?"
+    ],
+    "intro": [
+      "¿Qué haces todos los días?",
+      "¿Qué te gusta hacer en tu tiempo libre?",
+      "¿Qué te gustaría probar después?",
+      "¿Con quién pasas más tiempo?"
+    ],
+    "description": [
+      "¿Qué detalle es más importante?",
+      "¿Por qué es importante para ti este lugar o esta persona?",
+      "¿Qué ayudará al lector a imaginarlo?",
+      "¿Qué parte te gusta más?"
+    ],
+    "story": [
+      "¿Qué pasó primero?",
+      "¿Cómo se sintió el personaje principal?",
+      "¿Qué pasó al final?",
+      "¿Qué cambiarías en la historia?"
+    ],
+    "letter": [
+      "¿A quién escribes?",
+      "¿Qué quieres que haga la persona?",
+      "¿Qué detalle es más importante?",
+      "¿Cómo terminarás la carta con educación?"
+    ],
+    "diary": [
+      "¿Qué hiciste primero hoy?",
+      "¿Qué comiste?",
+      "¿Cómo te sientes ahora?",
+      "¿Qué harás mañana?"
+    ],
+    "instructions": [
+      "¿Cuál es el primer paso?",
+      "¿Qué haces después?",
+      "¿Cómo sabes que está listo?",
+      "¿Qué error comete mucha gente?"
+    ],
+    "review": [
+      "¿Qué pediste o viste?",
+      "¿Cómo fue el servicio o la experiencia?",
+      "¿Volverías, y por qué?",
+      "¿A quién le gustaría?"
+    ],
+    "directions": [
+      "¿Cuál es el primer punto de referencia?",
+      "¿Dónde giras?",
+      "¿Qué ves al final?",
+      "¿Cuánto dura el trayecto?"
+    ]
+  },
+  "pt": {
+    "form": [
+      "Que dado é mais importante para a escola?",
+      "O que escreve no último campo?",
+      "Porque é que a escola precisa da sua morada?",
+      "Que dado foi mais difícil de escrever?"
+    ],
+    "message": [
+      "Para quem é a mensagem?",
+      "Qual é a coisa principal que quer dizer?",
+      "Que detalhe deve a pessoa lembrar?",
+      "Como termina a mensagem com educação?",
+      "Como se sentirá a pessoa depois de ler a sua mensagem?"
+    ],
+    "postcard": [
+      "De onde escreve?",
+      "O que fez ontem?",
+      "O que vai fazer amanhã?",
+      "Como está o tempo?"
+    ],
+    "intro": [
+      "O que faz todos os dias?",
+      "O que gosta de fazer no tempo livre?",
+      "O que gostaria de experimentar a seguir?",
+      "Com quem passa mais tempo?"
+    ],
+    "description": [
+      "Que detalhe é mais importante?",
+      "Porque é importante para si este lugar ou esta pessoa?",
+      "O que ajudará o leitor a imaginá-lo?",
+      "De que parte gosta mais?"
+    ],
+    "story": [
+      "O que aconteceu primeiro?",
+      "Como se sentiu a personagem principal?",
+      "O que aconteceu no fim?",
+      "O que mudaria na história?"
+    ],
+    "letter": [
+      "A quem escreve?",
+      "O que quer que a pessoa faça?",
+      "Que detalhe é mais importante?",
+      "Como termina a carta com educação?"
+    ],
+    "diary": [
+      "O que fez primeiro hoje?",
+      "O que comeu?",
+      "Como se sente agora?",
+      "O que vai fazer amanhã?"
+    ],
+    "instructions": [
+      "Qual é o primeiro passo?",
+      "O que faz depois?",
+      "Como sabe que está pronto?",
+      "Que erro as pessoas cometem muitas vezes?"
+    ],
+    "review": [
+      "O que pediu ou viu?",
+      "Como foi o serviço ou a experiência?",
+      "Voltaria, e porquê?",
+      "A quem agradaria?"
+    ],
+    "directions": [
+      "Qual é o primeiro ponto de referência?",
+      "Onde vira?",
+      "O que vê no fim?",
+      "Quanto tempo dura o percurso?"
+    ]
+  },
+  "fr_b1": {
+    "message": [
+      "Qui va lire votre message ?",
+      "Quel est le point le plus important à communiquer ?",
+      "Quelle information pratique devez-vous préciser ?",
+      "Comment allez-vous terminer votre message ?",
+      "Quel ton allez-vous utiliser ?",
+      "Que doit faire la personne après avoir lu votre message ?"
+    ],
+    "letter": [
+      "À qui adressez-vous votre lettre ?",
+      "Quel est l'objet précis de votre demande ?",
+      "Quel argument ou détail rend votre demande convaincante ?",
+      "Quelle formule de politesse allez-vous utiliser ?",
+      "Quelle information devez-vous absolument inclure ?",
+      "Quel ton convient à votre destinataire ?"
+    ],
+    "article": [
+      "Quelle est votre idée principale ?",
+      "Quel exemple concret la soutient ?",
+      "Quelle objection devez-vous prendre en compte ?",
+      "Quelle conclusion voulez-vous laisser au lecteur ?",
+      "Quel exemple personnel pouvez-vous ajouter ?",
+      "Quel titre donneriez-vous à votre texte ?"
+    ]
+  },
+  "fr_argument": [
+    "Quel exemple concret renforcerait votre thèse ?",
+    "Quelle objection affaiblit le plus votre position ?",
+    "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+    "Quelle nuance ajouteriez-vous à votre conclusion ?",
+    "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
+    "Quel critère permettrait de juger votre proposition ?",
+    "Quel exemple historique ou actuel rendrait votre argument plus concret ?",
+    "Quelle conséquence de votre proposition faut-il nuancer ?"
+  ]
+}

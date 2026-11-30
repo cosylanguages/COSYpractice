@@ -1139,7 +1139,7 @@
   },
   {
     "id": "de:speaking:p2",
-    "prompt": "Sie sind neu im Kurs. Sprechen Sie Ihre Partnerin an, stellen Sie sich vor und fragen Sie sie nach ihrer Arbeit, ihrem Wohnort und ihren Interessen.",
+    "prompt": "Sie sind neu im Kurs. Stellen Sie sich vor und erzählen Sie von Ihrer Arbeit, Ihrem Wohnort und Ihren Interessen.",
     "topic": "kontaktaufnahme",
     "level": "B1-B2",
     "curated": true,
@@ -1157,7 +1157,7 @@
     "follow_ups": [
       "Wie sind Sie auf diesen Kurs gekommen?",
       "Was machen Sie in Ihrer Freizeit?",
-      "Was könnte schiefgehen, und wie würdest du dich vorbereiten?"
+      "Was möchten Sie im Kurs lernen?"
     ]
   },
   {
@@ -1503,13 +1503,13 @@
   },
   {
     "id": "de:speaking:c39",
-    "prompt": "Du bist im Café. Bestell einen Kaffee und ein Brötchen und frag dann, was sie kosten.",
+    "prompt": "Du bist in der Apotheke. Frage nach etwas gegen Kopfschmerzen und nach dem Preis.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
     "exam": "Goethe-Zertifikat A1",
     "part": "Sprechen Teil 3 · Bitten und Reagieren",
-    "task": "Alltagsgespräch",
+    "task": "In der Apotheke",
     "audience": [
       "young",
       "teen",
@@ -1519,9 +1519,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
+      "Nimmst du die kleine oder die große Packung?",
       "Zahlst du bar oder mit Karte?",
-      "Möchtest du noch etwas?",
-      "Was würdest du als Nächstes sagen?"
+      "Was sagst du, wenn du auch etwas gegen Husten möchtest?"
     ]
   },
   {

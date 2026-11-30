@@ -1477,7 +1477,7 @@
   },
   {
     "id": "es:speaking:c38",
-    "prompt": "Imagine una foto de una familia en un parque. Describa qué ve: quiénes son, qué hacen y cómo es el lugar.",
+    "prompt": "Imagina una familia en un parque. Describe qué ves: quiénes son, qué hacen y cómo es el lugar.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -1546,7 +1546,7 @@
   },
   {
     "id": "es:speaking:c41",
-    "prompt": "Estás en una cafetería. Pide un café y un bocadillo y luego pregunta cuánto cuestan.",
+    "prompt": "Estás en una tienda de ropa. Pregunta por una camiseta, el color y el precio.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -1562,9 +1562,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "¿Pagas en efectivo o con tarjeta?",
-      "¿Quieres algo más?",
-      "¿Qué dices primero?"
+      "¿Qué talla necesitas?",
+      "¿Cómo pagas?",
+      "¿Qué dices si no te queda bien?"
     ]
   },
   {

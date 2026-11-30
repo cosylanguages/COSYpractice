@@ -1575,7 +1575,6 @@
     "activity": "present",
     "topic": "Une petite proposition",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1590,13 +1589,13 @@
   },
   {
     "id": "fr:speaking:g19",
-    "prompt": "Les espaces publics doivent-ils rester sans publicité ? Défendez votre position, puis répondez à l'objection la plus forte.",
+    "prompt": "Les centres-villes historiques devraient-ils limiter le nombre de touristes ? Défendez votre position, puis répondez à l'objection la plus forte.",
     "level": "C1-C2",
     "curated": true,
     "track": "general",
-    "task": "L'espace public",
+    "task": "Les limites au tourisme",
     "activity": "discuss",
-    "topic": "L'espace public",
+    "topic": "Les limites au tourisme",
     "audience": [
       "teen",
       "adult",
@@ -1605,9 +1604,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qui paie l'espace public sinon les annonceurs ?",
-      "Où traceriez-vous la limite ?",
-      "Votre réponse change-t-elle pour les écoles ou les hôpitaux ?"
+      "À quoi ressemblerait la limite en pratique ?",
+      "Qui serait pénalisé par une limite ?",
+      "Votre réponse change-t-elle pour les habitants qui travaillent dans le tourisme ?"
     ]
   },
   {
@@ -2118,13 +2117,13 @@
   },
   {
     "id": "fr:speaking:c55",
-    "prompt": "Vous êtes dans une boulangerie. Commandez du pain et deux croissants, puis demandez le prix.",
+    "prompt": "Vous êtes à la gare. Achetez un billet pour Lyon et demandez l'heure du départ.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
     "exam": "DELF A1",
     "part": "Part 3 · Dialogue simulé",
-    "task": "Dialogue au quotidien",
+    "task": "Dialogue à la gare",
     "audience": [
       "young",
       "teen",
@@ -2135,7 +2134,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Vous payez comment, en espèces ou par carte ?",
-      "Vous voulez autre chose ?",
+      "Vous voulez un aller simple ou un aller-retour ?",
       "Que dites-vous d'abord ?"
     ]
   },

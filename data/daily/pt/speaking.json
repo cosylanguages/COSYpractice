@@ -1230,8 +1230,8 @@
   },
   {
     "id": "pt:speaking:gx2",
-    "prompt": "Entreviste um colega sobre o seu dia normal. Faça cinco perguntas: a que horas se levanta, o que come, como se desloca, o que faz à noite e do que gosta mais. Qual das respostas dele lhe diz mais sobre ele?",
-    "topic": "Entrevistar alguém sobre o seu dia",
+    "prompt": "Pense numa pessoa que conhece bem. Responda a cinco perguntas sobre o dia normal dela: a que horas se levanta, o que come, como se desloca, o que faz à noite e do que gosta mais. Qual das respostas dela lhe diz mais sobre ela?",
+    "topic": "O dia de uma pessoa",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -1246,9 +1246,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Que resposta o surpreendeu?",
-      "Em que o dia dele é diferente do seu?",
-      "O que mudaria na rotina dele?"
+      "Que resposta a surpreendeu?",
+      "Em que o dia dela é diferente do seu?",
+      "O que mudaria na rotina dela?"
     ]
   },
   {
@@ -1524,13 +1524,13 @@
   },
   {
     "id": "pt:speaking:c40",
-    "prompt": "Estás num café. Pede um café e uma torrada e depois pergunta quanto custam.",
+    "prompt": "Estás na estação de comboios. Queres comprar um bilhete para o Porto e perguntas a que horas parte.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
     "exam": "CAPLE CIPLE (A1)",
     "part": "Produção e interação orais · Interação",
-    "task": "Diálogo do dia a dia",
+    "task": "Diálogo na estação",
     "audience": [
       "young",
       "teen",
@@ -1541,8 +1541,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Pagas em dinheiro ou com cartão?",
-      "Queres mais alguma coisa?",
-      "O que diz primeiro?"
+      "Queres um bilhete só de ida ou de ida e volta?",
+      "O que dizes primeiro?"
     ]
   },
   {
