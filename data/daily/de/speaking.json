@@ -1139,7 +1139,7 @@
   },
   {
     "id": "de:speaking:p2",
-    "prompt": "Sie sind neu im Kurs. Sprechen Sie Ihre Partnerin an, stellen Sie sich vor und fragen Sie sie nach ihrer Arbeit, ihrem Wohnort und ihren Interessen.",
+    "prompt": "Sie sind neu im Kurs. Stellen Sie sich vor und erzählen Sie von Ihrer Arbeit, Ihrem Wohnort und Ihren Interessen.",
     "topic": "kontaktaufnahme",
     "level": "B1-B2",
     "curated": true,
@@ -1157,7 +1157,7 @@
     "follow_ups": [
       "Wie sind Sie auf diesen Kurs gekommen?",
       "Was machen Sie in Ihrer Freizeit?",
-      "Was könnte schiefgehen, und wie würdest du dich vorbereiten?"
+      "Was möchten Sie im Kurs lernen?"
     ]
   },
   {

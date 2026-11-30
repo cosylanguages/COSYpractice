@@ -1408,8 +1408,8 @@
   },
   {
     "id": "it:speaking:gx2",
-    "prompt": "Intervista un compagno sulla sua giornata normale. Fai cinque domande: a che ora si alza, cosa mangia, come si sposta, cosa fa la sera e cosa gli piace di più. Quale delle sue risposte ti dice di più su di lui?",
-    "topic": "Intervistare qualcuno sulla sua giornata",
+    "prompt": "Pensa a una persona che conosci bene. Rispondi a cinque domande sulla sua giornata normale: a che ora si alza, cosa mangia, come si sposta, cosa fa la sera e cosa le piace di più. Quale delle sue risposte ti dice di più su di lei?",
+    "topic": "La giornata di una persona",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -1551,7 +1551,6 @@
     "activity": "present",
     "topic": "Una piccola proposta",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"

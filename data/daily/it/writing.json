@@ -761,7 +761,6 @@
     "word_max": 250,
     "write_minutes": 45,
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -791,7 +790,6 @@
     "word_max": 250,
     "write_minutes": 45,
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -821,7 +819,6 @@
     "word_max": 250,
     "write_minutes": 45,
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1314,7 +1311,6 @@
     "word_max": 180,
     "write_minutes": 30,
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1484,7 +1480,6 @@
     "word_max": 120,
     "write_minutes": 20,
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"

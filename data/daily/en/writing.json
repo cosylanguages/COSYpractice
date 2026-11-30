@@ -1181,7 +1181,6 @@
     "word_max": 280,
     "write_minutes": 40,
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1211,7 +1210,6 @@
     "word_max": 225,
     "write_minutes": 20,
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1229,7 +1227,7 @@
   },
   {
     "id": "en:writing:wx28",
-    "prompt": "Your professor asks: \"Should companies allow employees to choose their own working hours?\" Write a post that states your view and responds to a classmate's point.",
+    "prompt": "Your professor asks: \"Should companies allow employees to choose their own working hours?\" Write a post that states your view and responds to a common objection.",
     "level": "B1-B2",
     "curated": true,
     "track": "exam",
@@ -1241,7 +1239,6 @@
     "word_max": 150,
     "write_minutes": 10,
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1252,7 +1249,7 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "What would a classmate object?",
+      "What is the most common objection?",
       "Which jobs could not do this?",
       "What would a reader ask you?"
     ]
@@ -1522,7 +1519,7 @@
   },
   {
     "id": "en:writing:wx38",
-    "prompt": "Your professor asks whether governments should fund space exploration instead of ocean research. Write a post that argues a position and engages with a classmate's counterargument.",
+    "prompt": "Your professor asks whether governments should fund space exploration instead of ocean research. Write a post that argues a position and engages with the strongest counterargument.",
     "level": "C1-C2",
     "curated": true,
     "track": "exam",
@@ -2080,7 +2077,6 @@
     "word_max": 120,
     "write_minutes": 20,
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -2120,9 +2116,9 @@
       "You answered every part of the task."
     ],
     "follow_ups": [
-      "Which sentence is the most important?",
-      "What else could you add?",
-      "What would you change?"
+      "What did you do this morning?",
+      "What did you eat today?",
+      "How do you feel now, and why?"
     ]
   }
 ]

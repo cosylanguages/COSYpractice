@@ -769,7 +769,6 @@
     "word_max": 260,
     "write_minutes": 60,
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1336,7 +1335,6 @@
     "word_max": 180,
     "write_minutes": 30,
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1511,7 +1509,6 @@
     "word_max": 120,
     "write_minutes": 20,
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1554,9 +1551,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?"
+      "Quel est le point le plus important à communiquer ?",
+      "Quelle information pratique devez-vous préciser ?",
+      "Comment allez-vous terminer votre message ?"
     ]
   },
   {
@@ -1585,9 +1582,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?"
+      "Qui va lire votre message ?",
+      "Quel est le point le plus important à communiquer ?",
+      "Quel ton allez-vous utiliser ?"
     ]
   },
   {
@@ -1616,9 +1613,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?"
+      "À qui adressez-vous votre lettre ?",
+      "Quel argument ou détail rend votre demande convaincante ?",
+      "Quelle formule de politesse allez-vous utiliser ?"
     ]
   },
   {
@@ -1647,9 +1644,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?"
+      "Quelle objection devez-vous prendre en compte ?",
+      "Quelle conclusion voulez-vous laisser au lecteur ?",
+      "Quel titre donneriez-vous à votre texte ?"
     ]
   },
   {
@@ -1678,9 +1675,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?"
+      "Qui va lire votre message ?",
+      "Quel est le point le plus important à communiquer ?",
+      "Que doit faire la personne après avoir lu votre message ?"
     ]
   },
   {
@@ -1709,9 +1706,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?"
+      "Quelle est votre idée principale ?",
+      "Quel exemple concret la soutient ?",
+      "Quel titre donneriez-vous à votre texte ?"
     ]
   },
   {
@@ -1740,9 +1737,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?"
+      "Quel argument ou détail rend votre demande convaincante ?",
+      "Quelle information devez-vous absolument inclure ?",
+      "Quel ton convient à votre destinataire ?"
     ]
   },
   {
@@ -1771,9 +1768,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?"
+      "Qui va lire votre message ?",
+      "Quel est le point le plus important à communiquer ?",
+      "Comment allez-vous terminer votre message ?"
     ]
   },
   {
@@ -1802,9 +1799,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?"
+      "Quel exemple concret la soutient ?",
+      "Quel exemple personnel pouvez-vous ajouter ?",
+      "Quel titre donneriez-vous à votre texte ?"
     ]
   },
   {
@@ -1833,9 +1830,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?"
+      "Qui va lire votre message ?",
+      "Quelle information pratique devez-vous préciser ?",
+      "Quel ton allez-vous utiliser ?"
     ]
   },
   {
@@ -1864,9 +1861,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?"
+      "Quelle est votre idée principale ?",
+      "Quelle conclusion voulez-vous laisser au lecteur ?",
+      "Quel exemple personnel pouvez-vous ajouter ?"
     ]
   },
   {
@@ -1895,9 +1892,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?"
+      "Quelle est votre idée principale ?",
+      "Quel exemple concret la soutient ?",
+      "Quelle objection devez-vous prendre en compte ?"
     ]
   },
   {
@@ -1926,9 +1923,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?"
+      "Quelle formule de politesse allez-vous utiliser ?",
+      "Quelle information devez-vous absolument inclure ?",
+      "Quel ton convient à votre destinataire ?"
     ]
   },
   {
@@ -1957,9 +1954,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?"
+      "Quelle est votre idée principale ?",
+      "Quelle objection devez-vous prendre en compte ?",
+      "Quel exemple personnel pouvez-vous ajouter ?"
     ]
   },
   {
@@ -1988,9 +1985,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?"
+      "À qui adressez-vous votre lettre ?",
+      "Quel est l'objet précis de votre demande ?",
+      "Quelle formule de politesse allez-vous utiliser ?"
     ]
   },
   {
@@ -2019,9 +2016,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?"
+      "À qui adressez-vous votre lettre ?",
+      "Quel argument ou détail rend votre demande convaincante ?",
+      "Quelle information devez-vous absolument inclure ?"
     ]
   },
   {
@@ -2050,9 +2047,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?"
+      "Quelle est votre idée principale ?",
+      "Quel exemple concret la soutient ?",
+      "Quel exemple personnel pouvez-vous ajouter ?"
     ]
   },
   {
@@ -2081,9 +2078,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?"
+      "Quel est l'objet précis de votre demande ?",
+      "Quelle formule de politesse allez-vous utiliser ?",
+      "Quelle information devez-vous absolument inclure ?"
     ]
   },
   {
@@ -2112,9 +2109,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?"
+      "Quelle conclusion voulez-vous laisser au lecteur ?",
+      "Quel exemple personnel pouvez-vous ajouter ?",
+      "Quel titre donneriez-vous à votre texte ?"
     ]
   },
   {
@@ -2143,9 +2140,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?"
+      "Quelle est votre idée principale ?",
+      "Quelle objection devez-vous prendre en compte ?",
+      "Quel titre donneriez-vous à votre texte ?"
     ]
   },
   {
@@ -2174,9 +2171,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?"
+      "Quelle est votre idée principale ?",
+      "Quelle objection devez-vous prendre en compte ?",
+      "Quelle conclusion voulez-vous laisser au lecteur ?"
     ]
   },
   {
@@ -2205,9 +2202,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?"
+      "Quelle est votre idée principale ?",
+      "Quelle conclusion voulez-vous laisser au lecteur ?",
+      "Quel titre donneriez-vous à votre texte ?"
     ]
   },
   {
@@ -2236,9 +2233,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?"
+      "Quel argument ou détail rend votre demande convaincante ?",
+      "Quelle formule de politesse allez-vous utiliser ?",
+      "Quel ton convient à votre destinataire ?"
     ]
   },
   {
@@ -2267,9 +2264,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Avez-vous donné assez de détails ou de preuves ?",
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?"
+      "Quelle est votre idée principale ?",
+      "Quel exemple personnel pouvez-vous ajouter ?",
+      "Quel titre donneriez-vous à votre texte ?"
     ]
   },
   {
@@ -2298,9 +2295,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Que vous demanderait un lecteur ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?",
-      "Avez-vous donné assez de détails ou de preuves ?"
+      "Quel exemple concret la soutient ?",
+      "Quelle objection devez-vous prendre en compte ?",
+      "Quel titre donneriez-vous à votre texte ?"
     ]
   },
   {
@@ -2328,9 +2325,9 @@
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
     ],
     "follow_ups": [
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quelle nuance ajouteriez-vous à votre conclusion ?",
+      "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   },
   {
@@ -2358,9 +2355,9 @@
       "J'ai nuancé ma position et soigné le registre soutenu."
     ],
     "follow_ups": [
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
+      "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   },
   {
@@ -2388,9 +2385,9 @@
       "J'ai nuancé ma position et soigné le registre soutenu."
     ],
     "follow_ups": [
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?"
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
+      "Quel critère permettrait de juger votre proposition ?"
     ]
   },
   {
@@ -2418,9 +2415,9 @@
       "J'ai nuancé ma position et soigné le registre soutenu."
     ],
     "follow_ups": [
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quel exemple concret renforcerait votre thèse ?",
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quel exemple historique ou actuel rendrait votre argument plus concret ?"
     ]
   },
   {
@@ -2448,9 +2445,9 @@
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
     ],
     "follow_ups": [
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quel critère permettrait de juger votre proposition ?",
+      "Quel exemple historique ou actuel rendrait votre argument plus concret ?"
     ]
   },
   {
@@ -2478,9 +2475,9 @@
       "J'ai nuancé ma position et soigné le registre soutenu."
     ],
     "follow_ups": [
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?"
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quel critère permettrait de juger votre proposition ?",
+      "Quel exemple historique ou actuel rendrait votre argument plus concret ?"
     ]
   },
   {
@@ -2508,9 +2505,9 @@
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
     ],
     "follow_ups": [
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quel exemple concret renforcerait votre thèse ?",
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quel critère permettrait de juger votre proposition ?"
     ]
   },
   {
@@ -2538,9 +2535,9 @@
       "J'ai nuancé ma position et soigné le registre soutenu."
     ],
     "follow_ups": [
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Quel exemple concret renforcerait votre thèse ?",
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   },
   {
@@ -2568,9 +2565,9 @@
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
     ],
     "follow_ups": [
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?"
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quel critère permettrait de juger votre proposition ?",
+      "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   },
   {
@@ -2598,9 +2595,9 @@
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
     ],
     "follow_ups": [
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quel exemple concret renforcerait votre thèse ?",
+      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
+      "Quel critère permettrait de juger votre proposition ?"
     ]
   },
   {
@@ -2628,9 +2625,9 @@
       "J'ai nuancé ma position et soigné le registre soutenu."
     ],
     "follow_ups": [
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
+      "Quel critère permettrait de juger votre proposition ?"
     ]
   },
   {
@@ -2658,9 +2655,9 @@
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
     ],
     "follow_ups": [
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?"
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quel critère permettrait de juger votre proposition ?"
     ]
   },
   {
@@ -2688,9 +2685,9 @@
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
     ],
     "follow_ups": [
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quel exemple concret renforcerait votre thèse ?",
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?"
     ]
   },
   {
@@ -2718,9 +2715,9 @@
       "J'ai nuancé ma position et soigné le registre soutenu."
     ],
     "follow_ups": [
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quelle nuance ajouteriez-vous à votre conclusion ?",
+      "Quel critère permettrait de juger votre proposition ?"
     ]
   },
   {
@@ -2748,9 +2745,9 @@
       "J'ai nuancé ma position et soigné le registre soutenu."
     ],
     "follow_ups": [
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?"
+      "Quel critère permettrait de juger votre proposition ?",
+      "Quel exemple historique ou actuel rendrait votre argument plus concret ?",
+      "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   },
   {
@@ -2778,9 +2775,9 @@
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
     ],
     "follow_ups": [
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
+      "Quel exemple historique ou actuel rendrait votre argument plus concret ?"
     ]
   },
   {
@@ -2808,9 +2805,9 @@
       "J'ai nuancé ma position et soigné le registre soutenu."
     ],
     "follow_ups": [
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
+      "Quel exemple historique ou actuel rendrait votre argument plus concret ?"
     ]
   },
   {
@@ -2839,9 +2836,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?"
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?"
     ]
   },
   {
@@ -2870,9 +2867,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quel critère permettrait de juger votre proposition ?",
+      "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   },
   {
@@ -2901,9 +2898,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Quel exemple concret renforcerait votre thèse ?",
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quelle nuance ajouteriez-vous à votre conclusion ?"
     ]
   },
   {
@@ -2932,9 +2929,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?"
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quel exemple historique ou actuel rendrait votre argument plus concret ?",
+      "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   },
   {
@@ -2963,9 +2960,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   },
   {
@@ -2994,9 +2991,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
+      "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   },
   {
@@ -3025,9 +3022,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?"
+      "Quelle nuance ajouteriez-vous à votre conclusion ?",
+      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
+      "Quel critère permettrait de juger votre proposition ?"
     ]
   },
   {
@@ -3056,9 +3053,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quel exemple concret renforcerait votre thèse ?",
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?"
     ]
   },
   {
@@ -3087,9 +3084,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Quel exemple concret renforcerait votre thèse ?",
+      "Quel exemple historique ou actuel rendrait votre argument plus concret ?",
+      "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   },
   {
@@ -3118,9 +3115,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?"
+      "Quelle nuance ajouteriez-vous à votre conclusion ?",
+      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
+      "Quel exemple historique ou actuel rendrait votre argument plus concret ?"
     ]
   },
   {
@@ -3149,9 +3146,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quel exemple concret renforcerait votre thèse ?",
+      "Quelle objection affaiblit le plus votre position ?",
+      "Quelle nuance ajouteriez-vous à votre conclusion ?"
     ]
   },
   {
@@ -3180,9 +3177,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle preuve ou quel exemple la renforcerait ?",
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Quelle nuance ajouteriez-vous à votre conclusion ?",
+      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
+      "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   },
   {
@@ -3211,9 +3208,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Qu'avez-vous laissé inexploré ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?",
-      "Quelle preuve ou quel exemple la renforcerait ?"
+      "Quelle nuance ajouteriez-vous à votre conclusion ?",
+      "Quel critère permettrait de juger votre proposition ?",
+      "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   }
 ]
