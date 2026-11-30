@@ -45,7 +45,8 @@ Fixed in this pass:
   `young` tag; they stay available to teens, adults and seniors.
 - **P7 — Armenian typo.** `hy:writing:wx10` now reads "իրը".
 - **Validator.** `scripts/validate-daily-prompts.js` now rejects two cards in
-  the same reachable band sharing a follow-up trio.
+  the same reachable band sharing a follow-up trio, and rejects prompts that
+  assume a picture the page would have to supply or a partner who is not there.
 
 Still open:
 
@@ -457,9 +458,8 @@ Still to do:
 
 6. Native-speaker pass on the rewritten cards, starting with Armenian,
    Georgian, Tatar, Bashkir, Chuvash and Breton.
-7. Add a validator rule for picture/photo/partner references. The duplicate-trio
-   rule is now in `scripts/validate-daily-prompts.js` and checks every band a
-   learner can reach.
+7. Run the same follow-up pass on the hidden B1-B2/C1-C2 cards if a ceiling
+   opens. The validator already checks every band a learner can reach.
 
 ## Reproducing the fix pass
 

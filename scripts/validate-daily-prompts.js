@@ -74,6 +74,12 @@ const TRACKS = ['exam', 'general'];
 const ACTIVITIES = ['brainstorm', 'analyse', 'describe', 'compare', 'discuss', 'narrate', 'role-play',
   'problem-solving', 'interview', 'plan', 'present', 'identify'];
 const AUDIENCES = ['young', 'teen', 'adult', 'senior'];
+// The daily strip is self-practice: it ships no pictures and no partner. A prompt may
+// ask about a photo the learner already has on their phone, but never about a picture
+// the page would have to supply.
+const PHOTO_ALLOW = new Set(['en:speaking:g4', 'fr:speaking:g4', 'fr:speaking:c50']);
+const PHOTO_REFERENCE = /\b(picture|photo|image|diagram|screenshot)\b/i;
+const PARTNER_ASSUMPTION = /\b(partner|classmate)\b/i;
 // General-course writing is organised by what the learner actually produces.
 const WRITING_ACTIVITIES = ['describe', 'narrate', 'inform', 'persuade', 'explain', 'instruct',
   'summarise', 'review', 'personal-message', 'formal-message', 'creative-writing', 'journal'];
@@ -100,6 +106,12 @@ for (const lang of fs.readdirSync(root).filter((d) => fs.statSync(path.join(root
         const key = e.prompt.trim().toLowerCase().replace(/\s+/g, ' ');
         if (prompts.has(key)) errors.push(`${at}: duplicate prompt (same as ${prompts.get(key)})`);
         else prompts.set(key, e.id || at);
+        if (!PHOTO_ALLOW.has(e.id) && PHOTO_REFERENCE.test(e.prompt)) {
+          errors.push(`${at}: prompt references a picture or photo the learner does not have`);
+        }
+        if (PARTNER_ASSUMPTION.test(e.prompt)) {
+          errors.push(`${at}: prompt assumes a partner or classmate`);
+        }
       }
       if (typeof e.level !== 'string' || !LEVEL.test(e.level)) errors.push(`${at}: invalid level "${e.level}"`);
       if (e.curated !== undefined && typeof e.curated !== 'boolean') errors.push(`${at}: curated must be a boolean`);
