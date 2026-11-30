@@ -2093,13 +2093,13 @@
   },
   {
     "id": "en:speaking:g19",
-    "prompt": "Should public spaces stay free of advertising? Defend your position, then answer the strongest objection to it.",
+    "prompt": "Should historic city centres limit the number of tourists? Argue your position, then answer the strongest objection to it.",
     "level": "C1-C2",
     "curated": true,
     "track": "general",
-    "task": "Public space",
+    "task": "Tourism limits",
     "activity": "discuss",
-    "topic": "Public space",
+    "topic": "Tourism limits",
     "audience": [
       "teen",
       "adult",
@@ -2108,9 +2108,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who pays for public space if not advertisers?",
-      "Where would you draw the line?",
-      "Does your answer change for schools or hospitals?"
+      "What would the limit look like in practice?",
+      "Who would be hurt by a limit?",
+      "Does your answer change for residents who work in tourism?"
     ]
   },
   {

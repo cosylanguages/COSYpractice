@@ -1503,13 +1503,13 @@
   },
   {
     "id": "de:speaking:c39",
-    "prompt": "Du bist im Café. Bestell einen Kaffee und ein Brötchen und frag dann, was sie kosten.",
+    "prompt": "Du bist in der Apotheke. Frage nach etwas gegen Kopfschmerzen und nach dem Preis.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
     "exam": "Goethe-Zertifikat A1",
     "part": "Sprechen Teil 3 · Bitten und Reagieren",
-    "task": "Alltagsgespräch",
+    "task": "In der Apotheke",
     "audience": [
       "young",
       "teen",
@@ -1519,9 +1519,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
+      "Nimmst du die kleine oder die große Packung?",
       "Zahlst du bar oder mit Karte?",
-      "Möchtest du noch etwas?",
-      "Was würdest du als Nächstes sagen?"
+      "Was sagst du, wenn du auch etwas gegen Husten möchtest?"
     ]
   },
   {

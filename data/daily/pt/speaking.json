@@ -1524,13 +1524,13 @@
   },
   {
     "id": "pt:speaking:c40",
-    "prompt": "Estás num café. Pede um café e uma torrada e depois pergunta quanto custam.",
+    "prompt": "Estás na estação de comboios. Queres comprar um bilhete para o Porto e perguntas a que horas parte.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
     "exam": "CAPLE CIPLE (A1)",
     "part": "Produção e interação orais · Interação",
-    "task": "Diálogo do dia a dia",
+    "task": "Diálogo na estação",
     "audience": [
       "young",
       "teen",
@@ -1541,8 +1541,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Pagas em dinheiro ou com cartão?",
-      "Queres mais alguma coisa?",
-      "O que diz primeiro?"
+      "Queres um bilhete só de ida ou de ida e volta?",
+      "O que dizes primeiro?"
     ]
   },
   {

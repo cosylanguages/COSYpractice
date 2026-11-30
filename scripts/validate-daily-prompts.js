@@ -35,6 +35,25 @@ const path = require('path');
 const root = path.resolve(__dirname, '..', 'data', 'daily');
 const CORE = ['en', 'fr', 'it', 'ru', 'el'];
 const BANDS = { 'A0-A1': /A0|A1/, 'A2': /A2/, 'B1-B2': /B1|B2/, 'C1-C2': /C1|C2/ };
+// Bands learners can actually reach, mirroring window.COSY_LANGUAGE_LEVELS in
+// COSYlanguages/js/data/languages.js. Bands outside a ceiling are still checked for
+// coverage, but their follow-up variety is not user-facing yet.
+const CEILINGS = {
+  en: ['A0-A1', 'A2', 'B1-B2', 'C1-C2'],
+  fr: ['A0-A1', 'A2', 'B1-B2', 'C1-C2'],
+  ru: ['A0-A1', 'A2', 'B1-B2', 'C1-C2'],
+  it: ['A0-A1', 'A2', 'B1-B2'],
+  el: ['A0-A1', 'A2', 'B1-B2'],
+  de: ['A0-A1', 'A2'],
+  es: ['A0-A1', 'A2'],
+  pt: ['A0-A1', 'A2'],
+  hy: ['A0-A1', 'A2'],
+  ka: ['A0-A1', 'A2'],
+  tt: ['A0-A1', 'A2'],
+  ba: ['A0-A1', 'A2'],
+  cv: ['A0-A1', 'A2'],
+  br: ['A0-A1', 'A2'],
+};
 const LEVEL = /^(A0|A1|A2|B1|B2|C1|C2)(-(A0|A1|A2|B1|B2|C1|C2))?$/;
 // Exam names that belong to one language only. A card must never name another language's exam, so an
 // English card may say IELTS/TOEFL/Cambridge but never DELF/DELE/Goethe, and so on.
@@ -190,6 +209,20 @@ for (const lang of fs.readdirSync(root).filter((d) => fs.statSync(path.join(root
       const required = MIN_PER_BAND[type];
       if (curated.length < required) {
         errors.push(`${rel}: needs ${required} curated prompt(s) for band ${band}, has ${curated.length}`);
+      }
+    }
+
+    // The strip rotates through the pool, so two cards with the same three follow-ups
+    // show the same conversation twice. Check the bands learners can actually reach.
+    for (const band of CEILINGS[lang] || Object.keys(BANDS)) {
+      const re = BANDS[band];
+      const curated = data.filter((e) => e.curated && re.test(String(e.level).toUpperCase()));
+      const seen = new Map();
+      for (const e of curated) {
+        const key = Array.isArray(e.follow_ups) ? e.follow_ups.join('\u0001') : '';
+        if (!key) continue;
+        if (seen.has(key)) errors.push(`${rel}: ${e.id} repeats the follow-up trio of ${seen.get(key)} in band ${band}`);
+        else seen.set(key, e.id);
       }
     }
   }

@@ -37,16 +37,18 @@ Fixed in this pass:
 - **P4 — partial.** English `c45`/`c46` follow-ups were fixed; `c63` and
   Spanish `c38` no longer imply a picture. The long A0-A1 prompts in
   `hy:speaking:x2` and `br:speaking:x2`/`gx1` are still long.
-- **P5 — one duplicate pair.** The Russian documentary-review pair
-  (`ru:writing:wx24` / `wgx16`) is now differentiated.
+- **P5 — duplicates.** The advertising discussion, café role-play,
+  self-introduction and documentary-review pairs are differentiated. No two
+  curated cards in a user-facing band share the same prompt or the same three
+  follow-ups.
 - **P6 — audience tags.** The 19 B1-B2 cards listed below no longer carry the
   `young` tag; they stay available to teens, adults and seniors.
 - **P7 — Armenian typo.** `hy:writing:wx10` now reads "իրը".
+- **Validator.** `scripts/validate-daily-prompts.js` now rejects two cards in
+  the same reachable band sharing a follow-up trio.
 
 Still open:
 
-- **P5 — remaining duplicates.** `g11`/`g19` and the café role-plays are
-  unchanged.
 - **Native-speaker pass.** The new follow-ups are content-specific but were
   written by a non-native reviewer. They need a native check, especially in
   Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton.
@@ -58,16 +60,16 @@ Still open:
 
 | Priority | Issue | Languages | Cards |
 |---|---|---|---|
-| P1 | The same three generic writing follow-ups | hy, ka, tt, ba, cv, br, de, es, pt | 20 each, all A0-A2 and user-facing |
-| P1 | French writing uses one follow-up trio | fr | 25 B1-B2 + 30 C1-C2 |
-| P2 | `gx2` interviewed a partner | it, el, pt, hy, ka, tt, ba, cv | 8 |
-| P2 | `x5` was a group decision task | hy, ka, tt, ba, cv, br | 6 |
-| P2 | `gy1` / `gy2` assumed a friend | hy, ka, tt, ba, cv, br | 12 |
-| P3 | Chuvash `x1` / `x2` referred to missing pictures | cv | 2 |
-| P3 | `x1` / `x2` topic labels said "picture" | hy, ka, tt, ba, cv, br | 12 |
+| P1 | The same three generic writing follow-ups (fixed) | hy, ka, tt, ba, cv, br, de, es, pt | 20 each, all A0-A2 and user-facing |
+| P1 | French writing uses one follow-up trio (fixed) | fr | 25 B1-B2 + 30 C1-C2 |
+| P2 | `gx2` interviewed a partner (fixed) | it, el, pt, hy, ka, tt, ba, cv | 8 |
+| P2 | `x5` was a group decision task (fixed) | hy, ka, tt, ba, cv, br | 6 |
+| P2 | `gy1` / `gy2` assumed a friend (fixed) | hy, ka, tt, ba, cv, br | 12 |
+| P3 | Chuvash `x1` / `x2` referred to missing pictures (fixed) | cv | 2 |
+| P3 | `x1` / `x2` topic labels said "picture" (fixed) | hy, ka, tt, ba, cv, br | 12 |
 | P4 | A0-A1 prompts too long or multi-part (partly fixed) | en, hy, br | 5 |
 | P4 | Follow-up did not fit the prompt (fixed) | en | 2 |
-| P5 | Near-duplicate prompts | en, fr, it, el, ru, de, es, pt, ba, cv, hy, ka, tt | see below |
+| P5 | Near-duplicate prompts (fixed) | en, fr, it, el, ru, de, es, pt, ba, cv, hy, ka, tt | see below |
 | P6 | B1-B2 cards tagged `young` with adult topics (fixed) | en, fr, it, el, ru | see below |
 | P7 | Armenian typo (fixed) | hy | `wx10` |
 
@@ -262,7 +264,11 @@ The follow-ups supply structure (languages at risk, role of school,
 counterargument), so this is lower priority. The prompt itself could still
 state the task: give examples, consider the counterargument, conclude.
 
-## P5 — duplicates and variety
+## P5 — duplicates and variety (fixed)
+
+The duplicate pass rewrote one card of each pair; the other card keeps its
+task. No two curated cards in a user-facing band now share the same prompt or
+the same three follow-ups.
 
 ### `g11` / `g19` — same C1-C2 advertising prompt
 
@@ -271,10 +277,8 @@ state the task: give examples, consider the counterargument, conclude.
 - `it:speaking:g11` / `it:speaking:g19`
 - `el:speaking:g11` / `el:speaking:g19`
 
-Russian `g11` / `g19` are different (advertising vs monuments), so Russian is
-fine.
-
-Replace one of each pair with a different C1-C2 topic.
+Russian `g11` / `g19` were already different (advertising vs monuments).
+The `g19` card in the four languages is now a tourism-limits discussion.
 
 ### Café role-play duplicates at A0-A1
 
@@ -284,9 +288,17 @@ Replace one of each pair with a different C1-C2 topic.
 - `de:speaking:c6` / `de:speaking:c39`
 - `es:speaking:c6` / `es:speaking:c41`
 - `pt:speaking:c6` / `pt:speaking:c40`
+- `fr:speaking:c14` / `fr:speaking:c55` (café vs bakery)
 
-Keep one café task per language and replace the other with a different
-beginner transaction (pharmacy, ticket office, bakery, phone call).
+One café task per language was kept; the other became a pharmacy, ticket
+office, post office, clothes shop or station task.
+
+### Self-introduction duplicates at A0-A1
+
+- `el:speaking:c1` / `el:speaking:c9`
+
+`c9` now asks about the learner's home instead of repeating the
+self-introduction.
 
 ### Documentary review duplicates at C1-C2
 
@@ -297,8 +309,10 @@ beginner transaction (pharmacy, ticket office, bakery, phone call).
 - `cv:writing:wx24` / `cv:writing:wgx16`
 - `ru:writing:wx24` / `ru:writing:wgx16`
 
-For Armenian, Georgian, Tatar, Bashkir and Chuvash this is hidden by the A0-A2
-ceiling. For Russian it is exposed.
+The general `wgx16` card in the five languages became a book review; the
+Russian `wgx16` became a review of a documentary the learner has seen. For
+Armenian, Georgian, Tatar, Bashkir and Chuvash this was hidden by the A0-A2
+ceiling; for Russian it was exposed.
 
 ## P6 — B1-B2 cards tagged `young` with adult topics
 
@@ -436,21 +450,23 @@ Completed in the first pass:
    and German `p2`.
 3. Fixed Chuvash `x1` / `x2` and the `x1` / `x2` topic labels.
 4. Removed `young` from the 19 adult-topic B1-B2 cards.
+5. Differentiated the near-duplicate advertising, café, self-introduction and
+   documentary-review pairs.
 
 Still to do:
 
-5. Native-speaker pass on the rewritten cards, starting with Armenian,
+6. Native-speaker pass on the rewritten cards, starting with Armenian,
    Georgian, Tatar, Bashkir, Chuvash and Breton.
-6. Fix the remaining P5 duplicates (`g11`/`g19`, café role-plays).
-7. Add a validator rule: no two cards in the same band may share the same
-   three follow-ups, and no prompt may mention a picture, photo or partner
-   unless the task is explicitly a role-play.
+7. Add a validator rule for picture/photo/partner references. The duplicate-trio
+   rule is now in `scripts/validate-daily-prompts.js` and checks every band a
+   learner can reach.
 
 ## Reproducing the fix pass
 
 ```bash
 python3 scripts/apply-writing-followups.py
 python3 scripts/apply-native-review-fixes.py
+python3 scripts/apply-duplicate-fixes.py
 node scripts/validate-daily-prompts.js
 node scripts/test-speaking-coverage.js
 node scripts/test-writing-coverage.js

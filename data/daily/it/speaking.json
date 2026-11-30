@@ -1565,13 +1565,13 @@
   },
   {
     "id": "it:speaking:g19",
-    "prompt": "Gli spazi pubblici devono restare senza pubblicità? Difenda la sua posizione, poi risponda all'obiezione più forte.",
+    "prompt": "I centri storici dovrebbero limitare il numero di turisti? Sostieni la tua posizione, poi rispondi all'obiezione più forte.",
     "level": "C1-C2",
     "curated": true,
     "track": "general",
-    "task": "Lo spazio pubblico",
+    "task": "I limiti al turismo",
     "activity": "discuss",
-    "topic": "Lo spazio pubblico",
+    "topic": "I limiti al turismo",
     "audience": [
       "teen",
       "adult",
@@ -1580,9 +1580,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Chi paga lo spazio pubblico se non gli inserzionisti?",
-      "Dove traccerebbe il limite?",
-      "La risposta cambia per scuole o ospedali?"
+      "Come funzionerebbe il limite in pratica?",
+      "Chi sarebbe penalizzato da un limite?",
+      "La risposta cambia per i residenti che lavorano nel turismo?"
     ]
   },
   {
@@ -2087,7 +2087,7 @@
   },
   {
     "id": "it:speaking:c55",
-    "prompt": "Sei in un bar. Ordina un caffè e un cornetto, poi chiedi quanto costano.",
+    "prompt": "Sei in farmacia. Chiedi qualcosa per il mal di testa e quanto costa.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -2103,9 +2103,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
+      "Prendi la confezione piccola o quella grande?",
       "Paghi in contanti o con la carta?",
-      "Vuoi altro?",
-      "Cosa succede dopo?"
+      "Cosa dici se vuoi qualcosa anche per la tosse?"
     ]
   },
   {
