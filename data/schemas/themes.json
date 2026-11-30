@@ -24,6 +24,13 @@
       "immediate_family",
       "social_interaction"
     ],
+    "administration": [
+      "appointments-and-bookings",
+      "emergency-phrases",
+      "legal-contracts",
+      "official-documents",
+      "personal-data-forms"
+    ],
     "animals": [
       "farm_animals",
       "general",
@@ -71,6 +78,13 @@
       "it-specialists",
       "legal-english",
       "offenses"
+    ],
+    "customs": [
+      "greetings-and-politeness",
+      "language-attitudes",
+      "minority-languages",
+      "national-holidays",
+      "regional-varieties"
     ],
     "descriptors": [
       "general",
