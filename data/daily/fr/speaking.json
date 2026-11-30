@@ -78,7 +78,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Comment épelez-vous votre prénom ?",
-      "Quel passe-temps aimeriez-vous essayer ?"
+      "Quel passe-temps aimeriez-vous essayer ?",
+      "Pouvez-vous ajouter un détail ?"
     ]
   },
   {
@@ -100,7 +101,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Quel objet utilisez-vous le plus ?",
-      "Y a-t-il quelque chose d'inutile sur votre table ?"
+      "Y a-t-il quelque chose d'inutile sur votre table ?",
+      "Pourquoi est-ce important pour vous ?"
     ]
   },
   {
@@ -122,7 +124,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Y allez-vous en famille ou entre amis ?",
-      "Quelle saison préférez-vous pour y aller ?"
+      "Quelle saison préférez-vous pour y aller ?",
+      "Que dirait une autre personne ?"
     ]
   },
   {
@@ -144,7 +147,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Que faites-vous d'habitude le dimanche ?",
-      "Préférez-vous rester chez vous ou sortir ?"
+      "Préférez-vous rester chez vous ou sortir ?",
+      "Pouvez-vous ajouter un détail ?"
     ]
   },
   {
@@ -165,7 +169,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Écoutez-vous de la musique en travaillant ?",
-      "Quel art vous touche le plus, et pourquoi ?"
+      "Quel art vous touche le plus, et pourquoi ?",
+      "Quelle preuve soutient votre opinion ?"
     ],
     "theme": "b1-loisirs-culture"
   },
@@ -187,7 +192,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Qu'est-ce qui est plus difficile à l'âge adulte ?",
-      "Que conseilleriez-vous à un débutant ?"
+      "Que conseilleriez-vous à un débutant ?",
+      "Comment cela pourrait-il affecter différents groupes ?"
     ],
     "theme": "b1-apprentissage-francais"
   },
@@ -208,7 +214,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Les outils numériques rapprochent-ils vraiment les gens ?",
-      "Qu'avez-vous perdu avec ces changements ?"
+      "Qu'avez-vous perdu avec ces changements ?",
+      "Quel est le contre-argument le plus fort à votre position ?"
     ],
     "theme": "c1-numerique"
   },
@@ -229,7 +236,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Une expression peut-elle mal vieillir ?",
-      "Faut-il enseigner les idiomes aux débutants ?"
+      "Faut-il enseigner les idiomes aux débutants ?",
+      "Quelle preuve vous ferait changer d'avis ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -253,7 +261,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Comment épelez-vous votre nom ?",
-      "Que faites-vous le week-end ?"
+      "Que faites-vous le week-end ?",
+      "Que diriez-vous ensuite ?"
     ]
   },
   {
@@ -276,7 +285,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Lequel utilisez-vous tous les jours ?",
-      "Votre logement est-il grand ou petit ?"
+      "Votre logement est-il grand ou petit ?",
+      "Pouvez-vous ajouter un détail ?"
     ]
   },
   {
@@ -299,7 +309,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "De qui êtes-vous le plus proche ?",
-      "Avez-vous des frères et sœurs ?"
+      "Avez-vous des frères et sœurs ?",
+      "Pourquoi est-ce important pour vous ?"
     ]
   },
   {
@@ -322,7 +333,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Cuisinez-vous le matin ?",
-      "Quelle est votre boisson préférée ?"
+      "Quelle est votre boisson préférée ?",
+      "Que diriez-vous ensuite ?"
     ]
   },
   {
@@ -345,7 +357,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Êtes-vous du matin ?",
-      "Que faites-vous avant de dormir ?"
+      "Que faites-vous avant de dormir ?",
+      "Pouvez-vous ajouter un détail ?"
     ]
   },
   {
@@ -368,7 +381,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Demandez l'addition poliment.",
-      "Que dites-vous si vous voulez de l'eau ?"
+      "Que dites-vous si vous voulez de l'eau ?",
+      "Que se passe-t-il ensuite ?"
     ]
   },
   {
@@ -391,7 +405,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Que mettez-vous quand il pleut ?",
-      "Quelle saison préférez-vous ?"
+      "Quelle saison préférez-vous ?",
+      "Que diriez-vous ensuite ?"
     ]
   },
   {
@@ -414,7 +429,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Combien coûte un café dans votre ville ?",
-      "Trouvez-vous la vie chère ?"
+      "Trouvez-vous la vie chère ?",
+      "Pouvez-vous ajouter un détail ?"
     ]
   },
   {
@@ -437,7 +453,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Qu'est-ce que vous changeriez dans votre quartier ?",
-      "Est-il facile d'y rencontrer des gens ?"
+      "Est-il facile d'y rencontrer des gens ?",
+      "Pourquoi est-ce important pour vous ?"
     ]
   },
   {
@@ -460,12 +477,13 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Était-ce un week-end habituel ?",
-      "Que ferez-vous le week-end prochain ?"
+      "Que ferez-vous le week-end prochain ?",
+      "Que feriez-vous si cela se passait mal ?"
     ]
   },
   {
     "id": "fr:speaking:c19",
-    "prompt": "Décrivez une photo de vos dernières vacances : qui est dessus, où elle a été prise et ce qui se passait.",
+    "prompt": "Décrivez une journée mémorable de vos dernières vacances : qui était là, où c'était et ce qui se passait.",
     "topic": "photo de vacances",
     "level": "A2",
     "curated": true,
@@ -483,7 +501,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Pourquoi avez-vous choisi cet endroit ?",
-      "Y retourneriez-vous ?"
+      "Y retourneriez-vous ?",
+      "Pouvez-vous ajouter un détail ?"
     ]
   },
   {
@@ -506,7 +525,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Le vendeur propose une taille plus grande. Que répondez-vous ?",
-      "Comment rester poli quand on n'est pas content ?"
+      "Comment rester poli quand on n'est pas content ?",
+      "Que se passe-t-il ensuite ?"
     ]
   },
   {
@@ -529,7 +549,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "À quelle fréquence allez-vous au restaurant ?",
-      "Quel plat savez-vous bien préparer ?"
+      "Quel plat savez-vous bien préparer ?",
+      "Que diriez-vous ensuite ?"
     ]
   },
   {
@@ -552,7 +573,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Avec qui passerez-vous l'été ?",
-      "Avez-vous prévu le budget ?"
+      "Avez-vous prévu le budget ?",
+      "Pourquoi pensez-vous cela ?"
     ]
   },
   {
@@ -575,7 +597,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Les transports en commun sont-ils bons chez vous ?",
-      "Qu'est-ce qui faciliterait votre trajet ?"
+      "Qu'est-ce qui faciliterait votre trajet ?",
+      "Pourquoi est-ce important pour vous ?"
     ]
   },
   {
@@ -598,7 +621,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Préférez-vous sortir le soir ou le jour ?",
-      "Combien avez-vous dépensé ?"
+      "Combien avez-vous dépensé ?",
+      "Que diriez-vous ensuite ?"
     ]
   },
   {
@@ -620,7 +644,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "A-t-elle été difficile à acquérir ?",
-      "La recommanderiez-vous à quelqu'un de votre âge ?"
+      "La recommanderiez-vous à quelqu'un de votre âge ?",
+      "Quel est l'argument le plus fort contre votre point de vue ?"
     ],
     "theme": "b1-vie-professionnelle"
   },
@@ -643,7 +668,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Par quoi remplaceriez-vous les examens ?",
-      "Quel effet ont-ils sur la façon d'apprendre ?"
+      "Quel effet ont-ils sur la façon d'apprendre ?",
+      "Quelle preuve soutient votre opinion ?"
     ],
     "theme": "b2-etudes"
   },
@@ -666,7 +692,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Qu'est-ce qui fait échouer une équipe ?",
-      "Avez-vous déjà dirigé un groupe ?"
+      "Avez-vous déjà dirigé un groupe ?",
+      "Comment cela pourrait-il affecter différents groupes ?"
     ],
     "theme": "b2-travail"
   },
@@ -689,7 +716,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Qui pourrait s'y opposer, et pourquoi ?",
-      "Qu'a déjà tenté votre ville ?"
+      "Qu'a déjà tenté votre ville ?",
+      "Quel est l'argument le plus fort contre votre point de vue ?"
     ],
     "theme": "b1-transports"
   },
@@ -712,7 +740,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Qu'en avez-vous appris ?",
-      "Apprend-on plus de ses erreurs que de ses réussites ?"
+      "Apprend-on plus de ses erreurs que de ses réussites ?",
+      "Comment cela a-t-il changé avec le temps ?"
     ],
     "theme": "c1-vie-societe"
   },
@@ -735,7 +764,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Que choisiriez-vous avec un budget limité ?",
-      "Quel est le principal avantage de chaque méthode ?"
+      "Quel est le principal avantage de chaque méthode ?",
+      "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
     ],
     "theme": "b1-apprentissage-francais"
   },
@@ -758,7 +788,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Convient-il à tous les métiers ?",
-      "Que perdent les employeurs ?"
+      "Que perdent les employeurs ?",
+      "Quel détail compte le plus, et pourquoi ?"
     ],
     "theme": "b2-travail"
   },
@@ -781,7 +812,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Comment convaincre ceux qui ne sont pas d'accord ?",
-      "Que gagne la commune dans chaque cas ?"
+      "Que gagne la commune dans chaque cas ?",
+      "Quelle preuve soutient votre opinion ?"
     ],
     "theme": "b2-loisirs-culture"
   },
@@ -803,7 +835,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Quelles langues sont les plus menacées ?",
-      "Quel rôle pour l'école ?"
+      "Quel rôle pour l'école ?",
+      "Quelles sont les implications plus larges ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -825,7 +858,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Où s'arrête la persuasion et où commence la manipulation ?",
-      "L'autorégulation serait-elle plus efficace ?"
+      "L'autorégulation serait-elle plus efficace ?",
+      "Quel est le contre-argument le plus fort à votre position ?"
     ],
     "theme": "c2-langues-francophonie"
   },
@@ -847,7 +881,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Comment répondez-vous à l'argument de la dispersion des collections ?",
-      "Qu'est-ce qu'une propriété légitime ?"
+      "Qu'est-ce qu'une propriété légitime ?",
+      "Quelle preuve vous ferait changer d'avis ?"
     ],
     "theme": "c1-loisirs-culture"
   },
@@ -869,7 +904,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Que perd-on quand on ne lit une langue qu'à travers un logiciel ?",
-      "Quels métiers seraient touchés en premier ?"
+      "Quels métiers seraient touchés en premier ?",
+      "Qu'est-ce qui est laissé de côté, et pourquoi ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -891,7 +927,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Quel effet sur l'évaluation des étudiants ?",
-      "Que perd-on sans l'amphithéâtre ?"
+      "Que perd-on sans l'amphithéâtre ?",
+      "Quel est le contre-argument le plus fort à votre position ?"
     ],
     "theme": "c1-ecole"
   },
@@ -913,7 +950,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "La protection peut-elle devenir exclusion ?",
-      "Que nous apprend l'histoire des lois linguistiques ?"
+      "Que nous apprend l'histoire des lois linguistiques ?",
+      "Quelle preuve vous ferait changer d'avis ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -935,7 +973,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Qui doit financer l'entretien de ces centres ?",
-      "Existe-t-il un nombre de visiteurs soutenable ?"
+      "Existe-t-il un nombre de visiteurs soutenable ?",
+      "Quelles sont les implications plus larges ?"
     ],
     "theme": "c1-tourisme"
   },
@@ -957,7 +996,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Faut-il étiqueter les textes produits par une machine ?",
-      "Qu'est-ce qu'une voix authentique ?"
+      "Qu'est-ce qu'une voix authentique ?",
+      "Quelle hypothèse façonne votre description ?"
     ],
     "theme": "c1-science"
   },
@@ -1224,8 +1264,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Comment convaincriez-vous un voisin sceptique ?",
-      "Quelle est la première étape ?",
-      "Comment mesureriez-vous le succès ?"
+      "Quelle hypothèse façonne votre description ?",
+      "Que remarquerait un autre point de vue ?"
     ]
   },
   {
@@ -1293,7 +1333,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Depuis quand habitez-vous ici ?",
-      "Quelle langue parlez-vous à la maison ?"
+      "Quelle langue parlez-vous à la maison ?",
+      "Pourquoi est-ce important pour vous ?"
     ]
   },
   {
@@ -1315,13 +1356,14 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Qu'est-ce qui a été le plus difficile dans ce choix ?",
-      "Referiez-vous le même parcours ?"
+      "Referiez-vous le même parcours ?",
+      "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
     ],
     "theme": "b1-vie-professionnelle"
   },
   {
     "id": "fr:speaking:p3",
-    "prompt": "Vous voulez vous inscrire à un cours du soir. Posez des questions à l'examinateur sur les horaires, le prix et le niveau requis, puis décidez ensemble.",
+    "prompt": "Vous voulez vous inscrire à un cours du soir. Posez les questions que vous poseriez au secrétariat sur les horaires, le prix et le niveau requis, puis décidez.",
     "topic": "interaction avec le candidat",
     "level": "B1-B2",
     "curated": true,
@@ -1338,7 +1380,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quel niveau faut-il pour commencer ?",
-      "Que se passe-t-il si je manque un cours ?"
+      "Que se passe-t-il si je manque un cours ?",
+      "Quel détail compte le plus, et pourquoi ?"
     ]
   },
   {
@@ -1359,7 +1402,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Comment mesurer la solidarité d'une équipe ?",
-      "Que perd-on vraiment à distance ?"
+      "Que perd-on vraiment à distance ?",
+      "Quelle preuve vous ferait changer d'avis ?"
     ],
     "theme": "b2-travail"
   },
@@ -1388,7 +1432,7 @@
   },
   {
     "id": "fr:speaking:gx2",
-    "prompt": "Interrogez un partenaire sur sa journée habituelle. Posez cinq questions : à quelle heure il se lève, ce qu'il mange, comment il se déplace, ce qu'il fait le soir et ce qu'il préfère. Laquelle de ses réponses vous en apprend le plus sur lui ?",
+    "prompt": "Pensez à une personne que vous connaissez bien. Répondez à cinq questions sur sa journée habituelle : à quelle heure elle se lève, ce qu'elle mange, comment elle se déplace, ce qu'elle fait le soir et ce qu'elle préfère. Laquelle de ses réponses vous en apprend le plus sur elle ?",
     "topic": "Interroger quelqu'un sur sa journée",
     "level": "A2",
     "curated": true,
@@ -1540,8 +1584,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Qui s'y opposerait, et comment répondriez-vous ?",
-      "Quelle est la première étape ?",
-      "Comment mesureriez-vous le succès ?"
+      "Quel détail compte le plus, et pourquoi ?",
+      "Comment cela a-t-il changé avec le temps ?"
     ]
   },
   {
@@ -1585,7 +1629,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Quel est votre budget ?",
-      "Quel cadeau choisissez-vous ?"
+      "Quel cadeau choisissez-vous ?",
+      "Que se passe-t-il ensuite ?"
     ]
   },
   {
@@ -1607,7 +1652,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Qu'est-ce que vous aimez le plus dans votre journée ?",
-      "Que faites-vous le week-end ?"
+      "Que faites-vous le week-end ?",
+      "Que diriez-vous ensuite ?"
     ]
   },
   {
@@ -1629,7 +1675,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Quel est votre endroit préféré dans votre ville ?",
-      "Comment allez-vous au travail ou à l'école ?"
+      "Comment allez-vous au travail ou à l'école ?",
+      "Pouvez-vous ajouter un détail ?"
     ]
   },
   {
@@ -1651,7 +1698,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Qu'est-ce que vous n'avez pas aimé ?",
-      "Où voulez-vous aller l'année prochaine ?"
+      "Où voulez-vous aller l'année prochaine ?",
+      "Pourquoi est-ce important pour vous ?"
     ]
   },
   {
@@ -1673,7 +1721,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "À quelle heure vous retrouvez-vous ?",
-      "Qui paie les billets ?"
+      "Qui paie les billets ?",
+      "Que feriez-vous si cela se passait mal ?"
     ]
   },
   {
@@ -1695,7 +1744,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Qu'est-ce que vous dites d'abord ?",
-      "Que faites-vous si le serveur refuse ?"
+      "Que faites-vous si le serveur refuse ?",
+      "Que dites-vous d'abord ?"
     ]
   },
   {
@@ -1717,7 +1767,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quel âge est le meilleur pour commencer ?",
-      "Comment l'école peut-elle aider les familles ?"
+      "Comment l'école peut-elle aider les familles ?",
+      "Comment cela a-t-il changé avec le temps ?"
     ],
     "theme": "b1-vie-scolaire"
   },
@@ -1740,7 +1791,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Qui s'occupe de l'entretien ?",
-      "Comment partagez-vous les récoltes ?"
+      "Comment partagez-vous les récoltes ?",
+      "Comment cela pourrait-il affecter différents groupes ?"
     ],
     "theme": "b2-environnement"
   },
@@ -1754,7 +1806,6 @@
     "part": "Tâche 3 · Expression d'un point de vue",
     "task": "Expression d'un point de vue",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1763,7 +1814,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quels métiers ne peuvent pas le faire ?",
-      "Comment garder le lien avec l'équipe ?"
+      "Comment garder le lien avec l'équipe ?",
+      "Quel détail compte le plus, et pourquoi ?"
     ],
     "theme": "b2-travail"
   },
@@ -1777,7 +1829,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1786,7 +1837,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "La lecture est-elle un luxe ?",
-      "Quel rôle pour l'école ?"
+      "Quel rôle pour l'école ?",
+      "Que remarquerait un autre point de vue ?"
     ],
     "theme": "c1-loisirs-culture"
   },
@@ -1800,7 +1852,6 @@
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1809,7 +1860,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Quelles langues sont les plus menacées ?",
-      "Que peut faire un État sans contraindre ?"
+      "Que peut faire un État sans contraindre ?",
+      "Quelles sont les implications plus larges ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -1823,7 +1875,6 @@
     "part": "Part 1 · Exposé",
     "task": "Entretien",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1832,7 +1883,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Qui doit décider des limites ?",
-      "Quel exemple vous convainc ?"
+      "Quel exemple vous convainc ?",
+      "Quelle hypothèse façonne votre description ?"
     ],
     "theme": "c1-tourisme"
   },
@@ -1855,14 +1907,15 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Que portez-vous en hiver ?",
-      "Qui a choisi ces vêtements ?"
+      "Qui a choisi ces vêtements ?",
+      "Que diriez-vous ensuite ?"
     ]
   },
   {
     "id": "fr:speaking:gx6",
     "prompt": "Qu'est-ce que vous avez mangé hier ? Nommez trois choses. Laquelle était la meilleure ? Qui a cuisiné ?",
     "topic": "Parler de la nourriture",
-    "level": "A0-A1",
+    "level": "A2",
     "curated": true,
     "track": "general",
     "task": "Parler de la nourriture",
@@ -1877,7 +1930,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Cuisinez-vous à la maison ?",
-      "Quelle est votre boisson préférée ?"
+      "Quelle est votre boisson préférée ?",
+      "Pouvez-vous ajouter un détail ?"
     ]
   },
   {
@@ -1899,7 +1953,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Qu'est-ce que vous changeriez ?",
-      "Aimeriez-vous habiter ailleurs ?"
+      "Aimeriez-vous habiter ailleurs ?",
+      "Pouvez-vous donner un exemple ?"
     ]
   },
   {
@@ -1921,7 +1976,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Comment organisez-vous votre temps ?",
-      "Que faites-vous quand vous êtes en retard ?"
+      "Que faites-vous quand vous êtes en retard ?",
+      "Que feriez-vous si cela se passait mal ?"
     ]
   },
   {
@@ -1943,7 +1999,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Combien de temps avez-vous mis pour apprendre ?",
-      "Quel conseil donneriez-vous d'abord ?"
+      "Quel conseil donneriez-vous d'abord ?",
+      "Quel détail compte le plus, et pourquoi ?"
     ]
   },
   {
@@ -1965,7 +2022,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Qui travaille le plus dans ce débat ?",
-      "Comment est-ce ailleurs ?"
+      "Comment est-ce ailleurs ?",
+      "Quelle preuve soutient votre opinion ?"
     ]
   },
   {
@@ -1978,7 +2036,6 @@
     "task": "Analyser une idée",
     "activity": "analyse",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -1987,7 +2044,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Qui est exclu de cette affirmation ?",
-      "Que répondrait un urbaniste ?"
+      "Que répondrait un urbaniste ?",
+      "Quel est le contre-argument le plus fort à votre position ?"
     ]
   },
   {
@@ -2000,7 +2058,6 @@
     "task": "Prendre position",
     "activity": "discuss",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -2009,12 +2066,13 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Comment l'automatisation changera-t-elle la réponse ?",
-      "Quel choix présente le plus de risque ?"
+      "Quel choix présente le plus de risque ?",
+      "Quelles sont les implications plus larges ?"
     ]
   },
   {
     "id": "fr:speaking:c53",
-    "prompt": "Voici la photo de votre chambre. Dites-moi cinq objets que vous voyez et où ils se trouvent.",
+    "prompt": "Décrivez votre chambre : nommez cinq objets et dites où ils se trouvent.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -2031,7 +2089,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "De quelle couleur est le lit ?",
-      "Y a-t-il une fenêtre dans la chambre ?"
+      "Y a-t-il une fenêtre dans la chambre ?",
+      "Pourquoi est-ce important pour vous ?"
     ]
   },
   {
@@ -2053,7 +2112,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Où est-ce que vous vous retrouvez ?",
-      "Qu'est-ce que vous aimez faire ?"
+      "Qu'est-ce que vous aimez faire ?",
+      "Que dirait une autre personne ?"
     ]
   },
   {
@@ -2075,14 +2135,15 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Vous payez comment, en espèces ou par carte ?",
-      "Vous voulez autre chose ?"
+      "Vous voulez autre chose ?",
+      "Que dites-vous d'abord ?"
     ]
   },
   {
     "id": "fr:speaking:g20",
     "prompt": "Racontez votre dernier anniversaire. Qu'est-ce que vous avez fait ? Qui était là ? Qu'est-ce que vous avez mangé ?",
     "topic": "Raconter un souvenir",
-    "level": "A0-A1",
+    "level": "A2",
     "curated": true,
     "track": "general",
     "task": "Raconter un souvenir",
@@ -2120,7 +2181,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Avec qui l'avez-vous regardé ?",
-      "Le regarderiez-vous encore ?"
+      "Le regarderiez-vous encore ?",
+      "Pourquoi est-ce important pour vous ?"
     ],
     "theme": "b2-loisirs-culture"
   },
@@ -2143,7 +2205,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Comment allez-vous y aller ?",
-      "Qu'est-ce que vous emportez ?"
+      "Qu'est-ce que vous emportez ?",
+      "Que feriez-vous si cela se passait mal ?"
     ]
   },
   {
@@ -2165,7 +2228,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Vous y allez souvent ?",
-      "Quelle est la meilleure période pour visiter ?"
+      "Quelle est la meilleure période pour visiter ?",
+      "Pourquoi pensez-vous cela ?"
     ],
     "theme": "b1-voyages"
   },
@@ -2194,7 +2258,7 @@
   },
   {
     "id": "fr:speaking:c59",
-    "prompt": "Décrivez cette photographie pendant environ une minute : ce que vous voyez, ce que font les personnes et ce qu'elles peuvent ressentir.",
+    "prompt": "Décrivez un lieu que vous connaissez bien pendant environ une minute : ce que vous voyez, ce que font les personnes et ce qu'elles peuvent ressentir.",
     "level": "B1-B2",
     "curated": true,
     "track": "exam",
@@ -2210,7 +2274,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Aimeriez-vous être dans cette situation ?",
-      "Que s'est-il passé juste avant la photo ?"
+      "Que s'est-il passé juste avant la photo ?",
+      "Comment cela a-t-il changé avec le temps ?"
     ],
     "theme": "b2-loisirs-culture"
   },
@@ -2232,7 +2297,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quels métiers seraient les plus utiles ?",
-      "Cela laisserait-il moins de temps aux autres matières ?"
+      "Cela laisserait-il moins de temps aux autres matières ?",
+      "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
     ],
     "theme": "b1-vie-scolaire"
   },
@@ -2254,7 +2320,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Les villes devraient-elles protéger leurs commerces ?",
-      "Achetez-vous en ligne plus qu'avant ?"
+      "Achetez-vous en ligne plus qu'avant ?",
+      "Quel est l'argument le plus fort contre votre point de vue ?"
     ],
     "theme": "b2-consommation"
   },
@@ -2319,7 +2386,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Lequel de ces trois aspects compte le plus ?",
-      "Une taxe sur la congestion serait-elle juste ?"
+      "Une taxe sur la congestion serait-elle juste ?",
+      "Quelle preuve vous ferait changer d'avis ?"
     ],
     "theme": "c1-urbanisme"
   },
@@ -2340,7 +2408,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Qui profite le plus de ce changement ?",
-      "Les pouvoirs publics doivent-ils intervenir, et comment ?"
+      "Les pouvoirs publics doivent-ils intervenir, et comment ?",
+      "Qu'est-ce qui est laissé de côté, et pourquoi ?"
     ],
     "theme": "c1-travail"
   },
@@ -2361,7 +2430,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Où se situe la frontière entre régulation et censure ?",
-      "Les utilisateurs peuvent-ils se protéger seuls ?"
+      "Les utilisateurs peuvent-ils se protéger seuls ?",
+      "Quel est le contre-argument le plus fort à votre position ?"
     ],
     "theme": "c1-numerique"
   },
@@ -2429,7 +2499,8 @@
     "speak_seconds": 360,
     "follow_ups": [
       "Préférez-vous apprendre en classe ou sur Internet ?",
-      "Quel conseil donneriez-vous à un débutant ?"
+      "Quel conseil donneriez-vous à un débutant ?",
+      "Quel est l'argument le plus fort contre votre point de vue ?"
     ]
   },
   {
@@ -2452,7 +2523,8 @@
     "speak_seconds": 300,
     "follow_ups": [
       "Qui pourrait participer ?",
-      "Comment trouver un local ?"
+      "Comment trouver un local ?",
+      "Comment cela a-t-il changé avec le temps ?"
     ]
   },
   {
@@ -2475,7 +2547,8 @@
     "speak_seconds": 360,
     "follow_ups": [
       "Voudriez-vous travailler à distance ?",
-      "Comment garder le contact avec ses collègues ?"
+      "Comment garder le contact avec ses collègues ?",
+      "Comment cela pourrait-il affecter différents groupes ?"
     ]
   },
   {
@@ -2498,7 +2571,8 @@
     "speak_seconds": 360,
     "follow_ups": [
       "Quelle règle serait facile à appliquer ?",
-      "Que font les élèves pendant les pauses ?"
+      "Que font les élèves pendant les pauses ?",
+      "Quel est l'argument le plus fort contre votre point de vue ?"
     ]
   },
   {
@@ -2521,7 +2595,8 @@
     "speak_seconds": 360,
     "follow_ups": [
       "Qui fait quoi chez vous ?",
-      "Faut-il payer les enfants pour certaines tâches ?"
+      "Faut-il payer les enfants pour certaines tâches ?",
+      "Comment cela a-t-il changé avec le temps ?"
     ]
   },
   {
@@ -2544,7 +2619,8 @@
     "speak_seconds": 180,
     "follow_ups": [
       "Y retourneriez-vous ?",
-      "Quelle sortie conseilleriez-vous à un ami ?"
+      "Quelle sortie conseilleriez-vous à un ami ?",
+      "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
     ]
   },
   {
@@ -2567,7 +2643,8 @@
     "speak_seconds": 300,
     "follow_ups": [
       "Le vendeur propose un échange. Acceptez-vous ?",
-      "Comment rester poli quand on n'est pas content ?"
+      "Comment rester poli quand on n'est pas content ?",
+      "Quelle est la première étape ?"
     ]
   },
   {
@@ -2590,7 +2667,8 @@
     "speak_seconds": 180,
     "follow_ups": [
       "Qu'est-ce qui vous a le plus surpris ?",
-      "Partiriez-vous une deuxième fois ?"
+      "Partiriez-vous une deuxième fois ?",
+      "Comment cela a-t-il changé avec le temps ?"
     ]
   },
   {
@@ -2613,7 +2691,8 @@
     "speak_seconds": 360,
     "follow_ups": [
       "Combien d'heures dormez-vous ?",
-      "Que changeriez-vous dans votre routine ?"
+      "Que changeriez-vous dans votre routine ?",
+      "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
     ]
   },
   {
@@ -2636,7 +2715,8 @@
     "speak_seconds": 360,
     "follow_ups": [
       "Quelle mesure serait la plus facile à accepter ?",
-      "Que faites-vous déjà pour réduire vos déchets ?"
+      "Que faites-vous déjà pour réduire vos déchets ?",
+      "Quel détail compte le plus, et pourquoi ?"
     ]
   },
   {
@@ -2659,7 +2739,8 @@
     "speak_seconds": 360,
     "follow_ups": [
       "Comment financer cette gratuité ?",
-      "Quels problèmes cela pourrait-il créer ?"
+      "Quels problèmes cela pourrait-il créer ?",
+      "Comment cela a-t-il changé avec le temps ?"
     ]
   },
   {
@@ -2682,7 +2763,8 @@
     "speak_seconds": 420,
     "follow_ups": [
       "Un diplôme en ligne a-t-il la même valeur qu'un diplôme en présentiel ?",
-      "Comment rester motivé sans professeur ?"
+      "Comment rester motivé sans professeur ?",
+      "Comment cela pourrait-il affecter différents groupes ?"
     ]
   },
   {
@@ -2705,7 +2787,8 @@
     "speak_seconds": 420,
     "follow_ups": [
       "Tous les métiers peuvent-ils l'appliquer ?",
-      "Quels sont les risques pour les petites entreprises ?"
+      "Quels sont les risques pour les petites entreprises ?",
+      "Quel est l'argument le plus fort contre votre point de vue ?"
     ]
   },
   {
@@ -2728,7 +2811,8 @@
     "speak_seconds": 480,
     "follow_ups": [
       "Faut-il traiter le vapotage comme le tabac ?",
-      "Quelle mesure protégerait le mieux les jeunes ?"
+      "Quelle mesure protégerait le mieux les jeunes ?",
+      "Quelle preuve soutient votre opinion ?"
     ]
   },
   {
@@ -2751,7 +2835,8 @@
     "speak_seconds": 420,
     "follow_ups": [
       "Achetez-vous un livre parce qu'il a reçu un prix ?",
-      "Quel rôle jouent les librairies indépendantes ?"
+      "Quel rôle jouent les librairies indépendantes ?",
+      "Comment cela pourrait-il affecter différents groupes ?"
     ]
   },
   {
@@ -2774,7 +2859,8 @@
     "speak_seconds": 420,
     "follow_ups": [
       "Est-ce une mode ou un vrai changement de mentalité ?",
-      "Quels risques pour les acheteurs ?"
+      "Quels risques pour les acheteurs ?",
+      "Quel détail compte le plus, et pourquoi ?"
     ]
   },
   {
@@ -2797,7 +2883,8 @@
     "speak_seconds": 480,
     "follow_ups": [
       "Faut-il imposer ces repas ou laisser le choix ?",
-      "Comment éviter le gaspillage à la cantine ?"
+      "Comment éviter le gaspillage à la cantine ?",
+      "Quelle preuve soutient votre opinion ?"
     ]
   },
   {
@@ -2820,7 +2907,8 @@
     "speak_seconds": 420,
     "follow_ups": [
       "Quelles règles faudrait-il fixer ?",
-      "Le feriez-vous vous-même ?"
+      "Le feriez-vous vous-même ?",
+      "Comment cela pourrait-il affecter différents groupes ?"
     ]
   },
   {
@@ -2843,7 +2931,8 @@
     "speak_seconds": 420,
     "follow_ups": [
       "Faut-il rendre les salaires publics ?",
-      "Quel rôle pour les entreprises ?"
+      "Quel rôle pour les entreprises ?",
+      "Quel est l'argument le plus fort contre votre point de vue ?"
     ]
   },
   {
@@ -2866,7 +2955,8 @@
     "speak_seconds": 480,
     "follow_ups": [
       "Où se situe la frontière entre protection et contrôle ?",
-      "Que pensent les adolescents eux-mêmes ?"
+      "Que pensent les adolescents eux-mêmes ?",
+      "Comment cela a-t-il changé avec le temps ?"
     ]
   },
   {
@@ -2889,7 +2979,8 @@
     "speak_seconds": 420,
     "follow_ups": [
       "Faut-il aussi changer les menus des restaurants ?",
-      "Comment convaincre les familles ?"
+      "Comment convaincre les familles ?",
+      "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
     ]
   },
   {
@@ -2912,7 +3003,8 @@
     "speak_seconds": 420,
     "follow_ups": [
       "Comment vérifier une information ?",
-      "Quel rôle pour l'école ?"
+      "Quel rôle pour l'école ?",
+      "Quel détail compte le plus, et pourquoi ?"
     ]
   },
   {
@@ -2935,7 +3027,8 @@
     "speak_seconds": 480,
     "follow_ups": [
       "Quelles alternatives proposer aux habitants ?",
-      "Qui serait le plus pénalisé ?"
+      "Qui serait le plus pénalisé ?",
+      "Quelle preuve soutient votre opinion ?"
     ]
   },
   {
@@ -2958,7 +3051,8 @@
     "speak_seconds": 420,
     "follow_ups": [
       "Quels mots posent problème ?",
-      "Faut-il imposer une forme unique ?"
+      "Faut-il imposer une forme unique ?",
+      "Comment cela pourrait-il affecter différents groupes ?"
     ]
   },
   {
@@ -2981,7 +3075,8 @@
     "speak_seconds": 420,
     "follow_ups": [
       "Faut-il limiter le nombre de visiteurs ?",
-      "Quel tourisme voudriez-vous pour votre région ?"
+      "Quel tourisme voudriez-vous pour votre région ?",
+      "Quel détail compte le plus, et pourquoi ?"
     ]
   },
   {
@@ -3003,7 +3098,8 @@
     "speak_seconds": 540,
     "follow_ups": [
       "Quelles conséquences pour l'autonomie des jeunes ?",
-      "Faut-il encourager ou décourager ce retour ?"
+      "Faut-il encourager ou décourager ce retour ?",
+      "Que remarquerait un autre point de vue ?"
     ]
   },
   {
@@ -3025,7 +3121,8 @@
     "speak_seconds": 540,
     "follow_ups": [
       "Faut-il rendre le vote obligatoire ?",
-      "Comment intéresser les jeunes à la vie publique ?"
+      "Comment intéresser les jeunes à la vie publique ?",
+      "Qu'est-ce qui est laissé de côté, et pourquoi ?"
     ]
   },
   {
@@ -3047,7 +3144,8 @@
     "speak_seconds": 540,
     "follow_ups": [
       "Le professeur risque-t-il de devenir un simple accompagnateur ?",
-      "Quelles inégalités ces méthodes peuvent-elles créer ?"
+      "Quelles inégalités ces méthodes peuvent-elles créer ?",
+      "Quel est le contre-argument le plus fort à votre position ?"
     ]
   },
   {
@@ -3069,7 +3167,8 @@
     "speak_seconds": 900,
     "follow_ups": [
       "Faut-il légiférer ou laisser les entreprises négocier ?",
-      "Comment protéger les salariés les plus vulnérables ?"
+      "Comment protéger les salariés les plus vulnérables ?",
+      "Que remarquerait un autre point de vue ?"
     ]
   },
   {
@@ -3091,7 +3190,8 @@
     "speak_seconds": 540,
     "follow_ups": [
       "Qui doit contrôler les données urbaines ?",
-      "La technologie peut-elle remplacer la concertation citoyenne ?"
+      "La technologie peut-elle remplacer la concertation citoyenne ?",
+      "Quelles sont les implications plus larges ?"
     ]
   },
   {
@@ -3113,7 +3213,8 @@
     "speak_seconds": 540,
     "follow_ups": [
       "Comment financer la transition sans croissance ?",
-      "Les pays les plus pauvres peuvent-ils suivre ce modèle ?"
+      "Les pays les plus pauvres peuvent-ils suivre ce modèle ?",
+      "Quelle hypothèse façonne votre description ?"
     ]
   },
   {
@@ -3135,7 +3236,8 @@
     "speak_seconds": 900,
     "follow_ups": [
       "Faut-il taxer les services les plus gourmands ?",
-      "Les entreprises sont-elles plus responsables que les particuliers ?"
+      "Les entreprises sont-elles plus responsables que les particuliers ?",
+      "Que remarquerait un autre point de vue ?"
     ]
   },
   {
@@ -3157,7 +3259,8 @@
     "speak_seconds": 540,
     "follow_ups": [
       "Les plateformes peuvent-elles s'autoréguler ?",
-      "Comment protéger les petits commerçants ?"
+      "Comment protéger les petits commerçants ?",
+      "Quelles sont les implications plus larges ?"
     ]
   },
   {
@@ -3179,7 +3282,8 @@
     "speak_seconds": 900,
     "follow_ups": [
       "Le local est-il toujours plus écologique ?",
-      "Quel rôle pour les circuits courts dans les villes ?"
+      "Quel rôle pour les circuits courts dans les villes ?",
+      "Quels compromis votre proposition implique-t-elle ?"
     ]
   },
   {
@@ -3201,7 +3305,8 @@
     "speak_seconds": 540,
     "follow_ups": [
       "L'éducation aux médias doit-elle commencer à l'école primaire ?",
-      "Les plateformes doivent-elles être responsables des contenus ?"
+      "Les plateformes doivent-elles être responsables des contenus ?",
+      "Que remarquerait un autre point de vue ?"
     ]
   },
   {
@@ -3223,7 +3328,8 @@
     "speak_seconds": 900,
     "follow_ups": [
       "Faut-il l'inscrire aux Jeux olympiques ?",
-      "Quels risques pour la santé des joueurs ?"
+      "Quels risques pour la santé des joueurs ?",
+      "Quelles sont les implications plus larges ?"
     ]
   },
   {
@@ -3245,7 +3351,8 @@
     "speak_seconds": 540,
     "follow_ups": [
       "Qui doit décider des limites ?",
-      "Comment concilier économie touristique et vie locale ?"
+      "Comment concilier économie touristique et vie locale ?",
+      "Quel est le contre-argument le plus fort à votre position ?"
     ]
   },
   {
@@ -3267,7 +3374,8 @@
     "speak_seconds": 540,
     "follow_ups": [
       "Comment le financer ?",
-      "Faut-il le réserver aux plus modestes ?"
+      "Faut-il le réserver aux plus modestes ?",
+      "Que remarquerait un autre point de vue ?"
     ]
   },
   {
@@ -3289,7 +3397,8 @@
     "speak_seconds": 540,
     "follow_ups": [
       "Faut-il informer les patients de tous les risques ?",
-      "Quel rôle pour les assurances ?"
+      "Quel rôle pour les assurances ?",
+      "Quelles sont les implications plus larges ?"
     ]
   },
   {
@@ -3311,7 +3420,8 @@
     "speak_seconds": 900,
     "follow_ups": [
       "La recherche spatiale détourne-t-elle des ressources utiles ?",
-      "Quel avenir pour les vols habités ?"
+      "Quel avenir pour les vols habités ?",
+      "Quelle hypothèse façonne votre description ?"
     ]
   },
   {
@@ -3333,7 +3443,8 @@
     "speak_seconds": 540,
     "follow_ups": [
       "Faut-il autoriser les implants à des fins non médicales ?",
-      "Qui pourra accéder à ces technologies ?"
+      "Qui pourra accéder à ces technologies ?",
+      "Que remarquerait un autre point de vue ?"
     ]
   },
   {
@@ -3355,7 +3466,8 @@
     "speak_seconds": 540,
     "follow_ups": [
       "Faut-il protéger la langue par la loi ?",
-      "Le français peut-il rester une langue de création ?"
+      "Le français peut-il rester une langue de création ?",
+      "Qu'est-ce qui est laissé de côté, et pourquoi ?"
     ]
   },
   {
@@ -3377,7 +3489,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "L'article surestime-t-il le rôle de la technologie ?",
-      "Quelle expérience personnelle pourriez-vous opposer ?"
+      "Quelle expérience personnelle pourriez-vous opposer ?",
+      "Quelle hypothèse façonne votre description ?"
     ]
   },
   {
@@ -3399,7 +3512,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "L'éducation bienveillante a-t-elle des limites ?",
-      "Comment transmettre des règles sans autoritarisme ?"
+      "Comment transmettre des règles sans autoritarisme ?",
+      "Quelle preuve vous ferait changer d'avis ?"
     ]
   },
   {
@@ -3421,7 +3535,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "Faut-il un statut protecteur pour les travailleurs des plateformes ?",
-      "Quel avenir pour le salariat ?"
+      "Quel avenir pour le salariat ?",
+      "Quelles sont les implications plus larges ?"
     ]
   },
   {
@@ -3443,7 +3558,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "La sobriété numérique est-elle une contrainte réaliste ?",
-      "Qui doit payer la transition ?"
+      "Qui doit payer la transition ?",
+      "Quelle hypothèse façonne votre description ?"
     ]
   },
   {
@@ -3465,7 +3581,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "Faut-il indemniser les agriculteurs qui protègent la faune ?",
-      "Quel rôle pour les associations ?"
+      "Quel rôle pour les associations ?",
+      "Quelle preuve vous ferait changer d'avis ?"
     ]
   },
   {
@@ -3487,7 +3604,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "Faut-il interdire les implants non médicaux ?",
-      "Quelles inégalités ces technologies créent-elles ?"
+      "Quelles inégalités ces technologies créent-elles ?",
+      "Quelles sont les implications plus larges ?"
     ]
   },
   {
@@ -3509,7 +3627,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "Faut-il réformer les institutions culturelles ?",
-      "Le marché de l'art fausse-t-il notre regard ?"
+      "Le marché de l'art fausse-t-il notre regard ?",
+      "Quel est le contre-argument le plus fort à votre position ?"
     ]
   },
   {
@@ -3531,7 +3650,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "Les plateformes peuvent-elles renoncer à capter notre temps ?",
-      "Faut-il réguler la publicité en ligne ?"
+      "Faut-il réguler la publicité en ligne ?",
+      "Quelle preuve vous ferait changer d'avis ?"
     ]
   },
   {
@@ -3553,7 +3673,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "Que faire des habitants qui refusent ces technologies ?",
-      "La ville doit-elle rester un espace imprévisible ?"
+      "La ville doit-elle rester un espace imprévisible ?",
+      "Quelles sont les implications plus larges ?"
     ]
   },
   {
@@ -3575,7 +3696,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "Faut-il réguler les contenus scientifiques en ligne ?",
-      "Quel rôle pour les scientifiques dans le débat public ?"
+      "Quel rôle pour les scientifiques dans le débat public ?",
+      "Quel est le contre-argument le plus fort à votre position ?"
     ]
   },
   {
@@ -3597,7 +3719,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "Faut-il encadrer les monnaies virtuelles ?",
-      "Quels risques pour les épargnants ?"
+      "Quels risques pour les épargnants ?",
+      "Quelle preuve vous ferait changer d'avis ?"
     ]
   },
   {
@@ -3619,7 +3742,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "Quelles conditions rendraient le volontourisme utile ?",
-      "Faut-il le réglementer ?"
+      "Faut-il le réglementer ?",
+      "Quelles sont les implications plus larges ?"
     ]
   },
   {
@@ -3641,7 +3765,8 @@
     "speak_seconds": 600,
     "follow_ups": [
       "Que faire de la place de l'anglais ?",
-      "Les institutions francophones sont-elles représentatives ?"
+      "Les institutions francophones sont-elles représentatives ?",
+      "Quel est le contre-argument le plus fort à votre position ?"
     ]
   }
 ]

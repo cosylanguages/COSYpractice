@@ -205,7 +205,8 @@
     ],
     "follow_ups": [
       "What time do you get up?",
-      "What do you eat for breakfast?"
+      "What do you eat for breakfast?",
+      "What would you change?"
     ]
   },
   {
@@ -234,7 +235,8 @@
     ],
     "follow_ups": [
       "Which shop do you go to?",
-      "Which of these things matters most?"
+      "Which of these things matters most?",
+      "Which sentence is the most important?"
     ]
   },
   {
@@ -263,7 +265,8 @@
     ],
     "follow_ups": [
       "Who is with you on that day?",
-      "What do you do in the evening?"
+      "What do you do in the evening?",
+      "What else could you add?"
     ]
   },
   {
@@ -292,7 +295,8 @@
     ],
     "follow_ups": [
       "What day do you suggest?",
-      "What time do you meet?"
+      "What time do you meet?",
+      "What would you change?"
     ]
   },
   {
@@ -321,7 +325,8 @@
     ],
     "follow_ups": [
       "What helped you most so far?",
-      "What will you do differently next month?"
+      "What will you do differently next month?",
+      "Is your main idea clear in the first paragraph?"
     ]
   },
   {
@@ -350,7 +355,8 @@
     ],
     "follow_ups": [
       "What reason will you give?",
-      "When is your new deadline?"
+      "When is your new deadline?",
+      "Have you given enough detail or evidence?"
     ]
   },
   {
@@ -378,7 +384,8 @@
     ],
     "follow_ups": [
       "How would the city pay for it?",
-      "Who would benefit least?"
+      "Who would benefit least?",
+      "What have you left unexplored?"
     ]
   },
   {
@@ -406,12 +413,13 @@
     ],
     "follow_ups": [
       "Which disciplines are most at risk?",
-      "What should artists ask of these tools?"
+      "What should artists ask of these tools?",
+      "What is the strongest objection to your main point?"
     ]
   },
   {
     "id": "en:writing:wx1",
-    "prompt": "Look at a picture of a family in a kitchen. Write four sentences: who you can see, what they are doing, and where the plates are.",
+    "prompt": "Write four sentences about a family meal in a kitchen: who is there, what they are doing, and where the plates are.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -435,7 +443,8 @@
     ],
     "follow_ups": [
       "What are they eating?",
-      "Where are the plates?"
+      "Where are the plates?",
+      "Which sentence is the most important?"
     ]
   },
   {
@@ -464,7 +473,8 @@
     ],
     "follow_ups": [
       "What is your favourite food?",
-      "Who is your best friend?"
+      "Who is your best friend?",
+      "What would you change?"
     ]
   },
   {
@@ -493,12 +503,13 @@
     ],
     "follow_ups": [
       "What time should your friend come?",
-      "What will you do together?"
+      "What will you do together?",
+      "What else could you add?"
     ]
   },
   {
     "id": "en:writing:wx4",
-    "prompt": "Write about a picture of a park. Say what the weather is like, who is there, and what two people are doing.",
+    "prompt": "Write about a park you know. Say what the weather is like, who is there, and what two people are doing.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -522,7 +533,8 @@
     ],
     "follow_ups": [
       "What is the weather like?",
-      "What are the two people doing?"
+      "What are the two people doing?",
+      "Which sentence is the most important?"
     ]
   },
   {
@@ -551,12 +563,13 @@
     ],
     "follow_ups": [
       "Which word was hardest?",
-      "Can you use one of the words in a new sentence?"
+      "Can you use one of the words in a new sentence?",
+      "What would you change?"
     ]
   },
   {
     "id": "en:writing:wx6",
-    "prompt": "Look at six pictures of classroom objects and write the word for each one. Then write a sentence with three of them.",
+    "prompt": "Write the words for six things in your classroom. Then write a sentence with three of them.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -580,13 +593,14 @@
     ],
     "follow_ups": [
       "Which word is hard to spell?",
-      "What else is in your classroom?"
+      "What else is in your classroom?",
+      "What else could you add?"
     ]
   },
   {
     "id": "en:writing:wx7",
     "prompt": "Write a postcard from a holiday. Say where you are, who you are with, what the weather is like and what you did yesterday.",
-    "level": "A0-A1",
+    "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge A1 Movers",
@@ -609,7 +623,8 @@
     ],
     "follow_ups": [
       "Where are you staying?",
-      "What did you do yesterday?"
+      "What did you do yesterday?",
+      "Which sentence is the most important?"
     ]
   },
   {
@@ -638,7 +653,8 @@
     ],
     "follow_ups": [
       "What time does the party start?",
-      "What should your friend bring?"
+      "What should your friend bring?",
+      "What would you change?"
     ]
   },
   {
@@ -667,7 +683,8 @@
     ],
     "follow_ups": [
       "Who looks most like you?",
-      "What does your family like doing together?"
+      "What does your family like doing together?",
+      "What else could you add?"
     ]
   },
   {
@@ -696,7 +713,8 @@
     ],
     "follow_ups": [
       "How long have you had it?",
-      "Where do you keep it?"
+      "Where do you keep it?",
+      "What would you change?"
     ]
   },
   {
@@ -725,7 +743,8 @@
     ],
     "follow_ups": [
       "How long will you be away?",
-      "What should your neighbour do if it rains?"
+      "What should your neighbour do if it rains?",
+      "What else could you add?"
     ]
   },
   {
@@ -754,7 +773,8 @@
     ],
     "follow_ups": [
       "Who was at the door?",
-      "How did the story end?"
+      "How did the story end?",
+      "Which sentence is the most important?"
     ]
   },
   {
@@ -783,7 +803,8 @@
     ],
     "follow_ups": [
       "What did you order?",
-      "Would you go back?"
+      "Would you go back?",
+      "What would you change?"
     ]
   },
   {
@@ -812,7 +833,8 @@
     ],
     "follow_ups": [
       "Which sport did you choose?",
-      "How much experience do you have?"
+      "How much experience do you have?",
+      "What else could you add?"
     ]
   },
   {
@@ -841,7 +863,8 @@
     ],
     "follow_ups": [
       "Which part of town should they live in?",
-      "What should they not worry about?"
+      "What should they not worry about?",
+      "Which sentence is the most important?"
     ]
   },
   {
@@ -870,7 +893,8 @@
     ],
     "follow_ups": [
       "What will you bring?",
-      "What time will you arrive?"
+      "What time will you arrive?",
+      "What would you change?"
     ]
   },
   {
@@ -899,7 +923,8 @@
     ],
     "follow_ups": [
       "What does the bag look like?",
-      "When did you stay at the hotel?"
+      "When did you stay at the hotel?",
+      "What else could you add?"
     ]
   },
   {
@@ -928,7 +953,8 @@
     ],
     "follow_ups": [
       "Who were you with?",
-      "What did you enjoy most?"
+      "What did you enjoy most?",
+      "Which sentence is the most important?"
     ]
   },
   {
@@ -957,7 +983,8 @@
     ],
     "follow_ups": [
       "What can you do there?",
-      "When is the best time to visit?"
+      "When is the best time to visit?",
+      "What would you change?"
     ]
   },
   {
@@ -986,7 +1013,8 @@
     ],
     "follow_ups": [
       "What was the present?",
-      "How will you use it?"
+      "How will you use it?",
+      "What else could you add?"
     ]
   },
   {
@@ -1015,7 +1043,8 @@
     ],
     "follow_ups": [
       "Which dates suit you?",
-      "What is your current level?"
+      "What is your current level?",
+      "Is your main idea clear in the first paragraph?"
     ]
   },
   {
@@ -1044,7 +1073,8 @@
     ],
     "follow_ups": [
       "Which idea works for you?",
-      "What do learners usually get wrong?"
+      "What do learners usually get wrong?",
+      "What would a reader ask you?"
     ]
   },
   {
@@ -1073,7 +1103,8 @@
     ],
     "follow_ups": [
       "Which option costs more?",
-      "What would residents accept?"
+      "What would residents accept?",
+      "Have you given enough detail or evidence?"
     ]
   },
   {
@@ -1102,12 +1133,13 @@
     ],
     "follow_ups": [
       "Who would enjoy it most?",
-      "What did it do badly?"
+      "What did it do badly?",
+      "Is your main idea clear in the first paragraph?"
     ]
   },
   {
     "id": "en:writing:wx25",
-    "prompt": "Describe a bar chart showing the number of hours people in four countries spend online per week. Summarise the main features and make comparisons.",
+    "prompt": "The figures are: Country A 20 hours, Country B 15 hours, Country C 10 hours and Country D 5 hours online per week. Describe the main features and make comparisons.",
     "level": "B1-B2",
     "curated": true,
     "track": "exam",
@@ -1131,7 +1163,8 @@
     ],
     "follow_ups": [
       "Which country is highest?",
-      "What might explain the difference?"
+      "What might explain the difference?",
+      "What would a reader ask you?"
     ]
   },
   {
@@ -1160,12 +1193,13 @@
     ],
     "follow_ups": [
       "Who should pay instead?",
-      "Would the quality of teaching change?"
+      "Would the quality of teaching change?",
+      "Have you given enough detail or evidence?"
     ]
   },
   {
     "id": "en:writing:wx27",
-    "prompt": "Read a short passage arguing that remote work harms productivity, then listen to a lecture that disagrees. Summarise the lecture's points and explain how they challenge the passage.",
+    "prompt": "Explain two ways remote work can harm productivity and two ways it can help. Then say which case is stronger.",
     "level": "B1-B2",
     "curated": true,
     "track": "exam",
@@ -1189,7 +1223,8 @@
     ],
     "follow_ups": [
       "Which point is strongest?",
-      "Where do the two sources agree?"
+      "Where do the two sources agree?",
+      "Is your main idea clear in the first paragraph?"
     ]
   },
   {
@@ -1218,7 +1253,8 @@
     ],
     "follow_ups": [
       "What would a classmate object?",
-      "Which jobs could not do this?"
+      "Which jobs could not do this?",
+      "What would a reader ask you?"
     ]
   },
   {
@@ -1247,7 +1283,8 @@
     ],
     "follow_ups": [
       "Which change costs least?",
-      "How will you measure success?"
+      "How will you measure success?",
+      "Have you given enough detail or evidence?"
     ]
   },
   {
@@ -1276,7 +1313,8 @@
     ],
     "follow_ups": [
       "What do you want the shop to do?",
-      "How will you stay polite?"
+      "How will you stay polite?",
+      "Is your main idea clear in the first paragraph?"
     ]
   },
   {
@@ -1304,7 +1342,8 @@
     ],
     "follow_ups": [
       "Which perspective convinces you more?",
-      "What evidence would change your mind?"
+      "What evidence would change your mind?",
+      "What have you left unexplored?"
     ]
   },
   {
@@ -1332,12 +1371,13 @@
     ],
     "follow_ups": [
       "How long should the trial last?",
-      "How would you measure productivity?"
+      "How would you measure productivity?",
+      "What evidence or example would strengthen it?"
     ]
   },
   {
     "id": "en:writing:wx33",
-    "prompt": "Write an essay on the tension between freedom of expression and social cohesion. Refer to two of the given texts and reach a reasoned conclusion.",
+    "prompt": "Write an essay on the tension between freedom of expression and social cohesion. Refer to two arguments you have read or heard and reach a reasoned conclusion.",
     "level": "C1-C2",
     "curated": true,
     "track": "exam",
@@ -1360,7 +1400,8 @@
     ],
     "follow_ups": [
       "Where should the limit sit?",
-      "Which text is more persuasive?"
+      "Which text is more persuasive?",
+      "What is the strongest objection to your main point?"
     ]
   },
   {
@@ -1388,12 +1429,13 @@
     ],
     "follow_ups": [
       "What is its weakest argument?",
-      "Would you recommend it to a beginner?"
+      "Would you recommend it to a beginner?",
+      "What have you left unexplored?"
     ]
   },
   {
     "id": "en:writing:wx35",
-    "prompt": "Describe a line graph showing changes in electricity generation from coal, gas and renewables in one country between 1990 and 2020. Identify the main trends and contrasts.",
+    "prompt": "Coal fell from 60% to 20%, gas rose from 20% to 35%, and renewables rose from 5% to 40% between 1990 and 2020. Identify the main trends and contrasts.",
     "level": "C1-C2",
     "curated": true,
     "track": "exam",
@@ -1416,7 +1458,8 @@
     ],
     "follow_ups": [
       "Which source grew fastest?",
-      "What does the graph leave out?"
+      "What does the graph leave out?",
+      "What evidence or example would strengthen it?"
     ]
   },
   {
@@ -1444,12 +1487,13 @@
     ],
     "follow_ups": [
       "Which risk worries you most?",
-      "Who should set the research priorities?"
+      "Who should set the research priorities?",
+      "What is the strongest objection to your main point?"
     ]
   },
   {
     "id": "en:writing:wx37",
-    "prompt": "Summarise a lecture that challenges a reading's claims about the causes of urban decline, and explain the relationship between the two sources.",
+    "prompt": "Explain two causes of urban decline and say which one you think matters most. Give one example for each.",
     "level": "C1-C2",
     "curated": true,
     "track": "exam",
@@ -1472,7 +1516,8 @@
     ],
     "follow_ups": [
       "How do the causes differ?",
-      "Which source is better supported?"
+      "Which source is better supported?",
+      "What have you left unexplored?"
     ]
   },
   {
@@ -1500,7 +1545,8 @@
     ],
     "follow_ups": [
       "What is the strongest counterargument?",
-      "Who benefits most from each?"
+      "Who benefits most from each?",
+      "What evidence or example would strengthen it?"
     ]
   },
   {
@@ -1528,7 +1574,8 @@
     ],
     "follow_ups": [
       "Which change matters most?",
-      "How would you justify the cost?"
+      "How would you justify the cost?",
+      "What is the strongest objection to your main point?"
     ]
   },
   {
@@ -1556,7 +1603,8 @@
     ],
     "follow_ups": [
       "What is the strongest objection?",
-      "How do you answer it?"
+      "How do you answer it?",
+      "What have you left unexplored?"
     ]
   },
   {
@@ -1584,7 +1632,8 @@
     ],
     "follow_ups": [
       "Which thing do you like best?",
-      "What colour are the walls?"
+      "What colour are the walls?",
+      "What else could you add?"
     ]
   },
   {
@@ -1612,13 +1661,14 @@
     ],
     "follow_ups": [
       "Where will you meet?",
-      "What will you do together?"
+      "What will you do together?",
+      "Which sentence is the most important?"
     ]
   },
   {
     "id": "en:writing:wgx3",
     "prompt": "Write three sentences about today: what you did, what you ate and how you feel.",
-    "level": "A0-A1",
+    "level": "A2",
     "curated": true,
     "track": "general",
     "task": "Three lines about today",
@@ -1640,7 +1690,8 @@
     ],
     "follow_ups": [
       "What did you eat today?",
-      "How do you feel now?"
+      "How do you feel now?",
+      "What would you change?"
     ]
   },
   {
@@ -1668,7 +1719,8 @@
     ],
     "follow_ups": [
       "What do you need first?",
-      "How long does it take?"
+      "How long does it take?",
+      "What else could you add?"
     ]
   },
   {
@@ -1696,7 +1748,8 @@
     ],
     "follow_ups": [
       "What went wrong first?",
-      "How did the day end?"
+      "How did the day end?",
+      "Which sentence is the most important?"
     ]
   },
   {
@@ -1724,7 +1777,8 @@
     ],
     "follow_ups": [
       "Which dates do you need?",
-      "Is breakfast included?"
+      "Is breakfast included?",
+      "What would you change?"
     ]
   },
   {
@@ -1752,7 +1806,8 @@
     ],
     "follow_ups": [
       "What did you order?",
-      "Would you go back?"
+      "Would you go back?",
+      "What else could you add?"
     ]
   },
   {
@@ -1780,7 +1835,8 @@
     ],
     "follow_ups": [
       "How long does the walk take?",
-      "What is next to the station?"
+      "What is next to the station?",
+      "Which sentence is the most important?"
     ]
   },
   {
@@ -1808,12 +1864,13 @@
     ],
     "follow_ups": [
       "Which objection do you answer?",
-      "Which club would you join?"
+      "Which club would you join?",
+      "What would a reader ask you?"
     ]
   },
   {
     "id": "en:writing:wgx10",
-    "prompt": "Read a short article about sleep and summarise its three main points in 100 words, without copying the wording.",
+    "prompt": "Write three main points about sleep and explain why each matters, in about 100 words. Use your own words.",
     "level": "B1-B2",
     "curated": true,
     "track": "general",
@@ -1836,7 +1893,8 @@
     ],
     "follow_ups": [
       "Which point matters most?",
-      "What did you leave out?"
+      "What did you leave out?",
+      "What would a reader ask you?"
     ]
   },
   {
@@ -1864,7 +1922,8 @@
     ],
     "follow_ups": [
       "What outcome do you want?",
-      "How has the delay affected you?"
+      "How has the delay affected you?",
+      "Have you given enough detail or evidence?"
     ]
   },
   {
@@ -1892,7 +1951,8 @@
     ],
     "follow_ups": [
       "Which sense brings it back?",
-      "When were you last there?"
+      "When were you last there?",
+      "Is your main idea clear in the first paragraph?"
     ]
   },
   {
@@ -1919,7 +1979,8 @@
     ],
     "follow_ups": [
       "What is the strongest counterargument?",
-      "Who would be affected most?"
+      "Who would be affected most?",
+      "What have you left unexplored?"
     ]
   },
   {
@@ -1946,7 +2007,8 @@
     ],
     "follow_ups": [
       "What did you cut first?",
-      "Which evidence must stay?"
+      "Which evidence must stay?",
+      "What evidence or example would strengthen it?"
     ]
   },
   {
@@ -1973,7 +2035,8 @@
     ],
     "follow_ups": [
       "What is the argument really about?",
-      "How does the scene end?"
+      "How does the scene end?",
+      "What is the strongest objection to your main point?"
     ]
   },
   {
@@ -2000,7 +2063,8 @@
     ],
     "follow_ups": [
       "Where is the bias clearest?",
-      "What evidence is missing?"
+      "What evidence is missing?",
+      "What have you left unexplored?"
     ]
   },
   {
@@ -2028,7 +2092,37 @@
     ],
     "follow_ups": [
       "When does the change start?",
-      "What must residents do?"
+      "What must residents do?",
+      "Have you given enough detail or evidence?"
+    ]
+  },
+  {
+    "id": "en:writing:wy0",
+    "prompt": "Write three sentences about your day: what you do in the morning, what you eat and how you feel.",
+    "topic": "daily routine",
+    "level": "A0-A1",
+    "curated": true,
+    "track": "general",
+    "task": "Three sentences about today",
+    "genre": "Journal",
+    "activity": "journal",
+    "audience": [
+      "young",
+      "teen",
+      "adult",
+      "senior"
+    ],
+    "word_min": 15,
+    "word_max": 30,
+    "write_minutes": 8,
+    "checklist": [
+      "Every sentence starts with a capital letter and ends with a full stop.",
+      "You answered every part of the task."
+    ],
+    "follow_ups": [
+      "Which sentence is the most important?",
+      "What else could you add?",
+      "What would you change?"
     ]
   }
 ]

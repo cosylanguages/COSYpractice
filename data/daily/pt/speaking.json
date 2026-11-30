@@ -79,7 +79,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Como se escreve o seu apelido?",
-      "O que faz ao fim de semana?"
+      "O que faz ao fim de semana?",
+      "Pode acrescentar mais um detalhe?"
     ]
   },
   {
@@ -102,7 +103,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Qual deles usa todos os dias?",
-      "A sua casa é grande ou pequena?"
+      "A sua casa é grande ou pequena?",
+      "Porque é importante para si?"
     ]
   },
   {
@@ -125,7 +127,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Com quem tem mais afinidade?",
-      "Tem irmãos?"
+      "Tem irmãos?",
+      "O que diria a seguir?"
     ]
   },
   {
@@ -148,7 +151,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Cozinha de manhã?",
-      "Qual é a sua bebida preferida?"
+      "Qual é a sua bebida preferida?",
+      "Pode acrescentar mais um detalhe?"
     ]
   },
   {
@@ -171,7 +175,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "É uma pessoa matinal?",
-      "O que faz antes de dormir?"
+      "O que faz antes de dormir?",
+      "Porque é importante para si?"
     ]
   },
   {
@@ -194,7 +199,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Agora peça a conta com educação.",
-      "O que diz se quiser água?"
+      "O que diz se quiser água?",
+      "O que faria se corresse mal?"
     ]
   },
   {
@@ -217,7 +223,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que veste quando chove?",
-      "De que estação gosta mais?"
+      "De que estação gosta mais?",
+      "O que diz primeiro?"
     ]
   },
   {
@@ -240,7 +247,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Quanto custa um café na sua cidade?",
-      "Acha que a vida está cara hoje?"
+      "Acha que a vida está cara hoje?",
+      "Porque é importante para si?"
     ]
   },
   {
@@ -263,7 +271,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "O que mudaria no seu bairro?",
-      "É fácil conhecer pessoas aí?"
+      "É fácil conhecer pessoas aí?",
+      "O que diria a seguir?"
     ]
   },
   {
@@ -286,12 +295,13 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Foi um fim de semana normal para si?",
-      "O que vai fazer no próximo fim de semana?"
+      "O que vai fazer no próximo fim de semana?",
+      "Pode acrescentar mais um detalhe?"
     ]
   },
   {
     "id": "pt:speaking:c11",
-    "prompt": "Descreva uma fotografia das suas últimas férias: quem está, onde foi tirada e o que acontecia.",
+    "prompt": "Descreve um dia memorável das tuas últimas férias: quem estava, onde foi e o que acontecia.",
     "topic": "uma fotografia",
     "level": "A2",
     "curated": true,
@@ -309,7 +319,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Porque escolheu esse lugar?",
-      "Voltaria lá?"
+      "Voltaria lá?",
+      "O que diria a seguir?"
     ]
   },
   {
@@ -332,7 +343,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "O vendedor oferece um tamanho maior. O que responde?",
-      "Como se mantém educado quando não está satisfeito?"
+      "Como se mantém educado quando não está satisfeito?",
+      "O que acontece a seguir?"
     ]
   },
   {
@@ -355,7 +367,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Quantas vezes por mês come fora?",
-      "Que prato cozinha bem?"
+      "Que prato cozinha bem?",
+      "Pode acrescentar mais um detalhe?"
     ]
   },
   {
@@ -378,7 +391,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Com quem vai passar o verão?",
-      "Já calculou quanto vai custar?"
+      "Já calculou quanto vai custar?",
+      "O que diria a seguir?"
     ]
   },
   {
@@ -401,7 +415,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Os transportes públicos são bons onde vive?",
-      "O que tornaria o seu percurso mais fácil?"
+      "O que tornaria o seu percurso mais fácil?",
+      "Porque é importante para si?"
     ]
   },
   {
@@ -424,7 +439,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Prefere sair à noite ou de dia?",
-      "Quanto gastou?"
+      "Quanto gastou?",
+      "Pode acrescentar mais um detalhe?"
     ]
   },
   {
@@ -446,7 +462,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Foi difícil no início?",
-      "Recomendá-la-ia a alguém da sua idade?"
+      "Recomendá-la-ia a alguém da sua idade?",
+      "Como poderia afetar grupos diferentes?"
     ]
   },
   {
@@ -468,7 +485,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Com o que substituiria os exames?",
-      "Como influenciam a forma de estudar?"
+      "Como influenciam a forma de estudar?",
+      "Que prova apoia a sua opinião?"
     ]
   },
   {
@@ -490,7 +508,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "O que faz uma equipa falhar?",
-      "Já liderou um grupo?"
+      "Já liderou um grupo?",
+      "Qual é o argumento mais forte contra a sua opinião?"
     ]
   },
   {
@@ -512,7 +531,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quem pode discordar e porquê?",
-      "O que já tentou a sua cidade?"
+      "O que já tentou a sua cidade?",
+      "Como poderia afetar grupos diferentes?"
     ]
   },
   {
@@ -534,7 +554,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "O que aprendeu?",
-      "Aprendemos mais com os erros ou com os êxitos?"
+      "Aprendemos mais com os erros ou com os êxitos?",
+      "Como mudou ao longo do tempo?"
     ]
   },
   {
@@ -556,7 +577,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "O que escolheria com pouco dinheiro?",
-      "Qual é a maior vantagem de cada método?"
+      "Qual é a maior vantagem de cada método?",
+      "Que detalhe importa mais, e porquê?"
     ]
   },
   {
@@ -578,7 +600,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Serve para todas as profissões?",
-      "O que perdem as empresas?"
+      "O que perdem as empresas?",
+      "Como o explicaria a alguém que nunca o viu?"
     ]
   },
   {
@@ -600,7 +623,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Como convenceria quem discorda?",
-      "O que ganha a vila em cada caso?"
+      "O que ganha a vila em cada caso?",
+      "Que prova apoia a sua opinião?"
     ]
   },
   {
@@ -621,7 +645,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Que línguas correm mais risco e porquê?",
-      "Que papel deveria ter a escola?"
+      "Que papel deveria ter a escola?",
+      "Qual é o contra-argumento mais forte à sua posição?"
     ]
   },
   {
@@ -642,7 +667,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Onde acaba a persuasão e começa a manipulação?",
-      "A autorregulação seria mais eficaz?"
+      "A autorregulação seria mais eficaz?",
+      "O que fica de fora, e porquê?"
     ]
   },
   {
@@ -663,7 +689,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Como responde ao argumento da dispersão das coleções?",
-      "O que é uma propriedade legítima?"
+      "O que é uma propriedade legítima?",
+      "O que notaria uma perspetiva diferente?"
     ]
   },
   {
@@ -684,7 +711,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "O que se perde quando uma língua só se lê através de um programa?",
-      "Que profissões seriam afetadas primeiro?"
+      "Que profissões seriam afetadas primeiro?",
+      "Que pressuposto orienta a sua descrição?"
     ]
   },
   {
@@ -705,7 +733,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Como afetaria a avaliação dos estudantes?",
-      "O que perde o estudante sem a sala de aula?"
+      "O que perde o estudante sem a sala de aula?",
+      "O que fica de fora, e porquê?"
     ]
   },
   {
@@ -726,7 +755,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Pode a proteção tornar-se exclusão?",
-      "O que nos ensina a história das leis linguísticas?"
+      "O que nos ensina a história das leis linguísticas?",
+      "O que notaria uma perspetiva diferente?"
     ]
   },
   {
@@ -747,7 +777,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Quem deveria pagar a manutenção desses centros?",
-      "Existe um número sustentável de visitantes?"
+      "Existe um número sustentável de visitantes?",
+      "Que pressuposto orienta a sua descrição?"
     ]
   },
   {
@@ -768,7 +799,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Deveriam os textos criados por máquinas ser identificados?",
-      "O que é uma voz autêntica?"
+      "O que é uma voz autêntica?",
+      "O que fica de fora, e porquê?"
     ]
   },
   {
@@ -1034,8 +1066,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Como convenceria um vizinho cético?",
-      "Qual é o primeiro passo?",
-      "Como mediria o sucesso?"
+      "Que pressuposto orienta a sua descrição?",
+      "O que notaria uma perspetiva diferente?"
     ]
   },
   {
@@ -1100,7 +1132,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Aceitaria um voo com escala?",
-      "Que compensação pediria?"
+      "Que compensação pediria?",
+      "O que poderia correr mal, e como se prepararia?"
     ]
   },
   {
@@ -1121,12 +1154,13 @@
     "speak_seconds": 180,
     "follow_ups": [
       "Que soluções existem para as cidades?",
-      "Quem deve pagar por elas?"
+      "Quem deve pagar por elas?",
+      "O que fica de fora, e porquê?"
     ]
   },
   {
     "id": "pt:speaking:p3",
-    "prompt": "A partir de uma notícia sobre transporte público gratuito, discuta com o examinador as vantagens, os custos e a viabilidade da medida na sua cidade.",
+    "prompt": "Discuta as vantagens, os custos e a viabilidade do transporte público gratuito na sua cidade.",
     "topic": "interação a partir de um texto",
     "level": "B1-B2",
     "curated": true,
@@ -1143,12 +1177,13 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Quem pagaria a conta?",
-      "Que cidade já tentou isso?"
+      "Que cidade já tentou isso?",
+      "Qual é o argumento mais forte contra a sua opinião?"
     ]
   },
   {
     "id": "pt:speaking:p4",
-    "prompt": "Explique ao examinador como chegar da sua casa à estação de comboios mais próxima: que ruas apanhar, que transporte usar e quanto tempo demora.",
+    "prompt": "Explique como chegar da sua casa à estação de comboios mais próxima: que ruas apanhar, que transporte usar e quanto tempo demora.",
     "topic": "dar instruções",
     "level": "A2",
     "curated": true,
@@ -1166,7 +1201,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "E se não houver autocarros?",
-      "A que horas há mais trânsito?"
+      "A que horas há mais trânsito?",
+      "Porque é importante para si?"
     ]
   },
   {
@@ -1277,7 +1313,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que gosta na sua casa?",
-      "O que gostaria de mudar?"
+      "O que gostaria de mudar?",
+      "Porque é importante para si?"
     ]
   },
   {
@@ -1299,7 +1336,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Quer comprar mais alguma coisa?",
-      "Acha o preço caro?"
+      "Acha o preço caro?",
+      "O que diz primeiro?"
     ]
   },
   {
@@ -1319,7 +1357,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Como mediria o sucesso da medida?"
+      "Como mediria o sucesso da medida?",
+      "Quais são as implicações mais amplas?",
+      "Qual é o contra-argumento mais forte à sua posição?"
     ]
   },
   {
@@ -1339,7 +1379,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "O que cortaria antes da cultura?"
+      "O que cortaria antes da cultura?",
+      "Que prova o faria mudar de opinião?",
+      "Quais são as implicações mais amplas?"
     ]
   },
   {
@@ -1429,12 +1471,14 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Repetiria a experiência?"
+      "Repetiria a experiência?",
+      "Pode acrescentar mais um detalhe?",
+      "Porque é importante para si?"
     ]
   },
   {
     "id": "pt:speaking:c38",
-    "prompt": "Esta é a fotografia do teu quarto. Diz-me cinco coisas que vês e onde estão.",
+    "prompt": "Descreve o teu quarto: nomeia cinco coisas e diz onde estão.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -1451,7 +1495,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "De que cor é a cama?",
-      "Há uma janela no quarto?"
+      "Há uma janela no quarto?",
+      "O que diria a seguir?"
     ]
   },
   {
@@ -1473,7 +1518,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Onde se encontram?",
-      "O que gostam de fazer juntos?"
+      "O que gostam de fazer juntos?",
+      "Pode dar um exemplo?"
     ]
   },
   {
@@ -1495,7 +1541,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Pagas em dinheiro ou com cartão?",
-      "Queres mais alguma coisa?"
+      "Queres mais alguma coisa?",
+      "O que diz primeiro?"
     ]
   },
   {
@@ -1540,7 +1587,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Com quem o viste?",
-      "Voltarias a vê-lo?"
+      "Voltarias a vê-lo?",
+      "O que diria a seguir?"
     ]
   },
   {
@@ -1562,7 +1610,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Como vão lá?",
-      "O que vão levar?"
+      "O que vão levar?",
+      "O que acontece a seguir?"
     ]
   },
   {
@@ -1584,7 +1633,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Vais lá muitas vezes?",
-      "Qual é a melhor altura para visitar?"
+      "Qual é a melhor altura para visitar?",
+      "Porque pensa isso?"
     ]
   },
   {
@@ -1612,7 +1662,7 @@
   },
   {
     "id": "pt:speaking:c44",
-    "prompt": "Descreve esta fotografia durante cerca de um minuto: o que vês, o que as pessoas fazem e como se podem sentir.",
+    "prompt": "Descreve um lugar que conheces bem durante cerca de um minuto: o que vês, o que as pessoas fazem e como se podem sentir.",
     "level": "B1-B2",
     "curated": true,
     "track": "exam",
@@ -1628,7 +1678,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Gostarias de estar nesta situação?",
-      "O que aconteceu imediatamente antes da foto?"
+      "O que aconteceu imediatamente antes da foto?",
+      "Como o explicaria a alguém que nunca o viu?"
     ]
   },
   {
@@ -1649,7 +1700,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Que ofícios seriam mais úteis?",
-      "Sobraria menos tempo para as outras disciplinas?"
+      "Sobraria menos tempo para as outras disciplinas?",
+      "Que prova apoia a sua opinião?"
     ]
   },
   {
@@ -1670,7 +1722,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "As cidades deviam proteger o comércio local?",
-      "Compras online mais do que antes?"
+      "Compras online mais do que antes?",
+      "Qual é o argumento mais forte contra a sua opinião?"
     ]
   },
   {
@@ -1734,7 +1787,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Qual dos três aspetos conta mais?",
-      "Seria justo cobrar a entrada no centro?"
+      "Seria justo cobrar a entrada no centro?",
+      "Quais são as implicações mais amplas?"
     ]
   },
   {
@@ -1754,7 +1808,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Quem ganha mais com esta mudança?",
-      "Devem os governos intervir, e como?"
+      "Devem os governos intervir, e como?",
+      "O que notaria uma perspetiva diferente?"
     ]
   },
   {
@@ -1774,7 +1829,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Onde está a fronteira entre regular e censurar?",
-      "Podem os utilizadores proteger-se sozinhos?"
+      "Podem os utilizadores proteger-se sozinhos?",
+      "Que pressuposto orienta a sua descrição?"
     ]
   },
   {
@@ -1817,6 +1873,48 @@
       "Equilíbrio significa dar voz aos dois lados?",
       "Como pode o leitor avaliar a fiabilidade?",
       "A tua opinião mudou?"
+    ]
+  },
+  {
+    "id": "pt:speaking:y1",
+    "prompt": "Descreve um dia de escola de que gostas. Que disciplinas tens, o que fazes no intervalo e o que torna o dia bom?",
+    "topic": "school and stories",
+    "level": "B1-B2",
+    "curated": true,
+    "track": "general",
+    "task": "Describe a school day",
+    "activity": "describe",
+    "audience": [
+      "young",
+      "teen"
+    ],
+    "prep_seconds": 15,
+    "speak_seconds": 90,
+    "follow_ups": [
+      "Como mudou ao longo do tempo?",
+      "Como o explicaria a alguém que nunca o viu?",
+      "Que detalhe importa mais, e porquê?"
+    ]
+  },
+  {
+    "id": "pt:speaking:y2",
+    "prompt": "Pensa num livro, filme ou jogo que adoravas em criança. Sobre o que era, porque gostavas e recomendá-lo-ias agora?",
+    "topic": "school and stories",
+    "level": "B1-B2",
+    "curated": true,
+    "track": "general",
+    "task": "Talk about a favourite story",
+    "activity": "narrate",
+    "audience": [
+      "young",
+      "teen"
+    ],
+    "prep_seconds": 15,
+    "speak_seconds": 90,
+    "follow_ups": [
+      "Como o explicaria a alguém que nunca o viu?",
+      "Que detalhe importa mais, e porquê?",
+      "Como mudou ao longo do tempo?"
     ]
   }
 ]

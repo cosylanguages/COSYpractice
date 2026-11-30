@@ -82,6 +82,11 @@
       "Jeder Satz beginnt mit einem Großbuchstaben und endet mit einem Punkt.",
       "Sie haben alle Teile der Aufgabe beantwortet.",
       "Prüfen Sie die Rechtschreibung der Alltagswörter."
+    ],
+    "follow_ups": [
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?"
     ]
   },
   {
@@ -107,6 +112,11 @@
       "Jeder Satz beginnt mit einem Großbuchstaben und endet mit einem Punkt.",
       "Sie haben alle Teile der Aufgabe beantwortet.",
       "Prüfen Sie die Rechtschreibung der Alltagswörter."
+    ],
+    "follow_ups": [
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?"
     ]
   },
   {
@@ -132,6 +142,11 @@
       "Jeder Satz beginnt mit einem Großbuchstaben und endet mit einem Punkt.",
       "Sie haben alle Teile der Aufgabe beantwortet.",
       "Prüfen Sie die Rechtschreibung der Alltagswörter."
+    ],
+    "follow_ups": [
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?"
     ]
   },
   {
@@ -157,6 +172,11 @@
       "Jeder Satz beginnt mit einem Großbuchstaben und endet mit einem Punkt.",
       "Sie haben alle Teile der Aufgabe beantwortet.",
       "Prüfen Sie die Rechtschreibung der Alltagswörter."
+    ],
+    "follow_ups": [
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?"
     ]
   },
   {
@@ -182,6 +202,11 @@
       "Jeder Satz beginnt mit einem Großbuchstaben und endet mit einem Punkt.",
       "Sie haben alle Teile der Aufgabe beantwortet.",
       "Prüfen Sie die Rechtschreibung der Alltagswörter."
+    ],
+    "follow_ups": [
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?"
     ]
   },
   {
@@ -207,6 +232,11 @@
       "Jeder Satz beginnt mit einem Großbuchstaben und endet mit einem Punkt.",
       "Sie haben alle Teile der Aufgabe beantwortet.",
       "Prüfen Sie die Rechtschreibung der Alltagswörter."
+    ],
+    "follow_ups": [
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?"
     ]
   },
   {
@@ -232,6 +262,11 @@
       "Sie haben alle geforderten Informationen gegeben.",
       "Sie haben Ideen mit weil, und, aber oder deshalb verbunden.",
       "Sie haben die Nachricht höflich begonnen und beendet."
+    ],
+    "follow_ups": [
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?"
     ]
   },
   {
@@ -257,6 +292,11 @@
       "Sie haben alle geforderten Informationen gegeben.",
       "Sie haben Ideen mit weil, und, aber oder deshalb verbunden.",
       "Sie haben die Nachricht höflich begonnen und beendet."
+    ],
+    "follow_ups": [
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?"
     ]
   },
   {
@@ -282,6 +322,11 @@
       "Sie haben alle geforderten Informationen gegeben.",
       "Sie haben Ideen mit weil, und, aber oder deshalb verbunden.",
       "Sie haben die Nachricht höflich begonnen und beendet."
+    ],
+    "follow_ups": [
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?"
     ]
   },
   {
@@ -307,6 +352,11 @@
       "Sie haben alle geforderten Informationen gegeben.",
       "Sie haben Ideen mit weil, und, aber oder deshalb verbunden.",
       "Sie haben die Nachricht höflich begonnen und beendet."
+    ],
+    "follow_ups": [
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?"
     ]
   },
   {
@@ -332,6 +382,11 @@
       "Sie haben alle geforderten Informationen gegeben.",
       "Sie haben Ideen mit weil, und, aber oder deshalb verbunden.",
       "Sie haben die Nachricht höflich begonnen und beendet."
+    ],
+    "follow_ups": [
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?"
     ]
   },
   {
@@ -357,6 +412,11 @@
       "Sie haben alle geforderten Informationen gegeben.",
       "Sie haben Ideen mit weil, und, aber oder deshalb verbunden.",
       "Sie haben die Nachricht höflich begonnen und beendet."
+    ],
+    "follow_ups": [
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?"
     ]
   },
   {
@@ -382,6 +442,11 @@
       "Jeder Absatz hat einen Hauptgedanken.",
       "Sie haben einen Grund und ein Beispiel für Ihre Meinung gegeben.",
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
+    ],
+    "follow_ups": [
+      "Was würde ein Leser dich fragen?",
+      "Ist deine Hauptidee schon im ersten Absatz klar?",
+      "Hast du genug Details oder Belege gegeben?"
     ]
   },
   {
@@ -407,6 +472,11 @@
       "Jeder Absatz hat einen Hauptgedanken.",
       "Sie haben einen Grund und ein Beispiel für Ihre Meinung gegeben.",
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
+    ],
+    "follow_ups": [
+      "Hast du genug Details oder Belege gegeben?",
+      "Was würde ein Leser dich fragen?",
+      "Ist deine Hauptidee schon im ersten Absatz klar?"
     ]
   },
   {
@@ -432,6 +502,11 @@
       "Jeder Absatz hat einen Hauptgedanken.",
       "Sie haben einen Grund und ein Beispiel für Ihre Meinung gegeben.",
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
+    ],
+    "follow_ups": [
+      "Ist deine Hauptidee schon im ersten Absatz klar?",
+      "Hast du genug Details oder Belege gegeben?",
+      "Was würde ein Leser dich fragen?"
     ]
   },
   {
@@ -457,6 +532,11 @@
       "Jeder Absatz hat einen Hauptgedanken.",
       "Sie haben einen Grund und ein Beispiel für Ihre Meinung gegeben.",
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
+    ],
+    "follow_ups": [
+      "Was würde ein Leser dich fragen?",
+      "Ist deine Hauptidee schon im ersten Absatz klar?",
+      "Hast du genug Details oder Belege gegeben?"
     ]
   },
   {
@@ -482,6 +562,11 @@
       "Jeder Absatz hat einen Hauptgedanken.",
       "Sie haben einen Grund und ein Beispiel für Ihre Meinung gegeben.",
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
+    ],
+    "follow_ups": [
+      "Hast du genug Details oder Belege gegeben?",
+      "Was würde ein Leser dich fragen?",
+      "Ist deine Hauptidee schon im ersten Absatz klar?"
     ]
   },
   {
@@ -507,6 +592,11 @@
       "Jeder Absatz hat einen Hauptgedanken.",
       "Sie haben einen Grund und ein Beispiel für Ihre Meinung gegeben.",
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
+    ],
+    "follow_ups": [
+      "Ist deine Hauptidee schon im ersten Absatz klar?",
+      "Hast du genug Details oder Belege gegeben?",
+      "Was würde ein Leser dich fragen?"
     ]
   },
   {
@@ -531,6 +621,11 @@
       "Ihre Position ist in der Einleitung und im Schluss klar.",
       "Sie haben ein Gegenargument behandelt.",
       "Register und Ton bleiben durchgehend konstant."
+    ],
+    "follow_ups": [
+      "Was hast du nicht untersucht?",
+      "Was ist der stärkste Einwand gegen deine Hauptaussage?",
+      "Welcher Beleg oder welches Beispiel würde sie stützen?"
     ]
   },
   {
@@ -555,6 +650,11 @@
       "Ihre Position ist in der Einleitung und im Schluss klar.",
       "Sie haben ein Gegenargument behandelt.",
       "Register und Ton bleiben durchgehend konstant."
+    ],
+    "follow_ups": [
+      "Welcher Beleg oder welches Beispiel würde sie stützen?",
+      "Was hast du nicht untersucht?",
+      "Was ist der stärkste Einwand gegen deine Hauptaussage?"
     ]
   },
   {
@@ -579,11 +679,16 @@
       "Ihre Position ist in der Einleitung und im Schluss klar.",
       "Sie haben ein Gegenargument behandelt.",
       "Register und Ton bleiben durchgehend konstant."
+    ],
+    "follow_ups": [
+      "Was ist der stärkste Einwand gegen deine Hauptaussage?",
+      "Welcher Beleg oder welches Beispiel würde sie stützen?",
+      "Was hast du nicht untersucht?"
     ]
   },
   {
     "id": "de:writing:wx22",
-    "prompt": "Analysieren Sie einen vorgegebenen Text: Fassen Sie die These zusammen, prüfen Sie die Argumentation und bewerten Sie die sprachliche Gestaltung.",
+    "prompt": "Analysieren Sie die These «soziale Netzwerke schaden jungen Menschen»: Fassen Sie die Position zusammen, prüfen Sie die Argumentation und bewerten Sie die sprachliche Gestaltung.",
     "level": "C1-C2",
     "curated": true,
     "track": "exam",
@@ -603,6 +708,11 @@
       "Ihre Position ist in der Einleitung und im Schluss klar.",
       "Sie haben ein Gegenargument behandelt.",
       "Register und Ton bleiben durchgehend konstant."
+    ],
+    "follow_ups": [
+      "Was hast du nicht untersucht?",
+      "Was ist der stärkste Einwand gegen deine Hauptaussage?",
+      "Welcher Beleg oder welches Beispiel würde sie stützen?"
     ]
   },
   {
@@ -627,6 +737,11 @@
       "Ihre Position ist in der Einleitung und im Schluss klar.",
       "Sie haben ein Gegenargument behandelt.",
       "Register und Ton bleiben durchgehend konstant."
+    ],
+    "follow_ups": [
+      "Welcher Beleg oder welches Beispiel würde sie stützen?",
+      "Was hast du nicht untersucht?",
+      "Was ist der stärkste Einwand gegen deine Hauptaussage?"
     ]
   },
   {
@@ -651,6 +766,11 @@
       "Ihre Position ist in der Einleitung und im Schluss klar.",
       "Sie haben ein Gegenargument behandelt.",
       "Register und Ton bleiben durchgehend konstant."
+    ],
+    "follow_ups": [
+      "Was ist der stärkste Einwand gegen deine Hauptaussage?",
+      "Welcher Beleg oder welches Beispiel würde sie stützen?",
+      "Was hast du nicht untersucht?"
     ]
   },
   {
@@ -675,6 +795,11 @@
       "Jeder Satz beginnt mit einem Großbuchstaben und endet mit einem Punkt.",
       "Sie haben alle Teile der Aufgabe beantwortet.",
       "Prüfen Sie die Rechtschreibung der Alltagswörter."
+    ],
+    "follow_ups": [
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?"
     ]
   },
   {
@@ -699,6 +824,11 @@
       "Jeder Satz beginnt mit einem Großbuchstaben und endet mit einem Punkt.",
       "Sie haben alle Teile der Aufgabe beantwortet.",
       "Prüfen Sie die Rechtschreibung der Alltagswörter."
+    ],
+    "follow_ups": [
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?"
     ]
   },
   {
@@ -723,6 +853,11 @@
       "Jeder Satz beginnt mit einem Großbuchstaben und endet mit einem Punkt.",
       "Sie haben alle Teile der Aufgabe beantwortet.",
       "Prüfen Sie die Rechtschreibung der Alltagswörter."
+    ],
+    "follow_ups": [
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?"
     ]
   },
   {
@@ -747,6 +882,11 @@
       "Jeder Satz beginnt mit einem Großbuchstaben und endet mit einem Punkt.",
       "Sie haben alle Teile der Aufgabe beantwortet.",
       "Prüfen Sie die Rechtschreibung der Alltagswörter."
+    ],
+    "follow_ups": [
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?"
     ]
   },
   {
@@ -771,6 +911,11 @@
       "Sie haben alle geforderten Informationen gegeben.",
       "Sie haben Ideen mit weil, und, aber oder deshalb verbunden.",
       "Sie haben die Nachricht höflich begonnen und beendet."
+    ],
+    "follow_ups": [
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?"
     ]
   },
   {
@@ -795,6 +940,11 @@
       "Sie haben alle geforderten Informationen gegeben.",
       "Sie haben Ideen mit weil, und, aber oder deshalb verbunden.",
       "Sie haben die Nachricht höflich begonnen und beendet."
+    ],
+    "follow_ups": [
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?"
     ]
   },
   {
@@ -819,6 +969,11 @@
       "Sie haben alle geforderten Informationen gegeben.",
       "Sie haben Ideen mit weil, und, aber oder deshalb verbunden.",
       "Sie haben die Nachricht höflich begonnen und beendet."
+    ],
+    "follow_ups": [
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?",
+      "Welcher Satz ist am wichtigsten?"
     ]
   },
   {
@@ -843,6 +998,11 @@
       "Sie haben alle geforderten Informationen gegeben.",
       "Sie haben Ideen mit weil, und, aber oder deshalb verbunden.",
       "Sie haben die Nachricht höflich begonnen und beendet."
+    ],
+    "follow_ups": [
+      "Welcher Satz ist am wichtigsten?",
+      "Was könntest du noch hinzufügen?",
+      "Was würdest du ändern?"
     ]
   },
   {
@@ -867,11 +1027,16 @@
       "Jeder Absatz hat einen Hauptgedanken.",
       "Sie haben einen Grund und ein Beispiel für Ihre Meinung gegeben.",
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
+    ],
+    "follow_ups": [
+      "Was würde ein Leser dich fragen?",
+      "Ist deine Hauptidee schon im ersten Absatz klar?",
+      "Hast du genug Details oder Belege gegeben?"
     ]
   },
   {
     "id": "de:writing:wgx10",
-    "prompt": "Lesen Sie einen kurzen Artikel über Schlaf und fassen Sie seine drei Hauptpunkte in hundert Wörtern zusammen, ohne Formulierungen zu kopieren.",
+    "prompt": "Schreiben Sie drei Hauptpunkte über Schlaf und erklären Sie, warum jeder wichtig ist, in etwa hundert Wörtern. Verwenden Sie eigene Worte.",
     "level": "B1-B2",
     "curated": true,
     "track": "general",
@@ -891,6 +1056,11 @@
       "Jeder Absatz hat einen Hauptgedanken.",
       "Sie haben einen Grund und ein Beispiel für Ihre Meinung gegeben.",
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
+    ],
+    "follow_ups": [
+      "Was würde ein Leser dich fragen?",
+      "Ist deine Hauptidee schon im ersten Absatz klar?",
+      "Hast du genug Details oder Belege gegeben?"
     ]
   },
   {
@@ -915,6 +1085,11 @@
       "Jeder Absatz hat einen Hauptgedanken.",
       "Sie haben einen Grund und ein Beispiel für Ihre Meinung gegeben.",
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
+    ],
+    "follow_ups": [
+      "Hast du genug Details oder Belege gegeben?",
+      "Was würde ein Leser dich fragen?",
+      "Ist deine Hauptidee schon im ersten Absatz klar?"
     ]
   },
   {
@@ -939,6 +1114,11 @@
       "Jeder Absatz hat einen Hauptgedanken.",
       "Sie haben einen Grund und ein Beispiel für Ihre Meinung gegeben.",
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
+    ],
+    "follow_ups": [
+      "Ist deine Hauptidee schon im ersten Absatz klar?",
+      "Hast du genug Details oder Belege gegeben?",
+      "Was würde ein Leser dich fragen?"
     ]
   },
   {
@@ -962,6 +1142,11 @@
       "Ihre Position ist in der Einleitung und im Schluss klar.",
       "Sie haben ein Gegenargument behandelt.",
       "Register und Ton bleiben durchgehend konstant."
+    ],
+    "follow_ups": [
+      "Was hast du nicht untersucht?",
+      "Was ist der stärkste Einwand gegen deine Hauptaussage?",
+      "Welcher Beleg oder welches Beispiel würde sie stützen?"
     ]
   },
   {
@@ -985,6 +1170,11 @@
       "Ihre Position ist in der Einleitung und im Schluss klar.",
       "Sie haben ein Gegenargument behandelt.",
       "Register und Ton bleiben durchgehend konstant."
+    ],
+    "follow_ups": [
+      "Welcher Beleg oder welches Beispiel würde sie stützen?",
+      "Was hast du nicht untersucht?",
+      "Was ist der stärkste Einwand gegen deine Hauptaussage?"
     ]
   },
   {
@@ -1008,6 +1198,11 @@
       "Ihre Position ist in der Einleitung und im Schluss klar.",
       "Sie haben ein Gegenargument behandelt.",
       "Register und Ton bleiben durchgehend konstant."
+    ],
+    "follow_ups": [
+      "Was ist der stärkste Einwand gegen deine Hauptaussage?",
+      "Welcher Beleg oder welches Beispiel würde sie stützen?",
+      "Was hast du nicht untersucht?"
     ]
   },
   {
@@ -1031,6 +1226,11 @@
       "Ihre Position ist in der Einleitung und im Schluss klar.",
       "Sie haben ein Gegenargument behandelt.",
       "Register und Ton bleiben durchgehend konstant."
+    ],
+    "follow_ups": [
+      "Was hast du nicht untersucht?",
+      "Was ist der stärkste Einwand gegen deine Hauptaussage?",
+      "Welcher Beleg oder welches Beispiel würde sie stützen?"
     ]
   },
   {
@@ -1055,6 +1255,38 @@
       "Jeder Absatz hat einen Hauptgedanken.",
       "Sie haben einen Grund und ein Beispiel für Ihre Meinung gegeben.",
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
+    ],
+    "follow_ups": [
+      "Hast du genug Details oder Belege gegeben?",
+      "Was würde ein Leser dich fragen?",
+      "Ist deine Hauptidee schon im ersten Absatz klar?"
+    ]
+  },
+  {
+    "id": "de:writing:wy1",
+    "prompt": "Schreib eine kurze Rezension eines Buchs, Films oder Spiels für deine Schülerzeitung. Sag, worum es geht, wem es gefallen könnte und warum.",
+    "topic": "school magazine review",
+    "level": "B1-B2",
+    "curated": true,
+    "track": "general",
+    "task": "Review a story or game",
+    "genre": "Review",
+    "activity": "review",
+    "audience": [
+      "young",
+      "teen"
+    ],
+    "word_min": 90,
+    "word_max": 120,
+    "write_minutes": 20,
+    "checklist": [
+      "Du hast gesagt, worum es geht, wem es gefallen könnte und warum.",
+      "Du hast eine klare Meinung mit einem Grund gegeben."
+    ],
+    "follow_ups": [
+      "Ist deine Hauptidee schon im ersten Absatz klar?",
+      "Hast du genug Details oder Belege gegeben?",
+      "Was würde ein Leser dich fragen?"
     ]
   }
 ]

@@ -16,7 +16,7 @@ Curated speaking prompts carry the exam-style scaffolding the daily strip render
   "topic": "a skill", "level": "B1-B2", "curated": true,
   "exam": "IELTS", "part": "Part 2 · Long turn (cue card)", "task": "Cue card talk",
   "prep_seconds": 60, "speak_seconds": 120,
-  "follow_ups": ["Was it difficult at the beginning?", "Would you recommend it to someone your age?"] }
+  "follow_ups": ["Was it difficult at the beginning?", "Would you recommend it to someone your age?", "What would you say to someone who is afraid to start?"] }
 ```
 
 | Field | Meaning |
@@ -26,7 +26,7 @@ Curated speaking prompts carry the exam-style scaffolding the daily strip render
 | `task` | Short name of the task type ("Cue card talk", "Structured argument") |
 | `prep_seconds` | Preparation time before speaking |
 | `speak_seconds` | Target speaking time |
-| `follow_ups` | Examiner-style follow-ups: one or two on an exam card, up to three on a general card |
+| `follow_ups` | Three questions that extend the answer. They are the practice conversation, not a literal examiner script: the first ones may be hand-written for the card, the rest come from `data/daily/_question-bank.json` |
 | `track` | `"exam"` (default) or `"general"` — a general-course card has no exam and no part |
 | `activity` | For general cards, the speaking activity: `brainstorm`, `analyse`, `describe`, `compare`, `discuss`, `narrate`, `role-play`, `problem-solving`, `interview`, `plan`, `present`, `identify` |
 | `audience` | Who the card suits: any of `young`, `teen`, `adult`, `senior`. Empty means everyone |
@@ -45,6 +45,15 @@ Bashkir and Chuvash state language exams, and the Breton **Diplom war ar Brezhon
 **A card never names another language's exam.** The validator fails if an English card mentions DELF, DELE, Goethe or
 any other language's exam, and likewise for every other language, so the exam chip always matches the language being
 practised.
+
+**A prompt must be answerable alone, with nothing supplied.** The daily strip has no images,
+audio, charts, reading passages, links, teacher or partner. A card may ask the learner to
+describe their own room, phone photo or town, or to imagine a scene, but it must not say
+"look at this photograph", "read the passage", "listen to the lecture", "compare these two
+pictures", "refer to the given texts" or "talk to your partner". Those cards were rewritten
+to describe the material in words or to replace it with a self-contained task; see
+`docs/DAILY_PROMPTS_AUDIT.md`. IELTS Task 1 prompts state the figures instead of pointing at
+a chart. When adding a card, read it as a solo learner with a blank screen.
 
 ### Two tracks: exam and general course
 
@@ -81,17 +90,21 @@ would change, who it helps.
 Wording is pitched to the band: A0-A1 stays in the present simple with one clause per question; A2 adds the past and
 `will`; B1-B2 uses the perfect, conditionals and connectors; C1-C2 asks for concession, framing and evaluation.
 
-General cards are written for **all ages**. Every band has a card for young learners, teens, adults and seniors, with
-one deliberate exception: there is no C1-C2 card tagged `young`, because an advanced young learner is rare and the
-strip then serves the B1-B2 card instead (see the ranking table below). Nothing in either track assumes a gender,
-a relationship status, or an adult life: prompts say "work or school", "the people you live with", "your household".
+General cards are written for **all ages**. A0-A1 and A2 are deliberately age-neutral: rooms, family, morning
+routines, food and clothes work for a child and an adult alike. From B1-B2 every language carries school-and-stories
+cards tagged `young` and `teen`, so a child gets a rotation rather than one repeated card. There is no C1-C2 card
+tagged `young`, because an advanced young learner is rare and the strip then serves the B1-B2 card instead (see the
+ranking table below) and says so. Nothing in either track assumes a gender, a relationship status, or an adult life:
+prompts say "work or school", "the people you live with", "your household".
 
 ### How the strip chooses a card
 
 `COSYlanguages/js/daily-strip.js` first works out the audience: a container's own `data-audience`, else the site-wide
 preference in `localStorage` (`cosy_audience_preference`: `children`, `teens`, `adults`, `seniors`, mapped onto
-`young`, `teen`, `adult`, `senior`), else `<html data-audience>`. It then ranks cards by two things — how well the
-audience fits, and how close the level is to the chosen band — and takes the best:
+`young`, `teen`, `adult`, `senior`), else `<html data-audience>`. The Speaking and Writing tabs also render a
+"Everyone / Children / Teens / Adults / Seniors" switcher, which writes the same preference, so the choice follows the
+visitor across the site. It then ranks cards by two things — how well the audience fits, and how close the level is to
+the chosen band — and takes the best:
 
 | | same band | nearest band first |
 |---|---|---|
@@ -124,10 +137,9 @@ expects" guide describes the card actually shown, not the band the learner click
   languages on each track. The writing check also fails if a curated card is missing its genre, word target, time
   limit or self-check list.
 - Writing cards carry `genre`, `word_min`/`word_max`, `write_minutes` and a 2–3 point `checklist`; the strip renders
-  them as chips, a word target, a time limit and a "Before you finish, check" list. They may also carry `follow_ups`
-  (one or two questions): the strip shows them under a "Follow-up questions" heading, the same block the speaking tab
-  uses, so a written task can be extended after the draft. The five languages with a live page (en, fr, it, ru, el)
-  have follow-ups on every curated writing card. Exam writing tasks follow the
+  them as chips, a word target and a time limit. They also carry three `follow_ups`: the strip shows them under a
+  "Follow-up questions" heading, the same block the speaking tab uses, so a written task can be extended after the
+  draft. All 14 languages have three follow-ups on every curated writing card. Exam writing tasks follow the
   IELTS Task 1/2, TOEFL integrated and academic-discussion, Cambridge, DELF/DALF, Goethe, DELE and ТРКИ shapes at the
   length each band is expected to produce (A0-A1: 10-40 words, A2: 25-90, B1-B2: 80-280, C1-C2: 140-300).
 - `level` is a CEFR tag or range (`A2`, `A2-B1`, `B1-B2`). The daily strip on COSYlanguages picks among the prompts that
