@@ -1,0 +1,1010 @@
+{
+  "en": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "Can you add one more detail?",
+          "Why is that important to you?",
+          "What would you say next?"
+        ],
+        "intermediate": [
+          "Which detail matters most, and why?",
+          "How has this changed over time?",
+          "How would you explain it to someone who has never seen it?"
+        ],
+        "advanced": [
+          "Which assumption shapes the way you describe it?",
+          "What would a different perspective notice?",
+          "What is left out, and why?"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "Why do you think so?",
+          "Can you give one example?",
+          "What would someone else say?"
+        ],
+        "intermediate": [
+          "What is the strongest argument against your view?",
+          "What evidence supports your opinion?",
+          "How might this affect different groups?"
+        ],
+        "advanced": [
+          "What is the strongest counterargument to your position?",
+          "What evidence would change your mind?",
+          "What are the wider implications?"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "What do you say first?",
+          "What happens next?",
+          "What would you do if it went wrong?"
+        ],
+        "intermediate": [
+          "What is the first step?",
+          "What could go wrong, and how would you prepare?",
+          "Who else needs to agree?"
+        ],
+        "advanced": [
+          "What trade-offs does your proposal involve?",
+          "Who bears the cost, and who benefits?",
+          "How would you measure success?"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "Which sentence is the most important?",
+        "What else could you add?",
+        "What would you change?"
+      ],
+      "intermediate": [
+        "Is your main idea clear in the first paragraph?",
+        "Have you given enough detail or evidence?",
+        "What would a reader ask you?"
+      ],
+      "advanced": [
+        "What is the strongest objection to your main point?",
+        "What evidence or example would strengthen it?",
+        "What have you left unexplored?"
+      ]
+    }
+  },
+  "fr": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "Pouvez-vous ajouter un détail ?",
+          "Pourquoi est-ce important pour vous ?",
+          "Que diriez-vous ensuite ?"
+        ],
+        "intermediate": [
+          "Quel détail compte le plus, et pourquoi ?",
+          "Comment cela a-t-il changé avec le temps ?",
+          "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
+        ],
+        "advanced": [
+          "Quelle hypothèse façonne votre description ?",
+          "Que remarquerait un autre point de vue ?",
+          "Qu'est-ce qui est laissé de côté, et pourquoi ?"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "Pourquoi pensez-vous cela ?",
+          "Pouvez-vous donner un exemple ?",
+          "Que dirait une autre personne ?"
+        ],
+        "intermediate": [
+          "Quel est l'argument le plus fort contre votre point de vue ?",
+          "Quelle preuve soutient votre opinion ?",
+          "Comment cela pourrait-il affecter différents groupes ?"
+        ],
+        "advanced": [
+          "Quel est le contre-argument le plus fort à votre position ?",
+          "Quelle preuve vous ferait changer d'avis ?",
+          "Quelles sont les implications plus larges ?"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "Que dites-vous d'abord ?",
+          "Que se passe-t-il ensuite ?",
+          "Que feriez-vous si cela se passait mal ?"
+        ],
+        "intermediate": [
+          "Quelle est la première étape ?",
+          "Qu'est-ce qui pourrait mal se passer, et comment vous y prépareriez-vous ?",
+          "Qui d'autre doit être d'accord ?"
+        ],
+        "advanced": [
+          "Quels compromis votre proposition implique-t-elle ?",
+          "Qui supporte le coût, et qui en profite ?",
+          "Comment mesureriez-vous le succès ?"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "Quelle phrase est la plus importante ?",
+        "Que pourriez-vous ajouter d'autre ?",
+        "Que changeriez-vous ?"
+      ],
+      "intermediate": [
+        "Votre idée principale est-elle claire dès le premier paragraphe ?",
+        "Avez-vous donné assez de détails ou de preuves ?",
+        "Que vous demanderait un lecteur ?"
+      ],
+      "advanced": [
+        "Quelle est l'objection la plus forte à votre idée principale ?",
+        "Quelle preuve ou quel exemple la renforcerait ?",
+        "Qu'avez-vous laissé inexploré ?"
+      ]
+    }
+  },
+  "it": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "Puoi aggiungere un altro dettaglio?",
+          "Perché è importante per te?",
+          "Cosa diresti dopo?"
+        ],
+        "intermediate": [
+          "Quale dettaglio conta di più, e perché?",
+          "Come è cambiato nel tempo?",
+          "Come lo spiegheresti a chi non l'ha mai visto?"
+        ],
+        "advanced": [
+          "Quale presupposto orienta la tua descrizione?",
+          "Cosa noterebbe una prospettiva diversa?",
+          "Cosa resta fuori, e perché?"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "Perché pensi questo?",
+          "Puoi fare un esempio?",
+          "Cosa direbbe un'altra persona?"
+        ],
+        "intermediate": [
+          "Qual è l'argomento più forte contro la tua opinione?",
+          "Quale prova sostiene la tua opinione?",
+          "Come potrebbe influire su gruppi diversi?"
+        ],
+        "advanced": [
+          "Qual è il controargomento più forte alla tua posizione?",
+          "Quale prova ti farebbe cambiare idea?",
+          "Quali sono le implicazioni più ampie?"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "Cosa dici per prima cosa?",
+          "Cosa succede dopo?",
+          "Cosa faresti se andasse male?"
+        ],
+        "intermediate": [
+          "Qual è il primo passo?",
+          "Cosa potrebbe andare storto, e come ti prepareresti?",
+          "Chi altro deve essere d'accordo?"
+        ],
+        "advanced": [
+          "Quali compromessi comporta la tua proposta?",
+          "Chi sopporta il costo, e chi ne beneficia?",
+          "Come misureresti il successo?"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "Quale frase è la più importante?",
+        "Cos'altro potresti aggiungere?",
+        "Cosa cambieresti?"
+      ],
+      "intermediate": [
+        "L'idea principale è chiara già nel primo paragrafo?",
+        "Hai dato abbastanza dettagli o prove?",
+        "Cosa ti chiederebbe un lettore?"
+      ],
+      "advanced": [
+        "Qual è l'obiezione più forte alla tua idea principale?",
+        "Quale prova o esempio la rafforzerebbe?",
+        "Cosa hai lasciato inesplorato?"
+      ]
+    }
+  },
+  "es": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "¿Puedes añadir un detalle más?",
+          "¿Por qué es importante para ti?",
+          "¿Qué dirías después?"
+        ],
+        "intermediate": [
+          "¿Qué detalle importa más, y por qué?",
+          "¿Cómo ha cambiado con el tiempo?",
+          "¿Cómo se lo explicarías a alguien que nunca lo ha visto?"
+        ],
+        "advanced": [
+          "¿Qué supuesto orienta tu descripción?",
+          "¿Qué notaría una perspectiva diferente?",
+          "¿Qué queda fuera, y por qué?"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "¿Por qué piensas eso?",
+          "¿Puedes dar un ejemplo?",
+          "¿Qué diría otra persona?"
+        ],
+        "intermediate": [
+          "¿Cuál es el argumento más fuerte contra tu opinión?",
+          "¿Qué prueba apoya tu opinión?",
+          "¿Cómo podría afectar a distintos grupos?"
+        ],
+        "advanced": [
+          "¿Cuál es el contraargumento más fuerte a tu posición?",
+          "¿Qué prueba te haría cambiar de opinión?",
+          "¿Cuáles son las implicaciones más amplias?"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "¿Qué dices primero?",
+          "¿Qué pasa después?",
+          "¿Qué harías si saliera mal?"
+        ],
+        "intermediate": [
+          "¿Cuál es el primer paso?",
+          "¿Qué podría salir mal, y cómo te prepararías?",
+          "¿Quién más tiene que estar de acuerdo?"
+        ],
+        "advanced": [
+          "¿Qué compensaciones implica tu propuesta?",
+          "¿Quién asume el coste y quién se beneficia?",
+          "¿Cómo medirías el éxito?"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "¿Qué frase es la más importante?",
+        "¿Qué más podrías añadir?",
+        "¿Qué cambiarías?"
+      ],
+      "intermediate": [
+        "¿Está clara tu idea principal en el primer párrafo?",
+        "¿Has dado suficientes detalles o pruebas?",
+        "¿Qué te preguntaría un lector?"
+      ],
+      "advanced": [
+        "¿Cuál es la objeción más fuerte a tu idea principal?",
+        "¿Qué prueba o ejemplo la reforzaría?",
+        "¿Qué has dejado sin explorar?"
+      ]
+    }
+  },
+  "pt": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "Pode acrescentar mais um detalhe?",
+          "Porque é importante para si?",
+          "O que diria a seguir?"
+        ],
+        "intermediate": [
+          "Que detalhe importa mais, e porquê?",
+          "Como mudou ao longo do tempo?",
+          "Como o explicaria a alguém que nunca o viu?"
+        ],
+        "advanced": [
+          "Que pressuposto orienta a sua descrição?",
+          "O que notaria uma perspetiva diferente?",
+          "O que fica de fora, e porquê?"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "Porque pensa isso?",
+          "Pode dar um exemplo?",
+          "O que diria outra pessoa?"
+        ],
+        "intermediate": [
+          "Qual é o argumento mais forte contra a sua opinião?",
+          "Que prova apoia a sua opinião?",
+          "Como poderia afetar grupos diferentes?"
+        ],
+        "advanced": [
+          "Qual é o contra-argumento mais forte à sua posição?",
+          "Que prova o faria mudar de opinião?",
+          "Quais são as implicações mais amplas?"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "O que diz primeiro?",
+          "O que acontece a seguir?",
+          "O que faria se corresse mal?"
+        ],
+        "intermediate": [
+          "Qual é o primeiro passo?",
+          "O que poderia correr mal, e como se prepararia?",
+          "Quem mais tem de concordar?"
+        ],
+        "advanced": [
+          "Que compromissos implica a sua proposta?",
+          "Quem suporta o custo, e quem beneficia?",
+          "Como mediria o sucesso?"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "Qual é a frase mais importante?",
+        "O que mais poderia acrescentar?",
+        "O que mudaria?"
+      ],
+      "intermediate": [
+        "A sua ideia principal está clara no primeiro parágrafo?",
+        "Deu detalhes ou provas suficientes?",
+        "O que lhe perguntaria um leitor?"
+      ],
+      "advanced": [
+        "Qual é a objeção mais forte à sua ideia principal?",
+        "Que prova ou exemplo a reforçaria?",
+        "O que deixou por explorar?"
+      ]
+    }
+  },
+  "de": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "Kannst du noch ein Detail hinzufügen?",
+          "Warum ist das wichtig für dich?",
+          "Was würdest du als Nächstes sagen?"
+        ],
+        "intermediate": [
+          "Welches Detail ist am wichtigsten, und warum?",
+          "Wie hat sich das mit der Zeit verändert?",
+          "Wie würdest du es jemandem erklären, der es nie gesehen hat?"
+        ],
+        "advanced": [
+          "Welche Annahme prägt deine Beschreibung?",
+          "Was würde eine andere Perspektive bemerken?",
+          "Was bleibt ausgespart, und warum?"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "Warum denkst du das?",
+          "Kannst du ein Beispiel geben?",
+          "Was würde eine andere Person sagen?"
+        ],
+        "intermediate": [
+          "Was ist das stärkste Argument gegen deine Meinung?",
+          "Welcher Beleg stützt deine Meinung?",
+          "Wie könnte das verschiedene Gruppen betreffen?"
+        ],
+        "advanced": [
+          "Was ist das stärkste Gegenargument zu deiner Position?",
+          "Welcher Beleg würde dich umstimmen?",
+          "Was sind die weiteren Folgen?"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "Was sagst du zuerst?",
+          "Was passiert danach?",
+          "Was würdest du tun, wenn es schiefgeht?"
+        ],
+        "intermediate": [
+          "Was ist der erste Schritt?",
+          "Was könnte schiefgehen, und wie würdest du dich vorbereiten?",
+          "Wer muss noch zustimmen?"
+        ],
+        "advanced": [
+          "Welche Kompromisse bringt dein Vorschlag mit sich?",
+          "Wer trägt die Kosten, und wer profitiert?",
+          "Wie würdest du Erfolg messen?"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "Welcher Satz ist am wichtigsten?",
+        "Was könntest du noch hinzufügen?",
+        "Was würdest du ändern?"
+      ],
+      "intermediate": [
+        "Ist deine Hauptidee schon im ersten Absatz klar?",
+        "Hast du genug Details oder Belege gegeben?",
+        "Was würde ein Leser dich fragen?"
+      ],
+      "advanced": [
+        "Was ist der stärkste Einwand gegen deine Hauptaussage?",
+        "Welcher Beleg oder welches Beispiel würde sie stützen?",
+        "Was hast du nicht untersucht?"
+      ]
+    }
+  },
+  "ru": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "Можете добавить ещё одну деталь?",
+          "Почему это важно для вас?",
+          "Что вы скажете дальше?"
+        ],
+        "intermediate": [
+          "Какая деталь важнее всего и почему?",
+          "Как это изменилось со временем?",
+          "Как вы объясните это тому, кто никогда этого не видел?"
+        ],
+        "advanced": [
+          "Какое допущение лежит в основе вашего описания?",
+          "Что заметил бы другой взгляд?",
+          "Что остаётся за рамками и почему?"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "Почему вы так думаете?",
+          "Можете привести пример?",
+          "Что сказал бы другой человек?"
+        ],
+        "intermediate": [
+          "Какой аргумент сильнее всего против вашей точки зрения?",
+          "Какие доказательства подтверждают ваше мнение?",
+          "Как это может повлиять на разные группы?"
+        ],
+        "advanced": [
+          "Какой контраргумент сильнее всего против вашей позиции?",
+          "Какие доказательства заставили бы вас изменить мнение?",
+          "Каковы более широкие последствия?"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "Что вы скажете первым?",
+          "Что произойдёт дальше?",
+          "Что вы сделаете, если всё пойдёт не так?"
+        ],
+        "intermediate": [
+          "Каков первый шаг?",
+          "Что может пойти не так и как вы подготовитесь?",
+          "С кем ещё нужно договориться?"
+        ],
+        "advanced": [
+          "Какие компромиссы предполагает ваше предложение?",
+          "Кто несёт издержки и кто получает выгоду?",
+          "Как вы измерите успех?"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "Какое предложение самое важное?",
+        "Что ещё вы могли бы добавить?",
+        "Что бы вы изменили?"
+      ],
+      "intermediate": [
+        "Ясна ли ваша главная мысль уже в первом абзаце?",
+        "Достаточно ли деталей или доказательств?",
+        "О чём спросил бы вас читатель?"
+      ],
+      "advanced": [
+        "Какое возражение сильнее всего против вашей главной мысли?",
+        "Какое доказательство или пример её усилят?",
+        "Что вы оставили нераскрытым?"
+      ]
+    }
+  },
+  "el": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "Μπορείτε να προσθέσετε μια ακόμη λεπτομέρεια;",
+          "Γιατί είναι σημαντικό για εσάς;",
+          "Τι θα λέγατε μετά;"
+        ],
+        "intermediate": [
+          "Ποια λεπτομέρεια έχει τη μεγαλύτερη σημασία, και γιατί;",
+          "Πώς έχει αλλάξει με τον χρόνο;",
+          "Πώς θα το εξηγούσατε σε κάποιον που δεν το έχει δει ποτέ;"
+        ],
+        "advanced": [
+          "Ποια υπόθεση διαμορφώνει την περιγραφή σας;",
+          "Τι θα παρατηρούσε μια διαφορετική οπτική;",
+          "Τι μένει έξω, και γιατί;"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "Γιατί το πιστεύετε αυτό;",
+          "Μπορείτε να δώσετε ένα παράδειγμα;",
+          "Τι θα έλεγε ένα άλλο άτομο;"
+        ],
+        "intermediate": [
+          "Ποιο είναι το ισχυρότερο επιχείρημα κατά της άποψής σας;",
+          "Ποια στοιχεία στηρίζουν τη γνώμη σας;",
+          "Πώς θα μπορούσε να επηρεάσει διαφορετικές ομάδες;"
+        ],
+        "advanced": [
+          "Ποιο είναι το ισχυρότερο αντεπιχείρημα στη θέση σας;",
+          "Ποια στοιχεία θα σας έκαναν να αλλάξετε γνώμη;",
+          "Ποιες είναι οι ευρύτερες συνέπειες;"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "Τι λέτε πρώτα;",
+          "Τι γίνεται μετά;",
+          "Τι θα κάνατε αν πήγαινε στραβά;"
+        ],
+        "intermediate": [
+          "Ποιο είναι το πρώτο βήμα;",
+          "Τι θα μπορούσε να πάει στραβά, και πώς θα προετοιμαζόσασταν;",
+          "Ποιος άλλος πρέπει να συμφωνήσει;"
+        ],
+        "advanced": [
+          "Ποιους συμβιβασμούς συνεπάγεται η πρότασή σας;",
+          "Ποιος επωμίζεται το κόστος, και ποιος ωφελείται;",
+          "Πώς θα μετρούσατε την επιτυχία;"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "Ποια πρόταση είναι η πιο σημαντική;",
+        "Τι άλλο θα μπορούσατε να προσθέσετε;",
+        "Τι θα αλλάζατε;"
+      ],
+      "intermediate": [
+        "Είναι ξεκάθαρη η κύρια ιδέα στην πρώτη παράγραφο;",
+        "Έχετε δώσει αρκετές λεπτομέρειες ή στοιχεία;",
+        "Τι θα σας ρωτούσε ένας αναγνώστης;"
+      ],
+      "advanced": [
+        "Ποια είναι η ισχυρότερη αντίρρηση στο κύριο σημείο σας;",
+        "Ποιο στοιχείο ή παράδειγμα θα το ενίσχυε;",
+        "Τι έχετε αφήσει ανεξερεύνητο;"
+      ]
+    }
+  },
+  "hy": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "Կարո՞ղ եք ևս մեկ մանրամասն ավելացնել։",
+          "Ինչո՞ւ է դա ձեզ համար կարևոր։",
+          "Ի՞նչ կասեք հետո։"
+        ],
+        "intermediate": [
+          "Ո՞ր մանրամասն է ամենակարևորը, և ինչո՞ւ։",
+          "Ինչպե՞ս է դա փոխվել ժամանակի ընթացքում։",
+          "Ինչպե՞ս կբացատրեիք դա նրան, ով երբեք չի տեսել։"
+        ],
+        "advanced": [
+          "Ո՞ր ենթադրությունն է ձևավորում ձեր նկարագրությունը։",
+          "Ի՞նչ կնկատեր այլ տեսանկյունը։",
+          "Ի՞նչ է մնում դրսում, և ինչո՞ւ։"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "Ինչո՞ւ եք այդպես կարծում։",
+          "Կարո՞ղ եք օրինակ բերել։",
+          "Ի՞նչ կասեր մեկ ուրիշը։"
+        ],
+        "intermediate": [
+          "Ո՞րն է ամենաուժեղ փաստարկը ձեր կարծիքի դեմ։",
+          "Ո՞ր ապացույցն է հաստատում ձեր կարծիքը։",
+          "Ինչպե՞ս դա կարող է ազդել տարբեր խմբերի վրա։"
+        ],
+        "advanced": [
+          "Ո՞րն է ամենաուժեղ հակափաստարկը ձեր դիրքի դեմ։",
+          "Ո՞ր ապացույցը կստիպեր ձեզ փոխել կարծիքը։",
+          "Որո՞նք են ավելի լայն հետևանքները։"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "Ի՞նչ կասեք առաջինը։",
+          "Ի՞նչ կպատահի հետո։",
+          "Ի՞նչ կանեիք, եթե ամեն ինչ սխալ ընթանար։"
+        ],
+        "intermediate": [
+          "Ո՞րն է առաջին քայլը։",
+          "Ի՞նչ կարող է սխալ գնալ, և ինչպե՞ս կպատրաստվեք։",
+          "Ո՞ւրիշ ով պետք է համաձայնի։"
+        ],
+        "advanced": [
+          "Ի՞նչ զիջումներ է ենթադրում ձեր առաջարկը։",
+          "Ո՞վ է կրում ծախսը, և ո՞վ է օգուտ ստանում։",
+          "Ինչպե՞ս կչափեք հաջողությունը։"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "Ո՞ր նախադասությունն է ամենակարևորը։",
+        "Էլ ի՞նչ կարող եք ավելացնել։",
+        "Ի՞նչ կփոխեիք։"
+      ],
+      "intermediate": [
+        "Ձեր հիմնական միտքը պարզ է առաջին պարբերությունում։",
+        "Բավարա՞ր մանրամասներ կամ ապացույցներ եք տվել։",
+        "Ի՞նչ կհարցներ ձեզ ընթերցողը։"
+      ],
+      "advanced": [
+        "Ո՞րն է ամենաուժեղ առարկությունը ձեր հիմնական մտքի դեմ։",
+        "Ո՞ր ապացույցը կամ օրինակը կուժեղացնի այն։",
+        "Ի՞նչ եք թողել չուսումնասիրված։"
+      ]
+    }
+  },
+  "ka": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "შეგიძლიათ კიდევ ერთი დეტალი დაამატოთ?",
+          "რატომ არის ეს თქვენთვის მნიშვნელოვანი?",
+          "რას იტყვით შემდეგ?"
+        ],
+        "intermediate": [
+          "რომელი დეტალია ყველაზე მნიშვნელოვანი და რატომ?",
+          "როგორ შეიცვალა ეს დროთა განმავლობაში?",
+          "როგორ აუხსნიდით ამას მას, ვისაც არასდროს უნახავს?"
+        ],
+        "advanced": [
+          "რომელი დაშვება განსაზღვრავს თქვენს აღწერას?",
+          "რას შეამჩნევდა სხვა პერსპექტივა?",
+          "რა რჩება გარეთ და რატომ?"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "რატომ ფიქრობთ ასე?",
+          "შეგიძლიათ მაგალითი მოიყვანოთ?",
+          "რას იტყოდა სხვა ადამიანი?"
+        ],
+        "intermediate": [
+          "რომელია ყველაზე ძლიერი არგუმენტი თქვენი აზრის წინააღმდეგ?",
+          "რომელი მტკიცებულება ადასტურებს თქვენს აზრს?",
+          "როგორ შეიძლება ეს სხვადასხვა ჯგუფზე იმოქმედოს?"
+        ],
+        "advanced": [
+          "რომელია ყველაზე ძლიერი კონტრარგუმენტი თქვენი პოზიციის წინააღმდეგ?",
+          "რომელი მტკიცებულება შეცვლიდა თქვენს აზრს?",
+          "რა არის უფრო ფართო შედეგები?"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "რას ამბობთ პირველად?",
+          "რა მოხდება შემდეგ?",
+          "რას გააკეთებდით, თუ ყველაფერი ცუდად წავიდა?"
+        ],
+        "intermediate": [
+          "რომელია პირველი ნაბიჯი?",
+          "რა შეიძლება არასწორად წავიდეს და როგორ მოემზადებით?",
+          "ვის კიდევ უნდა დაეთანხმოს?"
+        ],
+        "advanced": [
+          "რა კომპრომისებს გულისხმობს თქვენი წინადადება?",
+          "ვინ იხდის ხარჯს და ვინ იღებს სარგებელს?",
+          "როგორ გაზომავდით წარმატებას?"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "რომელი წინადადებაა ყველაზე მნიშვნელოვანი?",
+        "კიდევ რა შეგიძლიათ დაამატოთ?",
+        "რას შეცვლიდით?"
+      ],
+      "intermediate": [
+        "თქვენი მთავარი იდეა ნათელია პირველ აბზაცში?",
+        "საკმარისი დეტალები ან მტკიცებულებები მოგიციათ?",
+        "რას გკითხავდათ მკითხველი?"
+      ],
+      "advanced": [
+        "რომელია ყველაზე ძლიერი წინააღმდეგობა თქვენი მთავარი აზრის მიმართ?",
+        "რომელი მტკიცებულება ან მაგალითი გააძლიერებდა მას?",
+        "რა დატოვეთ შეუსწავლელი?"
+      ]
+    }
+  },
+  "tt": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "Тагын бер деталь өстәя аласызмы?",
+          "Ни өчен бу сезнең өчен мөһим?",
+          "Аннары нәрсә әйтер идегез?"
+        ],
+        "intermediate": [
+          "Кайсы деталь иң мөһим һәм ни өчен?",
+          "Бу вакыт белән ничек үзгәрде?",
+          "Моны беркайчан да күрмәгән кешегә ничек аңлатыр идегез?"
+        ],
+        "advanced": [
+          "Сезнең тасвирны нинди фараз билгели?",
+          "Башка караш нәрсәне күрер иде?",
+          "Нәрсә читтә кала һәм ни өчен?"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "Ни өчен шулай уйлыйсыз?",
+          "Мисал китерә аласызмы?",
+          "Башка кеше нәрсә әйтер иде?"
+        ],
+        "intermediate": [
+          "Сезнең фикергә каршы иң көчле дәлил нинди?",
+          "Сезнең фикерне нинди дәлил раслый?",
+          "Бу төрле төркемнәргә ничек тәэсир итә ала?"
+        ],
+        "advanced": [
+          "Сезнең позициягә каршы иң көчле каршы дәлил нинди?",
+          "Нинди дәлил фикерегезне үзгәртер иде?",
+          "Киңрәк нәтиҗәләр нинди?"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "Башта нәрсә әйтәсез?",
+          "Аннары нәрсә була?",
+          "Начар барса, нәрсә эшләр идегез?"
+        ],
+        "intermediate": [
+          "Беренче адым нинди?",
+          "Нәрсә начар булырга мөмкин һәм ничек әзерләнер идегез?",
+          "Тагын кем ризалашырга тиеш?"
+        ],
+        "advanced": [
+          "Тәкъдимегез нинди компромиссларны күздә тота?",
+          "Чыгымны кем күтәрә һәм кем файда күрә?",
+          "Уңышны ничек үлчәр идегез?"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "Кайсы җөмлә иң мөһим?",
+        "Тагын нәрсә өстәя аласыз?",
+        "Нәрсәне үзгәртер идегез?"
+      ],
+      "intermediate": [
+        "Төп фикерегез беренче абзацта ачыкмы?",
+        "Җитәрлек деталь яки дәлил бирдегезме?",
+        "Укучы сездән нәрсә сорар иде?"
+      ],
+      "advanced": [
+        "Төп фикерегезгә каршы иң көчле каршылык нинди?",
+        "Нинди дәлил яки мисал аны көчәйтер иде?",
+        "Нәрсәне өйрәнмичә калдырдыгыз?"
+      ]
+    }
+  },
+  "ba": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "Тағы бер деталь өҫтәй алаһығыҙмы?",
+          "Ни өсөн был һеҙҙең өсөн мөһим?",
+          "Артабан нимә әйтер инегеҙ?"
+        ],
+        "intermediate": [
+          "Ҡайһы деталь иң мөһим һәм ни өсөн?",
+          "Был ваҡыт менән нисек үҙгәрҙе?",
+          "Быны бер ҡасан да күрмәгән кешегә нисек аңлатыр инегеҙ?"
+        ],
+        "advanced": [
+          "Һеҙҙең тасуирламаны ниндәй фараз билдәләй?",
+          "Башҡа ҡараш нимәне күрер ине?",
+          "Нимә ситтә ҡала һәм ни өсөн?"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "Ни өсөн шулай уйлайһығыҙ?",
+          "Миҫал килтерә алаһығыҙмы?",
+          "Башҡа кеше нимә әйтер ине?"
+        ],
+        "intermediate": [
+          "Һеҙҙең фекергә ҡаршы иң көслө дәлил ниндәй?",
+          "Һеҙҙең фекерҙе ниндәй дәлил раҫлай?",
+          "Был төрлө төркөмдәргә нисек тәьҫир итә ала?"
+        ],
+        "advanced": [
+          "Һеҙҙең позицияға ҡаршы иң көслө ҡаршы дәлил ниндәй?",
+          "Ниндәй дәлил фекерегеҙҙе үҙгәртер ине?",
+          "Киңерәк эҙемтәләр ниндәй?"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "Башта нимә әйтәһегеҙ?",
+          "Артабан нимә була?",
+          "Насар барһа, нимә эшләр инегеҙ?"
+        ],
+        "intermediate": [
+          "Беренсе аҙым ниндәй?",
+          "Нимә насар булырға мөмкин һәм нисек әҙерләнер инегеҙ?",
+          "Тағы кем ризалашырға тейеш?"
+        ],
+        "advanced": [
+          "Тәҡдимегеҙ ниндәй компромисстарҙы күҙ уңында тота?",
+          "Сығымды кем күтәрә һәм кем файҙа күрә?",
+          "Уңышты нисек үлсәр инегеҙ?"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "Ҡайһы һөйләм иң мөһим?",
+        "Тағы нимә өҫтәй алаһығыҙ?",
+        "Нимәне үҙгәртер инегеҙ?"
+      ],
+      "intermediate": [
+        "Төп фекерегеҙ беренсе абзацта асыҡмы?",
+        "Етерлек деталь йәки дәлил бирҙегеҙме?",
+        "Уҡыусы һеҙҙән нимә һорар ине?"
+      ],
+      "advanced": [
+        "Төп фекерегеҙгә ҡаршы иң көслө ҡаршылыҡ ниндәй?",
+        "Ниндәй дәлил йәки миҫал уны көсәйтер ине?",
+        "Нимәне өйрәнмәйенсә ҡалдырҙығыҙ?"
+      ]
+    }
+  },
+  "cv": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "Тата тепӗр деталь хушма пултаратӑр-и?",
+          "Мӗншӗн ку сирӗн валли пӗлтерӗшлӗ?",
+          "Унтан мӗн калӑттӑр?"
+        ],
+        "intermediate": [
+          "Хӑш деталь чи пӗлтерӗшлӗ тата мӗншӗн?",
+          "Ку вӑхӑт иртнӗҫемӗн мӗнле улшӑннӑ?",
+          "Куна нихӑҫан та курман ҫынна мӗнле ӑнлантарӑттӑр?"
+        ],
+        "advanced": [
+          "Сирӗн сӑнлава мӗнле шухӑш йӗркелет?",
+          "Урӑх куҫ мӗне асӑрхӗччӗ?",
+          "Мӗн тулашӗнче юлать тата мӗншӗн?"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "Мӗншӗн ҫапла шутлатӑр?",
+          "Тӗслӗх кӑтартма пултаратӑр-и?",
+          "Ытти ҫын мӗн калӗччӗ?"
+        ],
+        "intermediate": [
+          "Сирӗн шухӑша хирӗҫ чи вӑйлӑ аргумент мӗнле?",
+          "Сирӗн шухӑша мӗнле ӗнентерӳ ҫирӗплетет?",
+          "Ку тӗрлӗ ушкӑнсене мӗнле витӗм кӳме пултарать?"
+        ],
+        "advanced": [
+          "Сирӗн позицие хирӗҫ чи вӑйлӑ хирӗҫ аргумент мӗнле?",
+          "Мӗнле ӗнентерӳ шухӑшӑра улӑштарӗччӗ?",
+          "Анлӑрах ҫимӗҫӗсем мӗнле?"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "Малтан мӗн калатӑр?",
+          "Унтан мӗн пулать?",
+          "Йывӑр пулсан, мӗн тӑвӑттӑр?"
+        ],
+        "intermediate": [
+          "Пӗрремӗш утӑм мӗнле?",
+          "Мӗн йывӑр пулма пултарать тата мӗнле хатӗрленӗттӗр?",
+          "Тата кам килӗшмелле?"
+        ],
+        "advanced": [
+          "Сирӗн сӗнӳ мӗнле компромиссене кӗртет?",
+          "Тӑката кам тӳлет тата кам усӑ курать?",
+          "Ӑнӑҫуна мӗнле виҫӗттӗр?"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "Хӑш предложени чи пӗлтерӗшлӗ?",
+        "Тата мӗн хушма пултаратӑр?",
+        "Мӗне улӑштарнӑ пулӑттӑр?"
+      ],
+      "intermediate": [
+        "Сирӗн тӗп шухӑш пӗрремӗш абзацра уҫӑмлӑ-и?",
+        "Ҫителӗклӗ деталь е ӗнентерӳ панӑ-и?",
+        "Вулакан сирӗнтен мӗн ыйтӗччӗ?"
+      ],
+      "advanced": [
+        "Сирӗн тӗп шухӑша хирӗҫ чи вӑйлӑ хирӗҫлӗх мӗнле?",
+        "Мӗнле ӗнентерӳ е тӗслӗх ӑна ҫирӗплетӗччӗ?",
+        "Мӗне вӗренмен юлтартӑр?"
+      ]
+    }
+  },
+  "br": {
+    "speaking": {
+      "describe": {
+        "beginner": [
+          "Ha gallout a rit ouzhpennañ ur munud all?",
+          "Perak eo pouezus evidoc'h?",
+          "Petra a livirit goude?"
+        ],
+        "intermediate": [
+          "Peseurt munud a bouez ar muiañ, ha perak?",
+          "Penaos eo cheñchet gant an amzer?",
+          "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?"
+        ],
+        "advanced": [
+          "Peseurt rakger a stumm ho teskrivadur?",
+          "Petra a verzfe ur savboent all?",
+          "Petra a chom er-maez, ha perak?"
+        ]
+      },
+      "opinion": {
+        "beginner": [
+          "Perak e soñjit-se?",
+          "Ha reiñ a c'hallit ur skouer?",
+          "Petra a lavarfe un den all?"
+        ],
+        "intermediate": [
+          "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
+          "Peseurt prouenn a harp ho soñj?",
+          "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?"
+        ],
+        "advanced": [
+          "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
+          "Peseurt prouenn a cheñchfe ho soñj?",
+          "Peseurt heuliadoù ledanoc'h a zo?"
+        ]
+      },
+      "interaction": {
+        "beginner": [
+          "Petra a livirit da gentañ?",
+          "Petra a c'hoarvez goude?",
+          "Petra a rafec'h ma'z afe fall?"
+        ],
+        "intermediate": [
+          "Peseurt eo ar c'hentañ pazenn?",
+          "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
+          "Piv all a rankfe bezañ a-du?"
+        ],
+        "advanced": [
+          "Peseurt kemmoù a zo en ho kinnig?",
+          "Piv a bae ar c'houst, ha piv a denn splet?",
+          "Penaos e vefec'h ar berzh?"
+        ]
+      }
+    },
+    "writing": {
+      "beginner": [
+        "Peseurt frazenn a bouez ar muiañ?",
+        "Petra all a c'hallit ouzhpennañ?",
+        "Petra a cheñchfec'h?"
+      ],
+      "intermediate": [
+        "Ha sklaer eo ho mennozh pennañ er rann gentañ?",
+        "Ha roet hoc'h eus trawalc'h a vunudoù pe a brouennoù?",
+        "Petra a c'houlennfe ul lenner diganeoc'h?"
+      ],
+      "advanced": [
+        "Peseurt enebadenn greñvañ a zo d'ho mennozh pennañ?",
+        "Peseurt prouenn pe skouer a grenvfe anezhañ?",
+        "Petra hoc'h eus lezet hep e studiañ?"
+      ]
+    }
+  }
+}

@@ -198,7 +198,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "How do you usually practise speaking English?",
-      "Which language do you like most?"
+      "Which language do you like most?",
+      "Why is that important to you?"
     ]
   },
   {
@@ -220,7 +221,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Which of these things do you use every day?",
-      "Is there anything on your desk you never use?"
+      "Is there anything on your desk you never use?",
+      "Can you add one more detail?"
     ]
   },
   {
@@ -242,7 +244,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Who cooks it in your home?",
-      "Would you eat it every day?"
+      "Would you eat it every day?",
+      "What would you say next?"
     ]
   },
   {
@@ -264,7 +267,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "What is the first thing you do after waking up?",
-      "Do you ever skip breakfast?"
+      "Do you ever skip breakfast?",
+      "Why is that important to you?"
     ]
   },
   {
@@ -286,7 +290,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Would you go there again?",
-      "What did you enjoy most about it?"
+      "What did you enjoy most about it?",
+      "Can you add one more detail?"
     ]
   },
   {
@@ -308,7 +313,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "What do you usually do on sunny weekends?",
-      "Do you prefer staying in or going out?"
+      "Do you prefer staying in or going out?",
+      "What would you say next?"
     ]
   },
   {
@@ -329,7 +335,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Do you ever feel tired of being online?",
-      "How did people keep in touch before smartphones?"
+      "How did people keep in touch before smartphones?",
+      "What evidence supports your opinion?"
     ]
   },
   {
@@ -350,7 +357,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Who helped you most?",
-      "What advice would you give to someone facing the same thing?"
+      "What advice would you give to someone facing the same thing?",
+      "Which detail matters most, and why?"
     ]
   },
   {
@@ -371,7 +379,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What do you miss about the other place?",
-      "Would your answer change in ten years?"
+      "Would your answer change in ten years?",
+      "How would you explain it to someone who has never seen it?"
     ]
   },
   {
@@ -391,7 +400,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Can someone think well in a language they speak badly?",
-      "Does translation ever fully carry meaning across?"
+      "Does translation ever fully carry meaning across?",
+      "What would a different perspective notice?"
     ]
   },
   {
@@ -411,7 +421,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Who should decide what an algorithm shows you?",
-      "Has your own feed changed your opinions?"
+      "Has your own feed changed your opinions?",
+      "What is the strongest counterargument to your position?"
     ]
   },
   {
@@ -431,7 +442,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Should every child learn a global language?",
-      "What dies when a small language disappears?"
+      "What dies when a small language disappears?",
+      "What are the wider implications?"
     ]
   },
   {
@@ -454,7 +466,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "How do you spell your name?",
-      "What do you usually do at the weekend?"
+      "What do you usually do at the weekend?",
+      "Why is that important to you?"
     ]
   },
   {
@@ -477,7 +490,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Which of these things do you use every day?",
-      "Is your room big or small?"
+      "Is your room big or small?",
+      "Can you add one more detail?"
     ]
   },
   {
@@ -500,7 +514,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Who are you closest to in your family?",
-      "Do you have any brothers or sisters?"
+      "Do you have any brothers or sisters?",
+      "What would you say next?"
     ]
   },
   {
@@ -523,7 +538,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Do you cook breakfast yourself?",
-      "What is your favourite drink?"
+      "What is your favourite drink?",
+      "Why is that important to you?"
     ]
   },
   {
@@ -546,7 +562,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Are you a morning person?",
-      "What do you do before you sleep?"
+      "What do you do before you sleep?",
+      "Can you add one more detail?"
     ]
   },
   {
@@ -569,7 +586,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Now ask for the bill politely.",
-      "What do you say if you want water?"
+      "What do you say if you want water?",
+      "What would you do if it went wrong?"
     ]
   },
   {
@@ -592,12 +610,13 @@
     "speak_seconds": 45,
     "follow_ups": [
       "What do you wear when it rains?",
-      "Which season do you like best?"
+      "Which season do you like best?",
+      "Why is that important to you?"
     ]
   },
   {
     "id": "en:speaking:c20",
-    "prompt": "Say the numbers 1 to 10, then talk about the price of three things you bought this week.",
+    "prompt": "Say the numbers 1 to 10, then talk about the price of three things in a shop.",
     "topic": "numbers and prices",
     "level": "A0-A1",
     "curated": true,
@@ -615,7 +634,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "How much is a coffee in your town?",
-      "Do you think things are expensive now?"
+      "Do you think things are expensive now?",
+      "Can you add one more detail?"
     ]
   },
   {
@@ -638,7 +658,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "What would you change about your area?",
-      "Is it easy to meet people there?"
+      "Is it easy to meet people there?",
+      "What would you say next?"
     ]
   },
   {
@@ -661,12 +682,13 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Was it a typical weekend for you?",
-      "What are you doing next weekend?"
+      "What are you doing next weekend?",
+      "Why is that important to you?"
     ]
   },
   {
     "id": "en:speaking:c23",
-    "prompt": "Describe a photo from your last holiday: who is in it, where it was taken, and what was happening.",
+    "prompt": "Describe a memorable day from your last holiday: who was there, where it was, and what was happening.",
     "topic": "holiday photo",
     "level": "A2",
     "curated": true,
@@ -684,7 +706,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Why did you choose that place?",
-      "Would you go back?"
+      "Would you go back?",
+      "Can you add one more detail?"
     ]
   },
   {
@@ -707,7 +730,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "The assistant offers a bigger size. What do you say?",
-      "How do you stay polite when you are unhappy?"
+      "How do you stay polite when you are unhappy?",
+      "What would you do if it went wrong?"
     ]
   },
   {
@@ -730,7 +754,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "How often do you eat out?",
-      "What dish can you cook well?"
+      "What dish can you cook well?",
+      "Why is that important to you?"
     ]
   },
   {
@@ -753,7 +778,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Who will you spend it with?",
-      "Have you planned how much it will cost?"
+      "Have you planned how much it will cost?",
+      "Can you add one more detail?"
     ]
   },
   {
@@ -776,7 +802,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Is public transport good where you live?",
-      "What would make your journey easier?"
+      "What would make your journey easier?",
+      "What would you say next?"
     ]
   },
   {
@@ -799,7 +826,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Do you prefer shopping online or in shops?",
-      "How do you decide what to buy?"
+      "How do you decide what to buy?",
+      "Why is that important to you?"
     ]
   },
   {
@@ -821,7 +849,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Was it difficult at the beginning?",
-      "Would you recommend it to someone your age?"
+      "Would you recommend it to someone your age?",
+      "What is the strongest argument against your view?"
     ]
   },
   {
@@ -843,7 +872,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What would you use instead of exams?",
-      "How do exams affect how students learn?"
+      "How do exams affect how students learn?",
+      "How might this affect different groups?"
     ]
   },
   {
@@ -865,7 +895,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What makes a team fail?",
-      "Have you ever led a group?"
+      "Have you ever led a group?",
+      "What evidence supports your opinion?"
     ]
   },
   {
@@ -887,7 +918,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Who might object to your ideas, and why?",
-      "What has your city already tried?"
+      "What has your city already tried?",
+      "What is the strongest argument against your view?"
     ]
   },
   {
@@ -909,7 +941,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What did you learn from it?",
-      "Do you think people learn more from mistakes than from success?"
+      "Do you think people learn more from mistakes than from success?",
+      "How would you explain it to someone who has never seen it?"
     ]
   },
   {
@@ -931,7 +964,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Which would you choose with limited money?",
-      "What is the biggest advantage of each?"
+      "What is the biggest advantage of each?",
+      "How has this changed over time?"
     ]
   },
   {
@@ -953,7 +987,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Does it suit every profession?",
-      "What do employers lose when staff work from home?"
+      "What do employers lose when staff work from home?",
+      "What is the strongest argument against your view?"
     ]
   },
   {
@@ -975,7 +1010,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "How would you persuade people who disagree?",
-      "What does the town gain in each case?"
+      "What does the town gain in each case?",
+      "How might this affect different groups?"
     ]
   },
   {
@@ -996,7 +1032,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Which languages are most at risk, and why?",
-      "What role should schools play?"
+      "What role should schools play?",
+      "What evidence would change your mind?"
     ]
   },
   {
@@ -1017,7 +1054,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Where is the line between persuasion and manipulation?",
-      "Would self-regulation work better?"
+      "Would self-regulation work better?",
+      "What is the strongest counterargument to your position?"
     ]
   },
   {
@@ -1038,7 +1076,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Does a duty to vote conflict with freedom of expression?",
-      "How would you enforce it?"
+      "How would you enforce it?",
+      "What is left out, and why?"
     ]
   },
   {
@@ -1059,7 +1098,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "What is lost when a language is only read through software?",
-      "Which professions would be hit first?"
+      "Which professions would be hit first?",
+      "What would a different perspective notice?"
     ]
   },
   {
@@ -1080,7 +1120,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "How do you answer the objection that collections would be dispersed?",
-      "What counts as legitimate ownership?"
+      "What counts as legitimate ownership?",
+      "Which assumption shapes the way you describe it?"
     ]
   },
   {
@@ -1101,7 +1142,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "How should this affect assessment?",
-      "What does a student lose without a lecture hall?"
+      "What does a student lose without a lecture hall?",
+      "How would you measure success?"
     ]
   },
   {
@@ -1122,7 +1164,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Can protection turn into exclusion?",
-      "What has history taught us about language laws?"
+      "What has history taught us about language laws?",
+      "What evidence would change your mind?"
     ]
   },
   {
@@ -1143,7 +1186,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Who should pay for the upkeep of those centres?",
-      "Is there a sustainable number of visitors?"
+      "Is there a sustainable number of visitors?",
+      "Which assumption shapes the way you describe it?"
     ]
   },
   {
@@ -1409,8 +1453,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "How would you persuade a sceptical neighbour?",
-      "What is the first step?",
-      "How would you measure success?"
+      "What would a different perspective notice?",
+      "What is left out, and why?"
     ]
   },
   {
@@ -1458,7 +1502,7 @@
   },
   {
     "id": "en:speaking:c45",
-    "prompt": "Look at a picture of a table. Talk about what is on it, and say where each thing is: on the table, under the table, next to the cup.",
+    "prompt": "Imagine a table with a cup, a book and a bag on it. Talk about what is on it and say where each thing is: on the table, under the table, next to the cup.",
     "topic": "say what an object is and where it is",
     "level": "A0-A1",
     "curated": true,
@@ -1476,12 +1520,13 @@
     "speak_seconds": 45,
     "follow_ups": [
       "How many cups are on the table?",
-      "What colour is the bag?"
+      "What colour is the bag?",
+      "What would you do if it went wrong?"
     ]
   },
   {
     "id": "en:speaking:c46",
-    "prompt": "Here are three pictures. Tell the story: who is in each picture, what are they doing, and how does the story end? Use the present tense.",
+    "prompt": "Tell a short story in the present tense: a person opens a door, sees something surprising, and decides what to do. Who is in the story, what are they doing, and how does it end?",
     "topic": "tell a simple story from pictures",
     "level": "A0-A1",
     "curated": true,
@@ -1498,8 +1543,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "What happens next?",
-      "How do the people feel at the end?"
+      "How do the people feel at the end?",
+      "Why is that important to you?",
+      "What would you say next?"
     ]
   },
   {
@@ -1522,12 +1568,13 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Is there another way to group them?",
-      "Which one do you use most?"
+      "Which one do you use most?",
+      "Can you add one more detail?"
     ]
   },
   {
     "id": "en:speaking:c48",
-    "prompt": "Your class has one free afternoon. Talk with your partner about four activities and choose the best one together. Say why you agree or disagree.",
+    "prompt": "Your class has one free afternoon. Think of four activities, then choose the best one. Say why you agree or disagree with each idea.",
     "topic": "collaborative decision",
     "level": "A2",
     "curated": true,
@@ -1545,7 +1592,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Why is that the best choice?",
-      "What will you need to bring?"
+      "What will you need to bring?",
+      "What would someone else say?"
     ]
   },
   {
@@ -1568,12 +1616,13 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Would you like to try something different?",
-      "How often do you have a free evening?"
+      "How often do you have a free evening?",
+      "Can you give one example?"
     ]
   },
   {
     "id": "en:speaking:c50",
-    "prompt": "Describe this photograph for about one minute: what you can see, what the people are doing, and how the scene makes you feel.",
+    "prompt": "Describe a place you know well for about one minute: what you can see, what people are doing, and how the scene makes you feel.",
     "topic": "describe a photograph",
     "level": "B1-B2",
     "curated": true,
@@ -1590,12 +1639,13 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Would you like to be in this photograph?",
-      "What might happen next?"
+      "What might happen next?",
+      "Which detail matters most, and why?"
     ]
   },
   {
     "id": "en:speaking:c51",
-    "prompt": "Here are some ideas for a school trip. Talk together about the good and bad points of each one, then decide which two are best.",
+    "prompt": "Your school is planning a trip. Think of three possible ideas, discuss the good and bad points of each, then decide which two are best.",
     "topic": "collaborative task",
     "level": "B1-B2",
     "curated": true,
@@ -1612,12 +1662,13 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Which idea would be cheapest?",
-      "What could go wrong?"
+      "What could go wrong?",
+      "Who else needs to agree?"
     ]
   },
   {
     "id": "en:speaking:c52",
-    "prompt": "Compare these two photographs: one shows people working in an office, the other shows people working outdoors. Say what the people are doing and how the two situations differ.",
+    "prompt": "Compare two workplaces: an office and an outdoor job. Say what people do in each and how the two situations differ.",
     "topic": "compare two photographs",
     "level": "B1-B2",
     "curated": true,
@@ -1634,7 +1685,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Which job would you prefer, and why?",
-      "How important is the workplace for productivity?"
+      "How important is the workplace for productivity?",
+      "How has this changed over time?"
     ]
   },
   {
@@ -1656,12 +1708,13 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Has this changed in the last twenty years?",
-      "What advice would you give a school-leaver?"
+      "What advice would you give a school-leaver?",
+      "What is the strongest argument against your view?"
     ]
   },
   {
     "id": "en:speaking:c54",
-    "prompt": "You read a short text about \"planned obsolescence\" and heard a lecture on it. Summarise the concept, then explain how the example in the lecture illustrates it.",
+    "prompt": "Explain the concept of planned obsolescence and give one example of a product designed to be replaced. Then say why this matters for consumers.",
     "topic": "academic concept summary",
     "level": "B1-B2",
     "curated": true,
@@ -1678,12 +1731,13 @@
     "speak_seconds": 60,
     "follow_ups": [
       "How does the lecture example fit the reading?",
-      "Can you think of a product like this?"
+      "Can you think of a product like this?",
+      "How would you explain it to someone who has never seen it?"
     ]
   },
   {
     "id": "en:speaking:c55",
-    "prompt": "Listen to a short lecture on how cities reduce traffic. Summarise the two strategies the speaker describes, using the details from the lecture.",
+    "prompt": "Describe two strategies cities can use to reduce traffic. Explain how each one works and which you think is more effective.",
     "topic": "lecture summary",
     "level": "C1-C2",
     "curated": true,
@@ -1699,7 +1753,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Which strategy did the speaker prefer?",
-      "What evidence supported it?"
+      "What evidence supported it?",
+      "What evidence would change your mind?"
     ]
   },
   {
@@ -1720,7 +1775,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What did you learn about yourself?",
-      "How do you judge whether a project succeeded?"
+      "How do you judge whether a project succeeded?",
+      "What is the strongest counterargument to your position?"
     ]
   },
   {
@@ -1741,12 +1797,13 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Is changing your mind a weakness or a strength?",
-      "How do you weigh new evidence?"
+      "How do you weigh new evidence?",
+      "What are the wider implications?"
     ]
   },
   {
     "id": "en:speaking:c58",
-    "prompt": "Your committee must choose one principle to guide a new public library: accessibility, innovation or tradition. Discuss the three with your partner and reach a decision.",
+    "prompt": "Your committee must choose one principle to guide a new public library: accessibility, innovation or tradition. Discuss the three and reach a decision, giving reasons.",
     "topic": "collaborative decision with abstract prompt",
     "level": "C1-C2",
     "curated": true,
@@ -1762,12 +1819,13 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Which principle would be hardest to fund?",
-      "How would you persuade a sceptical council?"
+      "How would you persuade a sceptical council?",
+      "Who bears the cost, and who benefits?"
     ]
   },
   {
     "id": "en:speaking:c59",
-    "prompt": "Present a topic of your choice for two minutes, then defend your position as the examiner challenges it with counterarguments.",
+    "prompt": "Present a topic of your choice for two minutes. Then answer the strongest counterargument someone might make.",
     "topic": "interactive topic discussion",
     "level": "C1-C2",
     "curated": true,
@@ -1783,7 +1841,8 @@
     "speak_seconds": 180,
     "follow_ups": [
       "What is the strongest objection to your view?",
-      "How would you answer it?"
+      "How would you answer it?",
+      "What is the strongest counterargument to your position?"
     ]
   },
   {
@@ -1804,7 +1863,8 @@
     "speak_seconds": 180,
     "follow_ups": [
       "What would a critic of that idea say?",
-      "How would you measure it in practice?"
+      "How would you measure it in practice?",
+      "What are the wider implications?"
     ]
   },
   {
@@ -1825,7 +1885,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What are the risks of your choice?",
-      "How would you handle staff resistance?"
+      "How would you handle staff resistance?",
+      "Who bears the cost, and who benefits?"
     ]
   },
   {
@@ -1846,7 +1907,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What evidence would change your view?",
-      "How might culture be rebuilt remotely?"
+      "How might culture be rebuilt remotely?",
+      "What is the strongest counterargument to your position?"
     ]
   },
   {
@@ -1874,7 +1936,7 @@
   },
   {
     "id": "en:speaking:gx2",
-    "prompt": "Interview a partner about their normal day. Ask five questions: what time they get up, what they eat, how they travel, what they do in the evening, and what they like best. Which of their answers tells you the most about them?",
+    "prompt": "Think of a person you know well. Answer five questions about their normal day: what time they get up, what they eat, how they travel, what they do in the evening, and what they like best. Which answer tells you most about them?",
     "topic": "Interview someone about their day",
     "level": "A2",
     "curated": true,
@@ -2026,8 +2088,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Who would object, and how would you answer them?",
-      "What is the first step?",
-      "How would you measure success?"
+      "How has this changed over time?",
+      "How would you explain it to someone who has never seen it?"
     ]
   },
   {
@@ -2054,7 +2116,7 @@
   },
   {
     "id": "en:speaking:c63",
-    "prompt": "Look at a picture of a family in a garden. Talk about who you can see, what they are doing and what the weather is like.",
+    "prompt": "Imagine a family in a garden. Talk about who you can see, what they are doing and what the weather is like.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -2071,7 +2133,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "How many people are in the picture?",
-      "What is the dog doing?"
+      "What is the dog doing?",
+      "What would you say next?"
     ]
   },
   {
@@ -2093,7 +2156,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Which animal do you like best?",
-      "Do you have a pet at home?"
+      "Do you have a pet at home?",
+      "Can you give one example?"
     ]
   },
   {
@@ -2115,7 +2179,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Do you have your own room?",
-      "What can you see from your window?"
+      "What can you see from your window?",
+      "Can you add one more detail?"
     ]
   },
   {
@@ -2137,7 +2202,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Do you prefer Saturdays or Sundays?",
-      "What would you like to try next?"
+      "What would you like to try next?",
+      "What would you say next?"
     ]
   },
   {
@@ -2159,7 +2225,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "How much would you spend?",
-      "Why is a card a good idea?"
+      "Why is a card a good idea?",
+      "Can you give one example?"
     ]
   },
   {
@@ -2181,7 +2248,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "How often do you do it?",
-      "What do you need to start?"
+      "What do you need to start?",
+      "Why do you think so?"
     ]
   },
   {
@@ -2203,7 +2271,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What would make the journey better?",
-      "How has travel changed in your town?"
+      "How has travel changed in your town?",
+      "How would you explain it to someone who has never seen it?"
     ]
   },
   {
@@ -2225,7 +2294,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Which idea costs the most?",
-      "Who should pay for it?"
+      "Who should pay for it?",
+      "What could go wrong, and how would you prepare?"
     ]
   },
   {
@@ -2247,7 +2317,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What else could a library offer?",
-      "Who uses libraries most in your country?"
+      "Who uses libraries most in your country?",
+      "What is the strongest argument against your view?"
     ]
   },
   {
@@ -2260,7 +2331,6 @@
     "part": "Part 3 · Collaborative task",
     "task": "Collaborative task",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -2269,7 +2339,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Which option helps health most?",
-      "How would you persuade a sceptical taxpayer?"
+      "How would you persuade a sceptical taxpayer?",
+      "What is left out, and why?"
     ]
   },
   {
@@ -2282,7 +2353,6 @@
     "part": "Part 3 · Discussion",
     "task": "Abstract discussion",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -2291,7 +2361,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "What responsibility do platforms have?",
-      "How would you teach news literacy?"
+      "How would you teach news literacy?",
+      "What would a different perspective notice?"
     ]
   },
   {
@@ -2304,7 +2375,6 @@
     "part": "Speaking Task 1 · Independent",
     "task": "Independent response",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -2313,7 +2383,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "What subject would you choose?",
-      "Could this delay graduation?"
+      "Could this delay graduation?",
+      "What is the strongest counterargument to your position?"
     ]
   },
   {
@@ -2335,14 +2406,15 @@
     "speak_seconds": 45,
     "follow_ups": [
       "What do you wear in winter?",
-      "Who chose these clothes?"
+      "Who chose these clothes?",
+      "What would you say next?"
     ]
   },
   {
     "id": "en:speaking:gx6",
     "prompt": "What did you eat yesterday? Name three things. Which one was the best? Who cooked it?",
     "topic": "Talk about food",
-    "level": "A0-A1",
+    "level": "A2",
     "curated": true,
     "track": "general",
     "task": "Talk about food",
@@ -2357,7 +2429,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Do you cook at home?",
-      "What is your favourite drink?"
+      "What is your favourite drink?",
+      "Why is that important to you?"
     ]
   },
   {
@@ -2379,7 +2452,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "What would you change back?",
-      "Would you like to live somewhere else?"
+      "Would you like to live somewhere else?",
+      "Why do you think so?"
     ]
   },
   {
@@ -2401,7 +2475,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "How do you usually plan your time?",
-      "What do you do when you are late?"
+      "What do you do when you are late?",
+      "What would you do if it went wrong?"
     ]
   },
   {
@@ -2423,7 +2498,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "How long did it take you to learn?",
-      "What advice would you give first?"
+      "What advice would you give first?",
+      "How has this changed over time?"
     ]
   },
   {
@@ -2445,7 +2521,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Who works hardest in that debate?",
-      "How is it different in other countries?"
+      "How is it different in other countries?",
+      "How might this affect different groups?"
     ]
   },
   {
@@ -2458,7 +2535,6 @@
     "task": "Analyse an idea",
     "activity": "analyse",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -2467,7 +2543,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Who is excluded from that claim?",
-      "What would a transport planner reply?"
+      "What would a transport planner reply?",
+      "What evidence would change your mind?"
     ]
   },
   {
@@ -2480,7 +2557,6 @@
     "task": "Take a position",
     "activity": "discuss",
     "audience": [
-      "young",
       "teen",
       "adult",
       "senior"
@@ -2489,12 +2565,13 @@
     "speak_seconds": 120,
     "follow_ups": [
       "How will automation change the answer?",
-      "Which choice has more risk?"
+      "Which choice has more risk?",
+      "What is the strongest counterargument to your position?"
     ]
   },
   {
     "id": "en:speaking:c75",
-    "prompt": "Here is a picture of a bedroom. Talk about five things you can see in it, and say where each thing is.",
+    "prompt": "Describe your bedroom: name five things in it and say where each thing is.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -2511,12 +2588,13 @@
     "speak_seconds": 45,
     "follow_ups": [
       "What colour is the bed?",
-      "Is there a window in the room?"
+      "Is there a window in the room?",
+      "What would you say next?"
     ]
   },
   {
     "id": "en:speaking:c76",
-    "prompt": "Look at these two pictures of a park. Talk about three things that are different.",
+    "prompt": "Compare two parks you know, or two parks you can imagine. Say three things that are different.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -2533,7 +2611,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Which park do you like better?",
-      "Is there a tree in your park?"
+      "Is there a tree in your park?",
+      "Why is that important to you?"
     ]
   },
   {
@@ -2555,14 +2634,15 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Where do you meet your friend?",
-      "What games do you play?"
+      "What games do you play?",
+      "What do you say first?"
     ]
   },
   {
     "id": "en:speaking:g20",
     "prompt": "Talk about your last birthday. What did you do? Who was there? What did you eat?",
     "topic": "Tell a story",
-    "level": "A0-A1",
+    "level": "A2",
     "curated": true,
     "track": "general",
     "task": "Tell a story",
@@ -2600,7 +2680,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Who did you watch it with?",
-      "Would you watch it again?"
+      "Would you watch it again?",
+      "What would you say next?"
     ]
   },
   {
@@ -2622,7 +2703,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "How will you travel there?",
-      "What will you take with you?"
+      "What will you take with you?",
+      "What happens next?"
     ]
   },
   {
@@ -2644,7 +2726,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "How often do you go there?",
-      "When is the best time to visit?"
+      "When is the best time to visit?",
+      "Why do you think so?"
     ]
   },
   {
@@ -2672,7 +2755,7 @@
   },
   {
     "id": "en:speaking:c81",
-    "prompt": "Describe this photograph for about one minute: what you can see, what the people are doing, and how they might feel.",
+    "prompt": "Describe a busy street or market for about one minute: what you can see, what people are doing, and how they might feel.",
     "level": "B1-B2",
     "curated": true,
     "track": "exam",
@@ -2688,7 +2771,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Would you like to be in this situation?",
-      "What happened just before the photo?"
+      "What happened just before the photo?",
+      "How would you explain it to someone who has never seen it?"
     ]
   },
   {
@@ -2709,7 +2793,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Which trades would be most useful?",
-      "Would this leave less time for other subjects?"
+      "Would this leave less time for other subjects?",
+      "What evidence supports your opinion?"
     ]
   },
   {
@@ -2730,7 +2815,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Should towns do more to protect their shops?",
-      "Do you shop online more than you used to?"
+      "Do you shop online more than you used to?",
+      "What is the strongest argument against your view?"
     ]
   },
   {
@@ -2794,7 +2880,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Which of the three matters most?",
-      "Would congestion charging be fair?"
+      "Would congestion charging be fair?",
+      "How would you measure success?"
     ]
   },
   {
@@ -2814,7 +2901,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Who gains most from this change?",
-      "Should governments intervene, and how?"
+      "Should governments intervene, and how?",
+      "What would a different perspective notice?"
     ]
   },
   {
@@ -2834,7 +2922,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Where is the line between regulation and censorship?",
-      "Can users protect themselves?"
+      "Can users protect themselves?",
+      "What is the strongest counterargument to your position?"
     ]
   },
   {

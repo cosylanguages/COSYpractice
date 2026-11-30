@@ -79,7 +79,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Penaos e skriver ho kenvreuriez?",
-      "Petra a rit e-pad ar sizhunioù?"
+      "Petra a rit e-pad ar sizhunioù?",
+      "Petra a livirit goude?"
     ]
   },
   {
@@ -102,7 +103,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Peseurt hini a rit gantañ bemdez?",
-      "Bras pe vihan eo ho kambr?"
+      "Bras pe vihan eo ho kambr?",
+      "Perak eo pouezus evidoc'h?"
     ]
   },
   {
@@ -125,7 +127,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Gant piv eo aesoc'h deoc'h komz?",
-      "Breudeur pe c'hoarezed hoc'h eus?"
+      "Breudeur pe c'hoarezed hoc'h eus?",
+      "Ha gallout a rit ouzhpennañ ur munud all?"
     ]
   },
   {
@@ -148,7 +151,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "C'hwi a vez o keginañ diouzh ar beure?",
-      "Peseurt evaj a blij deoc'h ar muiañ?"
+      "Peseurt evaj a blij deoc'h ar muiañ?",
+      "Petra a livirit goude?"
     ]
   },
   {
@@ -171,7 +175,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Petra a cheñchfec'h en ho karter?",
-      "Aes eo kejañ gant tud eno?"
+      "Aes eo kejañ gant tud eno?",
+      "Perak eo pouezus evidoc'h?"
     ]
   },
   {
@@ -194,12 +199,13 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Ur sizhun dibenn boas e oa evidoc'h?",
-      "Petra a refet ar sizhun dibenn a zeu?"
+      "Petra a refet ar sizhun dibenn a zeu?",
+      "Ha gallout a rit ouzhpennañ ur munud all?"
     ]
   },
   {
     "id": "br:speaking:c7",
-    "prompt": "Deskrivit ur poltred eus ho vakañsoù diwezhañ: piv zo warnañ, pelec'h eo bet tennet ha petra a c'hoarveze.",
+    "prompt": "Deskrivit un deiz heverk eus ho vakañsoù diwezhañ: piv a oa eno, pelec'h e oa ha petra a c'hoarveze.",
     "topic": "ur poltred",
     "level": "A2",
     "curated": true,
@@ -217,7 +223,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Perak hoc'h eus dibabet al lec'h-se?",
-      "Distreiñ a rafec'h?"
+      "Distreiñ a rafec'h?",
+      "Petra a livirit goude?"
     ]
   },
   {
@@ -240,7 +247,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Ar gwerzher a ginn ur vent vrasoc'h. Petra a respontit?",
-      "Penaos chom seven pa n'oc'h ket laouen?"
+      "Penaos chom seven pa n'oc'h ket laouen?",
+      "Petra a c'hoarvez goude?"
     ]
   },
   {
@@ -262,7 +270,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Kalet e oa er penn-kentañ?",
-      "Kinnig a rafec'h anezhi d'un den eus ho oad?"
+      "Kinnig a rafec'h anezhi d'un den eus ho oad?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?"
     ]
   },
   {
@@ -284,7 +293,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Petra a lakaefec'h e-lec'h ar skolioù-arnodiñ?",
-      "Penaos e levezonont an doare da zeskiñ?"
+      "Penaos e levezonont an doare da zeskiñ?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?"
     ]
   },
   {
@@ -306,7 +316,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Perak e c'hoarvez gant ur strollad c'hwitañ?",
-      "Renet hoc'h eus ur strollad biskoazh?"
+      "Renet hoc'h eus ur strollad biskoazh?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?"
     ]
   },
   {
@@ -328,7 +339,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Piv a c'hallfe enebiñ ha perak?",
-      "Petra he deus klasket ho kêr dija?"
+      "Petra he deus klasket ho kêr dija?",
+      "Penaos eo cheñchet gant an amzer?"
     ]
   },
   {
@@ -349,7 +361,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Peseurt yezhoù zo en arvar brasañ ha perak?",
-      "Peseurt roll a dlefe bezañ gant ar skol?"
+      "Peseurt roll a dlefe bezañ gant ar skol?",
+      "Peseurt heuliadoù ledanoc'h a zo?"
     ]
   },
   {
@@ -370,7 +383,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Pelec'h e echuiñ ar c'hendrec'hiñ ha pelec'h e krog ar maniplañ?",
-      "Gwelloc'h e vefe an emreoliñ?"
+      "Gwelloc'h e vefe an emreoliñ?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?"
     ]
   },
   {
@@ -391,7 +405,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Penaos e respontit d'an arguzenn diwar-benn strewoù an dastumadoù?",
-      "Petra eo ur perc'henniezh lezennel?"
+      "Petra eo ur perc'henniezh lezennel?",
+      "Peseurt prouenn a cheñchfe ho soñj?"
     ]
   },
   {
@@ -412,7 +427,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Rankout a rafe bezañ merket an testennoù graet gant ur mekanik?",
-      "Petra eo ur vouezh gwirion?"
+      "Petra eo ur vouezh gwirion?",
+      "Peseurt heuliadoù ledanoc'h a zo?"
     ]
   },
   {
@@ -638,7 +654,7 @@
   },
   {
     "id": "br:speaking:x1",
-    "prompt": "Anvit tri objed war ar skeudenn hag evit da belec'h emaint: war an daol, dindan an daol, e-kichen ar werenn.",
+    "prompt": "Anvit tri objed eus ho kambr hag evit da belec'h emaint: war an daol, dindan an daol, e-kichen ar werenn.",
     "topic": "deskrivadur ur skeudenn",
     "level": "A0-A1",
     "curated": true,
@@ -656,12 +672,13 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Peseurt niver a levrioù zo war an daol?",
-      "Pe liv eo ar sac'h?"
+      "Pe liv eo ar sac'h?",
+      "Petra a livirit goude?"
     ]
   },
   {
     "id": "br:speaking:x2",
-    "prompt": "Kontait ur gontadenn gant tri skeudenn: piv zo e pep skeudenn, petra a ra ha penaos e echuiñ ar gontadenn?",
+    "prompt": "Kontait ur gontadenn verr en amzer-vremañ: unan bennak a zigor un nor, a wel un dra dic'hortoz ha a ziviz petra ober. Piv zo er gontadenn, petra a ra ha penaos e echuiñ?",
     "topic": "kontadenn gant skeudennoù",
     "level": "A0-A1",
     "curated": true,
@@ -678,8 +695,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Petra a c'hoarvez goude?",
-      "Penaos en em sant an dud?"
+      "Penaos en em sant an dud?",
+      "Perak eo pouezus evidoc'h?",
+      "Petra a livirit goude?"
     ]
   },
   {
@@ -702,7 +720,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Gallout a reer o strollañ en un doare all?",
-      "Pehini a implijit ar muiañ?"
+      "Pehini a implijit ar muiañ?",
+      "Perak e soñjit-se?"
     ]
   },
   {
@@ -725,7 +744,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Petra a wiskit pa vez glav?",
-      "Peseurt amzer a blij deoc'h?"
+      "Peseurt amzer a blij deoc'h?",
+      "Petra a livirit goude?"
     ]
   },
   {
@@ -748,7 +768,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Perak eo ar gwellañ dibab?",
-      "Petra zo ret kas ganeoc'h?"
+      "Petra zo ret kas ganeoc'h?",
+      "Perak eo pouezus evidoc'h?"
     ]
   },
   {
@@ -771,7 +792,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "C'hoant hoc'h eus da esaeañ un dra all?",
-      "Alies hoc'h eus ur beurevezh dieub?"
+      "Alies hoc'h eus ur beurevezh dieub?",
+      "Perak e soñjit-se?"
     ]
   },
   {
@@ -794,7 +816,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Ar priz en deus souezhet ac'hanoc'h?",
-      "Pelec'h e implijit anezhañ?"
+      "Pelec'h e implijit anezhañ?",
+      "Petra a lavarfe un den all?"
     ]
   },
   {
@@ -817,7 +840,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Ar gwerzher a ginnig ur vent all. Penaos e respontit?",
-      "Ma vez tremenet an amzer da zisteurel?"
+      "Ma vez tremenet an amzer da zisteurel?",
+      "Petra a c'hoarvez goude?"
     ]
   },
   {
@@ -839,7 +863,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Petra a oa ar muiañ diaes er penn-kentañ?",
-      "Peseurt alioù a rofec'h da unan all?"
+      "Peseurt alioù a rofec'h da unan all?",
+      "Peseurt munud a bouez ar muiañ, ha perak?"
     ]
   },
   {
@@ -861,12 +886,13 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Pehini zo gwelloc'h evit ar vugale?",
-      "Petra a vo cheñchet en amzer da zont?"
+      "Petra a vo cheñchet en amzer da zont?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?"
     ]
   },
   {
     "id": "br:speaking:x11",
-    "prompt": "Keñveriit div luc'hskeudenn: en unan e labour an dud en ur burev, en hini all e labour an dud er-maez. Merkit an diforc'hioù.",
+    "prompt": "Keñveriit div lec'h labour: ur burev hag ul labour er-maez. Petra a ra an dud e pep hini ha penaos eo disheñvel?",
     "topic": "keñveriañ div skeudenn",
     "level": "B1-B2",
     "curated": true,
@@ -883,7 +909,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Peseurt labour a blij deoc'h?",
-      "Al lec'h labour en deus levezon war ar frouezh?"
+      "Al lec'h labour en deus levezon war ar frouezh?",
+      "Peseurt munud a bouez ar muiañ, ha perak?"
     ]
   },
   {
@@ -905,7 +932,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Piv a c'hall bezañ a-enep?",
-      "Peseurt arc'hant zo ret?"
+      "Peseurt arc'hant zo ret?",
+      "Peseurt prouenn a harp ho soñj?"
     ]
   },
   {
@@ -926,7 +954,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Penaos gwareziñ ar gwirioù aozer?",
-      "Petra zo dibar d'ar c'hrouadur denel?"
+      "Petra zo dibar d'ar c'hrouadur denel?",
+      "Peseurt heuliadoù ledanoc'h a zo?"
     ]
   },
   {
@@ -947,7 +976,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Piv a verk ar priorelezhioù?",
-      "Penaos jediñ an arc'hant foran?"
+      "Penaos jediñ an arc'hant foran?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?"
     ]
   },
   {
@@ -968,7 +998,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Petra a cheñchfec'h da gentañ?",
-      "Ar gerent a vo a-du?"
+      "Ar gerent a vo a-du?",
+      "Petra a verzfe ur savboent all?"
     ]
   },
   {
@@ -989,7 +1020,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Pegoulz eo efedusoc'h al labour hiniennel?",
-      "Piv zo kablus er stroll?"
+      "Piv zo kablus er stroll?",
+      "Peseurt heuliadoù ledanoc'h a zo?"
     ]
   },
   {
@@ -1017,7 +1049,7 @@
   },
   {
     "id": "br:speaking:gx2",
-    "prompt": "Gaoulennatait ur c'heneil diwar e zevezh boas. Goulennit pemp tra: pegoulz e sav, petra a zebr, penaos e veaj, petra a ra da noz ha petra a blij dezhañ ar muiañ. Pehini eus e respontoù a lavar ar muiañ diwar e benn?",
+    "prompt": "Soñjit en un den a anavezit mat. Respontit da bemp goulenn diwar e zevezh boas: pegoulz e sav, petra a zebr, penaos e veaj, petra a ra da noz ha petra a blij dezhañ ar muiañ. Pehini eus e respontoù a lavar ar muiañ diwar e benn?",
     "topic": "Gaoulennata unan bennak diwar e zevezh",
     "level": "A2",
     "curated": true,
@@ -1146,7 +1178,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Piv a fard ar merenn-vintin?",
-      "D'ar sizhun dibenn e savit ken abred?"
+      "D'ar sizhun dibenn e savit ken abred?",
+      "Ha gallout a rit ouzhpennañ ur munud all?"
     ]
   },
   {
@@ -1168,7 +1201,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Petra all a garefec'h prenañ?",
-      "Kavout a rit ar prizioù ker?"
+      "Kavout a rit ar prizioù ker?",
+      "Petra a c'hoarvez goude?"
     ]
   },
   {
@@ -1190,7 +1224,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Petra a vank en ho sac'h?",
-      "Peseurt traezenn hoc'h eus implijet hiziv?"
+      "Peseurt traezenn hoc'h eus implijet hiziv?",
+      "Perak eo pouezus evidoc'h?"
     ]
   },
   {
@@ -1211,7 +1246,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pegoulz hoc'h eus e weladennet ar wech diwezhañ?"
+      "Pegoulz hoc'h eus e weladennet ar wech diwezhañ?",
+      "Petra a rafec'h ma'z afe fall?",
+      "Petra a livirit da gentañ?"
     ]
   },
   {
@@ -1233,7 +1270,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Un eur diouzh ar beure a blij deoc'h?",
-      "Lezit ho niverenn bellgomz."
+      "Lezit ho niverenn bellgomz.",
+      "Petra a livirit da gentañ?"
     ]
   },
   {
@@ -1255,7 +1293,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Desket hoc'h eus e fardañ?",
-      "D'ar gouelioù e fardit anezhañ ivez?"
+      "D'ar gouelioù e fardit anezhañ ivez?",
+      "Petra a livirit goude?"
     ]
   },
   {
@@ -1275,7 +1314,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Penaos hoc'h eus desket-c'hwi?"
+      "Penaos hoc'h eus desket-c'hwi?",
+      "Peseurt prouenn a harp ho soñj?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?"
     ]
   },
   {
@@ -1295,7 +1336,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Petra a rafec'h en e blas?"
+      "Petra a rafec'h en e blas?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
+      "Peseurt munud a bouez ar muiañ, ha perak?"
     ]
   },
   {
@@ -1316,7 +1359,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Pegoulz hoc'h eus kroget da zeskiñ yezhoù?",
-      "Petra a ro-se d'ar vugale?"
+      "Petra a ro-se d'ar vugale?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?"
     ]
   },
   {
@@ -1336,7 +1380,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Piv a dle termeniñ ar vevennoù?"
+      "Piv a dle termeniñ ar vevennoù?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
+      "Peseurt prouenn a cheñchfe ho soñj?"
     ]
   },
   {
@@ -1356,7 +1402,9 @@
     "prep_seconds": 90,
     "speak_seconds": 180,
     "follow_ups": [
-      "Petra a rofe-se d'ar skolidi?"
+      "Petra a rofe-se d'ar skolidi?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?"
     ]
   },
   {
@@ -1377,12 +1425,13 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Peseurt santad hoc'h eus bet?",
-      "Ha kinnig a rafec'h anezhañ d'ar re all?"
+      "Ha kinnig a rafec'h anezhañ d'ar re all?",
+      "Peseurt prouenn a cheñchfe ho soñj?"
     ]
   },
   {
     "id": "br:speaking:c25",
-    "prompt": "Setu ar poltred eus da gambr. Lavar pemp tra a weles ha displeg pelec'h emaint.",
+    "prompt": "Deskrivit ho kambr: anvit pemp tra ha lavarit pelec'h emaint.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -1399,7 +1448,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Pe liv eo ar gwele?",
-      "Ur prenestr zo er gambr?"
+      "Ur prenestr zo er gambr?",
+      "Petra a livirit goude?"
     ]
   },
   {
@@ -1421,7 +1471,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Pelec'h en em gavit?",
-      "Petra blij deoc'h ober asambles?"
+      "Petra blij deoc'h ober asambles?",
+      "Ha gallout a rit ouzhpennañ ur munud all?"
     ]
   },
   {
@@ -1443,7 +1494,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Gant arc'hant pe gant ur gartenn e paeit?",
-      "C'hoant hoc'h eus da gaout un dra all?"
+      "C'hoant hoc'h eus da gaout un dra all?",
+      "Perak eo pouezus evidoc'h?"
     ]
   },
   {
@@ -1488,7 +1540,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Gant piv az peus e welet?",
-      "Gwelet a rafes anezhañ en-dro?"
+      "Gwelet a rafes anezhañ en-dro?",
+      "Petra a livirit goude?"
     ]
   },
   {
@@ -1510,7 +1563,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Penaos ez eot di?",
-      "Petra gasfec'h ganeoc'h?"
+      "Petra gasfec'h ganeoc'h?",
+      "Perak e soñjit-se?"
     ]
   },
   {
@@ -1532,7 +1586,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Mont a rez di alies?",
-      "Petra eo ar c'houlz gwellañ evit mont di?"
+      "Petra eo ar c'houlz gwellañ evit mont di?",
+      "Ha reiñ a c'hallit ur skouer?"
     ]
   },
   {
@@ -1560,7 +1615,7 @@
   },
   {
     "id": "br:speaking:c31",
-    "prompt": "Deskriv ar poltred-mañ e-pad ur vunutenn bennak: petra a welez, petra a ra an dud ha penaos e c'hallont en em santout.",
+    "prompt": "Deskrivit ul lec'h a anavezit mat e-pad ur vunutenn bennak: petra a welez, petra a ra an dud ha penaos e c'hallont en em santout.",
     "level": "B1-B2",
     "curated": true,
     "track": "exam",
@@ -1576,7 +1631,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Plijout a rafe dit bezañ en ur seurt degouezh?",
-      "Petra a c'hoarvezas just a-raok ar poltred?"
+      "Petra a c'hoarvezas just a-raok ar poltred?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?"
     ]
   },
   {
@@ -1597,7 +1653,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Peseurt micherioù a vefe ar re wellañ?",
-      "Neubeutoc'h a amzer a chomfe evit ar mammennoù all?"
+      "Neubeutoc'h a amzer a chomfe evit ar mammennoù all?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?"
     ]
   },
   {
@@ -1618,7 +1675,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "An dleoù d'ar c'hêrioù gwareziñ o stalioù?",
-      "Prenañ a rez muioc'h enlinenn eget a-raok?"
+      "Prenañ a rez muioc'h enlinenn eget a-raok?",
+      "Peseurt prouenn a harp ho soñj?"
     ]
   },
   {
@@ -1682,7 +1740,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Peseurt hini eus an tri a gont ar muiañ?",
-      "Reizh e vefe lakaat an dud da baeañ evit mont e-barzh ar c'hreiz?"
+      "Reizh e vefe lakaat an dud da baeañ evit mont e-barzh ar c'hreiz?",
+      "Peseurt heuliadoù ledanoc'h a zo?"
     ]
   },
   {
@@ -1702,7 +1761,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Piv a c'hounez ar muiañ gant ar c'hemm-se?",
-      "Ar Stad a dlefe kemer perzh, ha penaos?"
+      "Ar Stad a dlefe kemer perzh, ha penaos?",
+      "Peseurt rakger a stumm ho teskrivadur?"
     ]
   },
   {
@@ -1722,7 +1782,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Pelec'h emañ an harz etre reoliañ ha krizerezh?",
-      "Gouest eo an implijerien da wareziñ o-unan?"
+      "Gouest eo an implijerien da wareziñ o-unan?",
+      "Peseurt prouenn a cheñchfe ho soñj?"
     ]
   },
   {
@@ -1765,6 +1826,48 @@
       "Kement ha reiñ ar gomz d'an div du a dalvez ar c'hempouez?",
       "Penaos e c'hall al lenner barn ar fiziañs?",
       "Cheñchet eo da vennozh?"
+    ]
+  },
+  {
+    "id": "br:speaking:y1",
+    "prompt": "Deskrivit un deiz skol a blij deoc'h. Peseurt kentelioù hoc'h eus, petra a rit e-pad an ehan ha petra a ra un deiz mat anezhañ?",
+    "topic": "school and stories",
+    "level": "B1-B2",
+    "curated": true,
+    "track": "general",
+    "task": "Describe a school day",
+    "activity": "describe",
+    "audience": [
+      "young",
+      "teen"
+    ],
+    "prep_seconds": 15,
+    "speak_seconds": 90,
+    "follow_ups": [
+      "Penaos eo cheñchet gant an amzer?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
+      "Peseurt munud a bouez ar muiañ, ha perak?"
+    ]
+  },
+  {
+    "id": "br:speaking:y2",
+    "prompt": "Soñjit en ul levr, ur film pe ur c'hoari ho poa karet pa oac'h bugel. Diwar-benn petra e oa, perak e plije deoc'h ha hag-eñ e kinnigfec'h anezhañ bremañ?",
+    "topic": "school and stories",
+    "level": "B1-B2",
+    "curated": true,
+    "track": "general",
+    "task": "Talk about a favourite story",
+    "activity": "narrate",
+    "audience": [
+      "young",
+      "teen"
+    ],
+    "prep_seconds": 15,
+    "speak_seconds": 90,
+    "follow_ups": [
+      "Peseurt munud a bouez ar muiañ, ha perak?",
+      "Penaos eo cheñchet gant an amzer?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?"
     ]
   }
 ]

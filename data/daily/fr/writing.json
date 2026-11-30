@@ -85,7 +85,8 @@
     ],
     "follow_ups": [
       "À quelle heure vous levez-vous ?",
-      "Que mangez-vous au petit-déjeuner ?"
+      "Que mangez-vous au petit-déjeuner ?",
+      "Que pourriez-vous ajouter d'autre ?"
     ]
   },
   {
@@ -114,7 +115,8 @@
     ],
     "follow_ups": [
       "Quelle activité préférez-vous ?",
-      "Avec qui la partagez-vous ?"
+      "Avec qui la partagez-vous ?",
+      "Que changeriez-vous ?"
     ]
   },
   {
@@ -143,7 +145,8 @@
     ],
     "follow_ups": [
       "Qui est avec vous ce jour-là ?",
-      "Que faites-vous le soir ?"
+      "Que faites-vous le soir ?",
+      "Quelle phrase est la plus importante ?"
     ]
   },
   {
@@ -172,7 +175,8 @@
     ],
     "follow_ups": [
       "Quel jour proposez-vous ?",
-      "À quelle heure vous retrouvez-vous ?"
+      "À quelle heure vous retrouvez-vous ?",
+      "Que pourriez-vous ajouter d'autre ?"
     ]
   },
   {
@@ -201,7 +205,8 @@
     ],
     "follow_ups": [
       "Qu'est-ce qui vous a le plus marqué ?",
-      "Le recommanderiez-vous ?"
+      "Le recommanderiez-vous ?",
+      "Que vous demanderait un lecteur ?"
     ],
     "theme": "b1-loisirs-culture"
   },
@@ -231,7 +236,8 @@
     ],
     "follow_ups": [
       "Quelle habitude voulez-vous garder ?",
-      "Combien de temps y consacrez-vous ?"
+      "Combien de temps y consacrez-vous ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ],
     "theme": "b1-sante"
   },
@@ -260,7 +266,8 @@
     ],
     "follow_ups": [
       "Comment garder le lien avec les collègues ?",
-      "Quels métiers souffrent le plus ?"
+      "Quels métiers souffrent le plus ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ],
     "theme": "c1-travail"
   },
@@ -290,7 +297,8 @@
     ],
     "follow_ups": [
       "Quelles langues sont les plus menacées ?",
-      "Que peuvent faire les écoles ?"
+      "Que peuvent faire les écoles ?",
+      "Qu'avez-vous laissé inexploré ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -320,7 +328,8 @@
     ],
     "follow_ups": [
       "Quelle est votre langue maternelle ?",
-      "Depuis combien de temps apprenez-vous ?"
+      "Depuis combien de temps apprenez-vous ?",
+      "Que pourriez-vous ajouter d'autre ?"
     ]
   },
   {
@@ -349,7 +358,8 @@
     ],
     "follow_ups": [
       "Avec qui êtes-vous en vacances ?",
-      "Quel temps fait-il ?"
+      "Quel temps fait-il ?",
+      "Que changeriez-vous ?"
     ]
   },
   {
@@ -378,12 +388,13 @@
     ],
     "follow_ups": [
       "Combien de temps partez-vous ?",
-      "Où est la clé ?"
+      "Où est la clé ?",
+      "Quelle phrase est la plus importante ?"
     ]
   },
   {
     "id": "fr:writing:wx4",
-    "prompt": "Décrivez une photo de votre famille en cinq phrases : qui est sur la photo, où ils sont et ce qu'ils font.",
+    "prompt": "Décrivez votre famille en cinq phrases : qui elle est, où elle est et ce qu'elle fait.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -407,7 +418,8 @@
     ],
     "follow_ups": [
       "Qui est sur la photo ?",
-      "Où sont-ils ?"
+      "Où sont-ils ?",
+      "Que pourriez-vous ajouter d'autre ?"
     ]
   },
   {
@@ -436,7 +448,8 @@
     ],
     "follow_ups": [
       "Quel âge avez-vous ?",
-      "Que faites-vous dans la vie ?"
+      "Que faites-vous dans la vie ?",
+      "Que changeriez-vous ?"
     ]
   },
   {
@@ -465,7 +478,8 @@
     ],
     "follow_ups": [
       "À quelle heure commence la fête ?",
-      "Que doivent apporter vos amis ?"
+      "Que doivent apporter vos amis ?",
+      "Quelle phrase est la plus importante ?"
     ]
   },
   {
@@ -494,7 +508,8 @@
     ],
     "follow_ups": [
       "Que faut-il apporter ?",
-      "Que ferez-vous ensemble ?"
+      "Que ferez-vous ensemble ?",
+      "Que pourriez-vous ajouter d'autre ?"
     ]
   },
   {
@@ -523,7 +538,8 @@
     ],
     "follow_ups": [
       "Avec qui êtes-vous allé ?",
-      "Qu'est-ce qui s'est passé ?"
+      "Qu'est-ce qui s'est passé ?",
+      "Que changeriez-vous ?"
     ]
   },
   {
@@ -552,7 +568,8 @@
     ],
     "follow_ups": [
       "Quel transport conseillez-vous ?",
-      "Quel quartier est le plus pratique ?"
+      "Quel quartier est le plus pratique ?",
+      "Quelle phrase est la plus importante ?"
     ]
   },
   {
@@ -581,7 +598,8 @@
     ],
     "follow_ups": [
       "Quel est le problème exact ?",
-      "Quel échange demandez-vous ?"
+      "Quel échange demandez-vous ?",
+      "Que changeriez-vous ?"
     ]
   },
   {
@@ -610,7 +628,8 @@
     ],
     "follow_ups": [
       "Qu'y a-t-il le soir ?",
-      "Pourquoi aimez-vous ce quartier ?"
+      "Pourquoi aimez-vous ce quartier ?",
+      "Que pourriez-vous ajouter d'autre ?"
     ]
   },
   {
@@ -639,7 +658,8 @@
     ],
     "follow_ups": [
       "Quel était le cadeau ?",
-      "Comment allez-vous l'utiliser ?"
+      "Comment allez-vous l'utiliser ?",
+      "Quelle phrase est la plus importante ?"
     ]
   },
   {
@@ -668,7 +688,8 @@
     ],
     "follow_ups": [
       "Quels exemples donnez-vous ?",
-      "Quel réseau utilisez-vous le plus ?"
+      "Quel réseau utilisez-vous le plus ?",
+      "Que vous demanderait un lecteur ?"
     ],
     "theme": "b2-medias-internet"
   },
@@ -698,7 +719,8 @@
     ],
     "follow_ups": [
       "Quelles dates vous conviennent ?",
-      "Quel est votre niveau actuel ?"
+      "Quel est votre niveau actuel ?",
+      "Avez-vous donné assez de détails ou de preuves ?"
     ],
     "theme": "b1-apprentissage-francais"
   },
@@ -728,7 +750,8 @@
     ],
     "follow_ups": [
       "Quel emplacement proposez-vous ?",
-      "Qui doit décider ?"
+      "Qui doit décider ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ],
     "theme": "c1-urbanisme"
   },
@@ -758,7 +781,8 @@
     ],
     "follow_ups": [
       "Quels risques voyez-vous ?",
-      "Quel équilibre proposez-vous ?"
+      "Quel équilibre proposez-vous ?",
+      "Que vous demanderait un lecteur ?"
     ],
     "theme": "b2-travail"
   },
@@ -788,7 +812,8 @@
     ],
     "follow_ups": [
       "Que lisent les jeunes autour de vous ?",
-      "Quel exemple donnez-vous ?"
+      "Quel exemple donnez-vous ?",
+      "Avez-vous donné assez de détails ou de preuves ?"
     ],
     "theme": "b2-loisirs-culture"
   },
@@ -818,13 +843,14 @@
     ],
     "follow_ups": [
       "Quelles positions s'opposent ?",
-      "Quelle synthèse proposez-vous ?"
+      "Quelle synthèse proposez-vous ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ],
     "theme": "b2-transports"
   },
   {
     "id": "fr:writing:wx19",
-    "prompt": "Rédigez une synthèse de deux textes qui s'opposent sur l'usage des écrans chez les enfants, sans prendre position.",
+    "prompt": "Rédigez une synthèse de deux positions opposées sur l'usage des écrans chez les enfants, sans prendre position.",
     "level": "C1-C2",
     "curated": true,
     "track": "exam",
@@ -847,7 +873,8 @@
     ],
     "follow_ups": [
       "Quel texte est le plus solide ?",
-      "Où sont-ils d'accord ?"
+      "Où sont-ils d'accord ?",
+      "Qu'avez-vous laissé inexploré ?"
     ],
     "theme": "c1-numerique"
   },
@@ -876,7 +903,8 @@
     ],
     "follow_ups": [
       "Quel rôle pour les parents ?",
-      "Quelle limite fixer ?"
+      "Quelle limite fixer ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ],
     "theme": "c1-ecole"
   },
@@ -906,7 +934,8 @@
     ],
     "follow_ups": [
       "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
+      "Comment y répondez-vous ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -936,7 +965,8 @@
     ],
     "follow_ups": [
       "Quelles limites relevez-vous ?",
-      "Quelle thèse est la plus faible ?"
+      "Quelle thèse est la plus faible ?",
+      "Qu'avez-vous laissé inexploré ?"
     ],
     "theme": "c1-ecole"
   },
@@ -965,7 +995,8 @@
     ],
     "follow_ups": [
       "Quel point de vue défendez-vous ?",
-      "Quels risques pour les langues minoritaires ?"
+      "Quels risques pour les langues minoritaires ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -995,7 +1026,8 @@
     ],
     "follow_ups": [
       "Qu'est-ce qu'une œuvre authentique ?",
-      "Quel rôle pour l'artiste ?"
+      "Quel rôle pour l'artiste ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ],
     "theme": "c1-science"
   },
@@ -1024,7 +1056,8 @@
     ],
     "follow_ups": [
       "Quel objet préférez-vous ?",
-      "De quelle couleur sont les murs ?"
+      "De quelle couleur sont les murs ?",
+      "Que pourriez-vous ajouter d'autre ?"
     ]
   },
   {
@@ -1052,7 +1085,8 @@
     ],
     "follow_ups": [
       "Où vous retrouvez-vous ?",
-      "Que ferez-vous ensemble ?"
+      "Que ferez-vous ensemble ?",
+      "Quelle phrase est la plus importante ?"
     ]
   },
   {
@@ -1080,7 +1114,8 @@
     ],
     "follow_ups": [
       "Qu'avez-vous mangé ?",
-      "Comment vous sentez-vous ?"
+      "Comment vous sentez-vous ?",
+      "Que changeriez-vous ?"
     ]
   },
   {
@@ -1108,7 +1143,8 @@
     ],
     "follow_ups": [
       "De quoi avez-vous besoin d'abord ?",
-      "Combien de temps faut-il ?"
+      "Combien de temps faut-il ?",
+      "Que pourriez-vous ajouter d'autre ?"
     ]
   },
   {
@@ -1136,7 +1172,8 @@
     ],
     "follow_ups": [
       "Qu'est-ce qui a mal commencé ?",
-      "Comment la journée s'est-elle terminée ?"
+      "Comment la journée s'est-elle terminée ?",
+      "Quelle phrase est la plus importante ?"
     ]
   },
   {
@@ -1164,7 +1201,8 @@
     ],
     "follow_ups": [
       "Quelles dates voulez-vous ?",
-      "Le petit-déjeuner est-il compris ?"
+      "Le petit-déjeuner est-il compris ?",
+      "Que changeriez-vous ?"
     ]
   },
   {
@@ -1192,7 +1230,8 @@
     ],
     "follow_ups": [
       "Qu'avez-vous commandé ?",
-      "Y retourneriez-vous ?"
+      "Y retourneriez-vous ?",
+      "Que pourriez-vous ajouter d'autre ?"
     ]
   },
   {
@@ -1220,7 +1259,8 @@
     ],
     "follow_ups": [
       "Combien de temps à pied ?",
-      "Qu'y a-t-il à côté de la gare ?"
+      "Qu'y a-t-il à côté de la gare ?",
+      "Quelle phrase est la plus importante ?"
     ]
   },
   {
@@ -1248,13 +1288,14 @@
     ],
     "follow_ups": [
       "Quelle objection traitez-vous ?",
-      "Quel club choisiriez-vous ?"
+      "Quel club choisiriez-vous ?",
+      "Que vous demanderait un lecteur ?"
     ],
     "theme": "b1-vie-scolaire"
   },
   {
     "id": "fr:writing:wgx10",
-    "prompt": "Lisez un court article sur le sommeil et résumez ses trois idées principales en cent mots, sans reprendre les formulations.",
+    "prompt": "Écrivez trois idées principales sur le sommeil et expliquez pourquoi chacune compte, en une centaine de mots. Utilisez vos propres mots.",
     "level": "B1-B2",
     "curated": true,
     "track": "general",
@@ -1277,7 +1318,8 @@
     ],
     "follow_ups": [
       "Quel point est le plus important ?",
-      "Qu'avez-vous laissé de côté ?"
+      "Qu'avez-vous laissé de côté ?",
+      "Que vous demanderait un lecteur ?"
     ],
     "theme": "b1-sante"
   },
@@ -1306,7 +1348,8 @@
     ],
     "follow_ups": [
       "Quel dédommagement attendez-vous ?",
-      "Comment la gêne s'est-elle manifestée ?"
+      "Comment la gêne s'est-elle manifestée ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ],
     "theme": "b2-consommation"
   },
@@ -1335,7 +1378,8 @@
     ],
     "follow_ups": [
       "Quel sens vous ramène là-bas ?",
-      "Quand y êtes-vous allé la dernière fois ?"
+      "Quand y êtes-vous allé la dernière fois ?",
+      "Avez-vous donné assez de détails ou de preuves ?"
     ]
   },
   {
@@ -1362,7 +1406,8 @@
     ],
     "follow_ups": [
       "Quel est l'argument contraire le plus fort ?",
-      "Qui serait touché le plus ?"
+      "Qui serait touché le plus ?",
+      "Qu'avez-vous laissé inexploré ?"
     ],
     "theme": "c1-urbanisme"
   },
@@ -1390,7 +1435,8 @@
     ],
     "follow_ups": [
       "Qu'avez-vous supprimé d'abord ?",
-      "Quelle preuve doit rester ?"
+      "Quelle preuve doit rester ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ],
     "theme": "b2-travail"
   },
@@ -1418,7 +1464,8 @@
     ],
     "follow_ups": [
       "De quoi parlent-ils vraiment ?",
-      "Comment la scène se termine-t-elle ?"
+      "Comment la scène se termine-t-elle ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ],
     "theme": "c1-loisirs-culture"
   },
@@ -1446,7 +1493,8 @@
     ],
     "follow_ups": [
       "Où le parti pris est-il le plus net ?",
-      "Quelle preuve manque ?"
+      "Quelle preuve manque ?",
+      "Qu'avez-vous laissé inexploré ?"
     ],
     "theme": "c1-medias"
   },
@@ -1475,7 +1523,8 @@
     ],
     "follow_ups": [
       "Quand le changement commence-t-il ?",
-      "Que doivent faire les habitants ?"
+      "Que doivent faire les habitants ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ],
     "theme": "b1-environnement"
   },
@@ -1503,6 +1552,11 @@
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
+    ],
+    "follow_ups": [
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ]
   },
   {
@@ -1529,6 +1583,11 @@
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
+    ],
+    "follow_ups": [
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?"
     ]
   },
   {
@@ -1555,6 +1614,11 @@
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
+    ],
+    "follow_ups": [
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?"
     ]
   },
   {
@@ -1581,6 +1645,11 @@
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
+    ],
+    "follow_ups": [
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ]
   },
   {
@@ -1607,6 +1676,11 @@
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
+    ],
+    "follow_ups": [
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?"
     ]
   },
   {
@@ -1633,6 +1707,11 @@
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
+    ],
+    "follow_ups": [
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?"
     ]
   },
   {
@@ -1659,6 +1738,11 @@
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
+    ],
+    "follow_ups": [
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ]
   },
   {
@@ -1685,6 +1769,11 @@
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
+    ],
+    "follow_ups": [
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?"
     ]
   },
   {
@@ -1711,6 +1800,11 @@
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
+    ],
+    "follow_ups": [
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?"
     ]
   },
   {
@@ -1737,6 +1831,11 @@
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
+    ],
+    "follow_ups": [
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?"
     ]
   },
   {
@@ -1763,6 +1862,11 @@
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
+    ],
+    "follow_ups": [
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?"
     ]
   },
   {
@@ -1789,6 +1893,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ]
   },
   {
@@ -1815,6 +1924,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?"
     ]
   },
   {
@@ -1841,6 +1955,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?"
     ]
   },
   {
@@ -1867,6 +1986,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ]
   },
   {
@@ -1893,6 +2017,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?"
     ]
   },
   {
@@ -1919,6 +2048,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?"
     ]
   },
   {
@@ -1945,6 +2079,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ]
   },
   {
@@ -1971,6 +2110,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?"
     ]
   },
   {
@@ -1997,6 +2141,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?"
     ]
   },
   {
@@ -2023,6 +2172,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ]
   },
   {
@@ -2049,6 +2203,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?"
     ]
   },
   {
@@ -2075,6 +2234,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?"
     ]
   },
   {
@@ -2101,6 +2265,11 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Avez-vous donné assez de détails ou de preuves ?",
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?"
     ]
   },
   {
@@ -2127,11 +2296,16 @@
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
+    ],
+    "follow_ups": [
+      "Que vous demanderait un lecteur ?",
+      "Votre idée principale est-elle claire dès le premier paragraphe ?",
+      "Avez-vous donné assez de détails ou de preuves ?"
     ]
   },
   {
     "id": "fr:writing:x26",
-    "prompt": "Une revue de société vous demande une synthèse de deux textes sur les pères au foyer et l'évolution des rôles parentaux. Rédigez la synthèse en 220 mots.",
+    "prompt": "Rédigez une synthèse de deux positions opposées sur les pères au foyer et l'évolution des rôles parentaux, en 220 mots.",
     "topic": "La famille",
     "level": "C1-C2",
     "curated": true,
@@ -2152,6 +2326,11 @@
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
+    ],
+    "follow_ups": [
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?"
     ]
   },
   {
@@ -2177,6 +2356,11 @@
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
       "J'ai nuancé ma position et soigné le registre soutenu."
+    ],
+    "follow_ups": [
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ]
   },
   {
@@ -2202,6 +2386,11 @@
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
       "J'ai nuancé ma position et soigné le registre soutenu."
+    ],
+    "follow_ups": [
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ]
   },
   {
@@ -2227,6 +2416,11 @@
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
       "J'ai nuancé ma position et soigné le registre soutenu."
+    ],
+    "follow_ups": [
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?"
     ]
   },
   {
@@ -2252,6 +2446,11 @@
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
+    ],
+    "follow_ups": [
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ]
   },
   {
@@ -2277,11 +2476,16 @@
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
       "J'ai nuancé ma position et soigné le registre soutenu."
+    ],
+    "follow_ups": [
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ]
   },
   {
     "id": "fr:writing:x32",
-    "prompt": "La protection des données personnelles à l'ère du métavers : rédigez une synthèse de deux textes aux positions opposées.",
+    "prompt": "Rédigez une synthèse de deux positions opposées sur la protection des données personnelles à l'ère du métavers.",
     "topic": "Le numérique",
     "level": "C1-C2",
     "curated": true,
@@ -2302,6 +2506,11 @@
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
+    ],
+    "follow_ups": [
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?"
     ]
   },
   {
@@ -2327,6 +2536,11 @@
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
       "J'ai nuancé ma position et soigné le registre soutenu."
+    ],
+    "follow_ups": [
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ]
   },
   {
@@ -2352,6 +2566,11 @@
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
+    ],
+    "follow_ups": [
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ]
   },
   {
@@ -2377,6 +2596,11 @@
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
+    ],
+    "follow_ups": [
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?"
     ]
   },
   {
@@ -2402,11 +2626,16 @@
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
       "J'ai nuancé ma position et soigné le registre soutenu."
+    ],
+    "follow_ups": [
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ]
   },
   {
     "id": "fr:writing:x37",
-    "prompt": "Le tourisme durable est-il autre chose qu'un argument marketing ? Rédigez une synthèse de deux textes.",
+    "prompt": "Rédigez une synthèse de deux positions opposées sur le tourisme durable : progrès réel ou argument marketing ?",
     "topic": "Le tourisme",
     "level": "C1-C2",
     "curated": true,
@@ -2427,6 +2656,11 @@
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
+    ],
+    "follow_ups": [
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ]
   },
   {
@@ -2452,6 +2686,11 @@
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
+    ],
+    "follow_ups": [
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?"
     ]
   },
   {
@@ -2477,6 +2716,11 @@
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
       "J'ai nuancé ma position et soigné le registre soutenu."
+    ],
+    "follow_ups": [
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ]
   },
   {
@@ -2502,11 +2746,16 @@
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
       "J'ai nuancé ma position et soigné le registre soutenu."
+    ],
+    "follow_ups": [
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ]
   },
   {
     "id": "fr:writing:x41",
-    "prompt": "Les neurosciences et le libre arbitre : rédigez une synthèse de deux textes sur les implications éthiques.",
+    "prompt": "Rédigez une synthèse de deux positions opposées sur les neurosciences et le libre arbitre, en examinant leurs implications éthiques.",
     "topic": "Les progrès & dangers de la science",
     "level": "C1-C2",
     "curated": true,
@@ -2527,6 +2776,11 @@
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
       "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
+    ],
+    "follow_ups": [
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?"
     ]
   },
   {
@@ -2552,6 +2806,11 @@
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
       "J'ai nuancé ma position et soigné le registre soutenu."
+    ],
+    "follow_ups": [
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ]
   },
   {
@@ -2578,6 +2837,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ]
   },
   {
@@ -2604,6 +2868,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?"
     ]
   },
   {
@@ -2630,6 +2899,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ]
   },
   {
@@ -2656,6 +2930,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ]
   },
   {
@@ -2682,6 +2961,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?"
     ]
   },
   {
@@ -2708,6 +2992,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ]
   },
   {
@@ -2734,6 +3023,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ]
   },
   {
@@ -2760,6 +3054,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?"
     ]
   },
   {
@@ -2786,6 +3085,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ]
   },
   {
@@ -2812,6 +3116,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ]
   },
   {
@@ -2838,6 +3147,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?"
     ]
   },
   {
@@ -2864,6 +3178,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Quelle preuve ou quel exemple la renforcerait ?",
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?"
     ]
   },
   {
@@ -2890,6 +3209,11 @@
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
       "J'ai proposé des solutions concrètes et illustré mes arguments.",
       "Mon texte fait au moins 700 mots et suit une progression logique."
+    ],
+    "follow_ups": [
+      "Qu'avez-vous laissé inexploré ?",
+      "Quelle est l'objection la plus forte à votre idée principale ?",
+      "Quelle preuve ou quel exemple la renforcerait ?"
     ]
   }
 ]

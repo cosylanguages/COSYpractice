@@ -79,7 +79,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Wie schreibt man Ihren Nachnamen?",
-      "Was machen Sie am Wochenende?"
+      "Was machen Sie am Wochenende?",
+      "Kannst du noch ein Detail hinzufügen?"
     ]
   },
   {
@@ -102,7 +103,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Welches davon benutzen Sie jeden Tag?",
-      "Ist Ihr Zimmer groß oder klein?"
+      "Ist Ihr Zimmer groß oder klein?",
+      "Was würdest du als Nächstes sagen?"
     ]
   },
   {
@@ -125,7 +127,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mit wem sind Sie am engsten?",
-      "Haben Sie Geschwister?"
+      "Haben Sie Geschwister?",
+      "Warum ist das wichtig für dich?"
     ]
   },
   {
@@ -148,7 +151,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Kochen Sie morgens selbst?",
-      "Was ist Ihr Lieblingsgetränk?"
+      "Was ist Ihr Lieblingsgetränk?",
+      "Kannst du noch ein Detail hinzufügen?"
     ]
   },
   {
@@ -171,7 +175,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Sind Sie ein Morgenmensch?",
-      "Was machen Sie vor dem Schlafen?"
+      "Was machen Sie vor dem Schlafen?",
+      "Was würdest du als Nächstes sagen?"
     ]
   },
   {
@@ -194,7 +199,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Bitten Sie jetzt höflich um die Rechnung.",
-      "Was sagen Sie, wenn Sie Wasser möchten?"
+      "Was sagen Sie, wenn Sie Wasser möchten?",
+      "Was passiert danach?"
     ]
   },
   {
@@ -217,7 +223,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Was ziehen Sie bei Regen an?",
-      "Welche Jahreszeit mögen Sie am liebsten?"
+      "Welche Jahreszeit mögen Sie am liebsten?",
+      "Kannst du noch ein Detail hinzufügen?"
     ]
   },
   {
@@ -240,7 +247,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Was kostet ein Kaffee in Ihrer Stadt?",
-      "Finden Sie das Leben heute teuer?"
+      "Finden Sie das Leben heute teuer?",
+      "Was würdest du als Nächstes sagen?"
     ]
   },
   {
@@ -263,7 +271,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Was würden Sie in Ihrem Viertel ändern?",
-      "Kann man dort leicht Leute kennenlernen?"
+      "Kann man dort leicht Leute kennenlernen?",
+      "Warum ist das wichtig für dich?"
     ]
   },
   {
@@ -286,12 +295,13 @@
     "speak_seconds": 60,
     "follow_ups": [
       "War es ein normales Wochenende für Sie?",
-      "Was machen Sie nächstes Wochenende?"
+      "Was machen Sie nächstes Wochenende?",
+      "Kannst du noch ein Detail hinzufügen?"
     ]
   },
   {
     "id": "de:speaking:c11",
-    "prompt": "Beschreiben Sie ein Foto von Ihrem letzten Urlaub: Wer ist darauf, wo wurde es gemacht und was ist passiert?",
+    "prompt": "Beschreiben Sie einen unvergesslichen Tag aus Ihrem letzten Urlaub: Wer war dabei, wo waren Sie und was ist passiert?",
     "topic": "ein Foto",
     "level": "A2",
     "curated": true,
@@ -309,7 +319,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Warum haben Sie diesen Ort gewählt?",
-      "Würden Sie wieder hinfahren?"
+      "Würden Sie wieder hinfahren?",
+      "Warum ist das wichtig für dich?"
     ]
   },
   {
@@ -332,7 +343,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Der Verkäufer bietet eine größere Größe an. Was antworten Sie?",
-      "Wie bleiben Sie höflich, wenn Sie unzufrieden sind?"
+      "Wie bleiben Sie höflich, wenn Sie unzufrieden sind?",
+      "Was würdest du tun, wenn es schiefgeht?"
     ]
   },
   {
@@ -355,7 +367,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Wie oft gehen Sie essen?",
-      "Welches Gericht können Sie gut kochen?"
+      "Welches Gericht können Sie gut kochen?",
+      "Kannst du noch ein Detail hinzufügen?"
     ]
   },
   {
@@ -378,7 +391,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Mit wem verbringen Sie den Sommer?",
-      "Haben Sie schon berechnet, was es kosten wird?"
+      "Haben Sie schon berechnet, was es kosten wird?",
+      "Warum ist das wichtig für dich?"
     ]
   },
   {
@@ -401,7 +415,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Sind die öffentlichen Verkehrsmittel bei Ihnen gut?",
-      "Was würde Ihren Weg leichter machen?"
+      "Was würde Ihren Weg leichter machen?",
+      "Was würdest du als Nächstes sagen?"
     ]
   },
   {
@@ -424,7 +439,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Gehen Sie lieber abends oder tagsüber aus?",
-      "Wie viel haben Sie ausgegeben?"
+      "Wie viel haben Sie ausgegeben?",
+      "Kannst du noch ein Detail hinzufügen?"
     ]
   },
   {
@@ -446,7 +462,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "War es am Anfang schwer?",
-      "Würden Sie sie jemandem in Ihrem Alter empfehlen?"
+      "Würden Sie sie jemandem in Ihrem Alter empfehlen?",
+      "Welcher Beleg stützt deine Meinung?"
     ]
   },
   {
@@ -468,7 +485,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Wodurch würden Sie Prüfungen ersetzen?",
-      "Wie beeinflussen Prüfungen das Lernen?"
+      "Wie beeinflussen Prüfungen das Lernen?",
+      "Wie würdest du es jemandem erklären, der es nie gesehen hat?"
     ]
   },
   {
@@ -490,7 +508,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Woran scheitert ein Team?",
-      "Haben Sie schon einmal eine Gruppe geleitet?"
+      "Haben Sie schon einmal eine Gruppe geleitet?",
+      "Was ist das stärkste Argument gegen deine Meinung?"
     ]
   },
   {
@@ -512,7 +531,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Wer könnte dagegen sein und warum?",
-      "Was hat Ihre Stadt schon versucht?"
+      "Was hat Ihre Stadt schon versucht?",
+      "Welcher Beleg stützt deine Meinung?"
     ]
   },
   {
@@ -534,7 +554,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Was haben Sie daraus gelernt?",
-      "Lernt man mehr aus Fehlern oder aus Erfolgen?"
+      "Lernt man mehr aus Fehlern oder aus Erfolgen?",
+      "Wie würdest du es jemandem erklären, der es nie gesehen hat?"
     ]
   },
   {
@@ -556,7 +577,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Was würden Sie mit wenig Geld wählen?",
-      "Was ist der größte Vorteil jeder Methode?"
+      "Was ist der größte Vorteil jeder Methode?",
+      "Welches Detail ist am wichtigsten, und warum?"
     ]
   },
   {
@@ -578,7 +600,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Passt es zu allen Berufen?",
-      "Was verlieren Arbeitgeber?"
+      "Was verlieren Arbeitgeber?",
+      "Wie hat sich das mit der Zeit verändert?"
     ]
   },
   {
@@ -600,7 +623,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Wie überzeugen Sie die Gegenseite?",
-      "Was gewinnt die Gemeinde in beiden Fällen?"
+      "Was gewinnt die Gemeinde in beiden Fällen?",
+      "Wie würdest du es jemandem erklären, der es nie gesehen hat?"
     ]
   },
   {
@@ -621,7 +645,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Welche Sprachen sind am stärksten gefährdet und warum?",
-      "Welche Rolle sollte die Schule spielen?"
+      "Welche Rolle sollte die Schule spielen?",
+      "Was ist das stärkste Gegenargument zu deiner Position?"
     ]
   },
   {
@@ -642,7 +667,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Wo endet Überzeugung und wo beginnt Manipulation?",
-      "Wäre Selbstregulierung wirksamer?"
+      "Wäre Selbstregulierung wirksamer?",
+      "Welcher Beleg würde dich umstimmen?"
     ]
   },
   {
@@ -663,7 +689,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Wie entkräften Sie das Argument der Zersplitterung von Sammlungen?",
-      "Was ist rechtmäßiges Eigentum?"
+      "Was ist rechtmäßiges Eigentum?",
+      "Was bleibt ausgespart, und warum?"
     ]
   },
   {
@@ -684,7 +711,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Was geht verloren, wenn man eine Sprache nur über Software liest?",
-      "Welche Berufe wären zuerst betroffen?"
+      "Welche Berufe wären zuerst betroffen?",
+      "Welche Annahme prägt deine Beschreibung?"
     ]
   },
   {
@@ -705,7 +733,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Wie sollte sich das auf die Prüfungen auswirken?",
-      "Was verliert ein Student ohne Hörsaal?"
+      "Was verliert ein Student ohne Hörsaal?",
+      "Welcher Beleg würde dich umstimmen?"
     ]
   },
   {
@@ -726,7 +755,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Kann Schutz zu Ausgrenzung werden?",
-      "Was lehrt uns die Geschichte der Sprachgesetze?"
+      "Was lehrt uns die Geschichte der Sprachgesetze?",
+      "Was bleibt ausgespart, und warum?"
     ]
   },
   {
@@ -747,7 +777,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Wer sollte die Instandhaltung dieser Zentren bezahlen?",
-      "Gibt es eine vertretbare Zahl von Besuchern?"
+      "Gibt es eine vertretbare Zahl von Besuchern?",
+      "Was ist das stärkste Gegenargument zu deiner Position?"
     ]
   },
   {
@@ -768,7 +799,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Sollten maschinell erzeugte Texte gekennzeichnet werden?",
-      "Was ist eine authentische Stimme?"
+      "Was ist eine authentische Stimme?",
+      "Was würde eine andere Perspektive bemerken?"
     ]
   },
   {
@@ -1034,8 +1066,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Wie würden Sie einen skeptischen Nachbarn überzeugen?",
-      "Was ist der erste Schritt?",
-      "Wie würden Sie Erfolg messen?"
+      "Wie würden Sie Erfolg messen?",
+      "Welche Annahme prägt deine Beschreibung?"
     ]
   },
   {
@@ -1083,7 +1115,7 @@
   },
   {
     "id": "de:speaking:p1",
-    "prompt": "Stellen Sie sich vor: Name, Alter, Wohnort, Beruf oder Schule, Sprachen und Hobbys. Fragen Sie danach Ihren Partner dasselbe.",
+    "prompt": "Stellen Sie sich vor: Name, Alter, Wohnort, Beruf oder Schule, Sprachen und Hobbys.",
     "topic": "sich vorstellen",
     "level": "A2",
     "curated": true,
@@ -1101,7 +1133,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Buchstabieren Sie bitte Ihren Nachnamen.",
-      "Wo haben Sie Deutsch gelernt?"
+      "Wo haben Sie Deutsch gelernt?",
+      "Was würdest du als Nächstes sagen?"
     ]
   },
   {
@@ -1123,12 +1156,13 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Wie sind Sie auf diesen Kurs gekommen?",
-      "Was machen Sie in Ihrer Freizeit?"
+      "Was machen Sie in Ihrer Freizeit?",
+      "Was könnte schiefgehen, und wie würdest du dich vorbereiten?"
     ]
   },
   {
     "id": "de:speaking:p3",
-    "prompt": "Sie brauchen im Kurs einen Stift und ein Blatt Papier. Bitten Sie Ihren Partner höflich darum und reagieren Sie auf seine Bitten.",
+    "prompt": "Sie brauchen im Kurs einen Stift und ein Blatt Papier. Formulieren Sie eine höfliche Bitte und reagieren Sie auf eine mögliche Antwort.",
     "topic": "bitten formulieren",
     "level": "A2",
     "curated": true,
@@ -1146,7 +1180,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Wie fragen Sie höflich nach dem Weg?",
-      "Was sagen Sie, wenn Sie etwas nicht verstehen?"
+      "Was sagen Sie, wenn Sie etwas nicht verstehen?",
+      "Kannst du noch ein Detail hinzufügen?"
     ]
   },
   {
@@ -1168,7 +1203,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Wie beenden Sie das Gespräch höflich?",
-      "Welche Themen vermeiden Sie mit Fremden?"
+      "Welche Themen vermeiden Sie mit Fremden?",
+      "Wer muss noch zustimmen?"
     ]
   },
   {
@@ -1196,7 +1232,7 @@
   },
   {
     "id": "de:speaking:gx2",
-    "prompt": "Befragen Sie einen Partner zu seinem normalen Tag. Stellen Sie fünf Fragen: wann er aufsteht, was er isst, wie er fährt, was er abends macht und was ihm am besten gefällt. Welche seiner Antworten sagt am meisten über ihn aus?",
+    "prompt": "Denken Sie an eine Person, die Sie gut kennen. Beantworten Sie fünf Fragen zu ihrem normalen Tag: wann sie aufsteht, was sie isst, wie sie fährt, was sie abends macht und was ihr am besten gefällt. Welche Antwort sagt am meisten über sie?",
     "topic": "Jemanden über seinen Tag befragen",
     "level": "A2",
     "curated": true,
@@ -1279,7 +1315,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Was gefällt Ihnen an Ihrer Wohnung?",
-      "Was möchten Sie ändern?"
+      "Was möchten Sie ändern?",
+      "Was würdest du als Nächstes sagen?"
     ]
   },
   {
@@ -1301,7 +1338,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Möchten Sie noch etwas kaufen?",
-      "Ist der Preis in Ordnung für Sie?"
+      "Ist der Preis in Ordnung für Sie?",
+      "Was sagst du zuerst?"
     ]
   },
   {
@@ -1321,7 +1359,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Wie würden Sie die Maßnahme finanzieren?"
+      "Wie würden Sie die Maßnahme finanzieren?",
+      "Welcher Beleg würde dich umstimmen?",
+      "Was sind die weiteren Folgen?"
     ]
   },
   {
@@ -1341,7 +1381,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Wo ziehen Sie die Grenze?"
+      "Wo ziehen Sie die Grenze?",
+      "Was sind die weiteren Folgen?",
+      "Was ist das stärkste Gegenargument zu deiner Position?"
     ]
   },
   {
@@ -1415,7 +1457,7 @@
   },
   {
     "id": "de:speaking:c37",
-    "prompt": "Das ist ein Foto von deinem Zimmer. Nenne fünf Dinge, die du siehst, und sag, wo sie stehen.",
+    "prompt": "Beschreib dein Zimmer: Nenne fünf Dinge und sag, wo sie stehen.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -1432,7 +1474,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Welche Farbe hat das Bett?",
-      "Gibt es ein Fenster im Zimmer?"
+      "Gibt es ein Fenster im Zimmer?",
+      "Kannst du noch ein Detail hinzufügen?"
     ]
   },
   {
@@ -1454,7 +1497,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Wo trefft ihr euch?",
-      "Was macht ihr gern zusammen?"
+      "Was macht ihr gern zusammen?",
+      "Was passiert danach?"
     ]
   },
   {
@@ -1476,14 +1520,15 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Zahlst du bar oder mit Karte?",
-      "Möchtest du noch etwas?"
+      "Möchtest du noch etwas?",
+      "Was würdest du als Nächstes sagen?"
     ]
   },
   {
     "id": "de:speaking:g18",
     "prompt": "Erzähl von deinem letzten Geburtstag. Was hast du gemacht? Wer war dabei? Was hast du gegessen?",
     "topic": "Von einem Erlebnis erzählen",
-    "level": "A0-A1",
+    "level": "A2",
     "curated": true,
     "track": "general",
     "task": "Von einem Erlebnis erzählen",
@@ -1521,7 +1566,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Mit wem hast du ihn gesehen?",
-      "Würdest du ihn noch einmal schauen?"
+      "Würdest du ihn noch einmal schauen?",
+      "Kannst du noch ein Detail hinzufügen?"
     ]
   },
   {
@@ -1543,7 +1589,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Wie kommt ihr dorthin?",
-      "Was nehmt ihr mit?"
+      "Was nehmt ihr mit?",
+      "Was passiert danach?"
     ]
   },
   {
@@ -1565,7 +1612,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Gehst du oft dorthin?",
-      "Wann ist die beste Zeit für einen Besuch?"
+      "Wann ist die beste Zeit für einen Besuch?",
+      "Was würde eine andere Person sagen?"
     ]
   },
   {
@@ -1593,7 +1641,7 @@
   },
   {
     "id": "de:speaking:c43",
-    "prompt": "Beschreib dieses Foto etwa eine Minute lang: was du siehst, was die Menschen tun und wie sie sich fühlen könnten.",
+    "prompt": "Beschreib einen Ort, den du gut kennst, etwa eine Minute lang: was du siehst, was die Menschen tun und wie sie sich fühlen könnten.",
     "level": "B1-B2",
     "curated": true,
     "track": "exam",
@@ -1609,7 +1657,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Wärst du gern in dieser Situation?",
-      "Was ist kurz vor dem Foto passiert?"
+      "Was ist kurz vor dem Foto passiert?",
+      "Welches Detail ist am wichtigsten, und warum?"
     ]
   },
   {
@@ -1630,7 +1679,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Welche Berufe wären am nützlichsten?",
-      "Bliebe dann weniger Zeit für andere Fächer?"
+      "Bliebe dann weniger Zeit für andere Fächer?",
+      "Welcher Beleg stützt deine Meinung?"
     ]
   },
   {
@@ -1651,7 +1701,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Sollten Städte ihre Geschäfte schützen?",
-      "Kaufst du mehr online als früher?"
+      "Kaufst du mehr online als früher?",
+      "Wie könnte das verschiedene Gruppen betreffen?"
     ]
   },
   {
@@ -1715,7 +1766,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Was von den drei zählt am meisten?",
-      "Wäre eine Innenstadtmaut gerecht?"
+      "Wäre eine Innenstadtmaut gerecht?",
+      "Was ist das stärkste Gegenargument zu deiner Position?"
     ]
   },
   {
@@ -1735,7 +1787,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Wer profitiert am meisten von dieser Entwicklung?",
-      "Sollte der Staat eingreifen, und wie?"
+      "Sollte der Staat eingreifen, und wie?",
+      "Was würde eine andere Perspektive bemerken?"
     ]
   },
   {
@@ -1755,7 +1808,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "Wo liegt die Grenze zwischen Regulierung und Zensur?",
-      "Können sich Nutzer selbst schützen?"
+      "Können sich Nutzer selbst schützen?",
+      "Was sind die weiteren Folgen?"
     ]
   },
   {
@@ -1798,6 +1852,71 @@
       "Heißt Ausgewogenheit, beiden Seiten gleich viel Raum zu geben?",
       "Wie kann ein Leser Verlässlichkeit beurteilen?",
       "Hat sich deine Sicht geändert?"
+    ]
+  },
+  {
+    "id": "de:speaking:y1",
+    "prompt": "Beschreib einen Schultag, der dir gefällt. Welche Fächer hast du, was machst du in der Pause und was macht den Tag gut?",
+    "topic": "school and stories",
+    "level": "B1-B2",
+    "curated": true,
+    "track": "general",
+    "task": "Describe a school day",
+    "activity": "describe",
+    "audience": [
+      "young",
+      "teen"
+    ],
+    "prep_seconds": 15,
+    "speak_seconds": 90,
+    "follow_ups": [
+      "Wie würdest du es jemandem erklären, der es nie gesehen hat?",
+      "Welches Detail ist am wichtigsten, und warum?",
+      "Wie hat sich das mit der Zeit verändert?"
+    ]
+  },
+  {
+    "id": "de:speaking:y2",
+    "prompt": "Denk an ein Buch, einen Film oder ein Spiel, das du als Kind geliebt hast. Worum ging es, warum mochtest du es und würdest du es heute empfehlen?",
+    "topic": "school and stories",
+    "level": "B1-B2",
+    "curated": true,
+    "track": "general",
+    "task": "Talk about a favourite story",
+    "activity": "narrate",
+    "audience": [
+      "young",
+      "teen"
+    ],
+    "prep_seconds": 15,
+    "speak_seconds": 90,
+    "follow_ups": [
+      "Wie hat sich das mit der Zeit verändert?",
+      "Wie würdest du es jemandem erklären, der es nie gesehen hat?",
+      "Welches Detail ist am wichtigsten, und warum?"
+    ]
+  },
+  {
+    "id": "de:speaking:y0",
+    "prompt": "Beschreib deinen Morgen. Wann stehst du auf? Was isst du? Was machst du zuerst?",
+    "topic": "morning routine",
+    "level": "A0-A1",
+    "curated": true,
+    "track": "general",
+    "task": "Describe your morning",
+    "activity": "describe",
+    "audience": [
+      "young",
+      "teen",
+      "adult",
+      "senior"
+    ],
+    "prep_seconds": 10,
+    "speak_seconds": 45,
+    "follow_ups": [
+      "Kannst du noch ein Detail hinzufügen?",
+      "Warum ist das wichtig für dich?",
+      "Was würdest du als Nächstes sagen?"
     ]
   }
 ]

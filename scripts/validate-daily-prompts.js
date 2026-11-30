@@ -14,8 +14,10 @@
  *   task           short name of the task type ("Cue card talk", "Structured argument")
  *   prep_seconds   preparation time before speaking
  *   speak_seconds  target speaking time
- *   follow_ups     one or two examiner-style follow-up questions (exam cards) or up to three
- *                  practice questions (general-course cards), and a general prompt must ask something
+ *   follow_ups     three questions that extend the answer: examiner-style prompts on an exam card,
+ *                  practice questions on a general-course card. Three is the floor because the daily
+ *                  strip is used for self-practice, where the learner needs a conversation to continue
+ *                  after the first answer. Writing cards carry three too, used after the draft.
  *
  * exam and part are required on exam-track cards so a learner always sees which exam task they are
  * practising; the part names must match the real structure of each exam (IELTS Part 1/2/3, DELF/DALF
@@ -110,11 +112,11 @@ for (const lang of fs.readdirSync(root).filter((d) => fs.statSync(path.join(root
         for (const key of ['prep_seconds', 'speak_seconds']) {
           if (!Number.isInteger(e[key]) || e[key] <= 0) errors.push(`${at}: ${key} must be a positive integer`);
         }
-        // An exam card mirrors a real examiner, who asks one or two follow-ups. A general-course card is a
-        // practice conversation, so it carries up to three deeper questions.
-        const maxFollowUps = track === 'exam' ? 2 : 3;
-        if (!Array.isArray(e.follow_ups) || e.follow_ups.length < 1 || e.follow_ups.length > maxFollowUps) {
-          errors.push(`${at}: follow_ups must list one to ${maxFollowUps} questions`);
+        // Three questions extend the answer: an examiner asks one or two, but the strip is used for
+        // self-practice, so every card carries a third prompt to keep the learner talking.
+        const maxFollowUps = 3;
+        if (!Array.isArray(e.follow_ups) || e.follow_ups.length < 3 || e.follow_ups.length > maxFollowUps) {
+          errors.push(`${at}: follow_ups must list three questions`);
         } else if (e.follow_ups.some((q) => typeof q !== 'string' || q.trim().length < 5)) {
           errors.push(`${at}: follow_ups entries must be questions`);
         }
@@ -167,6 +169,13 @@ for (const lang of fs.readdirSync(root).filter((d) => fs.statSync(path.join(root
         } else if (e.audience.some((a) => !AUDIENCES.includes(a))) {
           errors.push(`${at}: audience must use ${AUDIENCES.join(', ')}`);
         }
+        // Writing uses the same three-question block after the draft: what to check, what to add,
+        // and what a reader would ask.
+        if (!Array.isArray(e.follow_ups) || e.follow_ups.length !== 3) {
+          errors.push(`${at}: curated writing needs three follow_ups`);
+        } else if (e.follow_ups.some((q) => typeof q !== 'string' || q.trim().length < 5)) {
+          errors.push(`${at}: writing follow_ups entries must be questions`);
+        }
 
         const text = [e.exam, e.part, e.task, e.genre, e.prompt, ...(Array.isArray(e.checklist) ? e.checklist : [])].join(' ');
         for (const [owner, re] of Object.entries(EXAM_OWNERS)) {
@@ -185,5 +194,29 @@ for (const lang of fs.readdirSync(root).filter((d) => fs.statSync(path.join(root
     }
   }
 }
+// The follow-up bank is the shared source for the third (and sometimes second) question on
+// every curated card. A missing language or tier would silently leave cards short.
+const bankPath = path.join(root, '_question-bank.json');
+if (fs.existsSync(bankPath)) {
+  const bank = JSON.parse(fs.readFileSync(bankPath, 'utf8'));
+  const langs = fs.readdirSync(root).filter((d) => fs.statSync(path.join(root, d)).isDirectory()).sort();
+  const tiers = ['beginner', 'intermediate', 'advanced'];
+  for (const lang of langs) {
+    if (!bank[lang]) { errors.push(`_question-bank.json: missing ${lang}`); continue; }
+    for (const tier of tiers) {
+      for (const category of ['describe', 'opinion', 'interaction']) {
+        const list = bank[lang].speaking && bank[lang].speaking[category] && bank[lang].speaking[category][tier];
+        if (!Array.isArray(list) || list.length < 3) {
+          errors.push(`_question-bank.json: ${lang} speaking/${category}/${tier} needs three questions`);
+        }
+      }
+      const writing = bank[lang].writing && bank[lang].writing[tier];
+      if (!Array.isArray(writing) || writing.length < 3) {
+        errors.push(`_question-bank.json: ${lang} writing/${tier} needs three questions`);
+      }
+    }
+  }
+}
+
 if (errors.length) { console.error(errors.join('\n')); console.error(`\n${errors.length} problem(s).`); process.exit(1); }
 console.log('daily prompt files OK');

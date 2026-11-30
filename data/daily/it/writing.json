@@ -85,7 +85,8 @@
     ],
     "follow_ups": [
       "A che ora ti alzi?",
-      "Cosa mangi a colazione?"
+      "Cosa mangi a colazione?",
+      "Cosa cambieresti?"
     ]
   },
   {
@@ -114,7 +115,8 @@
     ],
     "follow_ups": [
       "Quale attività preferisci?",
-      "Con chi la condividi?"
+      "Con chi la condividi?",
+      "Cos'altro potresti aggiungere?"
     ]
   },
   {
@@ -143,7 +145,8 @@
     ],
     "follow_ups": [
       "Chi è con te quel giorno?",
-      "Cosa fai la sera?"
+      "Cosa fai la sera?",
+      "Quale frase è la più importante?"
     ]
   },
   {
@@ -172,7 +175,8 @@
     ],
     "follow_ups": [
       "Quale giorno proponi?",
-      "A che ora vi incontrate?"
+      "A che ora vi incontrate?",
+      "Cosa cambieresti?"
     ]
   },
   {
@@ -201,7 +205,8 @@
     ],
     "follow_ups": [
       "Cosa ti ha colpito di più?",
-      "Lo consiglieresti?"
+      "Lo consiglieresti?",
+      "Hai dato abbastanza dettagli o prove?"
     ]
   },
   {
@@ -230,7 +235,8 @@
     ],
     "follow_ups": [
       "Quale abitudine vuoi mantenere?",
-      "Quanto tempo ci dedichi?"
+      "Quanto tempo ci dedichi?",
+      "L'idea principale è chiara già nel primo paragrafo?"
     ]
   },
   {
@@ -258,7 +264,8 @@
     ],
     "follow_ups": [
       "Come si mantiene il contatto con i colleghi?",
-      "Quali mestieri soffrono di più?"
+      "Quali mestieri soffrono di più?",
+      "Cosa hai lasciato inesplorato?"
     ]
   },
   {
@@ -286,7 +293,8 @@
     ],
     "follow_ups": [
       "Quali lingue sono più a rischio?",
-      "Cosa possono fare le scuole?"
+      "Cosa possono fare le scuole?",
+      "Quale prova o esempio la rafforzerebbe?"
     ]
   },
   {
@@ -315,7 +323,8 @@
     ],
     "follow_ups": [
       "Qual è la tua lingua madre?",
-      "Da quanto tempo studi?"
+      "Da quanto tempo studi?",
+      "Cos'altro potresti aggiungere?"
     ]
   },
   {
@@ -344,13 +353,14 @@
     ],
     "follow_ups": [
       "Con chi sei in vacanza?",
-      "Che tempo fa?"
+      "Che tempo fa?",
+      "Quale frase è la più importante?"
     ]
   },
   {
     "id": "it:writing:wx3",
     "prompt": "Sei in vacanza. Scrivi una cartolina a un amico: dove sei, con chi, che tempo fa e cosa hai visitato.",
-    "level": "A0-A1",
+    "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "CILS A1",
@@ -373,7 +383,8 @@
     ],
     "follow_ups": [
       "Quanto tempo stai via?",
-      "Dove è la chiave?"
+      "Dove è la chiave?",
+      "Cosa cambieresti?"
     ]
   },
   {
@@ -402,7 +413,8 @@
     ],
     "follow_ups": [
       "Chi è nella foto?",
-      "Dove sono?"
+      "Dove sono?",
+      "Cos'altro potresti aggiungere?"
     ]
   },
   {
@@ -431,7 +443,8 @@
     ],
     "follow_ups": [
       "Quanti anni hai?",
-      "Cosa fai nella vita?"
+      "Cosa fai nella vita?",
+      "Quale frase è la più importante?"
     ]
   },
   {
@@ -460,7 +473,8 @@
     ],
     "follow_ups": [
       "A che ora comincia la festa?",
-      "Cosa portano i tuoi amici?"
+      "Cosa portano i tuoi amici?",
+      "Cosa cambieresti?"
     ]
   },
   {
@@ -489,7 +503,8 @@
     ],
     "follow_ups": [
       "Cosa bisogna portare?",
-      "Cosa farete insieme?"
+      "Cosa farete insieme?",
+      "Cos'altro potresti aggiungere?"
     ]
   },
   {
@@ -518,7 +533,8 @@
     ],
     "follow_ups": [
       "Con chi sei andato?",
-      "Cosa è successo?"
+      "Cosa è successo?",
+      "Quale frase è la più importante?"
     ]
   },
   {
@@ -547,7 +563,8 @@
     ],
     "follow_ups": [
       "Quale trasporto consigli?",
-      "Quale quartiere è più pratico?"
+      "Quale quartiere è più pratico?",
+      "Cosa cambieresti?"
     ]
   },
   {
@@ -576,7 +593,8 @@
     ],
     "follow_ups": [
       "Qual è il problema esatto?",
-      "Quale cambio chiedi?"
+      "Quale cambio chiedi?",
+      "Cos'altro potresti aggiungere?"
     ]
   },
   {
@@ -605,7 +623,8 @@
     ],
     "follow_ups": [
       "Cosa c'è la sera?",
-      "Perché ti piace questo quartiere?"
+      "Perché ti piace questo quartiere?",
+      "Quale frase è la più importante?"
     ]
   },
   {
@@ -634,7 +653,8 @@
     ],
     "follow_ups": [
       "Qual era il regalo?",
-      "Come lo userai?"
+      "Come lo userai?",
+      "Cosa cambieresti?"
     ]
   },
   {
@@ -663,7 +683,8 @@
     ],
     "follow_ups": [
       "Quali esempi dai?",
-      "Quale rete usi di più?"
+      "Quale rete usi di più?",
+      "Hai dato abbastanza dettagli o prove?"
     ]
   },
   {
@@ -692,7 +713,8 @@
     ],
     "follow_ups": [
       "Quali date ti vanno bene?",
-      "Qual è il tuo livello attuale?"
+      "Qual è il tuo livello attuale?",
+      "L'idea principale è chiara già nel primo paragrafo?"
     ]
   },
   {
@@ -721,7 +743,8 @@
     ],
     "follow_ups": [
       "Quale posto proponi?",
-      "Chi deve decidere?"
+      "Chi deve decidere?",
+      "Cosa ti chiederebbe un lettore?"
     ]
   },
   {
@@ -750,7 +773,8 @@
     ],
     "follow_ups": [
       "Quali rischi vedi?",
-      "Quale equilibrio proponi?"
+      "Quale equilibrio proponi?",
+      "Hai dato abbastanza dettagli o prove?"
     ]
   },
   {
@@ -779,7 +803,8 @@
     ],
     "follow_ups": [
       "Quali giovani leggi?",
-      "Quale esempio dai?"
+      "Quale esempio dai?",
+      "L'idea principale è chiara già nel primo paragrafo?"
     ]
   },
   {
@@ -808,7 +833,8 @@
     ],
     "follow_ups": [
       "Quali posizioni si scontrano?",
-      "Quale sintesi proponi?"
+      "Quale sintesi proponi?",
+      "Cosa ti chiederebbe un lettore?"
     ]
   },
   {
@@ -836,7 +862,8 @@
     ],
     "follow_ups": [
       "Quale testo è più solido?",
-      "Dove sono d'accordo?"
+      "Dove sono d'accordo?",
+      "Quale prova o esempio la rafforzerebbe?"
     ]
   },
   {
@@ -864,7 +891,8 @@
     ],
     "follow_ups": [
       "Quale ruolo per i genitori?",
-      "Quale limite fissare?"
+      "Quale limite fissare?",
+      "Qual è l'obiezione più forte alla tua idea principale?"
     ]
   },
   {
@@ -892,12 +920,13 @@
     ],
     "follow_ups": [
       "Quale obiezione è più forte?",
-      "Come rispondi?"
+      "Come rispondi?",
+      "Cosa hai lasciato inesplorato?"
     ]
   },
   {
     "id": "it:writing:wx22",
-    "prompt": "Analizza un testo dato: riassumi la tesi, valuta l'argomentazione e commenta lo stile.",
+    "prompt": "Analizza la tesi «i social network danne i giovani»: riassumi la posizione, valuta l'argomentazione e commenta lo stile.",
     "level": "C1-C2",
     "curated": true,
     "track": "exam",
@@ -920,7 +949,8 @@
     ],
     "follow_ups": [
       "Quali limiti rilevi?",
-      "Quale tesi è più debole?"
+      "Quale tesi è più debole?",
+      "Quale prova o esempio la rafforzerebbe?"
     ]
   },
   {
@@ -948,7 +978,8 @@
     ],
     "follow_ups": [
       "Quale punto di vista difendi?",
-      "Quali rischi per le lingue minoritarie?"
+      "Quali rischi per le lingue minoritarie?",
+      "Qual è l'obiezione più forte alla tua idea principale?"
     ]
   },
   {
@@ -976,7 +1007,8 @@
     ],
     "follow_ups": [
       "Cosa è un'opera autentica?",
-      "Quale ruolo per l'artista?"
+      "Quale ruolo per l'artista?",
+      "Cosa hai lasciato inesplorato?"
     ]
   },
   {
@@ -1004,7 +1036,8 @@
     ],
     "follow_ups": [
       "Quale oggetto preferisci?",
-      "Di che colore sono i muri?"
+      "Di che colore sono i muri?",
+      "Quale frase è la più importante?"
     ]
   },
   {
@@ -1032,7 +1065,8 @@
     ],
     "follow_ups": [
       "Dove vi incontrate?",
-      "Cosa farete insieme?"
+      "Cosa farete insieme?",
+      "Cosa cambieresti?"
     ]
   },
   {
@@ -1060,7 +1094,8 @@
     ],
     "follow_ups": [
       "Cosa hai mangiato?",
-      "Come ti senti?"
+      "Come ti senti?",
+      "Cos'altro potresti aggiungere?"
     ]
   },
   {
@@ -1088,7 +1123,8 @@
     ],
     "follow_ups": [
       "Di cosa hai bisogno prima?",
-      "Quanto tempo ci vuole?"
+      "Quanto tempo ci vuole?",
+      "Quale frase è la più importante?"
     ]
   },
   {
@@ -1116,7 +1152,8 @@
     ],
     "follow_ups": [
       "Cosa è andato storto prima?",
-      "Come è finita la giornata?"
+      "Come è finita la giornata?",
+      "Cosa cambieresti?"
     ]
   },
   {
@@ -1144,7 +1181,8 @@
     ],
     "follow_ups": [
       "Quali date ti servono?",
-      "La colazione è compresa?"
+      "La colazione è compresa?",
+      "Cos'altro potresti aggiungere?"
     ]
   },
   {
@@ -1172,7 +1210,8 @@
     ],
     "follow_ups": [
       "Cosa hai ordinato?",
-      "Ci torneresti?"
+      "Ci torneresti?",
+      "Quale frase è la più importante?"
     ]
   },
   {
@@ -1200,7 +1239,8 @@
     ],
     "follow_ups": [
       "Quanto tempo a piedi?",
-      "Cosa c'è accanto alla stazione?"
+      "Cosa c'è accanto alla stazione?",
+      "Cosa cambieresti?"
     ]
   },
   {
@@ -1228,12 +1268,13 @@
     ],
     "follow_ups": [
       "Quale obiezione rispondi?",
-      "Quale club sceglieresti?"
+      "Quale club sceglieresti?",
+      "Hai dato abbastanza dettagli o prove?"
     ]
   },
   {
     "id": "it:writing:wgx10",
-    "prompt": "Leggi un breve articolo sul sonno e riassumi i suoi tre punti principali in cento parole, senza copiare le formulazioni.",
+    "prompt": "Scrivi tre idee principali sul sonno e spiega perché ciascuna conta, in circa cento parole. Usa parole tue.",
     "level": "B1-B2",
     "curated": true,
     "track": "general",
@@ -1256,7 +1297,8 @@
     ],
     "follow_ups": [
       "Quale punto conta di più?",
-      "Cosa hai lasciato fuori?"
+      "Cosa hai lasciato fuori?",
+      "Hai dato abbastanza dettagli o prove?"
     ]
   },
   {
@@ -1284,7 +1326,8 @@
     ],
     "follow_ups": [
       "Quale risultato vuoi?",
-      "Come ti ha toccato il ritardo?"
+      "Come ti ha toccato il ritardo?",
+      "L'idea principale è chiara già nel primo paragrafo?"
     ]
   },
   {
@@ -1312,7 +1355,8 @@
     ],
     "follow_ups": [
       "Quale senso ti riporta là?",
-      "Quando ci sei stato l'ultima volta?"
+      "Quando ci sei stato l'ultima volta?",
+      "Cosa ti chiederebbe un lettore?"
     ]
   },
   {
@@ -1339,7 +1383,8 @@
     ],
     "follow_ups": [
       "Qual è il contrario più forte?",
-      "Chi sarà toccato di più?"
+      "Chi sarà toccato di più?",
+      "Quale prova o esempio la rafforzerebbe?"
     ]
   },
   {
@@ -1366,7 +1411,8 @@
     ],
     "follow_ups": [
       "Cosa hai tagliato prima?",
-      "Quale prova deve restare?"
+      "Quale prova deve restare?",
+      "Qual è l'obiezione più forte alla tua idea principale?"
     ]
   },
   {
@@ -1393,7 +1439,8 @@
     ],
     "follow_ups": [
       "Di cosa parlano davvero?",
-      "Come finisce la scena?"
+      "Come finisce la scena?",
+      "Cosa hai lasciato inesplorato?"
     ]
   },
   {
@@ -1420,7 +1467,8 @@
     ],
     "follow_ups": [
       "Dove si vede meglio il partito preso?",
-      "Quale prova manca?"
+      "Quale prova manca?",
+      "Quale prova o esempio la rafforzerebbe?"
     ]
   },
   {
@@ -1448,7 +1496,8 @@
     ],
     "follow_ups": [
       "Quando comincia il cambiamento?",
-      "Cosa devono fare gli abitanti?"
+      "Cosa devono fare gli abitanti?",
+      "L'idea principale è chiara già nel primo paragrafo?"
     ]
   }
 ]

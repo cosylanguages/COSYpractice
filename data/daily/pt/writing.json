@@ -82,6 +82,11 @@
       "Cada frase começa com maiúscula e termina com ponto final.",
       "Respondeste a todas as partes da tarefa.",
       "Verifica a ortografia das palavras do dia a dia."
+    ],
+    "follow_ups": [
+      "O que mudaria?",
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?"
     ]
   },
   {
@@ -107,6 +112,11 @@
       "Cada frase começa com maiúscula e termina com ponto final.",
       "Respondeste a todas as partes da tarefa.",
       "Verifica a ortografia das palavras do dia a dia."
+    ],
+    "follow_ups": [
+      "O que mais poderia acrescentar?",
+      "O que mudaria?",
+      "Qual é a frase mais importante?"
     ]
   },
   {
@@ -132,6 +142,11 @@
       "Cada frase começa com maiúscula e termina com ponto final.",
       "Respondeste a todas as partes da tarefa.",
       "Verifica a ortografia das palavras do dia a dia."
+    ],
+    "follow_ups": [
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?",
+      "O que mudaria?"
     ]
   },
   {
@@ -157,6 +172,11 @@
       "Cada frase começa com maiúscula e termina com ponto final.",
       "Respondeste a todas as partes da tarefa.",
       "Verifica a ortografia das palavras do dia a dia."
+    ],
+    "follow_ups": [
+      "O que mudaria?",
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?"
     ]
   },
   {
@@ -182,11 +202,16 @@
       "Cada frase começa com maiúscula e termina com ponto final.",
       "Respondeste a todas as partes da tarefa.",
       "Verifica a ortografia das palavras do dia a dia."
+    ],
+    "follow_ups": [
+      "O que mais poderia acrescentar?",
+      "O que mudaria?",
+      "Qual é a frase mais importante?"
     ]
   },
   {
     "id": "pt:writing:wx6",
-    "prompt": "Descreve uma fotografia da tua família em cinco frases: quem são, onde estão e o que estão a fazer.",
+    "prompt": "Descreve a tua família em cinco frases: quem são, onde estão e o que estão a fazer.",
     "level": "A0-A1",
     "curated": true,
     "track": "exam",
@@ -207,6 +232,11 @@
       "Cada frase começa com maiúscula e termina com ponto final.",
       "Respondeste a todas as partes da tarefa.",
       "Verifica a ortografia das palavras do dia a dia."
+    ],
+    "follow_ups": [
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?",
+      "O que mudaria?"
     ]
   },
   {
@@ -232,6 +262,11 @@
       "Deste toda a informação que a tarefa pede.",
       "Ligaste as ideias com porque, e, mas ou por isso.",
       "Começaste e terminaste a mensagem com cortesia."
+    ],
+    "follow_ups": [
+      "O que mudaria?",
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?"
     ]
   },
   {
@@ -257,6 +292,11 @@
       "Deste toda a informação que a tarefa pede.",
       "Ligaste as ideias com porque, e, mas ou por isso.",
       "Começaste e terminaste a mensagem com cortesia."
+    ],
+    "follow_ups": [
+      "O que mais poderia acrescentar?",
+      "O que mudaria?",
+      "Qual é a frase mais importante?"
     ]
   },
   {
@@ -282,6 +322,11 @@
       "Deste toda a informação que a tarefa pede.",
       "Ligaste as ideias com porque, e, mas ou por isso.",
       "Começaste e terminaste a mensagem com cortesia."
+    ],
+    "follow_ups": [
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?",
+      "O que mudaria?"
     ]
   },
   {
@@ -307,6 +352,11 @@
       "Deste toda a informação que a tarefa pede.",
       "Ligaste as ideias com porque, e, mas ou por isso.",
       "Começaste e terminaste a mensagem com cortesia."
+    ],
+    "follow_ups": [
+      "O que mais poderia acrescentar?",
+      "O que mudaria?",
+      "Qual é a frase mais importante?"
     ]
   },
   {
@@ -332,6 +382,11 @@
       "Deste toda a informação que a tarefa pede.",
       "Ligaste as ideias com porque, e, mas ou por isso.",
       "Começaste e terminaste a mensagem com cortesia."
+    ],
+    "follow_ups": [
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?",
+      "O que mudaria?"
     ]
   },
   {
@@ -357,6 +412,11 @@
       "Deste toda a informação que a tarefa pede.",
       "Ligaste as ideias com porque, e, mas ou por isso.",
       "Começaste e terminaste a mensagem com cortesia."
+    ],
+    "follow_ups": [
+      "O que mudaria?",
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?"
     ]
   },
   {
@@ -382,6 +442,11 @@
       "Cada parágrafo desenvolve uma só ideia.",
       "Deste uma razão e um exemplo para a tua opinião.",
       "Usaste conectores como no entanto, portanto e além disso."
+    ],
+    "follow_ups": [
+      "Deu detalhes ou provas suficientes?",
+      "O que lhe perguntaria um leitor?",
+      "A sua ideia principal está clara no primeiro parágrafo?"
     ]
   },
   {
@@ -407,6 +472,11 @@
       "Cada parágrafo desenvolve uma só ideia.",
       "Deste uma razão e um exemplo para a tua opinião.",
       "Usaste conectores como no entanto, portanto e além disso."
+    ],
+    "follow_ups": [
+      "A sua ideia principal está clara no primeiro parágrafo?",
+      "Deu detalhes ou provas suficientes?",
+      "O que lhe perguntaria um leitor?"
     ]
   },
   {
@@ -432,6 +502,11 @@
       "Cada parágrafo desenvolve uma só ideia.",
       "Deste uma razão e um exemplo para a tua opinião.",
       "Usaste conectores como no entanto, portanto e além disso."
+    ],
+    "follow_ups": [
+      "O que lhe perguntaria um leitor?",
+      "A sua ideia principal está clara no primeiro parágrafo?",
+      "Deu detalhes ou provas suficientes?"
     ]
   },
   {
@@ -457,6 +532,11 @@
       "Cada parágrafo desenvolve uma só ideia.",
       "Deste uma razão e um exemplo para a tua opinião.",
       "Usaste conectores como no entanto, portanto e além disso."
+    ],
+    "follow_ups": [
+      "Deu detalhes ou provas suficientes?",
+      "O que lhe perguntaria um leitor?",
+      "A sua ideia principal está clara no primeiro parágrafo?"
     ]
   },
   {
@@ -482,6 +562,11 @@
       "Cada parágrafo desenvolve uma só ideia.",
       "Deste uma razão e um exemplo para a tua opinião.",
       "Usaste conectores como no entanto, portanto e além disso."
+    ],
+    "follow_ups": [
+      "A sua ideia principal está clara no primeiro parágrafo?",
+      "Deu detalhes ou provas suficientes?",
+      "O que lhe perguntaria um leitor?"
     ]
   },
   {
@@ -507,6 +592,11 @@
       "Cada parágrafo desenvolve uma só ideia.",
       "Deste uma razão e um exemplo para a tua opinião.",
       "Usaste conectores como no entanto, portanto e além disso."
+    ],
+    "follow_ups": [
+      "O que lhe perguntaria um leitor?",
+      "A sua ideia principal está clara no primeiro parágrafo?",
+      "Deu detalhes ou provas suficientes?"
     ]
   },
   {
@@ -531,6 +621,11 @@
       "A tua posição é clara na introdução e na conclusão.",
       "Trataste um argumento contrário.",
       "O registo e o tom mantêm-se constantes."
+    ],
+    "follow_ups": [
+      "Que prova ou exemplo a reforçaria?",
+      "O que deixou por explorar?",
+      "Qual é a objeção mais forte à sua ideia principal?"
     ]
   },
   {
@@ -555,11 +650,16 @@
       "A tua posição é clara na introdução e na conclusão.",
       "Trataste um argumento contrário.",
       "O registo e o tom mantêm-se constantes."
+    ],
+    "follow_ups": [
+      "Qual é a objeção mais forte à sua ideia principal?",
+      "Que prova ou exemplo a reforçaria?",
+      "O que deixou por explorar?"
     ]
   },
   {
     "id": "pt:writing:wx21",
-    "prompt": "Sintetiza dois textos com posições opostas sobre o uso de ecrãs na infância, sem tomar partido.",
+    "prompt": "Sintetiza duas posições opostas sobre o uso de ecrãs na infância, sem tomares partido.",
     "level": "C1-C2",
     "curated": true,
     "track": "exam",
@@ -579,6 +679,11 @@
       "A tua posição é clara na introdução e na conclusão.",
       "Trataste um argumento contrário.",
       "O registo e o tom mantêm-se constantes."
+    ],
+    "follow_ups": [
+      "O que deixou por explorar?",
+      "Qual é a objeção mais forte à sua ideia principal?",
+      "Que prova ou exemplo a reforçaria?"
     ]
   },
   {
@@ -603,11 +708,16 @@
       "A tua posição é clara na introdução e na conclusão.",
       "Trataste um argumento contrário.",
       "O registo e o tom mantêm-se constantes."
+    ],
+    "follow_ups": [
+      "Que prova ou exemplo a reforçaria?",
+      "O que deixou por explorar?",
+      "Qual é a objeção mais forte à sua ideia principal?"
     ]
   },
   {
     "id": "pt:writing:wx23",
-    "prompt": "Analisa um texto dado: resume a tese, avalia a argumentação e comenta o estilo.",
+    "prompt": "Analisa a tese «as redes sociais prejudicam os jovens»: resume a posição, avalia a argumentação e comenta o estilo.",
     "level": "C1-C2",
     "curated": true,
     "track": "exam",
@@ -627,6 +737,11 @@
       "A tua posição é clara na introdução e na conclusão.",
       "Trataste um argumento contrário.",
       "O registo e o tom mantêm-se constantes."
+    ],
+    "follow_ups": [
+      "Qual é a objeção mais forte à sua ideia principal?",
+      "Que prova ou exemplo a reforçaria?",
+      "O que deixou por explorar?"
     ]
   },
   {
@@ -651,6 +766,11 @@
       "A tua posição é clara na introdução e na conclusão.",
       "Trataste um argumento contrário.",
       "O registo e o tom mantêm-se constantes."
+    ],
+    "follow_ups": [
+      "O que deixou por explorar?",
+      "Qual é a objeção mais forte à sua ideia principal?",
+      "Que prova ou exemplo a reforçaria?"
     ]
   },
   {
@@ -675,6 +795,11 @@
       "Cada frase começa com maiúscula e termina com ponto final.",
       "Respondeste a todas as partes da tarefa.",
       "Verifica a ortografia das palavras do dia a dia."
+    ],
+    "follow_ups": [
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?",
+      "O que mudaria?"
     ]
   },
   {
@@ -699,6 +824,11 @@
       "Cada frase começa com maiúscula e termina com ponto final.",
       "Respondeste a todas as partes da tarefa.",
       "Verifica a ortografia das palavras do dia a dia."
+    ],
+    "follow_ups": [
+      "O que mudaria?",
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?"
     ]
   },
   {
@@ -723,6 +853,11 @@
       "Cada frase começa com maiúscula e termina com ponto final.",
       "Respondeste a todas as partes da tarefa.",
       "Verifica a ortografia das palavras do dia a dia."
+    ],
+    "follow_ups": [
+      "O que mais poderia acrescentar?",
+      "O que mudaria?",
+      "Qual é a frase mais importante?"
     ]
   },
   {
@@ -747,6 +882,11 @@
       "Cada frase começa com maiúscula e termina com ponto final.",
       "Respondeste a todas as partes da tarefa.",
       "Verifica a ortografia das palavras do dia a dia."
+    ],
+    "follow_ups": [
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?",
+      "O que mudaria?"
     ]
   },
   {
@@ -771,6 +911,11 @@
       "Deste toda a informação que a tarefa pede.",
       "Ligaste as ideias com porque, e, mas ou por isso.",
       "Começaste e terminaste a mensagem com cortesia."
+    ],
+    "follow_ups": [
+      "O que mudaria?",
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?"
     ]
   },
   {
@@ -795,6 +940,11 @@
       "Deste toda a informação que a tarefa pede.",
       "Ligaste as ideias com porque, e, mas ou por isso.",
       "Começaste e terminaste a mensagem com cortesia."
+    ],
+    "follow_ups": [
+      "O que mais poderia acrescentar?",
+      "O que mudaria?",
+      "Qual é a frase mais importante?"
     ]
   },
   {
@@ -819,6 +969,11 @@
       "Deste toda a informação que a tarefa pede.",
       "Ligaste as ideias com porque, e, mas ou por isso.",
       "Começaste e terminaste a mensagem com cortesia."
+    ],
+    "follow_ups": [
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?",
+      "O que mudaria?"
     ]
   },
   {
@@ -843,6 +998,11 @@
       "Deste toda a informação que a tarefa pede.",
       "Ligaste as ideias com porque, e, mas ou por isso.",
       "Começaste e terminaste a mensagem com cortesia."
+    ],
+    "follow_ups": [
+      "O que mudaria?",
+      "Qual é a frase mais importante?",
+      "O que mais poderia acrescentar?"
     ]
   },
   {
@@ -867,11 +1027,16 @@
       "Cada parágrafo desenvolve uma só ideia.",
       "Deste uma razão e um exemplo para a tua opinião.",
       "Usaste conectores como no entanto, portanto e além disso."
+    ],
+    "follow_ups": [
+      "Deu detalhes ou provas suficientes?",
+      "O que lhe perguntaria um leitor?",
+      "A sua ideia principal está clara no primeiro parágrafo?"
     ]
   },
   {
     "id": "pt:writing:wgx10",
-    "prompt": "Lê um artigo curto sobre o sono e resume as suas três ideias principais em cem palavras, sem copiar as formulações.",
+    "prompt": "Escreve três ideias principais sobre o sono e explica porque é que cada uma importa, em cerca de cem palavras. Usa as tuas próprias palavras.",
     "level": "B1-B2",
     "curated": true,
     "track": "general",
@@ -891,6 +1056,11 @@
       "Cada parágrafo desenvolve uma só ideia.",
       "Deste uma razão e um exemplo para a tua opinião.",
       "Usaste conectores como no entanto, portanto e além disso."
+    ],
+    "follow_ups": [
+      "A sua ideia principal está clara no primeiro parágrafo?",
+      "Deu detalhes ou provas suficientes?",
+      "O que lhe perguntaria um leitor?"
     ]
   },
   {
@@ -915,6 +1085,11 @@
       "Cada parágrafo desenvolve uma só ideia.",
       "Deste uma razão e um exemplo para a tua opinião.",
       "Usaste conectores como no entanto, portanto e além disso."
+    ],
+    "follow_ups": [
+      "O que lhe perguntaria um leitor?",
+      "A sua ideia principal está clara no primeiro parágrafo?",
+      "Deu detalhes ou provas suficientes?"
     ]
   },
   {
@@ -939,6 +1114,11 @@
       "Cada parágrafo desenvolve uma só ideia.",
       "Deste uma razão e um exemplo para a tua opinião.",
       "Usaste conectores como no entanto, portanto e além disso."
+    ],
+    "follow_ups": [
+      "Deu detalhes ou provas suficientes?",
+      "O que lhe perguntaria um leitor?",
+      "A sua ideia principal está clara no primeiro parágrafo?"
     ]
   },
   {
@@ -962,6 +1142,11 @@
       "A tua posição é clara na introdução e na conclusão.",
       "Trataste um argumento contrário.",
       "O registo e o tom mantêm-se constantes."
+    ],
+    "follow_ups": [
+      "Qual é a objeção mais forte à sua ideia principal?",
+      "Que prova ou exemplo a reforçaria?",
+      "O que deixou por explorar?"
     ]
   },
   {
@@ -985,6 +1170,11 @@
       "A tua posição é clara na introdução e na conclusão.",
       "Trataste um argumento contrário.",
       "O registo e o tom mantêm-se constantes."
+    ],
+    "follow_ups": [
+      "O que deixou por explorar?",
+      "Qual é a objeção mais forte à sua ideia principal?",
+      "Que prova ou exemplo a reforçaria?"
     ]
   },
   {
@@ -1008,6 +1198,11 @@
       "A tua posição é clara na introdução e na conclusão.",
       "Trataste um argumento contrário.",
       "O registo e o tom mantêm-se constantes."
+    ],
+    "follow_ups": [
+      "Que prova ou exemplo a reforçaria?",
+      "O que deixou por explorar?",
+      "Qual é a objeção mais forte à sua ideia principal?"
     ]
   },
   {
@@ -1031,6 +1226,11 @@
       "A tua posição é clara na introdução e na conclusão.",
       "Trataste um argumento contrário.",
       "O registo e o tom mantêm-se constantes."
+    ],
+    "follow_ups": [
+      "Qual é a objeção mais forte à sua ideia principal?",
+      "Que prova ou exemplo a reforçaria?",
+      "O que deixou por explorar?"
     ]
   },
   {
@@ -1055,6 +1255,38 @@
       "Cada parágrafo desenvolve uma só ideia.",
       "Deste uma razão e um exemplo para a tua opinião.",
       "Usaste conectores como no entanto, portanto e além disso."
+    ],
+    "follow_ups": [
+      "O que lhe perguntaria um leitor?",
+      "A sua ideia principal está clara no primeiro parágrafo?",
+      "Deu detalhes ou provas suficientes?"
+    ]
+  },
+  {
+    "id": "pt:writing:wy1",
+    "prompt": "Escreve uma crítica breve de um livro, filme ou jogo para a revista da tua escola. Diz sobre o que é, a quem pode agradar e porquê.",
+    "topic": "school magazine review",
+    "level": "B1-B2",
+    "curated": true,
+    "track": "general",
+    "task": "Review a story or game",
+    "genre": "Review",
+    "activity": "review",
+    "audience": [
+      "young",
+      "teen"
+    ],
+    "word_min": 90,
+    "word_max": 120,
+    "write_minutes": 20,
+    "checklist": [
+      "Disseste sobre o que é, a quem pode agradar e porquê.",
+      "Deste uma opinião clara com uma razão."
+    ],
+    "follow_ups": [
+      "Deu detalhes ou provas suficientes?",
+      "O que lhe perguntaria um leitor?",
+      "A sua ideia principal está clara no primeiro parágrafo?"
     ]
   }
 ]
