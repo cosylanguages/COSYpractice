@@ -44,18 +44,18 @@
       {
         "level": "A1",
         "units": 23,
-        "lessons": 257,
-        "authored_lessons": 128,
-        "draft_lessons": 129,
+        "lessons": 180,
+        "authored_lessons": 180,
+        "draft_lessons": 0,
         "placeholder_lessons": 0,
-        "available_lessons": 257
+        "available_lessons": 180
       },
       {
         "level": "A2",
         "units": 11,
         "lessons": 141,
-        "authored_lessons": 20,
-        "draft_lessons": 121,
+        "authored_lessons": 141,
+        "draft_lessons": 0,
         "placeholder_lessons": 0,
         "available_lessons": 141
       },
@@ -63,37 +63,37 @@
         "level": "B1",
         "units": 11,
         "lessons": 120,
-        "authored_lessons": 20,
-        "draft_lessons": 100,
+        "authored_lessons": 120,
+        "draft_lessons": 0,
         "placeholder_lessons": 0,
         "available_lessons": 120
       },
       {
         "level": "B2",
-        "units": 11,
-        "lessons": 121,
-        "authored_lessons": 20,
-        "draft_lessons": 101,
+        "units": 22,
+        "lessons": 160,
+        "authored_lessons": 160,
+        "draft_lessons": 0,
         "placeholder_lessons": 0,
-        "available_lessons": 121
+        "available_lessons": 160
       },
       {
         "level": "C1",
         "units": 8,
         "lessons": 94,
-        "authored_lessons": 21,
-        "draft_lessons": 73,
+        "authored_lessons": 94,
+        "draft_lessons": 0,
         "placeholder_lessons": 0,
         "available_lessons": 94
       },
       {
         "level": "C2",
-        "units": 10,
-        "lessons": 20,
-        "authored_lessons": 20,
+        "units": 13,
+        "lessons": 65,
+        "authored_lessons": 65,
         "draft_lessons": 0,
         "placeholder_lessons": 0,
-        "available_lessons": 20
+        "available_lessons": 65
       }
     ],
     "professional": [
@@ -177,8 +177,8 @@
         "level": "A1",
         "units": 7,
         "lessons": 52,
-        "authored_lessons": 30,
-        "draft_lessons": 22,
+        "authored_lessons": 52,
+        "draft_lessons": 0,
         "placeholder_lessons": 0,
         "available_lessons": 52
       },
@@ -186,8 +186,8 @@
         "level": "A2",
         "units": 7,
         "lessons": 98,
-        "authored_lessons": 30,
-        "draft_lessons": 68,
+        "authored_lessons": 98,
+        "draft_lessons": 0,
         "placeholder_lessons": 0,
         "available_lessons": 98
       },
@@ -195,8 +195,8 @@
         "level": "B1",
         "units": 7,
         "lessons": 109,
-        "authored_lessons": 30,
-        "draft_lessons": 79,
+        "authored_lessons": 109,
+        "draft_lessons": 0,
         "placeholder_lessons": 0,
         "available_lessons": 109
       },
@@ -204,8 +204,8 @@
         "level": "B2",
         "units": 7,
         "lessons": 63,
-        "authored_lessons": 30,
-        "draft_lessons": 33,
+        "authored_lessons": 63,
+        "draft_lessons": 0,
         "placeholder_lessons": 0,
         "available_lessons": 63
       },
@@ -213,8 +213,8 @@
         "level": "C1",
         "units": 7,
         "lessons": 60,
-        "authored_lessons": 30,
-        "draft_lessons": 30,
+        "authored_lessons": 60,
+        "draft_lessons": 0,
         "placeholder_lessons": 0,
         "available_lessons": 60
       },
