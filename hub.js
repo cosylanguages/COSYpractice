@@ -808,7 +808,7 @@
             const isSelectedInMore = comingSoonLangs.some(l => l.code === selectedLang);
 
             let html = activeLangs.map(l =>
-                `<div class="lang-pill ${l.code === selectedLang ? 'active' : ''}" data-value="${l.code}">${l.icon || l.flag || ''} ${l.native}</div>`
+                `<div class="lang-pill ${l.code === selectedLang ? 'active' : ''}" data-value="${l.code}">${l.badge || l.icon || l.flag || ''} ${l.native}</div>`
             ).join('');
 
             if (comingSoonLangs.length) {
@@ -817,7 +817,7 @@
                     <select id="more-lang-select" class="lang-more-select" aria-label="More Languages (Coming Soon)">
                         <option value="" disabled ${!isSelectedInMore ? 'selected' : ''}>🌐 Other Languages...</option>
                         ${comingSoonLangs.map(l => {
-                            const flagText = l.flag && !l.flag.startsWith('<') ? l.flag : l.code.toUpperCase();
+                            const flagText = l.badge || l.icon || (l.flag && !l.flag.startsWith('<') ? l.flag : l.code.toUpperCase());
                             return `<option value="${l.code}" ${l.code === selectedLang ? 'selected' : ''}>${flagText} ${l.native} (${l.name})</option>`;
                         }).join('')}
                     </select>
