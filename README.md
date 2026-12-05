@@ -18,7 +18,15 @@ Lesson content is dynamically integrated from **COSYdata** and **COSYplatform**:
 - `taxonomy/vocab-confusion-pairs.json`, `taxonomy/grammar-confusion-pairs.json` and `taxonomy/french-grammar-confusion-pairs.json` from **COSYdata**. `js/taxonomy.js` loads the vocabulary taxonomy at start-up; the grammar taxonomies are metadata for data tooling and future content, while the curated grammar banks in `data/` supply the questions. The vocabulary file supplies the 273 pair options in the category picker; a pair is selected as `pair:<id>` and `js/shared.js` filters the COSYdata vocabulary pool to the two terms.
 - Grammar lessons and curriculum from **COSYplatform**; CCQ and phonology reference from **COSYmanuals** (loaded at runtime from `https://cosylanguages.github.io/COSYmanuals/data/grammar/reference/`)
 - The exercise engine and SRS store live in `_engine/`; shared practice helpers (speech, vocabulary filtering, theme matching) live in `js/shared.js`. They depend on practice runtime globals (`vocabularyData`, `getLevelCode`, theme helpers), so they stay practice-owned until COSYtools exposes a shared JS module.
-- There are no bundled per-level drill datasets. Vocabulary and grammar sessions are generated at runtime from COSYdata entries, plus the curated grammar banks in `data/grammar_confusion_pairs.js` and `data/french_grammar_confusion_pairs.js`.
+- Vocabulary and grammar sessions are generated at runtime from COSYdata entries, plus the curated grammar banks in `data/grammar_confusion_pairs.js` and `data/french_grammar_confusion_pairs.js`. Greek B1 also has a committed lesson-aligned set in `data/greek_b1_lesson_exercises.js`.
+
+### Greek B1 lesson exercises
+`data/greek_b1_lesson_exercises.js` maps the 65 Greek B1 lessons to 260 practice
+questions: three cloze questions taken from each lesson's reading examples and one
+grammar question from the lesson's B1 grammar topic. The grammar picker shows the
+65 lessons grouped by unit when Greek B1 is selected. Regenerate the file with
+`python3 scripts/build-greek-b1-exercises.py` after changing a lesson, and validate
+it with `node scripts/test-greek-b1-exercises.js`.
 
 ### Repository boundaries
 | Content | Owner |

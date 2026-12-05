@@ -14,6 +14,7 @@ if (!root) {
 const files = [
   'data/grammar_confusion_pairs.js',
   'data/french_grammar_confusion_pairs.js',
+  'data/greek_b1_lesson_exercises.js',
   'types/vocabulary/vocabulary.js'
 ];
 const prefix = 'https://cosylanguages.github.io/COSYmanuals/';

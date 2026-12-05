@@ -302,6 +302,28 @@
                             (lvlVal === 'advanced' || lvlVal === 'c1') ? 'c1' :
                             (lvlVal === 'proficiency' || lvlVal === 'c2') ? 'c2' : 'all';
 
+            if (selectedLang === 'el' && normLvl === 'b1' && window.COSY_GREEK_B1_LESSONS) {
+                themeSelect.innerHTML = '<option value="all">Όλα τα μαθήματα B1</option>';
+                const units = {};
+                window.COSY_GREEK_B1_LESSONS.forEach(lesson => {
+                    (units[lesson.unit] = units[lesson.unit] || []).push(lesson);
+                });
+                Object.keys(units).forEach(unit => {
+                    const group = document.createElement('optgroup');
+                    group.label = unit;
+                    units[unit].forEach(lesson => {
+                        const opt = document.createElement('option');
+                        opt.value = lesson.id;
+                        opt.textContent = lesson.title;
+                        group.appendChild(opt);
+                    });
+                    themeSelect.appendChild(group);
+                });
+                updateSubThemes();
+                updateHandoffLinks();
+                return;
+            }
+
             themeSelect.innerHTML = '<option value="all">All Grammar Categories</option>';
 
             const pairsData = window.COSY_GRAMMAR_CONFUSION_PAIRS || {};
@@ -883,6 +905,7 @@
         const normUnderscore = lower.replace(/-/g, '_');
         if (lower === 'uncategorized' || lower === 'uncategorised') return true;
         if (lower === 'to_be' || lower === 'to-be') return true;
+        if (window.COSY_GREEK_B1_LESSON_SETS && window.COSY_GREEK_B1_LESSON_SETS[t]) return true;
 
         if (window.COSY_GRAMMAR_CONFUSION_PAIRS) {
             const allPairs = Object.values(window.COSY_GRAMMAR_CONFUSION_PAIRS).flat().map(p => p.id.toLowerCase());
@@ -1064,10 +1087,15 @@
                 }
             }
         } else if (isGrammarCat && theme !== 'all') {
-            const bank = (lang === 'fr') ? window.COSY_FRENCH_GRAMMAR_CONFUSION_PAIRS : window.COSY_GRAMMAR_CONFUSION_PAIRS;
-            const norm = v => String(v || '').toLowerCase().replace(/-/g, '_');
-            const wanted = norm(theme);
-            const match = Object.values(bank || {}).flat().find(p => norm(p.id) === wanted || norm(p.label) === wanted);
+            let match = null;
+            if (lang === 'el' && window.COSY_GREEK_B1_LESSON_SETS && window.COSY_GREEK_B1_LESSON_SETS[theme]) {
+                match = { id: theme };
+            } else {
+                const bank = (lang === 'fr') ? window.COSY_FRENCH_GRAMMAR_CONFUSION_PAIRS : window.COSY_GRAMMAR_CONFUSION_PAIRS;
+                const norm = v => String(v || '').toLowerCase().replace(/-/g, '_');
+                const wanted = norm(theme);
+                match = Object.values(bank || {}).flat().find(p => norm(p.id) === wanted || norm(p.label) === wanted);
+            }
             // A theme from another language's bank must not produce an empty session.
             theme = match ? match.id : 'all';
             subtheme = '';

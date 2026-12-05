@@ -226,9 +226,34 @@
 
             let modularItems = [];
 
-            // Curated grammar items: English and French confusion-pair banks bundled with practice.
+            // Greek B1 grammar sessions use the 65 lesson sets, not the English bank.
             const isFrench = (langKey === 'FR' || (lang || '').toLowerCase() === 'fr');
-            const pairsData = isFrench ? window.COSY_FRENCH_GRAMMAR_CONFUSION_PAIRS : window.COSY_GRAMMAR_CONFUSION_PAIRS;
+            const isGreek = (langKey === 'EL' || (lang || '').toLowerCase() === 'el');
+            const greekSets = window.COSY_GREEK_B1_LESSON_SETS;
+            if (isGreek && greekSets && normLvl === 'b1' && (!theme || theme === 'all' || greekSets[theme])) {
+                const selected = (!theme || theme === 'all')
+                    ? Object.values(greekSets)
+                    : [greekSets[theme]];
+                const lessonQuestions = selected.flatMap(set => set.questions.map(item => ({
+                    form: item.type || 'cloze',
+                    type: item.type || 'cloze',
+                    q: item.q,
+                    sentence: item.sentence || item.q,
+                    opts: item.opts,
+                    ans: item.ans,
+                    level: item.level || 'b1',
+                    theme: item.theme || set.id,
+                    ruleHint: item.ruleHint,
+                    practice_links: item.practice_links,
+                    item: { word: set.id, ruleHint: item.ruleHint, practice_links: item.practice_links }
+                })));
+                if (lessonQuestions.length) return lessonQuestions;
+            }
+
+            // Curated grammar items: English and French confusion-pair banks bundled with practice.
+            const pairsData = isFrench ? window.COSY_FRENCH_GRAMMAR_CONFUSION_PAIRS
+                : isGreek ? null
+                : window.COSY_GRAMMAR_CONFUSION_PAIRS;
 
             if (modularItems.length === 0 && pairsData) {
                 if (normLvl !== 'all' && pairsData[normLvl]) {
@@ -457,8 +482,13 @@
 
         const norm = v => (v || '').toLowerCase().replace(/-/g, '_');
         const normalizedLevel = level !== 'all' ? norm(level) : 'all';
+        const useGreekLessonSets = (cat === 'Grammar' || cat === 'grammar')
+            && l === 'el'
+            && normalizedLevel === 'b1'
+            && window.COSY_GREEK_B1_LESSON_SETS
+            && (!theme || theme === 'all' || window.COSY_GREEK_B1_LESSON_SETS[theme]);
 
-        if (cat === 'Vocabulary' || cat === 'Grammar' || cat === 'vocab' || cat === 'grammar' || cat === 'vocabulary') {
+        if (!useGreekLessonSets && (cat === 'Vocabulary' || cat === 'Grammar' || cat === 'vocab' || cat === 'grammar' || cat === 'vocabulary')) {
             const uiCat = (cat === 'vocab' || cat === 'Vocabulary' || cat === 'vocabulary') ? 'Vocabulary' : 'Grammar';
 
             pool = window.gameUtils.getVocabPool(l, level, theme, subTheme || 'all', { excludeExtra: true });

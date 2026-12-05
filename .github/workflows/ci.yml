@@ -46,6 +46,12 @@ jobs:
       - name: Test confusion-pair data loading
         run: node scripts/test-pair-loader.js
 
+      - name: Test Greek B1 lesson exercises
+        run: node scripts/test-greek-b1-exercises.js
+
+      - name: Test Greek B1 practice integration
+        run: node scripts/test-greek-b1-practice.js
+
       - name: Check local asset references
         run: node scripts/check-local-refs.js
 
