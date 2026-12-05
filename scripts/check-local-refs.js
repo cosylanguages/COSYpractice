@@ -30,12 +30,12 @@ function cleanRef(ref) {
 }
 
 function resolveRef(file, ref) {
+  const rootRelative = ref.startsWith(SITE_BASE) || ref.startsWith('/');
   let local = ref;
   if (local.startsWith(SITE_BASE)) {
     local = local.slice(SITE_BASE.length);
   }
-  const rootRelative = local.startsWith('/');
-  if (rootRelative) local = local.replace(/^\/+/, '');
+  if (local.startsWith('/')) local = local.replace(/^\/+/, '');
   const base = rootRelative ? ROOT : path.dirname(file);
   const abs = path.resolve(base, local);
   if (abs !== ROOT && !abs.startsWith(ROOT + path.sep)) return null;
