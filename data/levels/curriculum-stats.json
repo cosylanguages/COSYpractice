@@ -175,12 +175,12 @@
     "spoken": [
       {
         "level": "A1",
-        "units": 7,
-        "lessons": 52,
-        "authored_lessons": 52,
+        "units": 8,
+        "lessons": 49,
+        "authored_lessons": 49,
         "draft_lessons": 0,
         "placeholder_lessons": 0,
-        "available_lessons": 52
+        "available_lessons": 49
       },
       {
         "level": "A2",
@@ -193,30 +193,30 @@
       },
       {
         "level": "B1",
-        "units": 7,
-        "lessons": 109,
-        "authored_lessons": 109,
+        "units": 24,
+        "lessons": 306,
+        "authored_lessons": 306,
         "draft_lessons": 0,
         "placeholder_lessons": 0,
-        "available_lessons": 109
+        "available_lessons": 306
       },
       {
         "level": "B2",
-        "units": 7,
-        "lessons": 63,
-        "authored_lessons": 63,
+        "units": 9,
+        "lessons": 69,
+        "authored_lessons": 69,
         "draft_lessons": 0,
         "placeholder_lessons": 0,
-        "available_lessons": 63
+        "available_lessons": 69
       },
       {
         "level": "C1",
-        "units": 7,
-        "lessons": 60,
-        "authored_lessons": 60,
+        "units": 23,
+        "lessons": 75,
+        "authored_lessons": 75,
         "draft_lessons": 0,
         "placeholder_lessons": 0,
-        "available_lessons": 60
+        "available_lessons": 75
       },
       {
         "level": "C2",
