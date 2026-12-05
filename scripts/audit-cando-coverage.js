@@ -21,7 +21,10 @@ let drafts = 0;
 let placeholders = 0;
 
 function isPlaceholder(lesson) {
-  return lesson.status === 'needs_review' && lesson.source === 'ported-from-legacy';
+  if (lesson.status === 'needs_review' && lesson.source === 'ported-from-legacy') return true;
+  // Shell lessons carry only identity metadata and no teachable content yet.
+  const fields = Object.keys(lesson).filter(key => lesson[key] !== undefined && lesson[key] !== null && lesson[key] !== '');
+  return fields.every(key => key === 'lesson' || key === 'title' || key === 'type');
 }
 
 function isDraft(lesson) {
