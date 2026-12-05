@@ -27,8 +27,8 @@ const day = new Date(2026, 10, 18); // 18 Nov 2026
 (async () => {
     await test('prompt bands: beginners alternate, B and C are single bands', () => {
         const s = load();
-        assert.deepStrictEqual(Array.from(s.promptBands('a', 0)), ['a0-a1', 'a2']);
-        assert.deepStrictEqual(Array.from(s.promptBands('a', 1)), ['a2', 'a0-a1']);
+        assert.deepStrictEqual(Array.from(s.promptBands('a', 0)), ['a1', 'a2']);
+        assert.deepStrictEqual(Array.from(s.promptBands('a', 1)), ['a2', 'a1']);
         assert.deepStrictEqual(Array.from(s.promptBands('b', 5)), ['b1-b2']);
         assert.deepStrictEqual(Array.from(s.promptBands('c', 5)), ['c1-c2']);
     });
@@ -51,9 +51,9 @@ const day = new Date(2026, 10, 18); // 18 Nov 2026
 
     await test('calendar cards: preferred levels, nearest published level, nothing', () => {
         const s = load();
-        const fr = { A0: { word: 'a0' }, A2: { word: 'a2' } };
-        assert.strictEqual(s.pickCalendarCard(fr, 'a', 0).word, 'a0');
-        assert.strictEqual(s.pickCalendarCard(fr, 'a', 1).word, 'a0');            // A1 preferred but not published: A0
+        const fr = { A1: { word: 'a1' }, A2: { word: 'a2' } };
+        assert.strictEqual(s.pickCalendarCard(fr, 'a', 0).word, 'a1');
+        assert.strictEqual(s.pickCalendarCard(fr, 'a', 1).word, 'a1');            // A1 preferred but not published: A1
         assert.strictEqual(s.pickCalendarCard(fr, 'b', 0).word, 'a2');            // nearest to B1 is A2
         assert.strictEqual(s.pickCalendarCard({ B1: { word: 'b1' }, B2: { word: 'b2' } }, 'b', 1).word, 'b2');
         assert.strictEqual(s.pickCalendarCard({}, 'a', 0), null);
@@ -109,12 +109,12 @@ const day = new Date(2026, 10, 18); // 18 Nov 2026
     });
 
     await test('vocabulary card: emoji, article (no space after l\'), definition and example', () => {
-        const day1 = { A0: { word: 'orage', article: "l'", definition: 'Pluie et tonnerre.', example: "Un grand orage a éclaté.", emoji: '⛈️' } };
+        const day1 = { A1: { word: 'orage', article: "l'", definition: 'Pluie et tonnerre.', example: "Un grand orage a éclaté.", emoji: '⛈️' } };
         const c = load().buildChallenge('vocabulary', { day: day1, slot: 'word' }, 'a', 0);
         assert.strictEqual(c.prompt, "⛈️ l'orage: Pluie et tonnerre.");
         assert.strictEqual(c.micro.example, 'Un grand orage a éclaté.');
         assert.strictEqual(c.title, 'Word of the day');
-        const la = load().buildChallenge('vocabulary', { day: { A0: { word: 'gare', article: 'la', definition: 'x' } }, slot: 'word' }, 'a', 0);
+        const la = load().buildChallenge('vocabulary', { day: { A1: { word: 'gare', article: 'la', definition: 'x' } }, slot: 'word' }, 'a', 0);
         assert.strictEqual(la.prompt, 'la gare: x');
     });
 
@@ -137,7 +137,7 @@ const day = new Date(2026, 10, 18); // 18 Nov 2026
 
     await test('loadData: vocabulary reads the word calendar for the local date', async () => {
         const s = load(); const urls = [];
-        const f = async (u) => { urls.push(u); return { ok: true, json: async () => ({ days: { '2026-11-18': { A0: { word: 'x' } } } }) }; };
+        const f = async (u) => { urls.push(u); return { ok: true, json: async () => ({ days: { '2026-11-18': { A1: { word: 'x' } } } }) }; };
         const d = await s.loadData('fr', 'vocabulary', day, f);
         assert.strictEqual(d.slot, 'word');
         assert.ok(urls[0].endsWith('/COSYdata/daily/fr/calendar/word/2026-11.json'));

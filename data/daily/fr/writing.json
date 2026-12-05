@@ -62,7 +62,7 @@
   {
     "id": "fr:writing:c1",
     "prompt": "Écrivez trois phrases simples pour décrire votre journée type.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELF A1",
@@ -92,7 +92,7 @@
   {
     "id": "fr:writing:c2",
     "prompt": "Rédigez une courte liste de vos cinq activités préférées du week-end.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELF A1",
@@ -305,7 +305,7 @@
   {
     "id": "fr:writing:wx1",
     "prompt": "Remplissez une fiche d'inscription à un cours de français : nom, prénom, nationalité, âge, adresse et langue maternelle.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELF A1",
@@ -335,7 +335,7 @@
   {
     "id": "fr:writing:wx2",
     "prompt": "Vous êtes en vacances. Écrivez une carte postale à un ami : où vous êtes, avec qui, quel temps il fait et ce que vous avez visité.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELF A1",
@@ -365,7 +365,7 @@
   {
     "id": "fr:writing:wx3",
     "prompt": "Écrivez un message à votre voisin : vous partez ce week-end, demandez-lui d'arroser vos plantes et dites-lui où est la clé.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELF A1",
@@ -395,7 +395,7 @@
   {
     "id": "fr:writing:wx4",
     "prompt": "Décrivez votre famille en cinq phrases : qui elle est, où elle est et ce qu'elle fait.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELF A1",
@@ -425,7 +425,7 @@
   {
     "id": "fr:writing:wx5",
     "prompt": "Présentez-vous en cinq phrases : votre nom, votre âge, votre travail ou vos études, votre ville et ce que vous aimez faire.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELF A1",
@@ -455,7 +455,7 @@
   {
     "id": "fr:writing:wx6",
     "prompt": "Écrivez une invitation pour votre anniversaire : le jour, l'heure, le lieu et ce que vos amis doivent apporter.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELF A1",
@@ -1033,7 +1033,7 @@
   {
     "id": "fr:writing:wgx1",
     "prompt": "Décrivez votre chambre en cinq phrases : ce qu'il y a, où sont les objets et ce que vous préférez.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Décrire ma chambre",
@@ -1062,7 +1062,7 @@
   {
     "id": "fr:writing:wgx2",
     "prompt": "Écrivez un message à un ami pour lui proposer de vous retrouver après les cours. Dites quand, où et ce que vous ferez.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Message à un ami",
@@ -1091,7 +1091,7 @@
   {
     "id": "fr:writing:wgx3",
     "prompt": "Écrivez trois phrases sur aujourd'hui : ce que vous avez fait, ce que vous avez mangé et comment vous vous sentez.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Trois phrases sur ma journée",
@@ -1120,7 +1120,7 @@
   {
     "id": "fr:writing:wgx4",
     "prompt": "Écrivez quatre courtes instructions pour préparer un thé. Commencez chaque phrase par un verbe à l'infinitif.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Donner des instructions",

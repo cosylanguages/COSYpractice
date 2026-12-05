@@ -230,8 +230,8 @@
   };
 
   var LEVEL_BY_PREFIX = {
-    a0: 'starter',
-    a0_a1: 'starter',
+    a1: 'starter',
+    a1: 'starter',
     a1: 'starter',
     a2: 'elementary',
     b1: 'intermediate',

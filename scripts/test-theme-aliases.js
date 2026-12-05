@@ -77,7 +77,7 @@ function checkEntry(raw, file, theme, subTheme) {
   assert.strictEqual(entry.sub_theme, subTheme, JSON.stringify(raw) + ' @ ' + file);
 }
 
-checkEntry({ theme: 'daily_verbs' }, 'a0_a1/daily_verbs.json', 'actions', 'daily_routines');
+checkEntry({ theme: 'daily_verbs' }, 'a1/daily_verbs.json', 'actions', 'daily_routines');
 checkEntry({}, 'a2/work.json', 'work', 'general');
 checkEntry({}, 'b1/idiom.json', 'uncategorized', '');
 checkEntry({ theme: 'general', sub_theme: 'professions_jobs' }, 'a2/work.json', 'work', 'professions_jobs');
@@ -135,7 +135,7 @@ assert.deepStrictEqual(
   helpers.rawKeysForCategory('to_be', { to_be: ['en:x'], grammar: ['en:y'] }),
   ['to_be']
 );
-assert.strictEqual(helpers.levelIdForFile('a0_a1/food.json'), 'starter');
+assert.strictEqual(helpers.levelIdForFile('a1/food.json'), 'starter');
 assert.strictEqual(helpers.levelIdForFile('c2/work.json'), 'proficiency');
 
 console.log('theme-aliases: all checks passed');

@@ -7,7 +7,7 @@ const path = require('path');
 
 const root = path.join(__dirname, '..', 'data', 'daily');
 const BANDS = {
-  'A0-A1': /A0|A1/,
+  'A1': /A1|A1/,
   A2: /A2/,
   'B1-B2': /B1|B2/,
   'C1-C2': /C1|C2/,

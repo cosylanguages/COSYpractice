@@ -14,7 +14,7 @@ fit — that is what the native-speaker pass is for.
 - No prompt is written in the wrong script.
 - No English prompt text leaks into the non-English files.
 - Coverage floors are met in every language and band.
-- A0-A1 follow-ups are generally short and concrete.
+- A1 follow-ups are generally short and concrete.
 - English, French, Russian, German, Spanish and Breton already use the
   self-practice version of `gx2` ("Think of a person you know well"), not the
   partner-interview version.
@@ -25,8 +25,8 @@ Fixed in this pass:
 
 - **P1 — writing follow-ups.** 236 cards now use genre-specific questions
   instead of the generic trio: 180 in the nine languages (all 20 cards per
-  language are A0-A1/A2), 25 French B1-B2 cards, 30 French C1-C2 cards and
-  one English A0-A1 card. No two user-facing cards in the same band share the
+  language are A1/A2), 25 French B1-B2 cards, 30 French C1-C2 cards and
+  one English A1 card. No two user-facing cards in the same band share the
   same three questions.
 - **P2 — self-practice.** `gx2` is now a solo task in Italian, Greek,
   Portuguese, Armenian, Georgian, Tatar, Bashkir and Chuvash. `x5` is a solo
@@ -35,7 +35,7 @@ Fixed in this pass:
 - **P3 — missing pictures.** Chuvash `x1`/`x2` no longer reference pictures,
   and the `x1`/`x2` topic labels were corrected in all six languages.
 - **P4 — partial.** English `c45`/`c46` follow-ups were fixed; `c63` and
-  Spanish `c38` no longer imply a picture. The long A0-A1 prompts in
+  Spanish `c38` no longer imply a picture. The long A1 prompts in
   `hy:speaking:x2` and `br:speaking:x2`/`gx1` are still long.
 - **P5 — duplicates.** The advertising discussion, café role-play,
   self-introduction and documentary-review pairs are differentiated. No two
@@ -54,21 +54,21 @@ Still open:
   written by a non-native reviewer. They need a native check, especially in
   Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton.
 - **Hidden bands.** The nine languages still carry the old generic trio on
-  B1-B2/C1-C2 cards. Those bands are outside the A0-A2 ceilings today; if a
+  B1-B2/C1-C2 cards. Those bands are outside the A1-A2 ceilings today; if a
   ceiling opens, run the same pass for those bands.
 
 ## Priority summary
 
 | Priority | Issue | Languages | Cards |
 |---|---|---|---|
-| P1 | The same three generic writing follow-ups (fixed) | hy, ka, tt, ba, cv, br, de, es, pt | 20 each, all A0-A2 and user-facing |
+| P1 | The same three generic writing follow-ups (fixed) | hy, ka, tt, ba, cv, br, de, es, pt | 20 each, all A1-A2 and user-facing |
 | P1 | French writing uses one follow-up trio (fixed) | fr | 25 B1-B2 + 30 C1-C2 |
 | P2 | `gx2` interviewed a partner (fixed) | it, el, pt, hy, ka, tt, ba, cv | 8 |
 | P2 | `x5` was a group decision task (fixed) | hy, ka, tt, ba, cv, br | 6 |
 | P2 | `gy1` / `gy2` assumed a friend (fixed) | hy, ka, tt, ba, cv, br | 12 |
 | P3 | Chuvash `x1` / `x2` referred to missing pictures (fixed) | cv | 2 |
 | P3 | `x1` / `x2` topic labels said "picture" (fixed) | hy, ka, tt, ba, cv, br | 12 |
-| P4 | A0-A1 prompts too long or multi-part (partly fixed) | en, hy, br | 5 |
+| P4 | A1 prompts too long or multi-part (partly fixed) | en, hy, br | 5 |
 | P4 | Follow-up did not fit the prompt (fixed) | en | 2 |
 | P5 | Near-duplicate prompts (fixed) | en, fr, it, el, ru, de, es, pt, ba, cv, hy, ka, tt | see below |
 | P6 | B1-B2 cards tagged `young` with adult topics (fixed) | en, fr, it, el, ru | see below |
@@ -85,7 +85,7 @@ These cards carry the same three meta-questions:
 - "Which sentence is the most important?"
 
 Card IDs: `wx1`–`wx12` and `wgx1`–`wgx8` (20 cards per language). All 20 are
-A0-A1 or A2 (10 + 10), so every one is user-facing in these languages.
+A1 or A2 (10 + 10), so every one is user-facing in these languages.
 
 | Language | "What else could you add?" | "What would you change?" | "Which sentence is most important?" |
 |---|---|---|---|
@@ -102,13 +102,13 @@ A0-A1 or A2 (10 + 10), so every one is user-facing in these languages.
 Why this matters: these are editing questions, not expansion questions. A
 learner writing about "my ideal day" is asked "Which sentence is most
 important?" instead of "Who would you spend the day with?" or "Why is that day
-ideal for you?". The trio is also identical across levels, so an A0-A1 learner
+ideal for you?". The trio is also identical across levels, so an A1 learner
 and a C1-C2 learner get the same prompts.
 
 Recommended shape for each card: two content questions and one structure
 question, for example:
 
-- A0-A1 "my ideal day": Who would you spend it with? What would you do first?
+- A1 "my ideal day": Who would you spend it with? What would you do first?
   Which sentence tells the reader most about you?
 - A2 "a complaint email": What exactly went wrong? What result do you want?
   Which opening sentence makes your complaint clear?
@@ -184,7 +184,7 @@ you will eat or bring, and when you will meet."
 ### Other partner or audience assumptions
 
 - `de:speaking:p2` (B1-B2): "Sprechen Sie Ihre Partnerin an…" — hidden by the
-  German A0-A2 ceiling, but rewrite if German B1-B2 opens.
+  German A1-A2 ceiling, but rewrite if German B1-B2 opens.
 - `en:writing:wx28`, `en:writing:wx38`: "responds to a classmate's point" /
   "engages with a classmate's point". A learner can invent the classmate, but
   "a common objection" is cleaner for self-practice.
@@ -236,7 +236,7 @@ Update the labels to "room objects" and "short story" after the prompt rewrite.
 
 ## P4 — level fit
 
-### A0-A1 prompts that are long or multi-part
+### A1 prompts that are long or multi-part
 
 - `en:speaking:c45` — 35 words, table description plus three prepositions.
 - `en:speaking:c46` — 35 words, story with three story elements.
@@ -244,7 +244,7 @@ Update the labels to "room objects" and "short story" after the prompt rewrite.
 - `br:speaking:x2` — 35 words, present-tense story with three questions.
 - `br:speaking:gx1` — 36 words, comparison plus three questions.
 
-These can stay at A0-A1 if the follow-ups carry the detail, but a native
+These can stay at A1 if the follow-ups carry the detail, but a native
 reviewer should consider splitting them into two shorter prompts or moving
 them to A2.
 
@@ -281,7 +281,7 @@ the same three follow-ups.
 Russian `g11` / `g19` were already different (advertising vs monuments).
 The `g19` card in the four languages is now a tourism-limits discussion.
 
-### Café role-play duplicates at A0-A1
+### Café role-play duplicates at A1
 
 - `it:speaking:c14` / `it:speaking:c55`
 - `ru:speaking:c14` / `ru:speaking:c55`
@@ -294,7 +294,7 @@ The `g19` card in the four languages is now a tourism-limits discussion.
 One café task per language was kept; the other became a pharmacy, ticket
 office, post office, clothes shop or station task.
 
-### Self-introduction duplicates at A0-A1
+### Self-introduction duplicates at A1
 
 - `el:speaking:c1` / `el:speaking:c9`
 
@@ -312,7 +312,7 @@ self-introduction.
 
 The general `wgx16` card in the five languages became a book review; the
 Russian `wgx16` became a review of a documentary the learner has seen. For
-Armenian, Georgian, Tatar, Bashkir and Chuvash this was hidden by the A0-A2
+Armenian, Georgian, Tatar, Bashkir and Chuvash this was hidden by the A1-A2
 ceiling; for Russian it was exposed.
 
 ## P6 — B1-B2 cards tagged `young` with adult topics
@@ -382,24 +382,24 @@ section above are no longer open.
 - `br:writing`: generic follow-up trio.
 - `br:speaking:x1`, `x2`: topic labels mention pictures.
 - `br:speaking:x5`, `gy1`, `gy2`: group/friend tasks.
-- `br:speaking:x2`, `gx1`: long A0-A1 prompts.
+- `br:speaking:x2`, `gx1`: long A1 prompts.
 - `br:speaking:gx2` is already self-practice — good.
 
 ### German
 
-- `de:writing`: generic follow-up trio (12 user-facing cards at A0-A2).
-- `de:speaking:p2`: partner role-play, hidden by the A0-A2 ceiling.
+- `de:writing`: generic follow-up trio (12 user-facing cards at A1-A2).
+- `de:speaking:p2`: partner role-play, hidden by the A1-A2 ceiling.
 - `de:speaking:c6` / `c39`: café duplicate.
 
 ### Spanish
 
-- `es:writing`: generic follow-up trio (12 user-facing cards at A0-A2).
+- `es:writing`: generic follow-up trio (12 user-facing cards at A1-A2).
 - `es:speaking:c6` / `c41`: café duplicate.
 - `es:speaking:c38`: "Imagine una foto…" — clarify that no photo is shown.
 
 ### Portuguese
 
-- `pt:writing`: generic follow-up trio (12 user-facing cards at A0-A2).
+- `pt:writing`: generic follow-up trio (12 user-facing cards at A1-A2).
 - `pt:speaking:gx2`: partner interview.
 - `pt:speaking:c6` / `c40`: café duplicate.
 
@@ -435,7 +435,7 @@ section above are no longer open.
 
 ### English
 
-- `en:speaking:c45`, `c46`: A0-A1 length and follow-up mismatch.
+- `en:speaking:c45`, `c46`: A1 length and follow-up mismatch.
 - `en:speaking:g11` / `g19`: duplicate advertising prompt.
 - `en:speaking:c63`: clarify imagination, not a picture.
 - `en:writing:wx28`, `wx38`: "classmate's point" assumption.

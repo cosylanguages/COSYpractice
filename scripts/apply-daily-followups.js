@@ -32,7 +32,7 @@ const KW = {
 
 const BAND = (level) => {
   const l = String(level || '').toLowerCase();
-  if (l.includes('a0') || l.includes('a1') || (l.includes('a2') && !l.includes('b2'))) return 'beginner';
+  if (l.includes('a1') || l.includes('a1') || (l.includes('a2') && !l.includes('b2'))) return 'beginner';
   if (l.includes('c1') || l.includes('c2')) return 'advanced';
   return 'intermediate';
 };

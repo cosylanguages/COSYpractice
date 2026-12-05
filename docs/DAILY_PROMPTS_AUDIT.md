@@ -21,7 +21,7 @@ node scripts/apply-daily-followups.js   # idempotent top-up from the question ba
 | Fewer than three follow-up questions | 1,632 curated cards (948 speaking, 684 writing) | The conversation stops after one answer; writing cards had no extension at all |
 | Prompts that require an image, photo, chart, passage or lecture | 90+ cards | The learner cannot start: the material is not in the strip and there are no links |
 | Prompts that require a partner, examiner or second person | 25+ cards | The learner has nobody to talk to |
-| A0-A1 prompts using past simple or conditionals | 16 cards | The grammar is A2, not beginner |
+| A1 prompts using past simple or conditionals | 16 cards | The grammar is A2, not beginner |
 | Adult-only topics tagged for young learners | 25 cards | A child receives work, tax, salary or compulsory-voting material |
 | Age coverage at B1-B2 | 1 `young` card in 9 languages | The same card rotates every day for a child |
 | Checklist reused across genres | Most writing cards | A report is told to "start and finish politely"; a scene is told to state a counterargument |
@@ -71,7 +71,7 @@ useful: last birthday, yesterday's food, a postcard about yesterday. Where the l
 was the only problem, the card moved to A2. Where the exam label pinned it to A1 (the
 English numbers-and-prices card), the prompt was rewritten in the present.
 
-Two replacement A0-A1 cards were added to keep the coverage floor after the retagging:
+Two replacement A1 cards were added to keep the coverage floor after the retagging:
 `en:writing:wy0` and `de:speaking:y0`.
 
 ### 4. Age tagging and the switcher
@@ -85,12 +85,12 @@ Coverage by age is now:
 
 | Band | Children (`young`) | Teens | Adults | Seniors |
 |---|---|---|---|---|
-| A0-A1 | every language | every language | every language | every language |
+| A1 | every language | every language | every language | every language |
 | A2 | every language | every language | every language | every language |
 | B1-B2 | 3+ in the 9 thinner languages, 6+ in en/fr/it/ru/el | every language | every language | every language |
 | C1-C2 | none by design | 3-7 per language | every language | every language |
 
-A0-A1 and A2 are deliberately shared: the topics (room, family, morning, food, clothes)
+A1 and A2 are deliberately shared: the topics (room, family, morning, food, clothes)
 work for every age, which matches the product assumption that beginner material is
 age-neutral. The 27 new B1-B2 school-and-stories cards give children a real rotation
 instead of a single repeated card. C1-C2 has no `young` card because an advanced child is
@@ -118,11 +118,11 @@ rare; the strip then serves the B1-B2 young card and says so.
 ### 6. Level ceiling
 
 The roadmap is now encoded in `COSYlanguages/js/data/languages.js`
-(`window.COSY_LANGUAGE_LEVELS`): English, French and Russian offer A0-C2,
-Italian and Greek offer A0-B2, and the other nine languages offer A0-A1 and A2. The daily strip renders only the available buttons,
+(`window.COSY_LANGUAGE_LEVELS`): English, French and Russian offer A1-C2,
+Italian and Greek offer A1-B2, and the other nine languages offer A1 and A2. The daily strip renders only the available buttons,
 clamps a level chosen in a richer language to the nearest available band, and prints a
 short note when the ceiling is lower than four bands. A host with more content can
-override one mount with `data-levels="a0-a1,a2,b1-b2"`.
+override one mount with `data-levels="a1,a2,b1-b2"`.
 
 The prompt files still contain the higher bands for every language. They are kept for
 the day each course opens; the strip simply does not offer them yet. Do not delete

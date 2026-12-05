@@ -1,6 +1,6 @@
 /**
  * practice/data/grammar_confusion_pairs.js
- * Comprehensive CEFR English Grammar Confusion Pairs & Topics Dataset (A0–C2).
+ * Comprehensive CEFR English Grammar Confusion Pairs & Topics Dataset (A1–C2).
  * Formatted for interactive practice engines: Fill-in-gaps, Word order,
  * Multiple choice, True/False, Match pairs, Type, Dictation, Speak.
  */

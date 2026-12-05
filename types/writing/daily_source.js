@@ -13,11 +13,11 @@
     var script = typeof document !== 'undefined' ? document.currentScript : null;
     var DATA_ROOT = script && script.src ? new URL('../../data/daily/', script.src).href : './data/daily/';
     var CALENDAR_ROOT = 'https://cosylanguages.github.io/COSYdata/daily/';
-    var CAL_LEVELS = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    var CAL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
     // Prompt bands, most wanted first. Beginners alternate between the two low bands day by day.
     function promptBands(level, dayIdx) {
-        if (level === 'a') return dayIdx % 2 === 0 ? ['a0-a1', 'a2'] : ['a2', 'a0-a1'];
+        if (level === 'a') return dayIdx % 2 === 0 ? ['a1', 'a2'] : ['a2', 'a1'];
         if (level === 'c') return ['c1-c2'];
         return ['b1-b2'];
     }
@@ -29,7 +29,7 @@
         function isMatch(itemLevel) {
             if (!itemLevel) return false;
             var lvl = itemLevel.toLowerCase();
-            if (band === 'a0-a1') return lvl.indexOf('a0') > -1 || lvl.indexOf('a1') > -1;
+            if (band === 'a1') return lvl.indexOf('a1') > -1;
             if (band === 'a2') return lvl.indexOf('a2') > -1 && lvl.indexOf('b2') < 0;
             if (band === 'b1-b2') return lvl.indexOf('b1') > -1 || lvl.indexOf('b2') > -1;
             if (band === 'c1-c2') return lvl.indexOf('c1') > -1 || lvl.indexOf('c2') > -1;
@@ -45,7 +45,7 @@
         if (band === 'c1-c2') {
             var high = items.filter(function (it) { return levelHas(it, ['B1', 'B2']); });
             if (high.length > 0) return high[dayIdx % high.length];
-        } else if (band === 'a0-a1') {
+        } else if (band === 'a1') {
             var low = items.filter(function (it) { return levelHas(it, ['A1', 'A2']); });
             if (low.length > 0) return low[dayIdx % low.length];
         }
@@ -59,7 +59,7 @@
     // Calendar days hold one card per CEFR level ({"A2": {...}, "B1": {...}}); languages publish only some levels.
     function calendarLevels(level, dayIdx) {
         var odd = dayIdx % 2 === 1;
-        if (level === 'a') return odd ? ['A1', 'A0', 'A2'] : ['A0', 'A1', 'A2'];
+        if (level === 'a') return ['A1', 'A2'];
         if (level === 'c') return odd ? ['C2', 'C1'] : ['C1', 'C2'];
         return odd ? ['B2', 'B1'] : ['B1', 'B2'];
     }

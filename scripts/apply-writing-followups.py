@@ -148,7 +148,7 @@ def main():
     total = 0
     for lang in ["hy", "ka", "tt", "ba", "cv", "br", "de", "es", "pt"]:
         genre_map = DE_GENRE if lang == "de" else DEFAULT_GENRE
-        n = apply_language(lang, {"A0-A1", "A2"}, genre_map)
+        n = apply_language(lang, {"A1", "A2"}, genre_map)
         print(f"{lang}: {n} cards")
         total += n
     fr = apply_french()

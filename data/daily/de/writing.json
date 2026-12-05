@@ -62,7 +62,7 @@
   {
     "id": "de:writing:wx1",
     "prompt": "Füllen Sie ein Anmeldeformular für einen Deutschkurs aus: Name, Vorname, Nationalität, Alter, Adresse und Muttersprache.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Goethe-Zertifikat A1",
@@ -92,7 +92,7 @@
   {
     "id": "de:writing:wx2",
     "prompt": "Schreiben Sie eine kurze Mitteilung an Ihre Nachbarin: Sie fahren am Wochenende weg, bitten Sie um das Gießen der Blumen und sagen Sie, wo der Schlüssel liegt.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Goethe-Zertifikat A1",
@@ -122,7 +122,7 @@
   {
     "id": "de:writing:wx3",
     "prompt": "Sie sind im Urlaub. Schreiben Sie eine Postkarte an eine Freundin: wo Sie sind, mit wem, wie das Wetter ist und was Sie gesehen haben.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Goethe-Zertifikat A1",
@@ -152,7 +152,7 @@
   {
     "id": "de:writing:wx4",
     "prompt": "Stellen Sie sich in fünf Sätzen vor: Ihr Name, Ihr Alter, Ihr Beruf oder Ihr Studium, Ihre Stadt und was Sie gern machen.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Goethe-Zertifikat A1",
@@ -182,7 +182,7 @@
   {
     "id": "de:writing:wx5",
     "prompt": "Schreiben Sie eine Einladung zu Ihrem Geburtstag: Tag, Uhrzeit, Ort und was Ihre Freunde mitbringen sollen.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Goethe-Zertifikat A1",
@@ -212,7 +212,7 @@
   {
     "id": "de:writing:wx6",
     "prompt": "Schreiben Sie eine Nachricht an Ihren Lehrer: Sie sind krank, können nicht zum Kurs kommen und fragen nach den Hausaufgaben.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "ÖSD A1",
@@ -776,7 +776,7 @@
   {
     "id": "de:writing:wgx1",
     "prompt": "Beschreiben Sie Ihr Zimmer in fünf Sätzen: was darin ist, wo die Dinge stehen und was Ihnen am besten gefällt.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Mein Zimmer beschreiben",
@@ -805,7 +805,7 @@
   {
     "id": "de:writing:wgx2",
     "prompt": "Schreiben Sie eine kurze Nachricht an einen Freund und schlagen Sie vor, sich nach der Schule zu treffen. Sagen Sie wann, wo und was Sie machen.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Nachricht an einen Freund",
@@ -834,7 +834,7 @@
   {
     "id": "de:writing:wgx3",
     "prompt": "Schreiben Sie drei Sätze über heute: was Sie gemacht haben, was Sie gegessen haben und wie Sie sich fühlen.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Drei Sätze über heute",
@@ -863,7 +863,7 @@
   {
     "id": "de:writing:wgx4",
     "prompt": "Schreiben Sie vier kurze Anweisungen für einen Tee. Beginnen Sie jeden Satz mit einem Verb.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Anweisungen geben",

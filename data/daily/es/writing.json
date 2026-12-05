@@ -62,7 +62,7 @@
   {
     "id": "es:writing:wx1",
     "prompt": "Rellena una ficha de inscripción a un curso de español: nombre, apellidos, nacionalidad, edad, dirección y lengua materna.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELE A1",
@@ -92,7 +92,7 @@
   {
     "id": "es:writing:wx2",
     "prompt": "Escribe un mensaje a tu vecino: te vas el fin de semana, pídele que riegue las plantas y dile dónde está la llave.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELE A1",
@@ -122,7 +122,7 @@
   {
     "id": "es:writing:wx3",
     "prompt": "Estás de vacaciones. Escribe una postal a un amigo: dónde estás, con quién, qué tiempo hace y qué has visitado.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELE A1",
@@ -152,7 +152,7 @@
   {
     "id": "es:writing:wx4",
     "prompt": "Preséntate en cinco frases: tu nombre, tu edad, tu trabajo o estudios, tu ciudad y lo que te gusta hacer.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELE A1",
@@ -182,7 +182,7 @@
   {
     "id": "es:writing:wx5",
     "prompt": "Escribe una invitación para tu cumpleaños: el día, la hora, el lugar y lo que tus amigos deben traer.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELE A1",
@@ -212,7 +212,7 @@
   {
     "id": "es:writing:wx6",
     "prompt": "Describe a tu familia en cinco frases: quiénes son, dónde están y qué están haciendo.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "DELE A1",
@@ -776,7 +776,7 @@
   {
     "id": "es:writing:wgx1",
     "prompt": "Describe tu habitación en cinco frases: qué hay, dónde están las cosas y qué te gusta más.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Mi habitación",
@@ -805,7 +805,7 @@
   {
     "id": "es:writing:wgx2",
     "prompt": "Escribe un mensaje a un amigo proponiendo veros después de clase. Di cuándo, dónde y qué haréis.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Mensaje a un amigo",
@@ -834,7 +834,7 @@
   {
     "id": "es:writing:wgx3",
     "prompt": "Escribe tres frases sobre hoy: qué has hecho, qué has comido y cómo te sientes.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Tres frases sobre hoy",
@@ -863,7 +863,7 @@
   {
     "id": "es:writing:wgx4",
     "prompt": "Escribe cuatro instrucciones cortas para preparar un té. Empieza cada frase con un verbo en infinitivo.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Dar instrucciones",

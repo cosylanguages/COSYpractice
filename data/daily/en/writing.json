@@ -182,7 +182,7 @@
   {
     "id": "en:writing:c1",
     "prompt": "Write 3-4 simple sentences about what you do every morning.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge A1 Movers",
@@ -212,7 +212,7 @@
   {
     "id": "en:writing:c2",
     "prompt": "Write a short shopping list with 5 things you need to buy and why.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge A1 Movers",
@@ -420,7 +420,7 @@
   {
     "id": "en:writing:wx1",
     "prompt": "Write four sentences about a family meal in a kitchen: who is there, what they are doing, and where the plates are.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge Pre A1 Starters",
@@ -450,7 +450,7 @@
   {
     "id": "en:writing:wx2",
     "prompt": "Answer five questions about you in full sentences: your name, your age, your school, your favourite food and your best friend.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge Pre A1 Starters",
@@ -480,7 +480,7 @@
   {
     "id": "en:writing:wx3",
     "prompt": "Your friend is coming to your house on Saturday. Write a message: what time to come, what to bring, and what you will do together.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge A1 Movers",
@@ -510,7 +510,7 @@
   {
     "id": "en:writing:wx4",
     "prompt": "Write about a park you know. Say what the weather is like, who is there, and what two people are doing.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge A1 Movers",
@@ -540,7 +540,7 @@
   {
     "id": "en:writing:wx5",
     "prompt": "Read five short definitions and write the missing word in each sentence. Then write one more sentence of your own with each word.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge A1 Movers",
@@ -570,7 +570,7 @@
   {
     "id": "en:writing:wx6",
     "prompt": "Write the words for six things in your classroom. Then write a sentence with three of them.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge Pre A1 Starters",
@@ -630,7 +630,7 @@
   {
     "id": "en:writing:wx8",
     "prompt": "Write a short invitation to a birthday party: the day, the time, the place and what your friend should bring.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge A1 Movers",
@@ -660,7 +660,7 @@
   {
     "id": "en:writing:wx9",
     "prompt": "Write five sentences about your family: who they are, how old they are, what they look like and what they like doing.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge A1 Movers",
@@ -690,7 +690,7 @@
   {
     "id": "en:writing:wx10",
     "prompt": "Write five sentences about your favourite toy or game: what it is, what colour it is, where you keep it and why you like it.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge Pre A1 Starters",
@@ -1607,7 +1607,7 @@
   {
     "id": "en:writing:wgx1",
     "prompt": "Describe your bedroom in five sentences: what is in it, where things are and which thing you like best.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Describe your room",
@@ -1636,7 +1636,7 @@
   {
     "id": "en:writing:wgx2",
     "prompt": "Write a short message to a friend asking them to meet you after school. Say when, where and what you will do.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Message a friend",
@@ -1694,7 +1694,7 @@
   {
     "id": "en:writing:wgx4",
     "prompt": "Write four short instructions for making a cup of tea. Start each one with a verb.",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Give instructions",
@@ -2096,7 +2096,7 @@
     "id": "en:writing:wy0",
     "prompt": "Write three sentences about your day: what you do in the morning, what you eat and how you feel.",
     "topic": "daily routine",
-    "level": "A0-A1",
+    "level": "A1",
     "curated": true,
     "track": "general",
     "task": "Three sentences about today",

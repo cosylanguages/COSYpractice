@@ -5,7 +5,7 @@
  *
  * Every entry needs a unique id, a prompt and a CEFR level tag (e.g. "A2", "B1-B2"). Entries flagged
  * "curated": true are preferred by the strip when one matches the learner's level band, so every language
- * must cover every band (A0-A1, A2, B1-B2, C1-C2) with curated prompts: that is what guarantees a different
+ * must cover every band (A1, A2, B1-B2, C1-C2) with curated prompts: that is what guarantees a different
  * task at each level.
  *
  * Curated speaking entries also carry the exam-style scaffolding the strip renders:
@@ -34,27 +34,27 @@ const path = require('path');
 
 const root = path.resolve(__dirname, '..', 'data', 'daily');
 const CORE = ['en', 'fr', 'it', 'ru', 'el'];
-const BANDS = { 'A0-A1': /A0|A1/, 'A2': /A2/, 'B1-B2': /B1|B2/, 'C1-C2': /C1|C2/ };
+const BANDS = { 'A1': /A1|A1/, 'A2': /A2/, 'B1-B2': /B1|B2/, 'C1-C2': /C1|C2/ };
 // Bands learners can actually reach, mirroring window.COSY_LANGUAGE_LEVELS in
 // COSYlanguages/js/data/languages.js. Bands outside a ceiling are still checked for
 // coverage, but their follow-up variety is not user-facing yet.
 const CEILINGS = {
-  en: ['A0-A1', 'A2', 'B1-B2', 'C1-C2'],
-  fr: ['A0-A1', 'A2', 'B1-B2', 'C1-C2'],
-  ru: ['A0-A1', 'A2', 'B1-B2', 'C1-C2'],
-  it: ['A0-A1', 'A2', 'B1-B2'],
-  el: ['A0-A1', 'A2', 'B1-B2'],
-  de: ['A0-A1', 'A2'],
-  es: ['A0-A1', 'A2'],
-  pt: ['A0-A1', 'A2'],
-  hy: ['A0-A1', 'A2'],
-  ka: ['A0-A1', 'A2'],
-  tt: ['A0-A1', 'A2'],
-  ba: ['A0-A1', 'A2'],
-  cv: ['A0-A1', 'A2'],
-  br: ['A0-A1', 'A2'],
+  en: ['A1', 'A2', 'B1-B2', 'C1-C2'],
+  fr: ['A1', 'A2', 'B1-B2', 'C1-C2'],
+  ru: ['A1', 'A2', 'B1-B2', 'C1-C2'],
+  it: ['A1', 'A2', 'B1-B2'],
+  el: ['A1', 'A2', 'B1-B2'],
+  de: ['A1', 'A2'],
+  es: ['A1', 'A2'],
+  pt: ['A1', 'A2'],
+  hy: ['A1', 'A2'],
+  ka: ['A1', 'A2'],
+  tt: ['A1', 'A2'],
+  ba: ['A1', 'A2'],
+  cv: ['A1', 'A2'],
+  br: ['A1', 'A2'],
 };
-const LEVEL = /^(A0|A1|A2|B1|B2|C1|C2)(-(A0|A1|A2|B1|B2|C1|C2))?$/;
+const LEVEL = /^(A1|A1|A2|B1|B2|C1|C2)(-(A1|A1|A2|B1|B2|C1|C2))?$/;
 // Exam names that belong to one language only. A card must never name another language's exam, so an
 // English card may say IELTS/TOEFL/Cambridge but never DELF/DELE/Goethe, and so on.
 const EXAM_OWNERS = {

@@ -74,7 +74,7 @@ weeks to repeat.
 ```json
 { "id": "en:speaking:g1",
   "prompt": "Name as many things as you can that you find in a kitchen. Try to say ten. Which ones do you use every day? What do you do with them?",
-  "topic": "Name as many as you can", "level": "A0-A1", "curated": true,
+  "topic": "Name as many as you can", "level": "A1", "curated": true,
   "track": "general", "task": "Name as many as you can", "activity": "brainstorm",
   "audience": ["young", "teen", "adult", "senior"],
   "prep_seconds": 10, "speak_seconds": 45,
@@ -87,10 +87,10 @@ at an order. The validator rejects a general prompt with no question mark (it ac
 question mark `;`/`;` and the Armenian `՞`). The three follow-ups then push one step further: why, how often, what you
 would change, who it helps.
 
-Wording is pitched to the band: A0-A1 stays in the present simple with one clause per question; A2 adds the past and
+Wording is pitched to the band: A1 stays in the present simple with one clause per question; A2 adds the past and
 `will`; B1-B2 uses the perfect, conditionals and connectors; C1-C2 asks for concession, framing and evaluation.
 
-General cards are written for **all ages**. A0-A1 and A2 are deliberately age-neutral: rooms, family, morning
+General cards are written for **all ages**. A1 and A2 are deliberately age-neutral: rooms, family, morning
 routines, food and clothes work for a child and an adult alike. From B1-B2 every language carries school-and-stories
 cards tagged `young` and `teen`, so a child gets a rotation rather than one repeated card. There is no C1-C2 card
 tagged `young`, because an advanced young learner is rare and the strip then serves the B1-B2 card instead (see the
@@ -117,7 +117,7 @@ an adult-only card about compulsory voting, because a level measures language, n
 expects" guide describes the card actually shown, not the band the learner clicked, so the two never disagree.
 `data-track="general"` hides exam tasks and `data-track="exam"` hides course material; unset means both.
 
-- `"curated": true` marks hand-written prompts that were written for one level band (`A0-A1`, `A2`, `B1-B2`, `C1-C2`). When any curated
+- `"curated": true` marks hand-written prompts that were written for one level band (`A1`, `A2`, `B1-B2`, `C1-C2`). When any curated
   prompt matches the learner's band, the strip chooses among those only; otherwise it chooses among all matching entries.
   Coverage per band: every language carries at least 8 curated exam prompts per band. French adds the full
   DELF/DALF theme bank: all 55 categories in `data/exam/fr/delf-dalf-themes.json` have at least one speaking card
@@ -128,7 +128,7 @@ expects" guide describes the card actually shown, not the band the learner click
   Proficiency), Trinity ISE, ECPE, DELF/DALF, TCF, DELE, SIELE, Goethe-Zertifikat, ÖSD, telc, CILS, CELI, CAPLE,
   Celpe-Bras, ТРКИ (ТЭУ/ТБУ/ТРКИ-1–4), Ελληνομάθεια, the Armenian, Georgian, Tatar, Bashkir and Chuvash state language
   exams, and the Breton Diplom war ar Brezhoneg (DAB). Tasks follow what each band is expected to do: naming and
-  describing at A0-A1, narrating and transacting at A2, arguing and comparing at B1-B2, evaluating and synthesising at C1-C2.
+  describing at A1, narrating and transacting at A2, arguing and comparing at B1-B2, evaluating and synthesising at C1-C2.
 - Check the files with `node scripts/validate-daily-prompts.js` (ids, prompts, level tags, the required exam/part/task
   scaffolding, and the curated-band rule: every language needs curated speaking prompts for every band, and the core
   languages every band of writing too). Then run `node scripts/test-speaking-coverage.js` and
@@ -141,7 +141,7 @@ expects" guide describes the card actually shown, not the band the learner click
   "Follow-up questions" heading, the same block the speaking tab uses, so a written task can be extended after the
   draft. All 14 languages have three follow-ups on every curated writing card. Exam writing tasks follow the
   IELTS Task 1/2, TOEFL integrated and academic-discussion, Cambridge, DELF/DALF, Goethe, DELE and ТРКИ shapes at the
-  length each band is expected to produce (A0-A1: 10-40 words, A2: 25-90, B1-B2: 80-280, C1-C2: 140-300).
+  length each band is expected to produce (A1: 10-40 words, A2: 25-90, B1-B2: 80-280, C1-C2: 140-300).
 - `level` is a CEFR tag or range (`A2`, `A2-B1`, `B1-B2`). The daily strip on COSYlanguages picks among the prompts that
   match the learner's level band, rotating by day of year.
 - **Consumers:** the daily strip (`COSYlanguages/js/daily-strip.js`), which reads `https://cosylanguages.github.io/COSYpractice/data/daily/<lang>/<type>.json`.
