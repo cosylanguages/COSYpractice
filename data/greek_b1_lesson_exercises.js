@@ -11,71 +11,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Αναζητώ [ ___ ] μερικής απασχόλησης στον τομέα της εξυπηρέτησης πελατών.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αγγελία»;",
         "opts": [
-          "σύμβαση",
-          "μισθός",
-          "θέση",
-          "αγγελία"
+          "Μια γραπτή συμφωνία ανάμεσα σε δύο μέρη",
+          "Τα χρήματα που παίρνει ένας άνθρωπος κάθε μήνα για τη δουλειά του",
+          "Ανακοίνωση για εργασία ή για κάτι που προσφέρεται",
+          "Το σημείο όπου βρίσκεται κάποιος ή κάτι"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-aggelies-ergasias",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έχω τριετή [ ___ ] στη διαχείριση έργων.",
-        "opts": [
-          "μισθός",
-          "σύμβαση",
-          "αγγελία",
-          "εμπειρία"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-aggelies-ergasias",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Είμαι [ ___ ] για την οργάνωση της ομάδας.",
-        "opts": [
-          "θέση",
-          "υπεύθυνος",
-          "μισθός",
-          "αγγελία"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-aggelies-ergasias",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αγγελία» σημαίνει: Ανακοίνωση για εργασία ή για κάτι που προσφέρεται",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Το βιογραφικό μου ___ τις σπουδές και την εμπειρία μου.",
+        "q": "Τι σημαίνει «απαίτηση»;",
         "opts": [
-          "περιλαμβάνει",
-          "περιλαμβάνουν",
-          "περιλαμβάνω"
+          "Τα χρήματα που παίρνει ένας άνθρωπος κάθε μήνα για τη δουλειά του",
+          "Μια γραπτή συμφωνία ανάμεσα σε δύο μέρη",
+          "Ανακοίνωση για εργασία ή για κάτι που προσφέρεται",
+          "Κάτι που ζητείται ως απαραίτητο"
         ],
-        "ans": 0,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-aggelies-ergasias",
-        "ruleHint": "Το υποκείμενο «το βιογραφικό» είναι ενικό.",
+        "ruleHint": "Η λέξη «απαίτηση» σημαίνει: Κάτι που ζητείται ως απαραίτητο",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «εμπειρία»;",
+        "opts": [
+          "Θετικό χαρακτηριστικό ή δεξιότητα",
+          "Ανακοίνωση για εργασία ή για κάτι που προσφέρεται",
+          "Γνώση ή δεξιότητα που αποκτάται από την εξάσκηση μιας δραστηριότητας",
+          "Τα χρήματα που παίρνει ένας άνθρωπος κάθε μήνα για τη δουλειά του"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-aggelies-ergasias",
+        "ruleHint": "Η λέξη «εμπειρία» σημαίνει: Γνώση ή δεξιότητα που αποκτάται από την εξάσκηση μιας δραστηριότητας",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Έχω ___ σε θέση πωλήσεων για τρία χρόνια.",
+        "opts": [
+          "εργάζομαι",
+          "εργαστεί",
+          "εργάστηκα"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-aggelies-ergasias",
+        "ruleHint": "Με το «έχω» σχηματίζεται παρακείμενος: έχω εργαστεί.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
         ]
@@ -91,71 +88,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Κατά τη γνώμη μου, η [ ___ ] εξάσκηση είναι το κλειδί.",
+        "type": "mc",
+        "q": "Τι σημαίνει «έρευνα»;",
         "opts": [
-          "απόδειξη",
-          "αιτία",
-          "καθημερινή",
-          "επομένως"
+          "Για αυτόν τον λόγο, άρα",
+          "Ο λόγος που γίνεται κάτι",
+          "Η συστηματική μελέτη ενός θέματος",
+          "Που δείχνει την αιτία"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-aitiologo-kai-tekmiriono",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] ότι η γλώσσα ανοίγει πόρτες.",
-        "opts": [
-          "συνεπώς",
-          "απόδειξη",
-          "έρευνα",
-          "Πιστεύω"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-aitiologo-kai-tekmiriono",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Θεωρώ [ ___ ] να ακούμε και την άλλη άποψη.",
-        "opts": [
-          "αιτία",
-          "αποτέλεσμα",
-          "σημαντικό",
-          "έρευνα"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-aitiologo-kai-tekmiriono",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «έρευνα» σημαίνει: Η συστηματική μελέτη ενός θέματος",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Συμφωνώ ___ αυτό που λες.",
+        "q": "Τι σημαίνει «αιτία»;",
         "opts": [
-          "με",
-          "για",
-          "σε"
+          "Που δείχνει την αιτία",
+          "Αυτό που γίνεται στο τέλος, από μια αιτία",
+          "Ο λόγος που γίνεται κάτι",
+          "Για αυτόν τον λόγο, άρα"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-aitiologo-kai-tekmiriono",
+        "ruleHint": "Η λέξη «αιτία» σημαίνει: Ο λόγος που γίνεται κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «αποτέλεσμα»;",
+        "opts": [
+          "Επομένως, ως αποτέλεσμα",
+          "Χαρτί που δείχνει τι αγοράσαμε και πόσο",
+          "Αυτό που γίνεται στο τέλος, από μια αιτία",
+          "Ο λόγος που γίνεται κάτι"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-aitiologo-kai-tekmiriono",
+        "ruleHint": "Η λέξη «αποτέλεσμα» σημαίνει: Αυτό που γίνεται στο τέλος, από μια αιτία",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Κατά τη γνώμη μου, η πρόταση ___ δίκαιη.",
+        "opts": [
+          "είναι",
+          "είσαι",
+          "είμαστε"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-aitiologo-kai-tekmiriono",
-        "ruleHint": "Το ρήμα «συμφωνώ» συντάσσεται με «με» + αιτιατική.",
+        "ruleHint": "Το υποκείμενο «η πρόταση» παίρνει γ' ενικό.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
         ]
@@ -171,71 +165,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/anaforikes-protaseis.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Ο [ ___ ] που γνώρισα είναι δάσκαλος.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ελεύθερος»;",
         "opts": [
-          "οτιδήποτε",
-          "ελεύθερος",
-          "οποιοσδήποτε",
-          "άνθρωπος"
+          "Που δεν περιορίζεται από κάποιον",
+          "Κάθε πρόσωπο χωρίς περιορισμό",
+          "Ορισμός ή προσδιορισμός κάτι",
+          "Η απόφαση να πάρει κάποιος ένα από πολλά"
         ],
-        "ans": 3,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-anaforikes-me-o-ti-kai-opoios",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/anaforikes-protaseis.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το βιβλίο το οποίο διάβασα ήταν [ ___ ].",
-        "opts": [
-          "καθορισμός",
-          "εξαιρετικό",
-          "οποιοσδήποτε",
-          "ελεύθερος"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-anaforikes-me-o-ti-kai-opoios",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/anaforikes-protaseis.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Ό,τι θέλεις [ ___ ] να το πεις.",
-        "opts": [
-          "επιλογή",
-          "ελεύθερος",
-          "μπορείς",
-          "οποιοσδήποτε"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-anaforikes-me-o-ti-kai-opoios",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ελεύθερος» σημαίνει: Που δεν περιορίζεται από κάποιον",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/anaforikes-protaseis.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Το βιβλίο ___ διάβασα ήταν ενδιαφέρον.",
+        "q": "Τι σημαίνει «επιλογή»;",
         "opts": [
+          "Κάθε πράγμα χωρίς περιορισμό",
+          "Αναφορική λέξη για κάθε πρόσωπο",
+          "Η απόφαση να πάρει κάποιος ένα από πολλά",
+          "Που δεν περιορίζεται από κάποιον"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-anaforikes-me-o-ti-kai-opoios",
+        "ruleHint": "Η λέξη «επιλογή» σημαίνει: Η απόφαση να πάρει κάποιος ένα από πολλά",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/anaforikes-protaseis.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «καθορισμός»;",
+        "opts": [
+          "Μια ιδέα ή σχέδιο που προτείνεται σε κάποιον",
+          "Κάθε πρόσωπο χωρίς περιορισμό",
+          "Που δεν περιορίζεται από κάποιον",
+          "Ορισμός ή προσδιορισμός κάτι"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-anaforikes-me-o-ti-kai-opoios",
+        "ruleHint": "Η λέξη «καθορισμός» σημαίνει: Ορισμός ή προσδιορισμός κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/anaforikes-protaseis.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Ο άνθρωπος ___ μιλήσαμε είναι δημοσιογράφος.",
+        "opts": [
+          "για τον οποίο",
           "που",
-          "του οποίου",
           "ο οποίος"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-anaforikes-me-o-ti-kai-opoios",
-        "ruleHint": "Το «που» λειτουργεί ως αντικείμενο της αναφορικής πρότασης.",
+        "ruleHint": "Η αναφορική πρόταση χρειάζεται πρόθεση «για» + αιτιατική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/anaforikes-protaseis.html"
         ]
@@ -251,55 +242,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Είπε ότι θα [ ___ ] αύριο.",
+        "type": "mc",
+        "q": "Τι σημαίνει «άνθρωπος»;",
         "opts": [
-          "πρόταση",
-          "έρθει",
-          "οποίος",
-          "σχέση"
+          "Ένα πρόσωπο, γυναίκα ή άντρας",
+          "Μια ιδέα ή σχέδιο που προτείνεται σε κάποιον",
+          "Αναφορική λέξη για πρόσωπο ή πράγμα",
+          "Λέξη που εξηγεί ή περιορίζει ένα ουσιαστικό"
         ],
-        "ans": 1,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-anaforikes-me-poy-kai-o-opoios",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «άνθρωπος» σημαίνει: Ένα πρόσωπο, γυναίκα ή άντρας",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μου είπε να [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «αναφορική»;",
         "opts": [
-          "μέρος",
-          "οποίος",
-          "άνθρωπος",
-          "περιμένω"
+          "Μια ιδέα ή σχέδιο που προτείνεται σε κάποιον",
+          "Αναφορική λέξη για πρόσωπο ή πράγμα",
+          "Η σύνδεση ανάμεσα σε δύο ή περισσότερα πράγματα ή ανθρώπους",
+          "Πρόταση που προσδιορίζει ένα ουσιαστικό"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-anaforikes-me-poy-kai-o-opoios",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αναφορική» σημαίνει: Πρόταση που προσδιορίζει ένα ουσιαστικό",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Ρώτησε αν ήμουν [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «μέρος»;",
         "opts": [
-          "οποίος",
-          "άνθρωπος",
-          "έτοιμος",
-          "που"
+          "Λέξη που εξηγεί ή περιορίζει ένα ουσιαστικό",
+          "Αναφορική λέξη για πρόσωπο ή πράγμα",
+          "Τμήμα ενός συνόλου",
+          "Αναφορική λέξη για πρόσωπο, πράγμα ή κατάσταση"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-anaforikes-me-poy-kai-o-opoios",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «μέρος» σημαίνει: Τμήμα ενός συνόλου",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
         ]
@@ -308,11 +296,11 @@
         "type": "mc",
         "q": "Μου είπε ότι ___ αύριο.",
         "opts": [
-          "θα έρθει",
+          "θα έρθω",
           "ήρθε",
-          "θα έρθω"
+          "θα έρθει"
         ],
-        "ans": 0,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-anaforikes-me-poy-kai-o-opoios",
         "ruleHint": "Στον πλάγιο λόγο το πρόσωπο αλλάζει: αυτός θα έρθει.",
@@ -331,55 +319,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/anaforikes-protaseis.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Ο [ ___ ] που γνώρισα είναι δάσκαλος.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ανάγνωση»;",
         "opts": [
-          "κατανόηση",
-          "κείμενο",
-          "άνθρωπος",
-          "νόημα"
+          "Η δραστηριότητα του διαβάσματος βιβλίου",
+          "Αυτό που θέλει να πει μια λέξη ή μια φράση",
+          "Γραπτό σύνολο λέξεων",
+          "Η επαφή με το διαδίκτυο ή με ένα δίκτυο"
         ],
-        "ans": 2,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-anaforikes-se-keimena",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ανάγνωση» σημαίνει: Η δραστηριότητα του διαβάσματος βιβλίου",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/anaforikes-protaseis.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το βιβλίο το οποίο διάβασα ήταν [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «κατανόηση»;",
         "opts": [
-          "ανάγνωση",
-          "εξαιρετικό",
-          "λεπτομέρεια",
-          "κατανόηση"
+          "Αυτό που θέλει να πει μια λέξη ή μια φράση",
+          "Η επαφή με το διαδίκτυο ή με ένα δίκτυο",
+          "Παρουσίαση χαρακτηριστικών με λόγια",
+          "Ικανότητα να καταλαβαίνεις κάτι"
         ],
-        "ans": 1,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-anaforikes-se-keimena",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «κατανόηση» σημαίνει: Ικανότητα να καταλαβαίνεις κάτι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/anaforikes-protaseis.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Ό,τι θέλεις [ ___ ] να το πεις.",
+        "type": "mc",
+        "q": "Τι σημαίνει «κείμενο»;",
         "opts": [
-          "πληροφορία",
-          "σύνδεση",
-          "μπορείς",
-          "ανάγνωση"
+          "Η δραστηριότητα του διαβάσματος βιβλίου",
+          "Ικανότητα να καταλαβαίνεις κάτι",
+          "Μικρή αλλά σημαντική πληροφορία",
+          "Γραπτό σύνολο λέξεων"
         ],
-        "ans": 2,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-anaforikes-se-keimena",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «κείμενο» σημαίνει: Γραπτό σύνολο λέξεων",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/anaforikes-protaseis.html"
         ]
@@ -388,11 +373,11 @@
         "type": "mc",
         "q": "Το βιβλίο ___ διάβασα ήταν ενδιαφέρον.",
         "opts": [
+          "ο οποίος",
           "του οποίου",
-          "που",
-          "ο οποίος"
+          "που"
         ],
-        "ans": 1,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-anaforikes-se-keimena",
         "ruleHint": "Το «που» λειτουργεί ως αντικείμενο της αναφορικής πρότασης.",
@@ -411,55 +396,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το [ ___ ] σύστημα χωρίζεται σε τρεις βαθμίδες.",
+        "type": "mc",
+        "q": "Τι σημαίνει «δεξιότητα»;",
         "opts": [
-          "προσαρμογή",
-          "δημιουργικότητα",
-          "εκπαιδευτικό",
-          "κριτική"
+          "Η ικανότητα να κάνεις κάτι καλά, που συνήθως αποκτάται μέσω πρακτικής",
+          "Μια νέα ιδέα ή μέθοδος",
+          "Ικανότητα να δημιουργείς νέες ιδέες",
+          "Λύση ενός προβλήματος"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-dexiotites-toy-21oy-aiona",
+        "ruleHint": "Η λέξη «δεξιότητα» σημαίνει: Η ικανότητα να κάνεις κάτι καλά, που συνήθως αποκτάται μέσω πρακτικής",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «δημιουργικότητα»;",
+        "opts": [
+          "Ανταλλαγή πληροφοριών ή ιδεών",
+          "Αλλαγή για να ταιριάζει κάτι",
+          "Ικανότητα να δημιουργείς νέες ιδέες",
+          "Λύση ενός προβλήματος"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-dexiotites-toy-21oy-aiona",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «δημιουργικότητα» σημαίνει: Ικανότητα να δημιουργείς νέες ιδέες",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μαθαίνω [ ___ ] όταν συνδυάζω ανάγνωση και ακρόαση.",
+        "type": "mc",
+        "q": "Τι σημαίνει «επίλυση»;",
         "opts": [
-          "επικοινωνία",
-          "καλύτερα",
-          "δεξιότητα",
-          "προσαρμογή"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-dexiotites-toy-21oy-aiona",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η [ ___ ] επανάληψη βοηθά στην πρόοδο.",
-        "opts": [
-          "επίλυση",
-          "επικοινωνία",
-          "καινοτομία",
-          "καθημερινή"
+          "Μια νέα ιδέα ή μέθοδος",
+          "Ανταλλαγή πληροφοριών ή ιδεών",
+          "Ικανότητα να δημιουργείς νέες ιδέες",
+          "Λύση ενός προβλήματος"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-dexiotites-toy-21oy-aiona",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «επίλυση» σημαίνει: Λύση ενός προβλήματος",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
         ]
@@ -491,55 +473,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/dexiotites-kai-parousiasi.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η κριτική σκέψη είναι [ ___ ] στη σύγχρονη εργασία.",
+        "type": "mc",
+        "q": "Τι σημαίνει «δια βίου»;",
         "opts": [
-          "κίνητρο",
-          "κατάρτιση",
-          "απαραίτητη",
-          "ευκαιρία"
+          "Κάτι που παρακινεί ένα άτομο να κάνει μια συγκεκριμένη ενέργεια",
+          "Η εκπαίδευση για ένα συγκεκριμένο επάγγελμα",
+          "Για όλη τη διάρκεια της ζωής",
+          "Μια κατάλληλη στιγμή για να κάνει κάποιος κάτι"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-dia-vioy-mathisi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «δια βίου» σημαίνει: Για όλη τη διάρκεια της ζωής",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/dexiotites-kai-parousiasi.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Πρώτον, θα [ ___ ] το πρόβλημα· δεύτερον, τη λύση.",
+        "type": "mc",
+        "q": "Τι σημαίνει «εξέλιξη»;",
         "opts": [
-          "ευκαιρία",
-          "κατάρτιση",
-          "πιστοποίηση",
-          "παρουσιάσω"
+          "Η επίσημη βεβαίωση γνώσεων ή δεξιοτήτων",
+          "Σύντομη εκπαιδευτική συνάντηση",
+          "Η εκπαίδευση για ένα συγκεκριμένο επάγγελμα",
+          "Η σταδιακή αλλαγή προς το καλύτερο ή το διαφορετικό"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-dia-vioy-mathisi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «εξέλιξη» σημαίνει: Η σταδιακή αλλαγή προς το καλύτερο ή το διαφορετικό",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/dexiotites-kai-parousiasi.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], η πρόταση είναι βιώσιμη.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ευκαιρία»;",
         "opts": [
-          "Συμπερασματικά",
-          "κατάρτιση",
-          "σεμινάριο",
-          "ευκαιρία"
+          "Μια κατάλληλη στιγμή για να κάνει κάποιος κάτι",
+          "Σύντομη εκπαιδευτική συνάντηση",
+          "Η διαδικασία απόκτησης γνώσεων",
+          "Η επίσημη βεβαίωση γνώσεων ή δεξιοτήτων"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-dia-vioy-mathisi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ευκαιρία» σημαίνει: Μια κατάλληλη στιγμή για να κάνει κάποιος κάτι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/dexiotites-kai-parousiasi.html"
         ]
@@ -548,9 +527,9 @@
         "type": "mc",
         "q": "Η παρουσίαση ___ σε τρία μέρη.",
         "opts": [
-          "χωρίζω",
+          "χωρίζουν",
           "χωρίζεται",
-          "χωρίζουν"
+          "χωρίζω"
         ],
         "ans": 1,
         "level": "b1",
@@ -571,71 +550,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] τη γνώμη μου, η καθημερινή εξάσκηση είναι το κλειδί.",
+        "type": "mc",
+        "q": "Τι σημαίνει «άποψη»;",
         "opts": [
-          "αιτιολόγηση",
-          "παράδειγμα",
-          "συμπέρασμα",
-          "Κατά"
+          "Συγκεκριμένη περίπτωση που εξηγεί κάτι",
+          "Η τελική κρίση μετά από ανάλυση",
+          "Με το μέρος κάποιου ή κάτι",
+          "Η γνώμη που έχει κάποιος για ένα θέμα"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-diatypono-apopsi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] ότι η γλώσσα ανοίγει πόρτες.",
-        "opts": [
-          "υπέρ",
-          "παράδειγμα",
-          "κατά",
-          "Πιστεύω"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-diatypono-apopsi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Θεωρώ [ ___ ] να ακούμε και την άλλη άποψη.",
-        "opts": [
-          "σημαντικό",
-          "αιτιολόγηση",
-          "παράδειγμα",
-          "επιχείρημα"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-diatypono-apopsi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «άποψη» σημαίνει: Η γνώμη που έχει κάποιος για ένα θέμα",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Κατά τη γνώμη μου, η πρόταση ___ δίκαιη.",
+        "q": "Τι σημαίνει «αιτιολόγηση»;",
         "opts": [
-          "είναι",
-          "είσαι",
-          "είμαστε"
+          "Η γνώμη που έχει κάποιος για ένα θέμα",
+          "Η πρόθεση δηλώνει χρόνο, τρόπο ή κατεύθυνση",
+          "Που έχει μεγάλη αξία ή επίδραση",
+          "Εξήγηση με αιτίες και επιχειρήματα"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-diatypono-apopsi",
+        "ruleHint": "Η λέξη «αιτιολόγηση» σημαίνει: Εξήγηση με αιτίες και επιχειρήματα",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «επιχείρημα»;",
+        "opts": [
+          "Λόγος που στηρίζει μια θέση",
+          "Συγκεκριμένη περίπτωση που εξηγεί κάτι",
+          "Η τελική κρίση μετά από ανάλυση",
+          "Εξήγηση με αιτίες και επιχειρήματα"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-diatypono-apopsi",
-        "ruleHint": "Το υποκείμενο «η πρόταση» παίρνει γ' ενικό.",
+        "ruleHint": "Η λέξη «επιχείρημα» σημαίνει: Λόγος που στηρίζει μια θέση",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Συμφωνώ ___ αυτό που λες.",
+        "opts": [
+          "σε",
+          "με",
+          "για"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-diatypono-apopsi",
+        "ruleHint": "Το ρήμα «συμφωνώ» συντάσσεται με «με» + αιτιατική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
         ]
@@ -651,55 +627,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syztisi-kai-epicheirimata.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Πρώτον, το κόστος είναι χαμηλό· [ ___ ], η ποιότητα είναι καλή.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ανασκευή»;",
         "opts": [
-          "συμπέρασμα",
-          "θέση",
-          "επιχείρημα",
-          "δεύτερον"
+          "Λέξη που εισάγει το πρώτο σημείο",
+          "Το σημείο όπου βρίσκεται κάποιος ή κάτι",
+          "Λόγος που στηρίζει μια θέση",
+          "Αλλαγή επιχειρήματος για να απαντήσει σε αντίλογο"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-domimeni-epicheirimatologia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ανασκευή» σημαίνει: Αλλαγή επιχειρήματος για να απαντήσει σε αντίλογο",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syztisi-kai-epicheirimata.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Από τη μία πλευρά [ ___ ] χρόνο, από την άλλη χάνουμε ευελιξία.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αντίλογος»;",
         "opts": [
-          "θέση",
-          "συμπέρασμα",
-          "κερδίζουμε",
-          "τελικά"
+          "Αλλαγή επιχειρήματος για να απαντήσει σε αντίλογο",
+          "Επιχείρημα που διαφωνεί με μια θέση",
+          "Στο τέλος, ως τελικό αποτέλεσμα",
+          "Λόγος που στηρίζει μια θέση"
         ],
-        "ans": 2,
+        "ans": 1,
         "level": "b1",
         "theme": "el-b1-domimeni-epicheirimatologia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αντίλογος» σημαίνει: Επιχείρημα που διαφωνεί με μια θέση",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syztisi-kai-epicheirimata.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], η πρόταση αξίζει να δοκιμαστεί.",
+        "type": "mc",
+        "q": "Τι σημαίνει «δεύτερον»;",
         "opts": [
-          "θέση",
-          "επιχείρημα",
-          "Συμπερασματικά",
-          "ανασκευή"
+          "Στο τέλος, ως τελικό αποτέλεσμα",
+          "Λέξη που εισάγει το δεύτερο σημείο",
+          "Το σημείο όπου βρίσκεται κάποιος ή κάτι",
+          "Αλλαγή επιχειρήματος για να απαντήσει σε αντίλογο"
         ],
-        "ans": 2,
+        "ans": 1,
         "level": "b1",
         "theme": "el-b1-domimeni-epicheirimatologia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «δεύτερον» σημαίνει: Λέξη που εισάγει το δεύτερο σημείο",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syztisi-kai-epicheirimata.html"
         ]
@@ -731,71 +704,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το εκπαιδευτικό [ ___ ] χωρίζεται σε τρεις βαθμίδες.",
+        "type": "mc",
+        "q": "Τι σημαίνει «βαθμίδα»;",
         "opts": [
-          "σύστημα",
-          "εκπαίδευση",
-          "πανεπιστήμιο",
-          "βαθμίδα"
+          "Επίπεδο σε σύστημα ή σειρά",
+          "Η διαδικασία με την οποία οι άνθρωποι μαθαίνουν",
+          "Ανώτατο εκπαιδευτικό ίδρυμα",
+          "Οργανωμένο σύνολο μερών"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-ekpaideytiko-systima",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μαθαίνω [ ___ ] όταν συνδυάζω ανάγνωση και ακρόαση.",
-        "opts": [
-          "βαθμίδα",
-          "καλύτερα",
-          "εκπαίδευση",
-          "σχολείο"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-ekpaideytiko-systima",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η [ ___ ] επανάληψη βοηθά στην πρόοδο.",
-        "opts": [
-          "σύστημα",
-          "καθημερινή",
-          "εκπαίδευση",
-          "πανεπιστήμιο"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-ekpaideytiko-systima",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «βαθμίδα» σημαίνει: Επίπεδο σε σύστημα ή σειρά",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Η μέθοδος ___ χρησιμοποιεί ο δάσκαλος είναι αποτελεσματική.",
+        "q": "Τι σημαίνει «δίπλωμα»;",
         "opts": [
-          "που",
-          "ο οποίος",
-          "των οποίων"
+          "Επίπεδο σε σύστημα ή σειρά",
+          "Ένα επίσημο χαρτί που δείχνει ότι τελείωσες μια σπουδή",
+          "Η διαδικασία με την οποία οι άνθρωποι μαθαίνουν",
+          "Ίδρυμα εκπαίδευσης μαθητών"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-ekpaideytiko-systima",
+        "ruleHint": "Η λέξη «δίπλωμα» σημαίνει: Ένα επίσημο χαρτί που δείχνει ότι τελείωσες μια σπουδή",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «εκπαίδευση»;",
+        "opts": [
+          "Η διαδικασία με την οποία οι άνθρωποι μαθαίνουν",
+          "Ανώτατο εκπαιδευτικό ίδρυμα",
+          "Ένα επίσημο χαρτί που δείχνει ότι τελείωσες μια σπουδή",
+          "Επίπεδο σε σύστημα ή σειρά"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-ekpaideytiko-systima",
-        "ruleHint": "Το «που» αναφέρεται στη «μέθοδο».",
+        "ruleHint": "Η λέξη «εκπαίδευση» σημαίνει: Η διαδικασία με την οποία οι άνθρωποι μαθαίνουν",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Αν ___ περισσότερο, θα βελτιωθείς.",
+        "opts": [
+          "εξασκηθείς",
+          "εξασκήσεις",
+          "εξασκείς"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-ekpaideytiko-systima",
+        "ruleHint": "Μετά το «αν» για πιθανό μέλλον χρειάζεται υποτακτική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
         ]
@@ -811,55 +781,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Θα ήθελα να μιλήσω για την [ ___ ] μου στον τομέα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «απόφαση»;",
         "opts": [
-          "απόφαση",
-          "εμπειρία",
-          "στόχος",
-          "εξέλιξη"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-epaggelmatiki-exelixi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το δυνατό μου σημείο είναι η [ ___ ].",
-        "opts": [
-          "οργάνωση",
-          "εξέλιξη",
-          "εκπαίδευση",
-          "ευκαιρία"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-epaggelmatiki-exelixi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Στο μέλλον σκοπεύω να αναλάβω [ ___ ] ευθύνες.",
-        "opts": [
-          "ευκαιρία",
-          "προαγωγή",
-          "περισσότερες",
-          "στόχος"
+          "Αυτό που θέλει να πετύχει κάποιος",
+          "Η σταδιακή αλλαγή προς το καλύτερο ή το διαφορετικό",
+          "Επιλογή ή κρίση που παίρνεται μετά από σκέψη",
+          "Σύντομη εκπαιδευτική συνάντηση"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-epaggelmatiki-exelixi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «απόφαση» σημαίνει: Επιλογή ή κρίση που παίρνεται μετά από σκέψη",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «δίκτυο»;",
+        "opts": [
+          "Σύντομη εκπαιδευτική συνάντηση",
+          "Ένα σύστημα που συνδέει ανθρώπους ή συσκευές",
+          "Η μετακίνηση σε μια ανώτερη και καλύτερα αμειβόμενη θέση εργασίας στην ίδια εταιρεία",
+          "Η σταδιακή αλλαγή προς το καλύτερο ή το διαφορετικό"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-epaggelmatiki-exelixi",
+        "ruleHint": "Η λέξη «δίκτυο» σημαίνει: Ένα σύστημα που συνδέει ανθρώπους ή συσκευές",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «προαγωγή»;",
+        "opts": [
+          "Ένα σύστημα που συνδέει ανθρώπους ή συσκευές",
+          "Επιλογή ή κρίση που παίρνεται μετά από σκέψη",
+          "Η μετακίνηση σε μια ανώτερη και καλύτερα αμειβόμενη θέση εργασίας στην ίδια εταιρεία",
+          "Η σταδιακή αλλαγή προς το καλύτερο ή το διαφορετικό"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-epaggelmatiki-exelixi",
+        "ruleHint": "Η λέξη «προαγωγή» σημαίνει: Η μετακίνηση σε μια ανώτερη και καλύτερα αμειβόμενη θέση εργασίας στην ίδια εταιρεία",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html"
         ]
@@ -868,11 +835,11 @@
         "type": "mc",
         "q": "Στην προηγούμενη θέση μου ___ τις πωλήσεις κατά 20%.",
         "opts": [
-          "αυξάνω",
           "αύξησα",
-          "έχω αυξήσει"
+          "έχω αυξήσει",
+          "αυξάνω"
         ],
-        "ans": 1,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-epaggelmatiki-exelixi",
         "ruleHint": "Ο αόριστος δηλώνει ολοκληρωμένη πράξη στο παρελθόν.",
@@ -891,71 +858,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Αν είχα χρόνο, θα είχα έρθει [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «έγκλιση»;",
         "opts": [
-          "υποτακτική",
-          "χρόνος",
-          "αόριστος",
-          "νωρίτερα"
+          "Που βασίζεται σε υπόθεση",
+          "Χρονική διάρκεια δώδεκα μηνών",
+          "Χρόνος που δηλώνει ολοκληρωμένη πράξη με αποτέλεσμα στο παρόν",
+          "Μορφή του ρήματος που δείχνει τη στάση του ομιλητή"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-epanalipsi-chronon-kai-egkliseon",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έχοντας [ ___ ] το άρθρο, κατάλαβα το πρόβλημα.",
-        "opts": [
-          "χρήση",
-          "διαβάσει",
-          "υποτακτική",
-          "υποθετικός"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-epanalipsi-chronon-kai-egkliseon",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Ο άνθρωπος που [ ___ ] μου εξήγησε την απόφαση.",
-        "opts": [
-          "υποθετικός",
-          "συνάντησα",
-          "παρακείμενος",
-          "αόριστος"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-epanalipsi-chronon-kai-egkliseon",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «έγκλιση» σημαίνει: Μορφή του ρήματος που δείχνει τη στάση του ομιλητή",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Έχω ___ τρεις φορές στην Αθήνα.",
+        "q": "Τι σημαίνει «αόριστος»;",
         "opts": [
-          "πηγαίνω",
-          "πήγα",
-          "πάει"
+          "Το να χρησιμοποιούμε κάτι",
+          "Χρονική διάρκεια δώδεκα μηνών",
+          "Χρόνος του ρήματος για ολοκληρωμένη πράξη",
+          "Που βασίζεται σε υπόθεση"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-epanalipsi-chronon-kai-egkliseon",
-        "ruleHint": "Με το «έχω» σχηματίζεται παρακείμενος: έχω πάει.",
+        "ruleHint": "Η λέξη «αόριστος» σημαίνει: Χρόνος του ρήματος για ολοκληρωμένη πράξη",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «μέλλοντας»;",
+        "opts": [
+          "Χρόνος που δηλώνει ολοκληρωμένη πράξη με αποτέλεσμα στο παρόν",
+          "Χρονική διάρκεια δώδεκα μηνών",
+          "Χρόνος του ρήματος για το μέλλον",
+          "Το να χρησιμοποιούμε κάτι"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-epanalipsi-chronon-kai-egkliseon",
+        "ruleHint": "Η λέξη «μέλλοντας» σημαίνει: Χρόνος του ρήματος για το μέλλον",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Χθες ___ στο γραφείο όλη μέρα.",
+        "opts": [
+          "δουλεύω",
+          "δούλεψα",
+          "θα δουλέψω"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-epanalipsi-chronon-kai-egkliseon",
+        "ruleHint": "Το «χθες» ζητά αόριστο.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
         ]
@@ -971,55 +935,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Αν είχα χρόνο, θα είχα έρθει [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «αναφορά»;",
         "opts": [
-          "πλάγιος",
-          "νωρίτερα",
-          "αναφορά",
-          "φωνή"
+          "Ένα γραπτό ή προφορικό κείμενο όπου λέμε επίσημα κάτι",
+          "Όχι ευθύς· έμμεσος· όχι άμεσος ή ανοιχτός",
+          "Λόγος για κάτι ή επίσημο κείμενο με πληροφορίες",
+          "Το να χρησιμοποιούμε κάτι"
         ],
-        "ans": 1,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-epanalipsi-pathitikis-kai-plagioy-logoy",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αναφορά» σημαίνει: Λόγος για κάτι ή επίσημο κείμενο με πληροφορίες",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έχοντας [ ___ ] το άρθρο, κατάλαβα το πρόβλημα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «δήλωση»;",
         "opts": [
-          "πηγή",
-          "δήλωση",
-          "διαβάσει",
-          "αναφορά"
+          "Λόγος για κάτι ή επίσημο κείμενο με πληροφορίες",
+          "Μορφή ρήματος όπου το υποκείμενο δέχεται την πράξη",
+          "Το να χρησιμοποιούμε κάτι",
+          "Ένα γραπτό ή προφορικό κείμενο όπου λέμε επίσημα κάτι"
         ],
-        "ans": 2,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-epanalipsi-pathitikis-kai-plagioy-logoy",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «δήλωση» σημαίνει: Ένα γραπτό ή προφορικό κείμενο όπου λέμε επίσημα κάτι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Ο άνθρωπος που [ ___ ] μου εξήγησε την απόφαση.",
+        "type": "mc",
+        "q": "Τι σημαίνει «μετασχηματισμός»;",
         "opts": [
-          "χρήση",
-          "αναφορά",
-          "συνάντησα",
-          "δήλωση"
+          "Γραμματική κατηγορία του ρήματος (ενεργητική/παθητική)",
+          "Όχι ευθύς· έμμεσος· όχι άμεσος ή ανοιχτός",
+          "Αλλαγή μορφής",
+          "Το να χρησιμοποιούμε κάτι"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-epanalipsi-pathitikis-kai-plagioy-logoy",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «μετασχηματισμός» σημαίνει: Αλλαγή μορφής",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
         ]
@@ -1051,71 +1012,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Αν είχα χρόνο, θα είχα έρθει [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «αντίθεση»;",
         "opts": [
-          "συνοχή",
-          "σκοπός",
-          "προϋπόθεση",
-          "νωρίτερα"
+          "Η αναγκαία συνθήκη για κάτι",
+          "Ο λόγος για τον οποίο κάνει κάποιος κάτι",
+          "Αυτό που γίνεται στο τέλος, από μια αιτία",
+          "Σχέση δύο διαφορετικών ή αντίθετων ιδεών"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-epanalipsi-syndesmon-kai-anaforikon",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έχοντας [ ___ ] το άρθρο, κατάλαβα το πρόβλημα.",
-        "opts": [
-          "διαβάσει",
-          "αποτέλεσμα",
-          "αιτία",
-          "προϋπόθεση"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-epanalipsi-syndesmon-kai-anaforikon",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Ο άνθρωπος που [ ___ ] μου εξήγησε την απόφαση.",
-        "opts": [
-          "αιτία",
-          "σύνδεσμος",
-          "συνάντησα",
-          "αντίθεση"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-epanalipsi-syndesmon-kai-anaforikon",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αντίθεση» σημαίνει: Σχέση δύο διαφορετικών ή αντίθετων ιδεών",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Έχω ___ τρεις φορές στην Αθήνα.",
+        "q": "Τι σημαίνει «προϋπόθεση»;",
         "opts": [
-          "πηγαίνω",
-          "πήγα",
-          "πάει"
+          "Αυτό που γίνεται στο τέλος, από μια αιτία",
+          "Η αναγκαία συνθήκη για κάτι",
+          "Ο λόγος για τον οποίο κάνει κάποιος κάτι",
+          "Σχέση δύο διαφορετικών ή αντίθετων ιδεών"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-epanalipsi-syndesmon-kai-anaforikon",
+        "ruleHint": "Η λέξη «προϋπόθεση» σημαίνει: Η αναγκαία συνθήκη για κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «σκοπός»;",
+        "opts": [
+          "Ο λόγος που γίνεται κάτι",
+          "Η αναγκαία συνθήκη για κάτι",
+          "Ο λόγος για τον οποίο κάνει κάποιος κάτι",
+          "Λέξη που συνδέει ιδέες ή προτάσεις"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-epanalipsi-syndesmon-kai-anaforikon",
-        "ruleHint": "Με το «έχω» σχηματίζεται παρακείμενος: έχω πάει.",
+        "ruleHint": "Η λέξη «σκοπός» σημαίνει: Ο λόγος για τον οποίο κάνει κάποιος κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Αν ___ περισσότερο, θα είχες περάσει.",
+        "opts": [
+          "διαβάζεις",
+          "είχες διαβάσει",
+          "διάβασες"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-epanalipsi-syndesmon-kai-anaforikon",
+        "ruleHint": "Μη πραγματικό παρελθόν: αν + υπερσυντέλικος.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
         ]
@@ -1131,55 +1089,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Αναζητώ [ ___ ] μερικής απασχόλησης στον τομέα της εξυπηρέτησης πελατών.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αίτηση»;",
         "opts": [
-          "αίτηση",
-          "θέση",
-          "συνημμένο",
-          "συνέντευξη"
+          "Το σημείο όπου βρίσκεται κάποιος ή κάτι",
+          "Το έντυπο με το οποίο ζητώ κάτι",
+          "Αρχείο ή έγγραφο που στέλνεται μαζί με μήνυμα",
+          "Μια επίσημη συνάντηση όπου κάποιος δέχεται ερωτήσεις για μια θέση εργασίας"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-epistoli-endiaferontos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αίτηση» σημαίνει: Το έντυπο με το οποίο ζητώ κάτι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έχω τριετή εμπειρία στη [ ___ ] έργων.",
+        "type": "mc",
+        "q": "Τι σημαίνει «διαθεσιμότητα»;",
         "opts": [
-          "επιστολή",
-          "ευχαριστώ",
-          "διαχείριση",
-          "συνέντευξη"
+          "Γραπτό μήνυμα προς κάποιον",
+          "Το έντυπο με το οποίο ζητώ κάτι",
+          "Κατάσταση του να είναι κάτι διαθέσιμο",
+          "Μια επίσημη συνάντηση όπου κάποιος δέχεται ερωτήσεις για μια θέση εργασίας"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-epistoli-endiaferontos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «διαθεσιμότητα» σημαίνει: Κατάσταση του να είναι κάτι διαθέσιμο",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Είμαι [ ___ ] για την οργάνωση της ομάδας.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ενδιαφέρον»;",
         "opts": [
-          "ενδιαφέρον",
-          "υπεύθυνος",
-          "θέση",
-          "αίτηση"
+          "Το σημείο όπου βρίσκεται κάποιος ή κάτι",
+          "Προσοχή ή περιέργεια για κάτι",
+          "Έκφραση ευγνωμοσύνης",
+          "Αρχείο ή έγγραφο που στέλνεται μαζί με μήνυμα"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-epistoli-endiaferontos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ενδιαφέρον» σημαίνει: Προσοχή ή περιέργεια για κάτι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
         ]
@@ -1188,11 +1143,11 @@
         "type": "mc",
         "q": "Το βιογραφικό μου ___ τις σπουδές και την εμπειρία μου.",
         "opts": [
-          "περιλαμβάνω",
           "περιλαμβάνει",
+          "περιλαμβάνω",
           "περιλαμβάνουν"
         ],
-        "ans": 1,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-epistoli-endiaferontos",
         "ruleHint": "Το υποκείμενο «το βιογραφικό» είναι ενικό.",
@@ -1211,55 +1166,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetika-euches.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] να είχα περισσότερο χρόνο.",
+        "type": "mc",
+        "q": "Τι σημαίνει «απογοήτευση»;",
         "opts": [
-          "ευχή",
-          "Μακάρι",
-          "ελπίδα",
-          "παράπονο"
+          "Προσδοκία και αισιόδοξη πίστη για ένα καλύτερο μέλλον",
+          "Λόγια που εκφράζουν μια επιθυμία",
+          "Η λύπη όταν κάτι δεν γίνεται",
+          "Διαλέγω κάτι περισσότερο από κάτι άλλο"
         ],
-        "ans": 1,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-eyches-kai-parapona",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «απογοήτευση» σημαίνει: Η λύπη όταν κάτι δεν γίνεται",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetika-euches.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Θα [ ___ ] να μείνω λίγο ακόμα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ελπίδα»;",
         "opts": [
-          "προτιμώ",
-          "μακάρι",
-          "ελπίδα",
-          "ήθελα"
+          "Δήλωση δυσαρέσκειας",
+          "Εκφράζω μια ευγενική επιθυμία",
+          "Η λύπη όταν κάτι δεν γίνεται",
+          "Προσδοκία και αισιόδοξη πίστη για ένα καλύτερο μέλλον"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-eyches-kai-parapona",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ελπίδα» σημαίνει: Προσδοκία και αισιόδοξη πίστη για ένα καλύτερο μέλλον",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetika-euches.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Θα προτιμούσα να μην το [ ___ ] τώρα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ευχή»;",
         "opts": [
-          "συζητήσουμε",
-          "απογοήτευση",
-          "προτιμώ",
-          "ευχή"
+          "Προσδοκία και αισιόδοξη πίστη για ένα καλύτερο μέλλον",
+          "Λόγια που εκφράζουν μια επιθυμία",
+          "Η λύπη όταν κάτι δεν γίνεται",
+          "Δήλωση δυσαρέσκειας"
         ],
-        "ans": 0,
+        "ans": 1,
         "level": "b1",
         "theme": "el-b1-eyches-kai-parapona",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ευχή» σημαίνει: Λόγια που εκφράζουν μια επιθυμία",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetika-euches.html"
         ]
@@ -1291,55 +1243,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Πηγαίνω στο [ ___ ] για να βελτιώσω τα ελληνικά μου.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αν και»;",
         "opts": [
-          "φροντιστήριο",
-          "προτροπή",
-          "μακάρι",
-          "ας"
+          "Παρά το γεγονός ότι. Μολονότι",
+          "Λόγια που παροτρύνουν κάποιον να κάνει κάτι",
+          "Λέξη που δείχνει ευχή",
+          "Μικρή λέξη για μια πρόταση ή μια ευχή"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-eychi-protropi-parachorisi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αν και» σημαίνει: Παρά το γεγονός ότι. Μολονότι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μιλάω αργά ώστε να με [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «ας»;",
         "opts": [
-          "παραχώρηση",
-          "ευχή",
-          "καταλαβαίνουν",
-          "ας"
+          "Λόγια που εκφράζουν μια επιθυμία",
+          "Παρά το γεγονός ότι. Μολονότι",
+          "Αποδοχή αντίθετης ιδέας πριν από την κύρια θέση",
+          "Μικρή λέξη για μια πρόταση ή μια ευχή"
         ],
-        "ans": 2,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-eychi-protropi-parachorisi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ας» σημαίνει: Μικρή λέξη για μια πρόταση ή μια ευχή",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] να διαβάζω κάθε μέρα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «μακάρι»;",
         "opts": [
-          "προτροπή",
-          "Προσπαθώ",
-          "ας",
-          "όμως"
+          "Αποδοχή αντίθετης ιδέας πριν από την κύρια θέση",
+          "Σύνδεσμος που δηλώνει αντίθεση ή περιορισμό",
+          "Σύνδεσμος που δηλώνει παραχώρηση",
+          "Λέξη που δείχνει ευχή"
         ],
-        "ans": 1,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-eychi-protropi-parachorisi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «μακάρι» σημαίνει: Λέξη που δείχνει ευχή",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
         ]
@@ -1348,8 +1297,8 @@
         "type": "mc",
         "q": "Μελετάω ___ περάσω τις εξετάσεις.",
         "opts": [
-          "ότι",
           "επειδή",
+          "ότι",
           "για να"
         ],
         "ans": 2,
@@ -1371,55 +1320,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypiresies-ygeias.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έκλεισα [ ___ ] με τον γιατρό για αύριο.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ελεύθερος χρόνος»;",
         "opts": [
-          "ποιότητα",
-          "ευτυχία",
-          "ευεξία",
-          "ραντεβού"
+          "Το σύνολο των χαρακτηριστικών που κάνουν κάτι καλό",
+          "Κατάσταση πλήρους ικανοποίησης και ψυχικής γαλήνης",
+          "Ένα γενικό αίσθημα άνεσης, υγείας και ευτυχίας",
+          "Ο χρόνος που δεν δουλεύουμε και κάνουμε ό,τι θέλουμε"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-eyexia-kai-isorropia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ελεύθερος χρόνος» σημαίνει: Ο χρόνος που δεν δουλεύουμε και κάνουμε ό,τι θέλουμε",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypiresies-ygeias.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Χρειάζομαι [ ___ ] για την εξέταση.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ευεξία»;",
         "opts": [
-          "ισορροπία",
-          "ποιότητα",
-          "όρια",
-          "παραπεμπτικό"
+          "Ανάπαυση μετά από κόπο",
+          "Το σύνολο των χαρακτηριστικών που κάνουν κάτι καλό",
+          "Σημεία που δεν πρέπει να περάσεις",
+          "Ένα γενικό αίσθημα άνεσης, υγείας και ευτυχίας"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-eyexia-kai-isorropia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ευεξία» σημαίνει: Ένα γενικό αίσθημα άνεσης, υγείας και ευτυχίας",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypiresies-ygeias.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το φάρμακο [ ___ ] δύο φορές την ημέρα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ευτυχία»;",
         "opts": [
-          "λαμβάνεται",
-          "ισορροπία",
-          "προτεραιότητα",
-          "ευτυχία"
+          "Κατάσταση πλήρους ικανοποίησης και ψυχικής γαλήνης",
+          "Κατάσταση σταθερότητας ανάμεσα σε δυνάμεις",
+          "Σημεία που δεν πρέπει να περάσεις",
+          "Αυτό που πρέπει να γίνει πρώτο"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-eyexia-kai-isorropia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ευτυχία» σημαίνει: Κατάσταση πλήρους ικανοποίησης και ψυχικής γαλήνης",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypiresies-ygeias.html"
         ]
@@ -1429,10 +1375,10 @@
         "q": "Πήρα ___ στο νοσοκομείο.",
         "opts": [
           "ραντεβού με",
-          "ραντεβού",
-          "ραντεβούς"
+          "ραντεβούς",
+          "ραντεβού"
         ],
-        "ans": 1,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-eyexia-kai-isorropia",
         "ruleHint": "Η σταθερή φράση είναι «παίρνω ραντεβού».",
@@ -1451,55 +1397,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/paragogi-logou.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Πρώτον, θα [ ___ ] το θέμα και τη σημασία του.",
+        "type": "mc",
+        "q": "Τι σημαίνει «έκθεση»;",
         "opts": [
-          "βιβλιογραφία",
-          "ανάπτυξη",
-          "εισαγωγή",
-          "παρουσιάσω"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-grapti-ekthesi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/paragogi-logou.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Από τη μία πλευρά, η [ ___ ] μειώνει το κόστος· από την άλλη, απαιτεί χρόνο.",
-        "opts": [
-          "βιβλιογραφία",
-          "εισαγωγή",
-          "πρόταση",
-          "έκθεση"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-grapti-ekthesi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/paragogi-logou.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], η πρόταση αξίζει να εφαρμοστεί με προσοχή.",
-        "opts": [
-          "παράδειγμα",
-          "Συμπερασματικά",
-          "ανάπτυξη",
-          "συμπέρασμα"
+          "Λόγος που στηρίζει μια θέση",
+          "Μια δημόσια παρουσίαση έργων ή προϊόντων",
+          "Κατάλογος πηγών σε εργασία",
+          "Η τελική κρίση μετά από ανάλυση"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-grapti-ekthesi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «έκθεση» σημαίνει: Μια δημόσια παρουσίαση έργων ή προϊόντων",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/paragogi-logou.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «ανάπτυξη»;",
+        "opts": [
+          "Αλλαγή για να διορθωθεί ένα λάθος",
+          "Η τελική κρίση μετά από ανάλυση",
+          "Η διαδικασία με την οποία κάτι μεγαλώνει ή βελτιώνεται",
+          "Λόγος που στηρίζει μια θέση"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-grapti-ekthesi",
+        "ruleHint": "Η λέξη «ανάπτυξη» σημαίνει: Η διαδικασία με την οποία κάτι μεγαλώνει ή βελτιώνεται",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/paragogi-logou.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «βιβλιογραφία»;",
+        "opts": [
+          "Λόγος που στηρίζει μια θέση",
+          "Κατάλογος πηγών σε εργασία",
+          "Αρχικό μέρος ενός κειμένου",
+          "Η διαδικασία με την οποία κάτι μεγαλώνει ή βελτιώνεται"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-grapti-ekthesi",
+        "ruleHint": "Η λέξη «βιβλιογραφία» σημαίνει: Κατάλογος πηγών σε εργασία",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/paragogi-logou.html"
         ]
@@ -1508,11 +1451,11 @@
         "type": "mc",
         "q": "___ να προσθέσω ότι η πρόταση είναι σωστή.",
         "opts": [
-          "Ήθελα",
           "Θα ήθελα",
+          "Ήθελα",
           "Θέλω να"
         ],
-        "ans": 1,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-grapti-ekthesi",
         "ruleHint": "Η ευγενική προσθήκη γίνεται με «θα ήθελα να».",
@@ -1531,55 +1474,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η [ ___ ] αλλάζει με την τεχνολογία και τη μετανάστευση.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αλλαγή»;",
         "opts": [
-          "λύση",
-          "κοινωνία",
-          "πρόβλημα",
-          "εξέλιξη"
+          "Ο τρόπος για να ξεπεραστεί ένα πρόβλημα",
+          "Η διαδικασία κατά την οποία ένα πρόσωπο ή μια κατάσταση γίνεται διαφορετική",
+          "Δύσκολη κατάσταση που ζητά λύση",
+          "Η σταδιακή αλλαγή προς το καλύτερο ή το διαφορετικό"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-koinonikes-allages",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αλλαγή» σημαίνει: Η διαδικασία κατά την οποία ένα πρόσωπο ή μια κατάσταση γίνεται διαφορετική",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το μνημείο [ ___ ] τον 5ο αιώνα π.Χ.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αξία»;",
         "opts": [
-          "χτίστηκε",
-          "αλλαγή",
-          "αξία",
-          "κοινωνία"
+          "Η σημασία ή η χρησιμότητα κάτι",
+          "Η διαδικασία κατά την οποία ένα πρόσωπο ή μια κατάσταση γίνεται διαφορετική",
+          "Ένας καθιερωμένος κανόνας ή οργανισμός σε μια κοινωνία",
+          "Το σύνολο των ανθρώπων που ζουν μαζί σε έναν τόπο"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-koinonikes-allages",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αξία» σημαίνει: Η σημασία ή η χρησιμότητα κάτι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το έργο [ ___ ] την καθημερινή ζωή στην πόλη.",
+        "type": "mc",
+        "q": "Τι σημαίνει «γενιά»;",
         "opts": [
-          "αξία",
-          "εξέλιξη",
-          "λύση",
-          "παρουσιάζει"
+          "Δύσκολη κατάσταση που ζητά λύση",
+          "Η σταδιακή αλλαγή προς το καλύτερο ή το διαφορετικό",
+          "Ένας καθιερωμένος κανόνας ή οργανισμός σε μια κοινωνία",
+          "Όλοι οι άνθρωποι παρόμοιας ηλικίας σε μια κοινωνία"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-koinonikes-allages",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «γενιά» σημαίνει: Όλοι οι άνθρωποι παρόμοιας ηλικίας σε μια κοινωνία",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
         ]
@@ -1611,71 +1551,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Σύμφωνα με την είδηση, η απόφαση [ ___ ] χθες.",
+        "type": "mc",
+        "q": "Τι σημαίνει «δικαίωμα»;",
         "opts": [
-          "δράση",
-          "εγκρίθηκε",
-          "κοινότητα",
-          "υποχρέωση"
+          "Η διαδικασία κατά την οποία ένα πρόσωπο ή μια κατάσταση γίνεται διαφορετική",
+          "Ένα άτομο που προσφέρεται να κάνει κάτι χωρίς να πληρωθεί",
+          "Ενέργεια ή πράξη",
+          "Η ελευθερία που έχει κάθε άνθρωπος"
         ],
-        "ans": 1,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-koinoniki-symmetochi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η πηγή [ ___ ] αξιόπιστη.",
-        "opts": [
-          "θεωρείται",
-          "δράση",
-          "συμμετοχή",
-          "καμπάνια"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-koinoniki-symmetochi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Προτείνω να οργανώσουμε μια τοπική [ ___ ].",
-        "opts": [
-          "αλλαγή",
-          "δικαίωμα",
-          "καμπάνια",
-          "υποχρέωση"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-koinoniki-symmetochi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «δικαίωμα» σημαίνει: Η ελευθερία που έχει κάθε άνθρωπος",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Οι πολίτες ___ στη διαβούλευση.",
+        "q": "Τι σημαίνει «δράση»;",
         "opts": [
-          "συμμετέχουν",
-          "συμμετέχει",
-          "συμμετέχω"
+          "Ενέργεια ή πράξη",
+          "Οργανωμένη προσπάθεια για έναν σκοπό",
+          "Η ενεργή παρουσία σε μια δραστηριότητα",
+          "Μια ομάδα ανθρώπων που ζουν στην ίδια περιοχή ή μοιράζονται ενδιαφέροντα"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-koinoniki-symmetochi",
-        "ruleHint": "Το υποκείμενο «οι πολίτες» είναι πληθυντικός.",
+        "ruleHint": "Η λέξη «δράση» σημαίνει: Ενέργεια ή πράξη",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «εθελοντής»;",
+        "opts": [
+          "Μια ομάδα ανθρώπων που ζουν στην ίδια περιοχή ή μοιράζονται ενδιαφέροντα",
+          "Η ελευθερία που έχει κάθε άνθρωπος",
+          "Ένα άτομο που προσφέρεται να κάνει κάτι χωρίς να πληρωθεί",
+          "Ενέργεια ή πράξη"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-koinoniki-symmetochi",
+        "ruleHint": "Η λέξη «εθελοντής» σημαίνει: Ένα άτομο που προσφέρεται να κάνει κάτι χωρίς να πληρωθεί",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Η είδηση ___ χθες.",
+        "opts": [
+          "δημοσιεύτηκαν",
+          "δημοσιεύτηκε",
+          "δημοσιεύω"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-koinoniki-symmetochi",
+        "ruleHint": "Το υποκείμενο «η είδηση» είναι ενικό.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
         ]
@@ -1691,71 +1628,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Σύμφωνα με την [ ___ ], η απόφαση εγκρίθηκε χθες.",
+        "type": "mc",
+        "q": "Τι σημαίνει «άρθρο»;",
         "opts": [
-          "μέσα",
-          "πηγή",
-          "ψευδής",
-          "είδηση"
+          "Εργαλεία ή κανάλια για επικοινωνία",
+          "Μια πληροφορία για ένα γεγονός",
+          "Που δεν είναι αληθινός",
+          "Ένα κείμενο σε εφημερίδα ή περιοδικό"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-mesa-kai-enimerosi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η [ ___ ] θεωρείται αξιόπιστη.",
-        "opts": [
-          "πηγή",
-          "μέσα",
-          "είδηση",
-          "άρθρο"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-mesa-kai-enimerosi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Προτείνω να [ ___ ] μια τοπική καμπάνια.",
-        "opts": [
-          "αξιοπιστία",
-          "ενημέρωση",
-          "άρθρο",
-          "οργανώσουμε"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-mesa-kai-enimerosi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «άρθρο» σημαίνει: Ένα κείμενο σε εφημερίδα ή περιοδικό",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Η είδηση ___ χθες.",
+        "q": "Τι σημαίνει «αξιοπιστία»;",
         "opts": [
-          "δημοσιεύω",
-          "δημοσιεύτηκε",
-          "δημοσιεύτηκαν"
+          "Η ιδιότητα του να μπορεί κάποιος να βασιστεί σε κάτι",
+          "Εργαλεία ή κανάλια για επικοινωνία",
+          "Μια πληροφορία για ένα γεγονός",
+          "Πρόσωπο ή μέσο από όπου προέρχεται πληροφορία"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-mesa-kai-enimerosi",
+        "ruleHint": "Η λέξη «αξιοπιστία» σημαίνει: Η ιδιότητα του να μπορεί κάποιος να βασιστεί σε κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «είδηση»;",
+        "opts": [
+          "Που δεν είναι αληθινός",
+          "Πρόσωπο ή μέσο από όπου προέρχεται πληροφορία",
+          "Η έρευνα και η παρουσίαση μιας είδησης",
+          "Μια πληροφορία για ένα γεγονός"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-mesa-kai-enimerosi",
+        "ruleHint": "Η λέξη «είδηση» σημαίνει: Μια πληροφορία για ένα γεγονός",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Οι πολίτες ___ στη διαβούλευση.",
+        "opts": [
+          "συμμετέχει",
+          "συμμετέχουν",
+          "συμμετέχω"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-mesa-kai-enimerosi",
-        "ruleHint": "Το υποκείμενο «η είδηση» είναι ενικό.",
+        "ruleHint": "Το υποκείμενο «οι πολίτες» είναι πληθυντικός.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
         ]
@@ -1771,71 +1705,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το [ ___ ] σύστημα χωρίζεται σε τρεις βαθμίδες.",
+        "type": "mc",
+        "q": "Τι σημαίνει «εξάσκηση»;",
         "opts": [
-          "συνήθεια",
-          "εξάσκηση",
-          "επανάληψη",
-          "εκπαιδευτικό"
+          "Αυτό που θέλει να πετύχει κάποιος",
+          "Η διαδικασία απόκτησης γνώσεων",
+          "Η βελτίωση ή η ανάπτυξη προς το καλύτερο",
+          "Επανάληψη για βελτίωση δεξιότητας"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-methodoi-mathisis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μαθαίνω [ ___ ] όταν συνδυάζω ανάγνωση και ακρόαση.",
-        "opts": [
-          "καλύτερα",
-          "επανάληψη",
-          "συνήθεια",
-          "μέθοδος"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-methodoi-mathisis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η καθημερινή [ ___ ] βοηθά στην πρόοδο.",
-        "opts": [
-          "εξάσκηση",
-          "μελέτη",
-          "επανάληψη",
-          "μάθηση"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-methodoi-mathisis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «εξάσκηση» σημαίνει: Επανάληψη για βελτίωση δεξιότητας",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Η μέθοδος ___ χρησιμοποιεί ο δάσκαλος είναι αποτελεσματική.",
+        "q": "Τι σημαίνει «επανάληψη»;",
         "opts": [
-          "που",
-          "των οποίων",
-          "ο οποίος"
+          "Ξανά κάνω κάτι για να το θυμάμαι",
+          "Αυτό που θέλει να πετύχει κάποιος",
+          "Η βελτίωση ή η ανάπτυξη προς το καλύτερο",
+          "Ο τρόπος με τον οποίο γίνεται κάτι"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-methodoi-mathisis",
-        "ruleHint": "Το «που» αναφέρεται στη «μέθοδο».",
+        "ruleHint": "Η λέξη «επανάληψη» σημαίνει: Ξανά κάνω κάτι για να το θυμάμαι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «μάθηση»;",
+        "opts": [
+          "Η συστηματική ανάγνωση και εξέταση ενός θέματος",
+          "Ξανά κάνω κάτι για να το θυμάμαι",
+          "Η βελτίωση ή η ανάπτυξη προς το καλύτερο",
+          "Η διαδικασία απόκτησης γνώσεων"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-methodoi-mathisis",
+        "ruleHint": "Η λέξη «μάθηση» σημαίνει: Η διαδικασία απόκτησης γνώσεων",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Ο δάσκαλος ζήτησε ___ την άσκηση στο σπίτι.",
+        "opts": [
+          "κάναμε",
+          "να κάνουμε",
+          "κάνουμε"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-methodoi-mathisis",
+        "ruleHint": "Μετά το «ζήτησε» ακολουθεί «να» + υποτακτική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
         ]
@@ -1851,71 +1782,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το [ ___ ] κείμενο είναι έτοιμο.",
+        "type": "mc",
+        "q": "Τι σημαίνει «επίσημος»;",
         "opts": [
-          "έκθεση",
-          "γραμμένο",
-          "τεκμηρίωση",
-          "ύφος"
+          "Λόγος για κάτι ή επίσημο κείμενο με πληροφορίες",
+          "Τρόπος έκφρασης σε κείμενο ή ομιλία",
+          "Η υποστήριξη μιας θέσης με στοιχεία",
+          "Που ακολουθεί κανόνες και σοβαρό ύφος"
         ],
-        "ans": 1,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-metoches-se-episimo-logo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η πόρτα είναι [ ___ ].",
-        "opts": [
-          "επίσημος",
-          "φράση",
-          "κλειστή",
-          "έκθεση"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-metoches-se-episimo-logo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η ομάδα είναι καλά [ ___ ].",
-        "opts": [
-          "οργανωμένη",
-          "επίσημος",
-          "αναφορά",
-          "τεκμηρίωση"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-metoches-se-episimo-logo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «επίσημος» σημαίνει: Που ακολουθεί κανόνες και σοβαρό ύφος",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Η ___ κατάσταση απαιτεί λύση.",
+        "q": "Τι σημαίνει «συμπέρασμα»;",
         "opts": [
-          "επιδεινούμενη",
-          "επιδεινώνοντας",
-          "επιδεινώνω"
+          "Μια δημόσια παρουσίαση έργων ή προϊόντων",
+          "Η τελική κρίση μετά από ανάλυση",
+          "Που ακολουθεί κανόνες και σοβαρό ύφος",
+          "Εξήγηση με αιτίες και επιχειρήματα"
         ],
-        "ans": 0,
+        "ans": 1,
         "level": "b1",
         "theme": "el-b1-metoches-se-episimo-logo",
-        "ruleHint": "Η μετοχή ενεστώτα συμφωνεί με το «κατάσταση».",
+        "ruleHint": "Η λέξη «συμπέρασμα» σημαίνει: Η τελική κρίση μετά από ανάλυση",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «τεκμηρίωση»;",
+        "opts": [
+          "Εξήγηση με αιτίες και επιχειρήματα",
+          "Μια δημόσια παρουσίαση έργων ή προϊόντων",
+          "Η υποστήριξη μιας θέσης με στοιχεία",
+          "Που ακολουθεί κανόνες και σοβαρό ύφος"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-metoches-se-episimo-logo",
+        "ruleHint": "Η λέξη «τεκμηρίωση» σημαίνει: Η υποστήριξη μιας θέσης με στοιχεία",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Το ___ έγγραφο είναι στο γραφείο.",
+        "opts": [
+          "υπογράφω",
+          "υπογράφοντας",
+          "υπογεγραμμένο"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-metoches-se-episimo-logo",
+        "ruleHint": "Το ρηματικό επίθετο συμφωνεί με το «έγγραφο».",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
         ]
@@ -1931,71 +1859,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το γραμμένο [ ___ ] είναι έτοιμο.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ακρίβεια»;",
         "opts": [
-          "κείμενο",
-          "λόγος",
-          "ύφος",
-          "ακρίβεια"
+          "Σωστή και λεπτομερής πληροφορία",
+          "Γραπτή ή προφορική επικοινωνία για ένα συγκεκριμένο θέμα",
+          "Τρόπος έκφρασης σε κείμενο ή ομιλία",
+          "Τρόπος με τον οποίο είναι οργανωμένο κάτι"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-metoches-se-grapto-logo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η πόρτα είναι [ ___ ].",
-        "opts": [
-          "επανάληψη",
-          "ακρίβεια",
-          "κλειστή",
-          "ύφος"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-metoches-se-grapto-logo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η ομάδα είναι καλά [ ___ ].",
-        "opts": [
-          "λόγος",
-          "συμπύκνωση",
-          "οργανωμένη",
-          "επανάληψη"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-metoches-se-grapto-logo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ακρίβεια» σημαίνει: Σωστή και λεπτομερής πληροφορία",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Το ___ έγγραφο είναι στο γραφείο.",
+        "q": "Τι σημαίνει «γραπτός»;",
         "opts": [
-          "υπογράφοντας",
-          "υπογεγραμμένο",
-          "υπογράφω"
+          "Τρόπος με τον οποίο είναι οργανωμένο κάτι",
+          "Τρόπος έκφρασης σε κείμενο ή ομιλία",
+          "Που είναι σε γραπτή μορφή",
+          "Σωστή και λεπτομερής πληροφορία"
         ],
-        "ans": 1,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-metoches-se-grapto-logo",
-        "ruleHint": "Το ρηματικό επίθετο συμφωνεί με το «έγγραφο».",
+        "ruleHint": "Η λέξη «γραπτός» σημαίνει: Που είναι σε γραπτή μορφή",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «δομή»;",
+        "opts": [
+          "Γραπτή ή προφορική επικοινωνία για ένα συγκεκριμένο θέμα",
+          "Σύντομη παρουσίαση του κύριου νοήματος",
+          "Τρόπος με τον οποίο είναι οργανωμένο κάτι",
+          "Γραπτό σύνολο λέξεων"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-metoches-se-grapto-logo",
+        "ruleHint": "Η λέξη «δομή» σημαίνει: Τρόπος με τον οποίο είναι οργανωμένο κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Η ___ κατάσταση απαιτεί λύση.",
+        "opts": [
+          "επιδεινώνοντας",
+          "επιδεινώνω",
+          "επιδεινούμενη"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-metoches-se-grapto-logo",
+        "ruleHint": "Η μετοχή ενεστώτα συμφωνεί με το «κατάσταση».",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
         ]
@@ -2011,55 +1936,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], άκουγα μουσική.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αφού»;",
         "opts": [
-          "προτερόχρονος",
-          "χρόνος",
-          "μετοχή",
-          "Διαβάζοντας"
+          "Ρηματικός τύπος που λειτουργεί σαν επίθετο ή επίρρημα",
+          "Χρόνος του ρήματος για ολοκληρωμένη πράξη",
+          "Που συνέβη πριν από κάτι άλλο",
+          "Σύνδεσμος που δηλώνει χρόνο ή αιτία"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-metochi-aoristoy",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αφού» σημαίνει: Σύνδεσμος που δηλώνει χρόνο ή αιτία",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έχοντας [ ___ ], έφυγα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αφότου»;",
         "opts": [
-          "αφού",
-          "προτερόχρονος",
-          "χρόνος",
-          "τελειώσει"
+          "Σύνδεσμος που δηλώνει χρόνο ή αιτία",
+          "Που συνέβη πριν από κάτι άλλο",
+          "Η θέση των πραγμάτων το ένα μετά το άλλο",
+          "Σύνδεσμος που δηλώνει χρόνο μετά από κάτι"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-metochi-aoristoy",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αφότου» σημαίνει: Σύνδεσμος που δηλώνει χρόνο μετά από κάτι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], μπήκε μέσα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «μετοχή»;",
         "opts": [
-          "μετοχή",
-          "Γελώντας",
-          "προτερόχρονος",
-          "αόριστος"
+          "Χρόνος του ρήματος για ολοκληρωμένη πράξη",
+          "Ρηματικός τύπος που λειτουργεί σαν επίθετο ή επίρρημα",
+          "Που συνέβη πριν από κάτι άλλο",
+          "Χρονική διάρκεια δώδεκα μηνών"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-metochi-aoristoy",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «μετοχή» σημαίνει: Ρηματικός τύπος που λειτουργεί σαν επίθετο ή επίρρημα",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
         ]
@@ -2068,8 +1990,8 @@
         "type": "mc",
         "q": "___ το πρόβλημα, αποφάσισα να μιλήσω.",
         "opts": [
-          "Είδα",
           "Βλέπω",
+          "Είδα",
           "Βλέποντας"
         ],
         "ans": 2,
@@ -2091,71 +2013,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], άκουγα μουσική.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ενώ»;",
         "opts": [
-          "ενώ",
-          "Διαβάζοντας",
-          "πράξη",
-          "δράση"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-metochi-enestota",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έχοντας [ ___ ], έφυγα.",
-        "opts": [
-          "μετοχή",
-          "τελειώσει",
-          "πράξη",
-          "ενώ"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-metochi-enestota",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], μπήκε μέσα.",
-        "opts": [
-          "Γελώντας",
-          "καθώς",
-          "δράση",
-          "πράξη"
+          "Σε αντίθεση με το γεγονός ότι. Αντιθέτως",
+          "Που γίνεται την ίδια στιγμή",
+          "Η σύνδεση ανάμεσα σε δύο ή περισσότερα πράγματα ή ανθρώπους",
+          "Ενέργεια που γίνεται"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-metochi-enestota",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ενώ» σημαίνει: Σε αντίθεση με το γεγονός ότι. Αντιθέτως",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
         ]
       },
       {
         "type": "mc",
-        "q": "___ το πρόβλημα, αποφάσισα να μιλήσω.",
+        "q": "Τι σημαίνει «καθώς»;",
         "opts": [
-          "Είδα",
-          "Βλέπω",
-          "Βλέποντας"
+          "Σύνδεσμος που δηλώνει ταυτόχρονο χρόνο ή αιτία",
+          "Ενέργεια ή πράξη",
+          "Σε αντίθεση με το γεγονός ότι. Αντιθέτως",
+          "Ενέργεια που γίνεται"
         ],
-        "ans": 2,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-metochi-enestota",
-        "ruleHint": "Η μετοχή ενεστώτα δηλώνει ταυτόχρονη πράξη.",
+        "ruleHint": "Η λέξη «καθώς» σημαίνει: Σύνδεσμος που δηλώνει ταυτόχρονο χρόνο ή αιτία",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «πράξη»;",
+        "opts": [
+          "Που γίνεται την ίδια στιγμή",
+          "Ενέργεια που γίνεται",
+          "Σύνδεσμος που δηλώνει ταυτόχρονο χρόνο ή αιτία",
+          "Ρηματικός τύπος που λειτουργεί σαν επίθετο ή επίρρημα"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-metochi-enestota",
+        "ruleHint": "Η λέξη «πράξη» σημαίνει: Ενέργεια που γίνεται",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "___ την εργασία, έφυγε.",
+        "opts": [
+          "Τελείωσε",
+          "Έχοντας τελειώσει",
+          "Τελειώνοντας"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-metochi-enestota",
+        "ruleHint": "Η μετοχή παρακειμένου δηλώνει προηγούμενη πράξη.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
         ]
@@ -2171,71 +2090,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Πηγαίνω στο [ ___ ] για να βελτιώσω τα ελληνικά μου.",
+        "type": "mc",
+        "q": "Τι σημαίνει «για να»;",
         "opts": [
-          "μέσο",
-          "φροντιστήριο",
-          "ώστε",
-          "προσπάθεια"
+          "Ο τρόπος ή το εργαλείο για έναν σκοπό",
+          "Σύνδεσμος που δηλώνει σκοπό",
+          "Σύνδεσμος που δηλώνει αποτέλεσμα ή συνέπεια",
+          "Ενέργεια για να πετύχεις κάτι"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-na-ypotaktiki-gia-skopo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μιλάω αργά [ ___ ] να με καταλαβαίνουν.",
-        "opts": [
-          "προσπάθεια",
-          "στόχος",
-          "αποτέλεσμα",
-          "ώστε"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-na-ypotaktiki-gia-skopo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] να διαβάζω κάθε μέρα.",
-        "opts": [
-          "επίτευξη",
-          "Προσπαθώ",
-          "στόχος",
-          "ώστε"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-na-ypotaktiki-gia-skopo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «για να» σημαίνει: Σύνδεσμος που δηλώνει σκοπό",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Μελετάω ___ περάσω τις εξετάσεις.",
+        "q": "Τι σημαίνει «επίτευξη»;",
+        "opts": [
+          "Σύνδεσμος που δηλώνει αποτέλεσμα ή συνέπεια",
+          "Αυτό που θέλει να πετύχει κάποιος",
+          "Σύνδεσμος που δηλώνει σκοπό",
+          "Πραγματοποίηση ενός στόχου"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-na-ypotaktiki-gia-skopo",
+        "ruleHint": "Η λέξη «επίτευξη» σημαίνει: Πραγματοποίηση ενός στόχου",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «μέσο»;",
+        "opts": [
+          "Ενέργεια για να πετύχεις κάτι",
+          "Ο τρόπος ή το εργαλείο για έναν σκοπό",
+          "Αυτό που θέλει να πετύχει κάποιος",
+          "Σύνδεσμος που δηλώνει σκοπό"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-na-ypotaktiki-gia-skopo",
+        "ruleHint": "Η λέξη «μέσο» σημαίνει: Ο τρόπος ή το εργαλείο για έναν σκοπό",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Μίλησα δυνατά ___ με ακούσουν όλοι.",
         "opts": [
           "ότι",
-          "επειδή",
-          "για να"
+          "αν",
+          "ώστε να"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-na-ypotaktiki-gia-skopo",
-        "ruleHint": "Ο σκοπός δηλώνεται με «για να» + υποτακτική.",
+        "ruleHint": "Ο σκοπός με αποτέλεσμα δηλώνεται με «ώστε να».",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
         ]
@@ -2251,55 +2167,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/dexiotites-kai-parousiasi.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η κριτική σκέψη είναι [ ___ ] στη σύγχρονη εργασία.",
+        "type": "mc",
+        "q": "Τι σημαίνει «εισαγωγή»;",
         "opts": [
-          "παρουσίαση",
-          "απαραίτητη",
-          "ανάπτυξη",
-          "παράδειγμα"
+          "Όταν δείχνουμε κάτι σε μια ομάδα",
+          "Αρχικό μέρος ενός κειμένου",
+          "Συγκεκριμένη περίπτωση που εξηγεί κάτι",
+          "Που αφορά την όραση"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-paroysiasi-gnoseon",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «εισαγωγή» σημαίνει: Αρχικό μέρος ενός κειμένου",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/dexiotites-kai-parousiasi.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Πρώτον, θα [ ___ ] το πρόβλημα· δεύτερον, τη λύση.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ερώτηση»;",
         "opts": [
-          "εισαγωγή",
-          "παρουσιάσω",
-          "ανάπτυξη",
-          "συμπέρασμα"
+          "Αρχικό μέρος ενός κειμένου",
+          "Πρόταση με την οποία ζητάμε πληροφορία",
+          "Η τελική κρίση μετά από ανάλυση",
+          "Η διαδικασία με την οποία κάτι μεγαλώνει ή βελτιώνεται"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-paroysiasi-gnoseon",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ερώτηση» σημαίνει: Πρόταση με την οποία ζητάμε πληροφορία",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/dexiotites-kai-parousiasi.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], η πρόταση είναι βιώσιμη.",
+        "type": "mc",
+        "q": "Τι σημαίνει «κοινό»;",
         "opts": [
-          "παρουσίαση",
-          "συμπέρασμα",
-          "εισαγωγή",
-          "Συμπερασματικά"
+          "Όταν δείχνουμε κάτι σε μια ομάδα",
+          "Αρχικό μέρος ενός κειμένου",
+          "Ομάδα ανθρώπων που παρακολουθεί ή χρησιμοποιεί κάτι",
+          "Η τελική κρίση μετά από ανάλυση"
         ],
-        "ans": 3,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-paroysiasi-gnoseon",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «κοινό» σημαίνει: Ομάδα ανθρώπων που παρακολουθεί ή χρησιμοποιεί κάτι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/dexiotites-kai-parousiasi.html"
         ]
@@ -2308,11 +2221,11 @@
         "type": "mc",
         "q": "Θα ήθελα ___ το κύριο σημείο.",
         "opts": [
+          "να τονίσω",
           "τόνισα",
-          "τονίζω",
-          "να τονίσω"
+          "τονίζω"
         ],
-        "ans": 2,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-paroysiasi-gnoseon",
         "ruleHint": "Μετά το «θα ήθελα» ακολουθεί «να» + υποτακτική.",
@@ -2331,55 +2244,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/paragogi-logou.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Πρώτον, θα [ ___ ] το θέμα και τη σημασία του.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ανατροφοδότηση»;",
         "opts": [
-          "στόχος",
-          "παρουσίαση",
-          "παρουσιάσω",
-          "μέθοδος"
+          "Σχόλια που βοηθούν στη βελτίωση",
+          "Ο τρόπος με τον οποίο γίνεται κάτι",
+          "Όταν δείχνουμε κάτι σε μια ομάδα",
+          "Πρόταση με την οποία ζητάμε πληροφορία"
         ],
-        "ans": 2,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-paroysiasi-protzekt",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ανατροφοδότηση» σημαίνει: Σχόλια που βοηθούν στη βελτίωση",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/paragogi-logou.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Από τη μία πλευρά, η [ ___ ] μειώνει το κόστος· από την άλλη, απαιτεί χρόνο.",
+        "type": "mc",
+        "q": "Τι σημαίνει «μέθοδος»;",
         "opts": [
-          "πρότζεκτ",
-          "πρόταση",
-          "παρουσίαση",
-          "ερώτηση"
+          "Ο τρόπος με τον οποίο γίνεται κάτι",
+          "Οργανωμένη εργασία με στόχο",
+          "Πρόταση με την οποία ζητάμε πληροφορία",
+          "Η τελική κρίση μετά από ανάλυση"
         ],
-        "ans": 1,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-paroysiasi-protzekt",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «μέθοδος» σημαίνει: Ο τρόπος με τον οποίο γίνεται κάτι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/paragogi-logou.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], η πρόταση αξίζει να εφαρμοστεί με προσοχή.",
+        "type": "mc",
+        "q": "Τι σημαίνει «παρουσίαση»;",
         "opts": [
-          "αποτέλεσμα",
-          "Συμπερασματικά",
-          "στόχος",
-          "παρουσίαση"
+          "Σχόλια που βοηθούν στη βελτίωση",
+          "Όταν δείχνουμε κάτι σε μια ομάδα",
+          "Αυτό που θέλει να πετύχει κάποιος",
+          "Ο τρόπος με τον οποίο γίνεται κάτι"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-paroysiasi-protzekt",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «παρουσίαση» σημαίνει: Όταν δείχνουμε κάτι σε μια ομάδα",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/paragogi-logou.html"
         ]
@@ -2388,11 +2298,11 @@
         "type": "mc",
         "q": "Συνοψίζοντας, ___ ότι το μέτρο βοηθά.",
         "opts": [
+          "μπορούμε να πούμε",
           "λέμε ότι",
-          "μπορούμε πούμε",
-          "μπορούμε να πούμε"
+          "μπορούμε πούμε"
         ],
-        "ans": 2,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-paroysiasi-protzekt",
         "ruleHint": "Μετά το «μπορούμε» ακολουθεί «να» + υποτακτική.",
@@ -2411,55 +2321,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το βιβλίο [ ___ ] εύκολα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «γεγονός»;",
         "opts": [
-          "διαβάζεται",
-          "μορφή",
-          "παθητικός",
-          "γεγονός"
+          "Κάτι που συνέβη πραγματικά",
+          "Χρονική διάρκεια δώδεκα μηνών",
+          "Η διαδικασία κατά την οποία ένα πρόσωπο ή μια κατάσταση γίνεται διαφορετική",
+          "Που δέχεται την πράξη"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-pathitiki-aoristoy",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «γεγονός» σημαίνει: Κάτι που συνέβη πραγματικά",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η απόφαση [ ___ ] αύριο.",
+        "type": "mc",
+        "q": "Τι σημαίνει «θέμα»;",
         "opts": [
-          "γεγονός",
-          "λαμβάνεται",
-          "χρόνος",
-          "κατάληξη"
+          "Χρονική διάρκεια δώδεκα μηνών",
+          "Αντικείμενο συζήτησης ή κειμένου",
+          "Εξωτερική ή γραμματική μορφή κάτι",
+          "Το τελευταίο μέρος μιας λέξης"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-pathitiki-aoristoy",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «θέμα» σημαίνει: Αντικείμενο συζήτησης ή κειμένου",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το [ ___ ] λύνεται σταδιακά.",
+        "type": "mc",
+        "q": "Τι σημαίνει «κατάληξη»;",
         "opts": [
-          "γεγονός",
-          "χρόνος",
-          "μορφή",
-          "πρόβλημα"
+          "Εξωτερική ή γραμματική μορφή κάτι",
+          "Κάτι που συνέβη πραγματικά",
+          "Η διαδικασία κατά την οποία ένα πρόσωπο ή μια κατάσταση γίνεται διαφορετική",
+          "Το τελευταίο μέρος μιας λέξης"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-pathitiki-aoristoy",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «κατάληξη» σημαίνει: Το τελευταίο μέρος μιας λέξης",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
         ]
@@ -2468,11 +2375,11 @@
         "type": "mc",
         "q": "Η απόφαση ___ κάθε μέρα.",
         "opts": [
+          "λαμβάνονται",
           "λαμβάνεται",
-          "λαμβάνω",
-          "λαμβάνονται"
+          "λαμβάνω"
         ],
-        "ans": 0,
+        "ans": 1,
         "level": "b1",
         "theme": "el-b1-pathitiki-aoristoy",
         "ruleHint": "Το υποκείμενο «η απόφαση» είναι ενικό.",
@@ -2491,71 +2398,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το βιβλίο [ ___ ] εύκολα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «δράστης»;",
         "opts": [
-          "διαβάζεται",
-          "ενεργητική",
-          "πράξη",
-          "υποκείμενο"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-pathitiki-enestota",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η απόφαση [ ___ ] αύριο.",
-        "opts": [
-          "λαμβάνεται",
-          "παθητική",
-          "υποκείμενο",
-          "σημασία"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-pathitiki-enestota",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το [ ___ ] λύνεται σταδιακά.",
-        "opts": [
-          "δράστης",
-          "παθητική",
-          "πρόβλημα",
-          "χρήση"
+          "Πρόσωπο ή πράγμα που κάνει ή δέχεται την πράξη",
+          "Μορφή ρήματος όπου το υποκείμενο δέχεται την πράξη",
+          "Το πρόσωπο ή πράγμα που ενεργεί σε μια παθητική πρόταση",
+          "Νόημα ή αξία κάτι"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-pathitiki-enestota",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «δράστης» σημαίνει: Το πρόσωπο ή πράγμα που ενεργεί σε μια παθητική πρόταση",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Η απόφαση ___ κάθε μέρα.",
+        "q": "Τι σημαίνει «ενεργητική»;",
         "opts": [
-          "λαμβάνεται",
-          "λαμβάνω",
-          "λαμβάνονται"
+          "Πρόσωπο ή πράγμα που κάνει ή δέχεται την πράξη",
+          "Μορφή ρήματος όπου το υποκείμενο κάνει την πράξη",
+          "Τρόπος δημιουργίας μιας μορφής",
+          "Μορφή ρήματος όπου το υποκείμενο δέχεται την πράξη"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-pathitiki-enestota",
+        "ruleHint": "Η λέξη «ενεργητική» σημαίνει: Μορφή ρήματος όπου το υποκείμενο κάνει την πράξη",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «παθητική»;",
+        "opts": [
+          "Μορφή ρήματος όπου το υποκείμενο δέχεται την πράξη",
+          "Μορφή ρήματος όπου το υποκείμενο κάνει την πράξη",
+          "Τρόπος δημιουργίας μιας μορφής",
+          "Ενέργεια που γίνεται"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-pathitiki-enestota",
-        "ruleHint": "Το υποκείμενο «η απόφαση» είναι ενικό.",
+        "ruleHint": "Η λέξη «παθητική» σημαίνει: Μορφή ρήματος όπου το υποκείμενο δέχεται την πράξη",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τα έγγραφα ___ από τον διευθυντή.",
+        "opts": [
+          "ελέγχονται",
+          "ελέγχεται",
+          "ελέγχω"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-pathitiki-enestota",
+        "ruleHint": "Το υποκείμενο «τα έγγραφα» είναι πληθυντικός.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
         ]
@@ -2571,55 +2475,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-aoristos.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το σπίτι [ ___ ] το 1990.",
+        "type": "mc",
+        "q": "Τι σημαίνει «έμφαση»;",
         "opts": [
-          "μετασχηματισμός",
-          "δράστης",
-          "ενεργητικός",
-          "χτίστηκε"
+          "Που δέχεται την πράξη",
+          "Που δρα ή παράγει αποτέλεσμα",
+          "Πρόσωπο ή πράγμα που δέχεται την πράξη του ρήματος",
+          "Ιδιαίτερη σημασία που δίνεται σε κάτι"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-pathitiki-kai-energitiki",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «έμφαση» σημαίνει: Ιδιαίτερη σημασία που δίνεται σε κάτι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-aoristos.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η ανακοίνωση [ ___ ] χθες.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αντικείμενο»;",
         "opts": [
-          "αντικείμενο",
-          "έμφαση",
-          "δημοσιεύθηκε",
-          "μετασχηματισμός"
+          "Πρόσωπο ή πράγμα που δέχεται την πράξη του ρήματος",
+          "Η απόφαση να πάρει κάποιος ένα από πολλά",
+          "Ιδιαίτερη σημασία που δίνεται σε κάτι",
+          "Αλλαγή μορφής"
         ],
-        "ans": 2,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-pathitiki-kai-energitiki",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αντικείμενο» σημαίνει: Πρόσωπο ή πράγμα που δέχεται την πράξη του ρήματος",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-aoristos.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Οι [ ___ ] άλλαξαν πέρσι.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ενεργητικός»;",
         "opts": [
-          "επιλογή",
-          "κανόνες",
-          "υποκείμενο",
-          "αντικείμενο"
+          "Πρόσωπο ή πράγμα που κάνει ή δέχεται την πράξη",
+          "Που δρα ή παράγει αποτέλεσμα",
+          "Ιδιαίτερη σημασία που δίνεται σε κάτι",
+          "Πρόσωπο ή πράγμα που δέχεται την πράξη του ρήματος"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-pathitiki-kai-energitiki",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ενεργητικός» σημαίνει: Που δρα ή παράγει αποτέλεσμα",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-aoristos.html"
         ]
@@ -2629,10 +2530,10 @@
         "q": "Η συμφωνία ___ χθες.",
         "opts": [
           "υπογράφουν",
-          "υπογράφω",
-          "υπεγράφη"
+          "υπεγράφη",
+          "υπογράφω"
         ],
-        "ans": 2,
+        "ans": 1,
         "level": "b1",
         "theme": "el-b1-pathitiki-kai-energitiki",
         "ruleHint": "Ο παθητικός αόριστος δηλώνει ολοκληρωμένη πράξη.",
@@ -2651,71 +2552,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το βιβλίο [ ___ ] εύκολα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ανακοίνωση»;",
         "opts": [
-          "ενημέρωση",
-          "είδηση",
-          "διαβάζεται",
-          "πηγή"
+          "Η παροχή πληροφοριών στο κοινό",
+          "Μια πληροφορία για ένα γεγονός",
+          "Ένα σύντομο μήνυμα προς όλους",
+          "Πρόσωπο ή μέσο από όπου προέρχεται πληροφορία"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-pathitiki-se-eidiseis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η απόφαση [ ___ ] αύριο.",
-        "opts": [
-          "λαμβάνεται",
-          "άρθρο",
-          "αναφορά",
-          "πηγή"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-pathitiki-se-eidiseis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το [ ___ ] λύνεται σταδιακά.",
-        "opts": [
-          "είδηση",
-          "πηγή",
-          "πρόβλημα",
-          "δημοσιογράφος"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-pathitiki-se-eidiseis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ανακοίνωση» σημαίνει: Ένα σύντομο μήνυμα προς όλους",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Η απόφαση ___ κάθε μέρα.",
+        "q": "Τι σημαίνει «δημοσιογράφος»;",
         "opts": [
-          "λαμβάνεται",
-          "λαμβάνονται",
-          "λαμβάνω"
+          "Επαγγελματίας ενημέρωσης που ερευνά γεγονότα, παίρνει συνεντεύξεις και συντάσσει άρθρα",
+          "Ένα κείμενο σε εφημερίδα ή περιοδικό",
+          "Λόγος για κάτι ή επίσημο κείμενο με πληροφορίες",
+          "Πρόσωπο ή μέσο από όπου προέρχεται πληροφορία"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-pathitiki-se-eidiseis",
-        "ruleHint": "Το υποκείμενο «η απόφαση» είναι ενικό.",
+        "ruleHint": "Η λέξη «δημοσιογράφος» σημαίνει: Επαγγελματίας ενημέρωσης που ερευνά γεγονότα, παίρνει συνεντεύξεις και συντάσσει άρθρα",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «ενημέρωση»;",
+        "opts": [
+          "Μια πληροφορία για ένα γεγονός",
+          "Πρόσωπο ή μέσο από όπου προέρχεται πληροφορία",
+          "Η παροχή πληροφοριών στο κοινό",
+          "Όπως λέει ή ορίζει κάτι"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-pathitiki-se-eidiseis",
+        "ruleHint": "Η λέξη «ενημέρωση» σημαίνει: Η παροχή πληροφοριών στο κοινό",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Το πρόβλημα ___ από την ομάδα.",
+        "opts": [
+          "αντιμετωπίζω",
+          "αντιμετωπίζονται",
+          "αντιμετωπίζεται"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-pathitiki-se-eidiseis",
+        "ruleHint": "Το υποκείμενο «το πρόβλημα» είναι ενικό.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
         ]
@@ -2731,71 +2629,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-aoristos.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το σπίτι [ ___ ] το 1990.",
+        "type": "mc",
+        "q": "Τι σημαίνει «έγγραφο»;",
         "opts": [
-          "ανακοίνωση",
-          "χτίστηκε",
-          "επίσημος",
-          "έγκριση"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-pathitiki-se-episimo-logo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-aoristos.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η [ ___ ] δημοσιεύθηκε χθες.",
-        "opts": [
-          "ανακοίνωση",
-          "κανονισμός",
-          "ισχύς",
-          "έγγραφο"
+          "Επίσημο χαρτί με πληροφορίες ή στοιχεία",
+          "Σειρά βημάτων για ένα αποτέλεσμα",
+          "Που ακολουθεί κανόνες και σοβαρό ύφος",
+          "Δύναμη ή εγκυρότητα"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-pathitiki-se-episimo-logo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-aoristos.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Οι [ ___ ] άλλαξαν πέρσι.",
-        "opts": [
-          "έγγραφο",
-          "έγκριση",
-          "απόφαση",
-          "κανόνες"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-pathitiki-se-episimo-logo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «έγγραφο» σημαίνει: Επίσημο χαρτί με πληροφορίες ή στοιχεία",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-aoristos.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Η συμφωνία ___ χθες.",
+        "q": "Τι σημαίνει «έγκριση»;",
         "opts": [
-          "υπογράφουν",
-          "υπεγράφη",
-          "υπογράφω"
+          "Δύναμη ή εγκυρότητα",
+          "Που ακολουθεί κανόνες και σοβαρό ύφος",
+          "Επιλογή ή κρίση που παίρνεται μετά από σκέψη",
+          "Θετική απόφαση που επιτρέπει κάτι"
         ],
-        "ans": 1,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-pathitiki-se-episimo-logo",
-        "ruleHint": "Ο παθητικός αόριστος δηλώνει ολοκληρωμένη πράξη.",
+        "ruleHint": "Η λέξη «έγκριση» σημαίνει: Θετική απόφαση που επιτρέπει κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-aoristos.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «διαδικασία»;",
+        "opts": [
+          "Σειρά βημάτων για ένα αποτέλεσμα",
+          "Που ακολουθεί κανόνες και σοβαρό ύφος",
+          "Επίσημο χαρτί με πληροφορίες ή στοιχεία",
+          "Θετική απόφαση που επιτρέπει κάτι"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-pathitiki-se-episimo-logo",
+        "ruleHint": "Η λέξη «διαδικασία» σημαίνει: Σειρά βημάτων για ένα αποτέλεσμα",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-aoristos.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τα έργα ___ πέρσι.",
+        "opts": [
+          "ολοκληρώνω",
+          "ολοκληρώθηκε",
+          "ολοκληρώθηκαν"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-pathitiki-se-episimo-logo",
+        "ruleHint": "Το υποκείμενο «τα έργα» είναι πληθυντικός.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/pathitiki-aoristos.html"
         ]
@@ -2811,55 +2706,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η κλιματική [ ___ ] επηρεάζει τη ζωή στις πόλεις.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ενέργεια»;",
         "opts": [
-          "κλίμα",
-          "ενέργεια",
-          "αλλαγή",
-          "περιβάλλον"
+          "Το σύνολο των καιρικών συνθηκών σε έναν τόπο",
+          "Ζημιά στο περιβάλλον που προκαλείται από επιβλαβείς ουσίες",
+          "Η δύναμη που χρειάζεται για να γίνει κάτι",
+          "Το σύνολο των συνθηκών γύρω μας"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-perivallon-kai-klima",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ενέργεια» σημαίνει: Η δύναμη που χρειάζεται για να γίνει κάτι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η τεχνολογία διευκολύνει την [ ___ ] μας.",
+        "type": "mc",
+        "q": "Τι σημαίνει «κλίμα»;",
         "opts": [
-          "αλλαγή",
-          "καθημερινότητά",
-          "ενέργεια",
-          "πόρος"
+          "Υλικό ή μέσο που χρησιμοποιείται",
+          "Το σύνολο των καιρικών συνθηκών σε έναν τόπο",
+          "Η διαδικασία κατά την οποία ένα πρόσωπο ή μια κατάσταση γίνεται διαφορετική",
+          "Ζημιά στο περιβάλλον που προκαλείται από επιβλαβείς ουσίες"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-perivallon-kai-klima",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «κλίμα» σημαίνει: Το σύνολο των καιρικών συνθηκών σε έναν τόπο",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Πρέπει να μειώσουμε την [ ___ ] ενέργειας.",
+        "type": "mc",
+        "q": "Τι σημαίνει «περιβάλλον»;",
         "opts": [
-          "αλλαγή",
-          "περιβάλλον",
-          "κατανάλωση",
-          "προστασία"
+          "Κάλυψη από κίνδυνο ή βλάβη",
+          "Το σύνολο των καιρικών συνθηκών σε έναν τόπο",
+          "Το σύνολο των συνθηκών γύρω μας",
+          "Που ανήκει στη φύση"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-perivallon-kai-klima",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «περιβάλλον» σημαίνει: Το σύνολο των συνθηκών γύρω μας",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
         ]
@@ -2868,11 +2760,11 @@
         "type": "mc",
         "q": "Η σπατάλη ενέργειας ___ πρόβλημα.",
         "opts": [
-          "αποτελεί",
           "αποτελούν",
+          "αποτελεί",
           "αποτελώ"
         ],
-        "ans": 0,
+        "ans": 1,
         "level": "b1",
         "theme": "el-b1-perivallon-kai-klima",
         "ruleHint": "Το υποκείμενο «η σπατάλη» είναι ενικό.",
@@ -2891,55 +2783,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Είπε ότι θα [ ___ ] αύριο.",
+        "type": "mc",
+        "q": "Τι σημαίνει «άγνωστος»;",
         "opts": [
-          "έρθει",
-          "πότε",
-          "απορία",
-          "ερώτηση"
+          "Αυτός που δεν τον ξέρει κανείς",
+          "Ερωτηματικό επίρρημα για χρόνο",
+          "Μια κατάσταση αμηχανίας ή δυσκολίας που προκύπτει από αντιφάσεις σε ένα επιχείρημα",
+          "Πρόταση με την οποία ζητάμε πληροφορία"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-plagies-erotiseis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «άγνωστος» σημαίνει: Αυτός που δεν τον ξέρει κανείς",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μου είπε να [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «αν»;",
         "opts": [
-          "διευκρίνιση",
-          "πότε",
-          "ερώτηση",
-          "περιμένω"
+          "Ερωτηματικό επίρρημα για χρόνο",
+          "Ερωτηματική λέξη για την αιτία",
+          "Πρόταση με την οποία ζητάμε πληροφορία",
+          "Λέξη που εισάγει υπόθεση ή ερώτηση"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-plagies-erotiseis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αν» σημαίνει: Λέξη που εισάγει υπόθεση ή ερώτηση",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Ρώτησε [ ___ ] ήμουν έτοιμος.",
+        "type": "mc",
+        "q": "Τι σημαίνει «απορία»;",
         "opts": [
-          "τι",
-          "ερώτηση",
-          "αν",
-          "διευκρίνιση"
+          "Ερωτηματική λέξη για πράγματα",
+          "Πρόταση με την οποία ζητάμε πληροφορία",
+          "Μια κατάσταση αμηχανίας ή δυσκολίας που προκύπτει από αντιφάσεις σε ένα επιχείρημα",
+          "Εξήγηση που κάνει κάτι πιο σαφές"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-plagies-erotiseis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «απορία» σημαίνει: Μια κατάσταση αμηχανίας ή δυσκολίας που προκύπτει από αντιφάσεις σε ένα επιχείρημα",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
         ]
@@ -2948,11 +2837,11 @@
         "type": "mc",
         "q": "Ρώτησε αν ___ χρόνο.",
         "opts": [
-          "θα έχω",
+          "είχα",
           "έχω",
-          "είχα"
+          "θα έχω"
         ],
-        "ans": 2,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-plagies-erotiseis",
         "ruleHint": "Η αναφορά σε παρελθόν ζητά παρελθοντικό χρόνο.",
@@ -2971,71 +2860,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Είπε ότι θα [ ___ ] αύριο.",
+        "type": "mc",
+        "q": "Τι σημαίνει «είπε ότι»;",
         "opts": [
-          "ισχυρισμός",
-          "έρθει",
-          "χρόνος",
-          "λόγος"
+          "Δήλωση που παρουσιάζεται ως αλήθεια",
+          "Φράση για αναφορά σε δήλωση άλλου",
+          "Χρονική διάρκεια δώδεκα μηνών",
+          "Γραπτή ή προφορική επικοινωνία για ένα συγκεκριμένο θέμα"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-plagios-logos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μου είπε να [ ___ ].",
-        "opts": [
-          "περιμένω",
-          "δήλωση",
-          "αναφορά",
-          "πρόσωπο"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-plagios-logos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Ρώτησε αν ήμουν [ ___ ].",
-        "opts": [
-          "δήλωση",
-          "πρόσωπο",
-          "αναφορά",
-          "έτοιμος"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-plagios-logos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «είπε ότι» σημαίνει: Φράση για αναφορά σε δήλωση άλλου",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Ρώτησε αν ___ χρόνο.",
+        "q": "Τι σημαίνει «ισχυρισμός»;",
         "opts": [
-          "έχω",
-          "θα έχω",
-          "είχα"
+          "Δήλωση που παρουσιάζεται ως αλήθεια",
+          "Ένα γραπτό ή προφορικό κείμενο όπου λέμε επίσημα κάτι",
+          "Λόγος για κάτι ή επίσημο κείμενο με πληροφορίες",
+          "Το μπροστινό μέρος του κεφαλιού"
         ],
-        "ans": 2,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-plagios-logos",
-        "ruleHint": "Η αναφορά σε παρελθόν ζητά παρελθοντικό χρόνο.",
+        "ruleHint": "Η λέξη «ισχυρισμός» σημαίνει: Δήλωση που παρουσιάζεται ως αλήθεια",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «λόγος»;",
+        "opts": [
+          "Δήλωση που παρουσιάζεται ως αλήθεια",
+          "Το μπροστινό μέρος του κεφαλιού",
+          "Ένα γραπτό ή προφορικό κείμενο όπου λέμε επίσημα κάτι",
+          "Γραπτή ή προφορική επικοινωνία για ένα συγκεκριμένο θέμα"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-plagios-logos",
+        "ruleHint": "Η λέξη «λόγος» σημαίνει: Γραπτή ή προφορική επικοινωνία για ένα συγκεκριμένο θέμα",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Μου ζήτησε ___ του έδινα τα στοιχεία.",
+        "opts": [
+          "να",
+          "ότι",
+          "αν"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-plagios-logos",
+        "ruleHint": "Μετά το «ζήτησε» ακολουθεί «να» + υποτακτική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
         ]
@@ -3051,55 +2937,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η κοινωνία αλλάζει με την τεχνολογία και τη [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «επίσκεψη»;",
         "opts": [
-          "μετανάστευση",
-          "ιστορία",
-          "πολιτισμός",
-          "ταυτότητα"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-politismiki-klironomia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το [ ___ ] χτίστηκε τον 5ο αιώνα π.Χ.",
-        "opts": [
-          "κληρονομιά",
-          "ταυτότητα",
-          "μνημείο",
-          "επίσκεψη"
+          "Χώρος έκθεσης εκθεμάτων",
+          "Τα γεγονότα του παρελθόντος",
+          "Παρουσία σε τόπο ή πρόσωπο για λίγο",
+          "Ποιος είναι κάποιος, το όνομά του και η χώρα του"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-politismiki-klironomia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «επίσκεψη» σημαίνει: Παρουσία σε τόπο ή πρόσωπο για λίγο",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το έργο [ ___ ] την καθημερινή ζωή στην πόλη.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ιστορία»;",
         "opts": [
-          "ταυτότητα",
-          "μνημείο",
-          "επίσκεψη",
-          "παρουσιάζει"
+          "Αυτά που παίρνουμε από τους παλιούς",
+          "Ποιος είναι κάποιος, το όνομά του και η χώρα του",
+          "Τα γεγονότα του παρελθόντος",
+          "Παρουσία σε τόπο ή πρόσωπο για λίγο"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-politismiki-klironomia",
+        "ruleHint": "Η λέξη «ιστορία» σημαίνει: Τα γεγονότα του παρελθόντος",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «κληρονομιά»;",
+        "opts": [
+          "Ποιος είναι κάποιος, το όνομά του και η χώρα του",
+          "Χώρος έκθεσης εκθεμάτων",
+          "Παρουσία σε τόπο ή πρόσωπο για λίγο",
+          "Αυτά που παίρνουμε από τους παλιούς"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-politismiki-klironomia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «κληρονομιά» σημαίνει: Αυτά που παίρνουμε από τους παλιούς",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
         ]
@@ -3108,11 +2991,11 @@
         "type": "mc",
         "q": "Οι κοινωνικές αλλαγές ___ χρόνο.",
         "opts": [
-          "απαιτώ",
           "απαιτούν",
-          "απαιτεί"
+          "απαιτεί",
+          "απαιτώ"
         ],
-        "ans": 1,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-politismiki-klironomia",
         "ruleHint": "Το υποκείμενο «οι αλλαγές» είναι πληθυντικός.",
@@ -3131,71 +3014,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] βρέξει, θα μείνουμε σπίτι.",
+        "type": "mc",
+        "q": "Τι σημαίνει «βέβαιο»;",
         "opts": [
-          "αποτέλεσμα",
-          "τότε",
-          "Αν",
-          "βέβαιο"
+          "Αυτό που γίνεται στο τέλος, από μια αιτία",
+          "Λέξη που εισάγει υπόθεση ή ερώτηση",
+          "Που είναι σίγουρο",
+          "Που ανήκει στην πραγματικότητα"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-pragmatiko-ypothetiko",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] είχα χρόνο, θα ταξίδευα.",
-        "opts": [
-          "βέβαιο",
-          "αποτέλεσμα",
-          "Αν",
-          "τότε"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-pragmatiko-ypothetiko",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] είχα διαβάσει, θα είχα περάσει.",
-        "opts": [
-          "Αν",
-          "συνθήκη",
-          "βέβαιο",
-          "τότε"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-pragmatiko-ypothetiko",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «βέβαιο» σημαίνει: Που είναι σίγουρο",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Αν ___ νωρίτερα, θα είχα προλάβει.",
+        "q": "Τι σημαίνει «πιθανό»;",
         "opts": [
-          "φεύγω",
-          "είχα φύγει",
-          "έφυγα"
+          "Που ανήκει στην πραγματικότητα",
+          "Αυτό που γίνεται στο τέλος, από μια αιτία",
+          "Που μπορεί να συμβεί",
+          "Λέξη που εισάγει υπόθεση ή ερώτηση"
         ],
-        "ans": 1,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-pragmatiko-ypothetiko",
-        "ruleHint": "Μη πραγματικό παρελθόν: αν + υπερσυντέλικος, θα + παρακείμενος.",
+        "ruleHint": "Η λέξη «πιθανό» σημαίνει: Που μπορεί να συμβεί",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «πραγματικό»;",
+        "opts": [
+          "Που ανήκει στην πραγματικότητα",
+          "Όρος που πρέπει να ισχύει",
+          "Που είναι σίγουρο",
+          "Λέξη που εισάγει υπόθεση ή ερώτηση"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-pragmatiko-ypothetiko",
+        "ruleHint": "Η λέξη «πραγματικό» σημαίνει: Που ανήκει στην πραγματικότητα",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Αν ___ χρόνο, θα ταξίδευα.",
+        "opts": [
+          "είχα",
+          "θα έχω",
+          "έχω"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-pragmatiko-ypothetiko",
+        "ruleHint": "Μη πραγματικό παρόν: αν + παρατατικός, θα + παρατατικός.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
         ]
@@ -3211,71 +3091,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/psifiaki-asfaleia.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μην [ ___ ] τον κωδικό σου σε κανέναν.",
+        "type": "mc",
+        "q": "Τι σημαίνει «απόρρητο»;",
         "opts": [
-          "κοινοποιείς",
-          "κίνδυνος",
-          "ιός",
-          "προστασία"
+          "Πληροφορία που δεν πρέπει να κοινοποιείται",
+          "Πράξη βίας ή προσπάθεια να βλάψεις",
+          "Μικροοργανισμός ή κακόβουλο πρόγραμμα",
+          "Κάλυψη από κίνδυνο ή βλάβη"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-psifiaki-asfaleia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/psifiaki-asfaleia.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Τα προσωπικά δεδομένα [ ___ ] από τον νόμο.",
-        "opts": [
-          "προστασία",
-          "απόρρητο",
-          "επίθεση",
-          "προστατεύονται"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-psifiaki-asfaleia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/psifiaki-asfaleia.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η τεχνητή νοημοσύνη μπορεί να αυτοματοποιήσει [ ___ ] εργασίες.",
-        "opts": [
-          "ιός",
-          "επίθεση",
-          "επαναλαμβανόμενες",
-          "κίνδυνος"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-psifiaki-asfaleia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «απόρρητο» σημαίνει: Πληροφορία που δεν πρέπει να κοινοποιείται",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/psifiaki-asfaleia.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Τα δεδομένα ___ από την εταιρεία.",
+        "q": "Τι σημαίνει «ασφάλεια»;",
         "opts": [
-          "προστατεύονται",
-          "προστατεύεται",
-          "προστατεύω"
+          "Κάλυψη από κίνδυνο ή βλάβη",
+          "Μια σειρά χαρακτήρων για πρόσβαση",
+          "Μια συμφωνία όπου πληρώνετε τακτικά για να προστατεύεστε από απώλεια ή ζημιά",
+          "Μικροοργανισμός ή κακόβουλο πρόγραμμα"
         ],
-        "ans": 0,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-psifiaki-asfaleia",
-        "ruleHint": "Το υποκείμενο «τα δεδομένα» είναι πληθυντικός.",
+        "ruleHint": "Η λέξη «ασφάλεια» σημαίνει: Μια συμφωνία όπου πληρώνετε τακτικά για να προστατεύεστε από απώλεια ή ζημιά",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/psifiaki-asfaleia.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «επίθεση»;",
+        "opts": [
+          "Μικροοργανισμός ή κακόβουλο πρόγραμμα",
+          "Πρόσωπο που χρησιμοποιεί κάτι",
+          "Πληροφορία που δεν πρέπει να κοινοποιείται",
+          "Πράξη βίας ή προσπάθεια να βλάψεις"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-psifiaki-asfaleia",
+        "ruleHint": "Η λέξη «επίθεση» σημαίνει: Πράξη βίας ή προσπάθεια να βλάψεις",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/psifiaki-asfaleia.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Ο κωδικός ___ κάθε μήνα.",
+        "opts": [
+          "αλλάζω",
+          "αλλάζεται",
+          "αλλάζονται"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-psifiaki-asfaleia",
+        "ruleHint": "Το υποκείμενο «ο κωδικός» είναι ενικό.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/psifiaki-asfaleia.html"
         ]
@@ -3291,55 +3168,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] ο λαιμός μου και έχω πυρετό.",
+        "type": "mc",
+        "q": "Τι σημαίνει «άγχος»;",
         "opts": [
-          "άγχος",
-          "ισορροπία",
-          "βοήθεια",
-          "Πονάει"
+          "Βοήθεια ή ενθάρρυνση που δίνεται σε κάποιον",
+          "Κατάσταση σταθερότητας ανάμεσα σε δυνάμεις",
+          "Ένταση ή πίεση",
+          "Ένα αίσθημα έντασης ή ανησυχίας"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-psychiki-ygeia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «άγχος» σημαίνει: Ένα αίσθημα έντασης ή ανησυχίας",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έχω [ ___ ] τον τελευταίο καιρό.",
+        "type": "mc",
+        "q": "Τι σημαίνει «βοήθεια»;",
         "opts": [
-          "άγχος",
-          "βοήθεια",
-          "ψυχική",
-          "υγεία"
+          "Υποστήριξη ή συνδρομή σε κάποιον",
+          "Βοήθεια ή ενθάρρυνση που δίνεται σε κάποιον",
+          "Που αφορά το μυαλό και τα συναισθήματα",
+          "Καλή σωματική και ψυχική κατάσταση"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-psychiki-ygeia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «βοήθεια» σημαίνει: Υποστήριξη ή συνδρομή σε κάποιον",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] να κοιμάμαι νωρίς και να περπατάω κάθε μέρα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «διάθεση»;",
         "opts": [
-          "άγχος",
-          "Προσπαθώ",
-          "στρες",
-          "υποστήριξη"
+          "Η συναισθηματική κατάσταση ενός ανθρώπου",
+          "Ένταση ή πίεση",
+          "Ένα αίσθημα έντασης ή ανησυχίας",
+          "Καλή σωματική και ψυχική κατάσταση"
         ],
-        "ans": 1,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-psychiki-ygeia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «διάθεση» σημαίνει: Η συναισθηματική κατάσταση ενός ανθρώπου",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
         ]
@@ -3348,9 +3222,9 @@
         "type": "mc",
         "q": "Ο γιατρός μού είπε ___ περισσότερο.",
         "opts": [
-          "ξεκουράστηκα",
+          "ξεκουράζομαι",
           "να ξεκουράζομαι",
-          "ξεκουράζομαι"
+          "ξεκουράστηκα"
         ],
         "ans": 1,
         "level": "b1",
@@ -3371,71 +3245,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], άκουγα μουσική.",
+        "type": "mc",
+        "q": "Τι σημαίνει «επίθετο»;",
         "opts": [
-          "Διαβάζοντας",
-          "ρηματικό",
-          "περιγραφή",
-          "επίθετο"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-rimatika-epitheta",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έχοντας [ ___ ], έφυγα.",
-        "opts": [
-          "ρηματικό",
-          "ποιότητα",
-          "τελειώσει",
-          "επίθετο"
+          "Αυτό που γίνεται στο τέλος, από μια αιτία",
+          "Που προέρχεται από ρήμα",
+          "Λέξη που περιγράφει ουσιαστικό",
+          "Το να χρησιμοποιούμε κάτι"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-rimatika-epitheta",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], μπήκε μέσα.",
-        "opts": [
-          "ρηματικό",
-          "Γελώντας",
-          "επίθετο",
-          "χρήση"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-rimatika-epitheta",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «επίθετο» σημαίνει: Λέξη που περιγράφει ουσιαστικό",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
         ]
       },
       {
         "type": "mc",
-        "q": "___ την εργασία, έφυγε.",
+        "q": "Τι σημαίνει «κατάσταση»;",
         "opts": [
-          "Τελειώνοντας",
-          "Έχοντας τελειώσει",
-          "Τελείωσε"
+          "Που προέρχεται από ρήμα",
+          "Συνθήκες στις οποίες βρίσκεται κάτι",
+          "Εξωτερική ή γραμματική μορφή κάτι",
+          "Αυτό που γίνεται στο τέλος, από μια αιτία"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-rimatika-epitheta",
-        "ruleHint": "Η μετοχή παρακειμένου δηλώνει προηγούμενη πράξη.",
+        "ruleHint": "Η λέξη «κατάσταση» σημαίνει: Συνθήκες στις οποίες βρίσκεται κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «μορφή»;",
+        "opts": [
+          "Εξωτερική ή γραμματική μορφή κάτι",
+          "Που προέρχεται από ρήμα",
+          "Παρουσίαση χαρακτηριστικών με λόγια",
+          "Το να χρησιμοποιούμε κάτι"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-rimatika-epitheta",
+        "ruleHint": "Η λέξη «μορφή» σημαίνει: Εξωτερική ή γραμματική μορφή κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "___ τις οδηγίες, κατάλαβα το πρόβλημα.",
+        "opts": [
+          "Διάβασα",
+          "Διαβάζοντας",
+          "Διαβάζω"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-rimatika-epitheta",
+        "ruleHint": "Η μετοχή ενεστώτα δηλώνει ταυτόχρονη πράξη.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/metoches.html"
         ]
@@ -3451,71 +3322,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Θέλω να μάθω [ ___ ] για την Ελλάδα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «εφαρμογή»;",
         "opts": [
-          "περισσότερα",
-          "επίσημος",
-          "ανακοίνωση",
-          "προκειμένου"
+          "Μονάδα μήκους",
+          "Ένα πρόγραμμα για κινητό ή υπολογιστή",
+          "Ένα σύντομο μήνυμα προς όλους",
+          "Σύνδεσμος που δηλώνει σκοπό"
         ],
-        "ans": 0,
+        "ans": 1,
         "level": "b1",
         "theme": "el-b1-skopos-se-episimo-logo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μπορώ να έρθω αύριο το [ ___ ].",
-        "opts": [
-          "μέτρο",
-          "πολιτική",
-          "προκειμένου",
-          "απόγευμα"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-skopos-se-episimo-logo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] να φύγω νωρίς.",
-        "opts": [
-          "εφαρμογή",
-          "σκοπός",
-          "Πρέπει",
-          "μέτρο"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-skopos-se-episimo-logo",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «εφαρμογή» σημαίνει: Ένα πρόγραμμα για κινητό ή υπολογιστή",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Ελπίζω ___ έρθεις.",
+        "q": "Τι σημαίνει «μέτρο»;",
         "opts": [
-          "για",
-          "ότι",
-          "να"
+          "Μονάδα μήκους",
+          "Σύνδεσμος που δηλώνει σκοπό",
+          "Που ακολουθεί κανόνες και σοβαρό ύφος",
+          "Ο λόγος για τον οποίο κάνει κάποιος κάτι"
         ],
-        "ans": 2,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-skopos-se-episimo-logo",
-        "ruleHint": "Το «ελπίζω» συντάσσεται με «να» + υποτακτική.",
+        "ruleHint": "Η λέξη «μέτρο» σημαίνει: Μονάδα μήκους",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «πολιτική»;",
+        "opts": [
+          "Ένα πρόγραμμα για κινητό ή υπολογιστή",
+          "Ένα σύντομο μήνυμα προς όλους",
+          "Ο λόγος για τον οποίο κάνει κάποιος κάτι",
+          "Η δραστηριότητα που αφορά τη διοίκηση ενός κράτους"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-skopos-se-episimo-logo",
+        "ruleHint": "Η λέξη «πολιτική» σημαίνει: Η δραστηριότητα που αφορά τη διοίκηση ενός κράτους",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Θέλω ___ μάθω ελληνικά.",
+        "opts": [
+          "να",
+          "ότι",
+          "αν"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-skopos-se-episimo-logo",
+        "ruleHint": "Μετά το «θέλω» ακολουθεί «να» + υποτακτική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
         ]
@@ -3531,55 +3399,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] ο λαιμός μου και έχω πυρετό.",
+        "type": "mc",
+        "q": "Τι σημαίνει «γιατρός»;",
         "opts": [
-          "θεραπεία",
-          "σύμπτωμα",
-          "υγεία",
-          "Πονάει"
+          "Μια ουσία που παίρνουμε για να θεραπεύσουμε μια αρρώστια",
+          "Επαγγελματίας που θεραπεύει ασθενείς",
+          "Ένα δυσάρεστο αίσθημα στο σώμα όταν κάτι δεν πάει καλά",
+          "Σημάδια που υποδηλώνουν ότι ένα άτομο έχει μια συγκεκριμένη ασθένεια"
         ],
-        "ans": 3,
+        "ans": 1,
         "level": "b1",
         "theme": "el-b1-somatiki-ygeia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «γιατρός» σημαίνει: Επαγγελματίας που θεραπεύει ασθενείς",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έχω άγχος τον [ ___ ] καιρό.",
+        "type": "mc",
+        "q": "Τι σημαίνει «εξέταση»;",
         "opts": [
-          "εξέταση",
-          "γιατρός",
-          "φάρμακο",
-          "τελευταίο"
+          "Σημάδια που υποδηλώνουν ότι ένα άτομο έχει μια συγκεκριμένη ασθένεια",
+          "Μια ουσία που παίρνουμε για να θεραπεύσουμε μια αρρώστια",
+          "Μια δοκιμασία για να ελέγξει κανείς τις γνώσεις του",
+          "Φυσικό σύνολο του ανθρώπου"
         ],
-        "ans": 3,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-somatiki-ygeia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «εξέταση» σημαίνει: Μια δοκιμασία για να ελέγξει κανείς τις γνώσεις του",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] να κοιμάμαι νωρίς και να περπατάω κάθε μέρα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «θεραπεία»;",
         "opts": [
-          "Προσπαθώ",
-          "φάρμακο",
-          "εξέταση",
-          "υγεία"
+          "Αντιμετώπιση ψυχικών ή σωματικών προβλημάτων, συχνά μέσω συζήτησης",
+          "Ένα δυσάρεστο αίσθημα στο σώμα όταν κάτι δεν πάει καλά",
+          "Μια ουσία που παίρνουμε για να θεραπεύσουμε μια αρρώστια",
+          "Φυσικό σύνολο του ανθρώπου"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-somatiki-ygeia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «θεραπεία» σημαίνει: Αντιμετώπιση ψυχικών ή σωματικών προβλημάτων, συχνά μέσω συζήτησης",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
         ]
@@ -3588,11 +3453,11 @@
         "type": "mc",
         "q": "Η υγιεινή διατροφή ___ στην υγεία.",
         "opts": [
-          "συμβάλλω",
           "συμβάλλει",
-          "συμβάλλουν"
+          "συμβάλλουν",
+          "συμβάλλω"
         ],
-        "ans": 1,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-somatiki-ygeia",
         "ruleHint": "Το υποκείμενο «η διατροφή» είναι ενικό.",
@@ -3611,71 +3476,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Κατά τη γνώμη μου, η [ ___ ] εξάσκηση είναι το κλειδί.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αντίθετα»;",
         "opts": [
-          "διαφωνώ",
-          "καθημερινή",
-          "λάθος",
-          "αντίθετα"
+          "Έχω διαφορετική γνώμη από κάποιον",
+          "Χρησιμοποιείται για να δείξει μια διαφορά μεταξύ δύο πραγμάτων",
+          "Χρησιμοποιείται για να εισάγει μια αντίθεση ή μια αντίθετη ιδέα",
+          "Σωστή θέση σε μια διαφωνία"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-symfono-kai-diafono",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] ότι η γλώσσα ανοίγει πόρτες.",
-        "opts": [
-          "Πιστεύω",
-          "συμφωνώ",
-          "αντίθετα",
-          "επιμένω"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-symfono-kai-diafono",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Θεωρώ [ ___ ] να ακούμε και την άλλη άποψη.",
-        "opts": [
-          "σημαντικό",
-          "λάθος",
-          "επιμένω",
-          "δίκιο"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-symfono-kai-diafono",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αντίθετα» σημαίνει: Χρησιμοποιείται για να δείξει μια διαφορά μεταξύ δύο πραγμάτων",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Κατά τη γνώμη μου, η πρόταση ___ δίκαιη.",
+        "q": "Τι σημαίνει «από την άλλη»;",
         "opts": [
-          "είσαι",
-          "είμαστε",
-          "είναι"
+          "Φράση που παρουσιάζει την άλλη πλευρά",
+          "Έχω την ίδια γνώμη με κάποιον",
+          "Χρησιμοποιείται για να δείξει μια διαφορά μεταξύ δύο πραγμάτων",
+          "Συνεχίζω να υποστηρίζω τη θέση μου"
         ],
-        "ans": 2,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-symfono-kai-diafono",
-        "ruleHint": "Το υποκείμενο «η πρόταση» παίρνει γ' ενικό.",
+        "ruleHint": "Η λέξη «από την άλλη» σημαίνει: Φράση που παρουσιάζει την άλλη πλευρά",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «δίκιο»;",
+        "opts": [
+          "Σωστή θέση σε μια διαφωνία",
+          "Χρησιμοποιείται για να εισάγει μια αντίθεση ή μια αντίθετη ιδέα",
+          "Συνεχίζω να υποστηρίζω τη θέση μου",
+          "Κάτι που δεν είναι σωστό"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-symfono-kai-diafono",
+        "ruleHint": "Η λέξη «δίκιο» σημαίνει: Σωστή θέση σε μια διαφωνία",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Από τη μια είναι φθηνό, ___ την άλλη είναι αργό.",
+        "opts": [
+          "σε",
+          "από",
+          "για"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-symfono-kai-diafono",
+        "ruleHint": "Η σταθερή δομή είναι «από τη μια... από την άλλη».",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
         ]
@@ -3691,71 +3553,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Εγώ θέλω να πάω, αλλά [ ___ ] προτιμά να μείνει.",
+        "type": "mc",
+        "q": "Τι σημαίνει «άρα»;",
         "opts": [
-          "εκείνος",
-          "αιτία",
-          "αφού",
-          "αποτέλεσμα"
+          "Που δείχνει αποτέλεσμα ή συμπέρασμα",
+          "Ο λόγος που γίνεται κάτι",
+          "Σύνδεσμος που δηλώνει χρόνο ή αιτία",
+          "Αυτό που γίνεται στο τέλος, από μια αιτία"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-syndesmoi-aitias-kai-apotelesmatos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Ενώ είχε [ ___ ], συνέχισε.",
-        "opts": [
-          "συνεπώς",
-          "κουραστεί",
-          "αποτέλεσμα",
-          "άρα"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-syndesmoi-aitias-kai-apotelesmatos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Παρόλο που βρέχει, [ ___ ].",
-        "opts": [
-          "βγαίνουμε",
-          "αιτία",
-          "άρα",
-          "επομένως"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-syndesmoi-aitias-kai-apotelesmatos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «άρα» σημαίνει: Που δείχνει αποτέλεσμα ή συμπέρασμα",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Το σχέδιο είναι καλό, ___ ακριβό.",
+        "q": "Τι σημαίνει «γι' αυτό»;",
         "opts": [
-          "επειδή",
-          "ωστόσο",
-          "επομένως"
+          "Επομένως, ως αποτέλεσμα",
+          "Για αυτόν τον λόγο",
+          "Αυτό που γίνεται στο τέλος, από μια αιτία",
+          "Που δείχνει αποτέλεσμα ή συμπέρασμα"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-syndesmoi-aitias-kai-apotelesmatos",
-        "ruleHint": "Το «ωστόσο» δηλώνει αντίθεση.",
+        "ruleHint": "Η λέξη «γι' αυτό» σημαίνει: Για αυτόν τον λόγο",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «επειδή»;",
+        "opts": [
+          "Που δείχνει την αιτία",
+          "Ο λόγος που γίνεται κάτι",
+          "Για αυτόν τον λόγο",
+          "Επομένως, ως αποτέλεσμα"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-syndesmoi-aitias-kai-apotelesmatos",
+        "ruleHint": "Η λέξη «επειδή» σημαίνει: Που δείχνει την αιτία",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "___ έβρεχε, βγήκαμε έξω.",
+        "opts": [
+          "Αν και",
+          "Επειδή",
+          "Ώστε"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-syndesmoi-aitias-kai-apotelesmatos",
+        "ruleHint": "Το «αν και» εισάγει εναντιωματική πρόταση.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
         ]
@@ -3771,71 +3630,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Εγώ θέλω να πάω, [ ___ ] εκείνος προτιμά να μείνει.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αλλά»;",
         "opts": [
-          "αντίθεση",
-          "αντίθετα",
-          "μολονότι",
-          "αλλά"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-syndesmoi-antithesis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] είχε κουραστεί, συνέχισε.",
-        "opts": [
-          "Ενώ",
-          "ωστόσο",
-          "αντίθεση",
-          "αντίθετα"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-syndesmoi-antithesis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Παρόλο που βρέχει, [ ___ ].",
-        "opts": [
-          "ωστόσο",
-          "αλλά",
-          "βγαίνουμε",
-          "αντίθετα"
+          "Σύνδεσμος που δηλώνει αντίθεση ή περιορισμό",
+          "Σχέση δύο διαφορετικών ή αντίθετων ιδεών",
+          "Που δείχνει αντίθεση",
+          "Σύνδεσμος που δηλώνει παραχώρηση"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-syndesmoi-antithesis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αλλά» σημαίνει: Που δείχνει αντίθεση",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
         ]
       },
       {
         "type": "mc",
-        "q": "___ έβρεχε, βγήκαμε έξω.",
+        "q": "Τι σημαίνει «μολονότι»;",
         "opts": [
-          "Αν και",
-          "Ώστε",
-          "Επειδή"
+          "Σύνδεσμος που δηλώνει παραχώρηση",
+          "Σχέση δύο διαφορετικών ή αντίθετων ιδεών",
+          "Χρησιμοποιείται για να εισάγει μια αντίθεση ή μια αντίθετη ιδέα",
+          "Σύνδεσμος που δηλώνει αντίθεση ή περιορισμό"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-syndesmoi-antithesis",
-        "ruleHint": "Το «αν και» εισάγει εναντιωματική πρόταση.",
+        "ruleHint": "Η λέξη «μολονότι» σημαίνει: Σύνδεσμος που δηλώνει παραχώρηση",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «παρόλο που»;",
+        "opts": [
+          "Χρησιμοποιείται για να εισάγει μια αντίθεση ή μια αντίθετη ιδέα",
+          "Που δείχνει αντίθεση",
+          "Σύνδεσμος που δηλώνει παραχώρηση",
+          "Σε αντίθεση με το γεγονός ότι. Αντιθέτως"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-syndesmoi-antithesis",
+        "ruleHint": "Η λέξη «παρόλο που» σημαίνει: Σύνδεσμος που δηλώνει παραχώρηση",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Το σχέδιο είναι καλό, ___ ακριβό.",
+        "opts": [
+          "επομένως",
+          "ωστόσο",
+          "επειδή"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-syndesmoi-antithesis",
+        "ruleHint": "Το «ωστόσο» δηλώνει αντίθεση.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
         ]
@@ -3851,71 +3707,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Εγώ θέλω να πάω, αλλά [ ___ ] προτιμά να μείνει.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ακόμα»;",
         "opts": [
-          "μαζί",
-          "εκείνος",
-          "επιπλέον",
-          "επίσης"
+          "Ταυτόχρονα με κάτι άλλο",
+          "Ως αυτή τη στιγμή, επιπλέον",
+          "Επιπρόσθετα, ακόμα ένα",
+          "Ακόμη, επιπλέον"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-syndesmoi-prosthikis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Ενώ είχε [ ___ ], συνέχισε.",
-        "opts": [
-          "κουραστεί",
-          "επιπλέον",
-          "συμπλήρωση",
-          "παράλληλα"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-syndesmoi-prosthikis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Παρόλο που βρέχει, [ ___ ].",
-        "opts": [
-          "συμπλήρωση",
-          "ακόμα",
-          "βγαίνουμε",
-          "επίσης"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-syndesmoi-prosthikis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ακόμα» σημαίνει: Ως αυτή τη στιγμή, επιπλέον",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
         ]
       },
       {
         "type": "mc",
-        "q": "___ έβρεχε, βγήκαμε έξω.",
+        "q": "Τι σημαίνει «εκτός»;",
         "opts": [
-          "Επειδή",
-          "Ώστε",
-          "Αν και"
+          "Ακόμη, επιπλέον",
+          "Κάτι που προστίθεται",
+          "Προσθήκη του μέρους που λείπει",
+          "Έξω από κάτι"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-syndesmoi-prosthikis",
+        "ruleHint": "Η λέξη «εκτός» σημαίνει: Έξω από κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «επίσης»;",
+        "opts": [
+          "Έξω από κάτι",
+          "Ως αυτή τη στιγμή, επιπλέον",
+          "Ακόμη, επιπλέον",
+          "Προσθήκη του μέρους που λείπει"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-syndesmoi-prosthikis",
-        "ruleHint": "Το «αν και» εισάγει εναντιωματική πρόταση.",
+        "ruleHint": "Η λέξη «επίσης» σημαίνει: Ακόμη, επιπλέον",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "___ είχε κουραστεί, συνέχισε να δουλεύει.",
+        "opts": [
+          "Ώστε",
+          "Παρόλο που",
+          "Επειδή"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-syndesmoi-prosthikis",
+        "ruleHint": "Το «παρόλο που» δηλώνει παραχώρηση.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
         ]
@@ -3931,55 +3784,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-aitias.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Επειδή άργησα, έχασα το [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «εφόσον»;",
         "opts": [
-          "λεωφορείο",
-          "περίπτωση",
-          "όρος",
-          "εφόσον"
+          "Σύνδεσμος που δηλώνει προϋπόθεση",
+          "Συγκεκριμένη κατάσταση ή παράδειγμα",
+          "Σύνδεσμος που δηλώνει σκοπό",
+          "Προϋπόθεση ή κανόνας"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-syndesmoi-skopoy-kai-proypothesis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «εφόσον» σημαίνει: Σύνδεσμος που δηλώνει προϋπόθεση",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-aitias.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], πρέπει να φύγουμε τώρα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «περίπτωση»;",
         "opts": [
-          "Επομένως",
-          "προϋπόθεση",
-          "όρος",
-          "συμφωνία"
+          "Συγκεκριμένη κατάσταση ή παράδειγμα",
+          "Η αναγκαία συνθήκη για κάτι",
+          "Προϋπόθεση ή κανόνας",
+          "Κοινή απόφαση μεταξύ δύο μερών"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-syndesmoi-skopoy-kai-proypothesis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «περίπτωση» σημαίνει: Συγκεκριμένη κατάσταση ή παράδειγμα",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-aitias.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], το κόστος είναι υψηλό.",
+        "type": "mc",
+        "q": "Τι σημαίνει «συμφωνία»;",
         "opts": [
-          "προϋπόθεση",
-          "Επιπλέον",
-          "σκοπός",
-          "εφόσον"
+          "Η αναγκαία συνθήκη για κάτι",
+          "Κοινή απόφαση μεταξύ δύο μερών",
+          "Ο λόγος για τον οποίο κάνει κάποιος κάτι",
+          "Σύνδεσμος που δηλώνει προϋπόθεση"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-syndesmoi-skopoy-kai-proypothesis",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «συμφωνία» σημαίνει: Κοινή απόφαση μεταξύ δύο μερών",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-aitias.html"
         ]
@@ -3988,11 +3838,11 @@
         "type": "mc",
         "q": "Δεν ήρθα ___ ήμουν άρρωστος.",
         "opts": [
-          "επειδή",
+          "ώστε",
           "αν και",
-          "ώστε"
+          "επειδή"
         ],
-        "ans": 0,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-syndesmoi-skopoy-kai-proypothesis",
         "ruleHint": "Το «επειδή» εισάγει αιτία.",
@@ -4011,71 +3861,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Θα ήθελα να μιλήσω για την [ ___ ] μου στον τομέα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αδύνατο»;",
         "opts": [
-          "κίνητρο",
-          "αδύνατο",
-          "εμπειρία",
-          "ερώτηση"
+          "Που δεν μπορεί να γίνει",
+          "Κάτι που παρακινεί ένα άτομο να κάνει μια συγκεκριμένη ενέργεια",
+          "Που μπορεί να γίνει ή έχει δύναμη",
+          "Αυτό που θέλει να πετύχει κάποιος"
         ],
-        "ans": 2,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-synenteyxi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το [ ___ ] μου σημείο είναι η οργάνωση.",
-        "opts": [
-          "απάντηση",
-          "συνέντευξη",
-          "ερώτηση",
-          "δυνατό"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-synenteyxi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Στο μέλλον σκοπεύω να αναλάβω [ ___ ] ευθύνες.",
-        "opts": [
-          "ερώτηση",
-          "περισσότερες",
-          "απάντηση",
-          "αδύνατο"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-synenteyxi",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αδύνατο» σημαίνει: Που δεν μπορεί να γίνει",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Στην προηγούμενη θέση μου ___ τις πωλήσεις κατά 20%.",
+        "q": "Τι σημαίνει «απάντηση»;",
         "opts": [
-          "αυξάνω",
-          "αύξησα",
-          "έχω αυξήσει"
+          "Που μπορεί να γίνει ή έχει δύναμη",
+          "Μια επίσημη συνάντηση όπου κάποιος δέχεται ερωτήσεις για μια θέση εργασίας",
+          "Ένα καθήκον να φροντίζεις κάποιον ή κάτι",
+          "Λόγος ή κείμενο που απαντά σε μια ερώτηση"
         ],
-        "ans": 1,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-synenteyxi",
-        "ruleHint": "Ο αόριστος δηλώνει ολοκληρωμένη πράξη στο παρελθόν.",
+        "ruleHint": "Η λέξη «απάντηση» σημαίνει: Λόγος ή κείμενο που απαντά σε μια ερώτηση",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «δυνατό»;",
+        "opts": [
+          "Που δεν μπορεί να γίνει",
+          "Πρόταση με την οποία ζητάμε πληροφορία",
+          "Λόγος ή κείμενο που απαντά σε μια ερώτηση",
+          "Που μπορεί να γίνει ή έχει δύναμη"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-synenteyxi",
+        "ruleHint": "Η λέξη «δυνατό» σημαίνει: Που μπορεί να γίνει ή έχει δύναμη",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Θα ήθελα ___ για τις προοπτικές εξέλιξης.",
+        "opts": [
+          "να ρωτήσω",
+          "ρωτάω",
+          "ρώτησα"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-synenteyxi",
+        "ruleHint": "Μετά το «θα ήθελα» ακολουθεί «να» + υποτακτική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html"
         ]
@@ -4091,71 +3938,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-aitias.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Επειδή άργησα, έχασα το [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «παράγραφος»;",
         "opts": [
-          "λεωφορείο",
-          "θέμα",
-          "συνεκτικότητα",
-          "ανάπτυξη"
+          "Η διαδικασία με την οποία κάτι μεγαλώνει ή βελτιώνεται",
+          "Σύνδεση ιδεών ώστε το κείμενο να έχει νόημα",
+          "Τμήμα κειμένου με μια κεντρική ιδέα",
+          "Σύνδεση μερών ενός κειμένου"
         ],
-        "ans": 0,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-synochi-kai-synektikotita",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-aitias.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], πρέπει να φύγουμε τώρα.",
-        "opts": [
-          "συνοχή",
-          "Επομένως",
-          "συνεκτικότητα",
-          "αναφορά"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-synochi-kai-synektikotita",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-aitias.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], το κόστος είναι υψηλό.",
-        "opts": [
-          "Επιπλέον",
-          "συνεκτικότητα",
-          "συμπέρασμα",
-          "θέμα"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-synochi-kai-synektikotita",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «παράγραφος» σημαίνει: Τμήμα κειμένου με μια κεντρική ιδέα",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-aitias.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Δεν ήρθα ___ ήμουν άρρωστος.",
+        "q": "Τι σημαίνει «συνεκτικότητα»;",
         "opts": [
-          "αν και",
-          "επειδή",
-          "ώστε"
+          "Τμήμα κειμένου με μια κεντρική ιδέα",
+          "Η διαδικασία με την οποία κάτι μεγαλώνει ή βελτιώνεται",
+          "Σύνδεση μερών ενός κειμένου",
+          "Σύνδεση ιδεών ώστε το κείμενο να έχει νόημα"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-synochi-kai-synektikotita",
+        "ruleHint": "Η λέξη «συνεκτικότητα» σημαίνει: Σύνδεση ιδεών ώστε το κείμενο να έχει νόημα",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-aitias.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «συνοχή»;",
+        "opts": [
+          "Αντικείμενο συζήτησης ή κειμένου",
+          "Σύνδεση μερών ενός κειμένου",
+          "Λόγος για κάτι ή επίσημο κείμενο με πληροφορίες",
+          "Τρόπος με τον οποίο είναι οργανωμένο κάτι"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-synochi-kai-synektikotita",
-        "ruleHint": "Το «επειδή» εισάγει αιτία.",
+        "ruleHint": "Η λέξη «συνοχή» σημαίνει: Σύνδεση μερών ενός κειμένου",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-aitias.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Άργησα ___ την κίνηση.",
+        "opts": [
+          "εξαιτίας",
+          "για να",
+          "αν και"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-synochi-kai-synektikotita",
+        "ruleHint": "Το «εξαιτίας» ακολουθείται από αιτιατική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syndesmoi-aitias.html"
         ]
@@ -4171,55 +4015,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syztisi-kai-epicheirimata.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Πρώτον, το κόστος είναι χαμηλό· [ ___ ], η ποιότητα είναι καλή.",
+        "type": "mc",
+        "q": "Τι σημαίνει «διευκρίνιση»;",
         "opts": [
-          "δεύτερον",
-          "συντονιστής",
-          "άποψη",
-          "ομάδα"
+          "Εξήγηση που κάνει κάτι πιο σαφές",
+          "Πρόσωπο που οργανώνει μια συζήτηση",
+          "Η θέση των πραγμάτων το ένα μετά το άλλο",
+          "Άνθρωποι που δουλεύουν ή παίζουν μαζί"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-syzitisi-se-omada",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «διευκρίνιση» σημαίνει: Εξήγηση που κάνει κάτι πιο σαφές",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syztisi-kai-epicheirimata.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Από τη μία πλευρά [ ___ ] χρόνο, από την άλλη χάνουμε ευελιξία.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ομάδα»;",
         "opts": [
-          "συζήτηση",
-          "κερδίζουμε",
-          "άποψη",
-          "παρέμβαση"
+          "Μια ανταλλαγή λόγων ανάμεσα σε δύο ή περισσότερα πρόσωπα",
+          "Άνθρωποι που δουλεύουν ή παίζουν μαζί",
+          "Η γνώμη που έχει κάποιος για ένα θέμα",
+          "Ομιλία ή ενέργεια μέσα σε μια διαδικασία"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-syzitisi-se-omada",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ομάδα» σημαίνει: Άνθρωποι που δουλεύουν ή παίζουν μαζί",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syztisi-kai-epicheirimata.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ], η πρόταση αξίζει να δοκιμαστεί.",
+        "type": "mc",
+        "q": "Τι σημαίνει «παρέμβαση»;",
         "opts": [
-          "ερώτηση",
-          "άποψη",
-          "Συμπερασματικά",
-          "συζήτηση"
+          "Άνθρωποι που δουλεύουν ή παίζουν μαζί",
+          "Ομιλία ή ενέργεια μέσα σε μια διαδικασία",
+          "Πρόταση με την οποία ζητάμε πληροφορία",
+          "Η θέση των πραγμάτων το ένα μετά το άλλο"
         ],
-        "ans": 2,
+        "ans": 1,
         "level": "b1",
         "theme": "el-b1-syzitisi-se-omada",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «παρέμβαση» σημαίνει: Ομιλία ή ενέργεια μέσα σε μια διαδικασία",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/syztisi-kai-epicheirimata.html"
         ]
@@ -4228,8 +4069,8 @@
         "type": "mc",
         "q": "Το επιχείρημά μου ___ σε τρία στοιχεία.",
         "opts": [
-          "στηρίζουν",
           "στηρίζω",
+          "στηρίζουν",
           "στηρίζεται"
         ],
         "ans": 2,
@@ -4251,71 +4092,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η κοινωνία αλλάζει με την τεχνολογία και τη [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «έργο»;",
         "opts": [
-          "λογοτεχνία",
-          "τέχνη",
-          "μετανάστευση",
-          "έργο"
+          "Η τέχνη του γραπτού λόγου",
+          "Δημιουργική έκφραση με έργα",
+          "Η καλλιτεχνική ή πνευματική δημιουργία",
+          "Πρόσωπο που γράφει βιβλία ή κείμενα"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-techni-kai-logotechnia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το μνημείο [ ___ ] τον 5ο αιώνα π.Χ.",
-        "opts": [
-          "ήρωας",
-          "συγγραφέας",
-          "χτίστηκε",
-          "θέμα"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-techni-kai-logotechnia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το [ ___ ] παρουσιάζει την καθημερινή ζωή στην πόλη.",
-        "opts": [
-          "λογοτεχνία",
-          "έργο",
-          "κριτική",
-          "ήρωας"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-techni-kai-logotechnia",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «έργο» σημαίνει: Η καλλιτεχνική ή πνευματική δημιουργία",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Η πολιτιστική κληρονομιά ___ προστασία.",
+        "q": "Τι σημαίνει «ήρωας»;",
         "opts": [
-          "χρειάζομαι",
-          "χρειάζεται",
-          "χρειάζονται"
+          "Η τέχνη του γραπτού λόγου",
+          "Τρόπος έκφρασης σε κείμενο ή ομιλία",
+          "Η καλλιτεχνική ή πνευματική δημιουργία",
+          "Κεντρικό πρόσωπο σε ιστορία ή άτομο που δείχνει θάρρος"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-techni-kai-logotechnia",
+        "ruleHint": "Η λέξη «ήρωας» σημαίνει: Κεντρικό πρόσωπο σε ιστορία ή άτομο που δείχνει θάρρος",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «κριτική»;",
+        "opts": [
+          "Η τέχνη του γραπτού λόγου",
+          "Η κρίση και τα σχόλια των άλλων για τις επιλογές μας",
+          "Κεντρικό πρόσωπο σε ιστορία ή άτομο που δείχνει θάρρος",
+          "Πρόσωπο που γράφει βιβλία ή κείμενα"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-techni-kai-logotechnia",
-        "ruleHint": "Το υποκείμενο «η κληρονομιά» είναι ενικό.",
+        "ruleHint": "Η λέξη «κριτική» σημαίνει: Η κρίση και τα σχόλια των άλλων για τις επιλογές μας",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Η παράδοση ___ από γενιά σε γενιά.",
+        "opts": [
+          "μεταδίδω",
+          "μεταδίδονται",
+          "μεταδίδεται"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-techni-kai-logotechnia",
+        "ruleHint": "Το υποκείμενο «η παράδοση» είναι ενικό.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
         ]
@@ -4331,55 +4169,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/psifiaki-asfaleia.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μην [ ___ ] τον κωδικό σου σε κανέναν.",
+        "type": "mc",
+        "q": "Τι σημαίνει «αυτοματοποίηση»;",
         "opts": [
-          "κοινοποιείς",
-          "νοημοσύνη",
-          "ευκαιρία",
-          "εργαλείο"
+          "Ένα αντικείμενο που χρησιμοποιούμε για να φτιάξουμε ή να διορθώσουμε κάτι",
+          "Χρόνος που έρχεται",
+          "Η χρήση συστημάτων και λογισμικού για την εκτέλεση εργασιών χωρίς ανθρώπινη παρέμβαση",
+          "Ικανότητα μάθησης και κατανόησης"
         ],
-        "ans": 0,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-techniti-noimosyni",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «αυτοματοποίηση» σημαίνει: Η χρήση συστημάτων και λογισμικού για την εκτέλεση εργασιών χωρίς ανθρώπινη παρέμβαση",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/psifiaki-asfaleia.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Τα προσωπικά δεδομένα [ ___ ] από τον νόμο.",
+        "type": "mc",
+        "q": "Τι σημαίνει «εργαλείο»;",
         "opts": [
-          "εργαλείο",
-          "αυτοματοποίηση",
-          "προστατεύονται",
-          "νοημοσύνη"
+          "Ο κλάδος της φιλοσοφίας που μελετά τις ηθικές αρχές και τη συμπεριφορά",
+          "Μια κατάλληλη στιγμή για να κάνει κάποιος κάτι",
+          "Ικανότητα μάθησης και κατανόησης",
+          "Ένα αντικείμενο που χρησιμοποιούμε για να φτιάξουμε ή να διορθώσουμε κάτι"
         ],
-        "ans": 2,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-techniti-noimosyni",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «εργαλείο» σημαίνει: Ένα αντικείμενο που χρησιμοποιούμε για να φτιάξουμε ή να διορθώσουμε κάτι",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/psifiaki-asfaleia.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η τεχνητή [ ___ ] μπορεί να αυτοματοποιήσει επαναλαμβανόμενες εργασίες.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ηθική»;",
         "opts": [
-          "ηθική",
-          "τεχνητή",
-          "νοημοσύνη",
-          "κίνδυνος"
+          "Η χρήση συστημάτων και λογισμικού για την εκτέλεση εργασιών χωρίς ανθρώπινη παρέμβαση",
+          "Ένα αντικείμενο που χρησιμοποιούμε για να φτιάξουμε ή να διορθώσουμε κάτι",
+          "Που δημιουργείται από άνθρωπο, όχι από τη φύση",
+          "Ο κλάδος της φιλοσοφίας που μελετά τις ηθικές αρχές και τη συμπεριφορά"
         ],
-        "ans": 2,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-techniti-noimosyni",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ηθική» σημαίνει: Ο κλάδος της φιλοσοφίας που μελετά τις ηθικές αρχές και τη συμπεριφορά",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/psifiaki-asfaleia.html"
         ]
@@ -4388,11 +4223,11 @@
         "type": "mc",
         "q": "Τα δεδομένα ___ από την εταιρεία.",
         "opts": [
-          "προστατεύονται",
           "προστατεύω",
-          "προστατεύεται"
+          "προστατεύεται",
+          "προστατεύονται"
         ],
-        "ans": 0,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-techniti-noimosyni",
         "ruleHint": "Το υποκείμενο «τα δεδομένα» είναι πληθυντικός.",
@@ -4411,71 +4246,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η [ ___ ] αλλαγή επηρεάζει τη ζωή στις πόλεις.",
+        "type": "mc",
+        "q": "Τι σημαίνει «δεδομένα»;",
         "opts": [
-          "τεχνολογία",
-          "κλιματική",
-          "δεδομένα",
-          "εφαρμογή"
+          "Το σύνολο των εργαλείων και μεθόδων που δημιουργεί ο άνθρωπος",
+          "Οι πληροφορίες που συλλέγονται και επεξεργάζονται",
+          "Το να χρησιμοποιούμε κάτι",
+          "Μια συμφωνία όπου πληρώνετε τακτικά για να προστατεύεστε από απώλεια ή ζημιά"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-technologia-stin-kathimerinotita",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η [ ___ ] διευκολύνει την καθημερινότητά μας.",
-        "opts": [
-          "τεχνολογία",
-          "συσκευή",
-          "εφαρμογή",
-          "δεδομένα"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-technologia-stin-kathimerinotita",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Πρέπει να μειώσουμε την [ ___ ] ενέργειας.",
-        "opts": [
-          "ασφάλεια",
-          "χρήση",
-          "δεδομένα",
-          "κατανάλωση"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-technologia-stin-kathimerinotita",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «δεδομένα» σημαίνει: Οι πληροφορίες που συλλέγονται και επεξεργάζονται",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Η σπατάλη ενέργειας ___ πρόβλημα.",
+        "q": "Τι σημαίνει «λειτουργία»;",
         "opts": [
-          "αποτελούν",
-          "αποτελεί",
-          "αποτελώ"
+          "Τρόπος με τον οποίο δουλεύει κάτι",
+          "Το σύνολο των εργαλείων και μεθόδων που δημιουργεί ο άνθρωπος",
+          "Ένα εργαλείο ή μηχάνημα που κάνει μια συγκεκριμένη δουλειά",
+          "Ένα σύστημα που συνδέει ανθρώπους ή συσκευές"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-technologia-stin-kathimerinotita",
+        "ruleHint": "Η λέξη «λειτουργία» σημαίνει: Τρόπος με τον οποίο δουλεύει κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «συσκευή»;",
+        "opts": [
+          "Ένα πρόγραμμα για κινητό ή υπολογιστή",
+          "Ένα εργαλείο ή μηχάνημα που κάνει μια συγκεκριμένη δουλειά",
+          "Τρόπος με τον οποίο δουλεύει κάτι",
+          "Το να χρησιμοποιούμε κάτι"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-technologia-stin-kathimerinotita",
-        "ruleHint": "Το υποκείμενο «η σπατάλη» είναι ενικό.",
+        "ruleHint": "Η λέξη «συσκευή» σημαίνει: Ένα εργαλείο ή μηχάνημα που κάνει μια συγκεκριμένη δουλειά",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Αν ___ την ανακύκλωση, θα μειωθούν τα απορρίμματα.",
+        "opts": [
+          "αυξήσουμε",
+          "αυξάνουμε",
+          "αυξήσαμε"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-technologia-stin-kathimerinotita",
+        "ruleHint": "Μετά το «αν» για πιθανό μέλλον χρειάζεται υποτακτική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
         ]
@@ -4491,71 +4323,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Αναζητώ θέση μερικής απασχόλησης στον τομέα της [ ___ ] πελατών.",
+        "type": "mc",
+        "q": "Τι σημαίνει «βιογραφικό»;",
         "opts": [
-          "εμπειρία",
-          "ομάδα",
-          "εξυπηρέτησης",
-          "βιογραφικό"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-viografiko",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έχω τριετή [ ___ ] στη διαχείριση έργων.",
-        "opts": [
-          "βιογραφικό",
-          "σπουδές",
-          "εμπειρία",
-          "ομάδα"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-viografiko",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Είμαι [ ___ ] για την οργάνωση της ομάδας.",
-        "opts": [
-          "σπουδές",
-          "υπεύθυνος",
-          "πιστοποίηση",
-          "ομάδα"
+          "Η ικανότητα να κάνεις κάτι καλά, που συνήθως αποκτάται μέσω πρακτικής",
+          "Το χαρτί με τις σπουδές και την εργασία κάποιου",
+          "Ένα καθήκον να φροντίζεις κάποιον ή κάτι",
+          "Τα χρόνια που μαθαίνουμε σε σχολή ή πανεπιστήμιο"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-viografiko",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «βιογραφικό» σημαίνει: Το χαρτί με τις σπουδές και την εργασία κάποιου",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Το βιογραφικό μου ___ τις σπουδές και την εμπειρία μου.",
+        "q": "Τι σημαίνει «επίτευγμα»;",
         "opts": [
-          "περιλαμβάνει",
-          "περιλαμβάνουν",
-          "περιλαμβάνω"
+          "Άνθρωποι που δουλεύουν ή παίζουν μαζί",
+          "Τα χρόνια που μαθαίνουμε σε σχολή ή πανεπιστήμιο",
+          "Σημαντικό αποτέλεσμα που έχει επιτευχθεί",
+          "Η επίσημη βεβαίωση γνώσεων ή δεξιοτήτων"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-viografiko",
+        "ruleHint": "Η λέξη «επίτευγμα» σημαίνει: Σημαντικό αποτέλεσμα που έχει επιτευχθεί",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «ευθύνη»;",
+        "opts": [
+          "Σημαντικό αποτέλεσμα που έχει επιτευχθεί",
+          "Ένα καθήκον να φροντίζεις κάποιον ή κάτι",
+          "Η επίσημη βεβαίωση γνώσεων ή δεξιοτήτων",
+          "Η ικανότητα να κάνεις κάτι καλά, που συνήθως αποκτάται μέσω πρακτικής"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-viografiko",
+        "ruleHint": "Η λέξη «ευθύνη» σημαίνει: Ένα καθήκον να φροντίζεις κάποιον ή κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Το βιογραφικό ___ στα ελληνικά και στα αγγλικά.",
+        "opts": [
+          "είναι γραμμένο",
+          "είναι γράφοντας",
+          "έχει γράψει"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-viografiko",
-        "ruleHint": "Το υποκείμενο «το βιογραφικό» είναι ενικό.",
+        "ruleHint": "Το ρηματικό επίθετο με «είναι» δηλώνει κατάσταση.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
         ]
@@ -4571,71 +4400,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η [ ___ ] αλλαγή επηρεάζει τη ζωή στις πόλεις.",
+        "type": "mc",
+        "q": "Τι σημαίνει «ανακύκλωση»;",
         "opts": [
-          "βιωσιμότητα",
-          "κλιματική",
-          "απόβλητο",
-          "ευθύνη"
+          "Χρόνος που έρχεται",
+          "Η επεξεργασία υλικών για να ξαναχρησιμοποιηθούν",
+          "Ο τρόπος για να ξεπεραστεί ένα πρόβλημα",
+          "Ένα καθήκον να φροντίζεις κάποιον ή κάτι"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-viosimotita",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Η τεχνολογία διευκολύνει την [ ___ ] μας.",
-        "opts": [
-          "λύση",
-          "καθημερινότητά",
-          "βιωσιμότητα",
-          "κατανάλωση"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-viosimotita",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Πρέπει να μειώσουμε την [ ___ ] ενέργειας.",
-        "opts": [
-          "κατανάλωση",
-          "απόβλητο",
-          "μέλλον",
-          "λύση"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-viosimotita",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «ανακύκλωση» σημαίνει: Η επεξεργασία υλικών για να ξαναχρησιμοποιηθούν",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Η σπατάλη ενέργειας ___ πρόβλημα.",
+        "q": "Τι σημαίνει «απόβλητο»;",
         "opts": [
-          "αποτελώ",
-          "αποτελεί",
-          "αποτελούν"
+          "Η δραστηριότητα που αφορά τη διοίκηση ενός κράτους",
+          "Υλικό που περισσεύει και πρέπει να απορριφθεί",
+          "Η ικανότητα να συνεχίζεται κάτι χωρίς να βλάπτει το περιβάλλον",
+          "Χρόνος που έρχεται"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-viosimotita",
-        "ruleHint": "Το υποκείμενο «η σπατάλη» είναι ενικό.",
+        "ruleHint": "Η λέξη «απόβλητο» σημαίνει: Υλικό που περισσεύει και πρέπει να απορριφθεί",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «βιωσιμότητα»;",
+        "opts": [
+          "Η ικανότητα να συνεχίζεται κάτι χωρίς να βλάπτει το περιβάλλον",
+          "Υλικό που περισσεύει και πρέπει να απορριφθεί",
+          "Χρόνος που έρχεται",
+          "Ο τρόπος για να ξεπεραστεί ένα πρόβλημα"
+        ],
+        "ans": 0,
+        "level": "b1",
+        "theme": "el-b1-viosimotita",
+        "ruleHint": "Η λέξη «βιωσιμότητα» σημαίνει: Η ικανότητα να συνεχίζεται κάτι χωρίς να βλάπτει το περιβάλλον",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Η τεχνολογία μπορεί ___ την κατανάλωση ενέργειας.",
+        "opts": [
+          "μειώνει",
+          "να μειώσει",
+          "μείωσε"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-viosimotita",
+        "ruleHint": "Μετά το «μπορεί» ακολουθεί «να» + υποτακτική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
         ]
@@ -4651,71 +4477,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] ο λαιμός μου και έχω πυρετό.",
+        "type": "mc",
+        "q": "Τι σημαίνει «άσκηση»;",
         "opts": [
-          "ισορροπία",
-          "ύπνος",
-          "Πονάει",
-          "υγιεινός"
+          "Κάτι που κάνουμε συχνά",
+          "Που είναι καλός για την υγεία",
+          "Η σωματική δραστηριότητα που κάνει καλό στην υγεία",
+          "Ένα γενικό αίσθημα άνεσης, υγείας και ευτυχίας"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-ygieinos-tropos-zois",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έχω άγχος τον [ ___ ] καιρό.",
-        "opts": [
-          "τελευταίο",
-          "συνήθεια",
-          "ευεξία",
-          "ενέργεια"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-ygieinos-tropos-zois",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] να κοιμάμαι νωρίς και να περπατάω κάθε μέρα.",
-        "opts": [
-          "Προσπαθώ",
-          "ύπνος",
-          "συνήθεια",
-          "υγιεινός"
-        ],
-        "ans": 0,
-        "level": "b1",
-        "theme": "el-b1-ygieinos-tropos-zois",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «άσκηση» σημαίνει: Η σωματική δραστηριότητα που κάνει καλό στην υγεία",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Ο γιατρός μού είπε ___ περισσότερο.",
+        "q": "Τι σημαίνει «διατροφή»;",
         "opts": [
-          "ξεκουράστηκα",
-          "να ξεκουράζομαι",
-          "ξεκουράζομαι"
+          "Κατάσταση σταθερότητας ανάμεσα σε δυνάμεις",
+          "Το φαγητό που τρώει συνήθως ένα άτομο ή ένα ειδικό πρόγραμμα διατροφής",
+          "Η σωματική δραστηριότητα που κάνει καλό στην υγεία",
+          "Ένα γενικό αίσθημα άνεσης, υγείας και ευτυχίας"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-ygieinos-tropos-zois",
-        "ruleHint": "Μετά το «είπε» ακολουθεί «να» + υποτακτική.",
+        "ruleHint": "Η λέξη «διατροφή» σημαίνει: Το φαγητό που τρώει συνήθως ένα άτομο ή ένα ειδικό πρόγραμμα διατροφής",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «ισορροπία»;",
+        "opts": [
+          "Το φαγητό που τρώει συνήθως ένα άτομο ή ένα ειδικό πρόγραμμα διατροφής",
+          "Η δύναμη που χρειάζεται για να γίνει κάτι",
+          "Κατάσταση σταθερότητας ανάμεσα σε δυνάμεις",
+          "Που είναι καλός για την υγεία"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-ygieinos-tropos-zois",
+        "ruleHint": "Η λέξη «ισορροπία» σημαίνει: Κατάσταση σταθερότητας ανάμεσα σε δυνάμεις",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Για να έχεις καλή υγεία, πρέπει ___ καθημερινά.",
+        "opts": [
+          "ασκήσου",
+          "ασκείσαι",
+          "να ασκείσαι"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-ygieinos-tropos-zois",
+        "ruleHint": "Μετά το «πρέπει» ακολουθεί «να» + υποτακτική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
         ]
@@ -4731,71 +4554,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypiresies-ygeias.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Έκλεισα [ ___ ] με τον γιατρό για αύριο.",
+        "type": "mc",
+        "q": "Τι σημαίνει «έντυπο»;",
         "opts": [
-          "νοσοκομείο",
-          "φαρμακείο",
-          "ασφάλιση",
-          "ραντεβού"
+          "Ίδρυμα περίθαλψης ασθενών",
+          "Έγγραφο που στέλνει τον ασθενή σε εξέταση",
+          "Μια ώρα που κανονίζεις να συναντήσεις κάποιον, για παράδειγμα έναν γιατρό",
+          "Το χαρτί με κενά πεδία"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-ypiresies-ygeias",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypiresies-ygeias.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Χρειάζομαι [ ___ ] για την εξέταση.",
-        "opts": [
-          "φαρμακείο",
-          "παραπεμπτικό",
-          "υπηρεσία",
-          "ραντεβού"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-ypiresies-ygeias",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypiresies-ygeias.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Το φάρμακο [ ___ ] δύο φορές την ημέρα.",
-        "opts": [
-          "έντυπο",
-          "ραντεβού",
-          "λαμβάνεται",
-          "διαδικασία"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-ypiresies-ygeias",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «έντυπο» σημαίνει: Το χαρτί με κενά πεδία",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypiresies-ygeias.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Πήρα ___ στο νοσοκομείο.",
+        "q": "Τι σημαίνει «ασφάλιση»;",
         "opts": [
-          "ραντεβούς",
-          "ραντεβού",
-          "ραντεβού με"
+          "Ένα κατάστημα όπου μπορείτε να αγοράσετε φάρμακα",
+          "Κάλυψη έναντι κινδύνου με πληρωμή",
+          "Οργανωμένη παροχή βοήθειας ή έργου",
+          "Μια ώρα που κανονίζεις να συναντήσεις κάποιον, για παράδειγμα έναν γιατρό"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-ypiresies-ygeias",
-        "ruleHint": "Η σταθερή φράση είναι «παίρνω ραντεβού».",
+        "ruleHint": "Η λέξη «ασφάλιση» σημαίνει: Κάλυψη έναντι κινδύνου με πληρωμή",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypiresies-ygeias.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «νοσοκομείο»;",
+        "opts": [
+          "Το χαρτί με κενά πεδία",
+          "Ένα κατάστημα όπου μπορείτε να αγοράσετε φάρμακα",
+          "Ίδρυμα περίθαλψης ασθενών",
+          "Οργανωμένη παροχή βοήθειας ή έργου"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-ypiresies-ygeias",
+        "ruleHint": "Η λέξη «νοσοκομείο» σημαίνει: Ίδρυμα περίθαλψης ασθενών",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypiresies-ygeias.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Πρέπει ___ το έντυπο.",
+        "opts": [
+          "συμπληρώνω",
+          "συμπλήρωσα",
+          "να συμπληρώσω"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-ypiresies-ygeias",
+        "ruleHint": "Μετά το «πρέπει» ακολουθεί «να» + υποτακτική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypiresies-ygeias.html"
         ]
@@ -4811,68 +4631,65 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Πηγαίνω στο [ ___ ] για να βελτιώσω τα ελληνικά μου.",
+        "type": "mc",
+        "q": "Τι σημαίνει «διαρκής»;",
         "opts": [
-          "φροντιστήριο",
-          "στιγμιαίος",
-          "διαρκής",
-          "συνήθεια"
+          "Που συνεχίζεται χωρίς διακοπή",
+          "Η δύναμη που χρειάζεται για να γίνει κάτι",
+          "Που διαρκεί πολύ λίγο",
+          "Το να χρησιμοποιούμε κάτι"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-ypotaktiki-enestota-kai-aoristoy",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μιλάω αργά ώστε να με [ ___ ].",
-        "opts": [
-          "συνήθεια",
-          "μορφή",
-          "καταλαβαίνουν",
-          "χρόνος"
-        ],
-        "ans": 2,
-        "level": "b1",
-        "theme": "el-b1-ypotaktiki-enestota-kai-aoristoy",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] να διαβάζω κάθε μέρα.",
-        "opts": [
-          "συνήθεια",
-          "Προσπαθώ",
-          "στιγμιαίος",
-          "ενέργεια"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-ypotaktiki-enestota-kai-aoristoy",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «διαρκής» σημαίνει: Που συνεχίζεται χωρίς διακοπή",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Μελετάω ___ περάσω τις εξετάσεις.",
+        "q": "Τι σημαίνει «στιγμιαίος»;",
         "opts": [
-          "ότι",
+          "Η απόφαση να πάρει κάποιος ένα από πολλά",
+          "Το να χρησιμοποιούμε κάτι",
+          "Που διαρκεί πολύ λίγο",
+          "Κάτι που κάνουμε συχνά"
+        ],
+        "ans": 2,
+        "level": "b1",
+        "theme": "el-b1-ypotaktiki-enestota-kai-aoristoy",
+        "ruleHint": "Η λέξη «στιγμιαίος» σημαίνει: Που διαρκεί πολύ λίγο",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «συνήθεια»;",
+        "opts": [
+          "Χρονική διάρκεια δώδεκα μηνών",
+          "Που συνεχίζεται χωρίς διακοπή",
+          "Η απόφαση να πάρει κάποιος ένα από πολλά",
+          "Κάτι που κάνουμε συχνά"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-ypotaktiki-enestota-kai-aoristoy",
+        "ruleHint": "Η λέξη «συνήθεια» σημαίνει: Κάτι που κάνουμε συχνά",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Ήρθα νωρίς ___ βρω θέση.",
+        "opts": [
           "για να",
+          "ότι",
           "επειδή"
         ],
-        "ans": 1,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-ypotaktiki-enestota-kai-aoristoy",
         "ruleHint": "Ο σκοπός δηλώνεται με «για να» + υποτακτική.",
@@ -4891,71 +4708,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] να μάθω περισσότερα για την Ελλάδα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «απαγορεύω»;",
         "opts": [
-          "μπορώ",
-          "αποφεύγω",
-          "Θέλω",
-          "πρέπει"
+          "Έχω την επιθυμία για κάτι",
+          "Προσδοκώ κάτι καλό στο μέλλον",
+          "Λέω ότι κάτι δεν επιτρέπεται",
+          "Έχω τη δυνατότητα να κάνω κάτι"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-ypotaktiki-meta-apo-rimata",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] να έρθω αύριο το απόγευμα.",
-        "opts": [
-          "αποφεύγω",
-          "πρέπει",
-          "αρνούμαι",
-          "Μπορώ"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-ypotaktiki-meta-apo-rimata",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] να φύγω νωρίς.",
-        "opts": [
-          "ελπίζω",
-          "απαγορεύω",
-          "αποφεύγω",
-          "Πρέπει"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-ypotaktiki-meta-apo-rimata",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «απαγορεύω» σημαίνει: Λέω ότι κάτι δεν επιτρέπεται",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Θέλω ___ μάθω ελληνικά.",
+        "q": "Τι σημαίνει «αποφεύγω»;",
         "opts": [
-          "αν",
-          "ότι",
-          "να"
+          "Προσδοκώ κάτι καλό στο μέλλον",
+          "Έχω τη δυνατότητα να κάνω κάτι",
+          "Λέω όχι σε κάτι· απορρίπτω",
+          "Κρατιέμαι μακριά από κάτι"
         ],
-        "ans": 2,
+        "ans": 3,
         "level": "b1",
         "theme": "el-b1-ypotaktiki-meta-apo-rimata",
-        "ruleHint": "Μετά το «θέλω» ακολουθεί «να» + υποτακτική.",
+        "ruleHint": "Η λέξη «αποφεύγω» σημαίνει: Κρατιέμαι μακριά από κάτι",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «αρνούμαι»;",
+        "opts": [
+          "Εκφράζει υποχρέωση",
+          "Λέω ότι κάτι δεν επιτρέπεται",
+          "Προσδοκώ κάτι καλό στο μέλλον",
+          "Λέω όχι σε κάτι· απορρίπτω"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-ypotaktiki-meta-apo-rimata",
+        "ruleHint": "Η λέξη «αρνούμαι» σημαίνει: Λέω όχι σε κάτι· απορρίπτω",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Ελπίζω ___ έρθεις.",
+        "opts": [
+          "ότι",
+          "να",
+          "για"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-ypotaktiki-meta-apo-rimata",
+        "ruleHint": "Το «ελπίζω» συντάσσεται με «να» + υποτακτική.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
         ]
@@ -4971,55 +4785,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetika-euches.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Μακάρι [ ___ ] είχα περισσότερο χρόνο.",
+        "type": "mc",
+        "q": "Τι σημαίνει «δέσμευση»;",
         "opts": [
-          "να",
-          "αν",
-          "συμφωνία",
-          "προϋπόθεση"
+          "Υπόσχεση ή υποχρέωση που αναλαμβάνω",
+          "Λέξη που εισάγει υπόθεση ή ερώτηση",
+          "Κοινή απόφαση μεταξύ δύο μερών",
+          "Η αναγκαία συνθήκη για κάτι"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-ypothetika-me-na",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «δέσμευση» σημαίνει: Υπόσχεση ή υποχρέωση που αναλαμβάνω",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetika-euches.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Θα ήθελα [ ___ ] μείνω λίγο ακόμα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «να»;",
         "opts": [
-          "να",
-          "συμφωνία",
-          "περίπτωση",
-          "αν"
+          "Μικρή λέξη που μπαίνει πριν από ρήμα σε προτάσεις επιθυμίας, δυνατότητας ή υποχρέωσης",
+          "Κοινή απόφαση μεταξύ δύο μερών",
+          "Συγκεκριμένη κατάσταση ή παράδειγμα",
+          "Λέξη που εισάγει υπόθεση ή ερώτηση"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-ypothetika-me-na",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «να» σημαίνει: Μικρή λέξη που μπαίνει πριν από ρήμα σε προτάσεις επιθυμίας, δυνατότητας ή υποχρέωσης",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetika-euches.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Θα προτιμούσα [ ___ ] μην το συζητήσουμε τώρα.",
+        "type": "mc",
+        "q": "Τι σημαίνει «τήρηση»;",
         "opts": [
-          "να",
-          "τήρηση",
-          "αν",
-          "δέσμευση"
+          "Συμμόρφωση με κανόνα ή υπόσχεση",
+          "Μικρή λέξη που μπαίνει πριν από ρήμα σε προτάσεις επιθυμίας, δυνατότητας ή υποχρέωσης",
+          "Λέξη που εισάγει υπόθεση ή ερώτηση",
+          "Υπόσχεση ή υποχρέωση που αναλαμβάνω"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-ypothetika-me-na",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «τήρηση» σημαίνει: Συμμόρφωση με κανόνα ή υπόσχεση",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetika-euches.html"
         ]
@@ -5028,11 +4839,11 @@
         "type": "mc",
         "q": "Μακάρι ___ καλύτερα αύριο.",
         "opts": [
-          "θα είναι",
           "να είναι",
-          "είναι"
+          "είναι",
+          "θα είναι"
         ],
-        "ans": 1,
+        "ans": 0,
         "level": "b1",
         "theme": "el-b1-ypothetika-me-na",
         "ruleHint": "Μετά το «μακάρι» ακολουθεί «να» + υποτακτική.",
@@ -5051,55 +4862,52 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Αν βρέξει, θα [ ___ ] σπίτι.",
+        "type": "mc",
+        "q": "Τι σημαίνει «λάθος»;",
         "opts": [
-          "τώρα",
-          "λάθος",
-          "συνέπεια",
-          "μείνουμε"
+          "Λύπη για μια πράξη του παρελθόντος",
+          "Επιλογή ή κρίση που παίρνεται μετά από σκέψη",
+          "Η διαδικασία κατά την οποία ένα πρόσωπο ή μια κατάσταση γίνεται διαφορετική",
+          "Κάτι που δεν είναι σωστό"
         ],
         "ans": 3,
         "level": "b1",
         "theme": "el-b1-ypothetiko-toy-parelthontos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «λάθος» σημαίνει: Κάτι που δεν είναι σωστό",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Αν είχα χρόνο, θα [ ___ ].",
+        "type": "mc",
+        "q": "Τι σημαίνει «μετάνοια»;",
         "opts": [
-          "ταξίδευα",
-          "απόφαση",
-          "συνέπεια",
-          "μετάνοια"
+          "Λύπη για μια πράξη του παρελθόντος",
+          "Κάτι που δεν είναι σωστό",
+          "Εκείνη τη στιγμή",
+          "Η διαδικασία κατά την οποία ένα πρόσωπο ή μια κατάσταση γίνεται διαφορετική"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-ypothetiko-toy-parelthontos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «μετάνοια» σημαίνει: Λύπη για μια πράξη του παρελθόντος",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
         ]
       },
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "Αν είχα [ ___ ], θα είχα περάσει.",
+        "type": "mc",
+        "q": "Τι σημαίνει «συνέπεια»;",
         "opts": [
-          "διαβάσει",
-          "μετάνοια",
-          "ευκαιρία",
-          "τώρα"
+          "Αυτό που ακολουθεί μια πράξη",
+          "Λύπη για μια πράξη του παρελθόντος",
+          "Αυτή την ακριβώς τη στιγμή",
+          "Εκείνη τη στιγμή"
         ],
         "ans": 0,
         "level": "b1",
         "theme": "el-b1-ypothetiko-toy-parelthontos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «συνέπεια» σημαίνει: Αυτό που ακολουθεί μια πράξη",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
         ]
@@ -5108,11 +4916,11 @@
         "type": "mc",
         "q": "Αν ___ νωρίτερα, θα είχα προλάβει.",
         "opts": [
-          "είχα φύγει",
+          "έφυγα",
           "φεύγω",
-          "έφυγα"
+          "είχα φύγει"
         ],
-        "ans": 0,
+        "ans": 2,
         "level": "b1",
         "theme": "el-b1-ypothetiko-toy-parelthontos",
         "ruleHint": "Μη πραγματικό παρελθόν: αν + υπερσυντέλικος, θα + παρακείμενος.",
@@ -5131,71 +4939,68 @@
     "grammarUrl": "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html",
     "questions": [
       {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] βρέξει, θα μείνουμε σπίτι.",
+        "type": "mc",
+        "q": "Τι σημαίνει «διαφορετικός»;",
         "opts": [
-          "τώρα",
-          "φανταστικός",
-          "Αν",
-          "περίπτωση"
+          "Αυτή την ακριβώς τη στιγμή",
+          "Πολύ ωραίος, εξαιρετικός",
+          "Που διαφέρει, όχι ο ίδιος",
+          "Συγκεκριμένη κατάσταση ή παράδειγμα"
         ],
         "ans": 2,
         "level": "b1",
         "theme": "el-b1-ypothetiko-toy-parontos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] είχα χρόνο, θα ταξίδευα.",
-        "opts": [
-          "περίπτωση",
-          "διαφορετικός",
-          "φανταστικός",
-          "Αν"
-        ],
-        "ans": 3,
-        "level": "b1",
-        "theme": "el-b1-ypothetiko-toy-parontos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
-        "practice_links": [
-          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
-        ]
-      },
-      {
-        "type": "cloze",
-        "q": "Συμπληρώστε τη φράση:",
-        "sentence": "[ ___ ] είχα διαβάσει, θα είχα περάσει.",
-        "opts": [
-          "όνειρο",
-          "Αν",
-          "επιθυμία",
-          "φανταστικός"
-        ],
-        "ans": 1,
-        "level": "b1",
-        "theme": "el-b1-ypothetiko-toy-parontos",
-        "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+        "ruleHint": "Η λέξη «διαφορετικός» σημαίνει: Που διαφέρει, όχι ο ίδιος",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
         ]
       },
       {
         "type": "mc",
-        "q": "Αν ___ χρόνο, θα ταξίδευα.",
+        "q": "Τι σημαίνει «επιθυμία»;",
         "opts": [
-          "θα έχω",
-          "είχα",
-          "έχω"
+          "Συγκεκριμένη κατάσταση ή παράδειγμα",
+          "Που διαφέρει, όχι ο ίδιος",
+          "Πολύ ωραίος, εξαιρετικός",
+          "Θέλω κάτι να συμβεί"
+        ],
+        "ans": 3,
+        "level": "b1",
+        "theme": "el-b1-ypothetiko-toy-parontos",
+        "ruleHint": "Η λέξη «επιθυμία» σημαίνει: Θέλω κάτι να συμβεί",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Τι σημαίνει «θα»;",
+        "opts": [
+          "Εικόνες που βλέπουμε στον ύπνο",
+          "Μικρή λέξη που δείχνει το μέλλον",
+          "Θέλω κάτι να συμβεί",
+          "Πολύ ωραίος, εξαιρετικός"
         ],
         "ans": 1,
         "level": "b1",
         "theme": "el-b1-ypothetiko-toy-parontos",
-        "ruleHint": "Μη πραγματικό παρόν: αν + παρατατικός, θα + παρατατικός.",
+        "ruleHint": "Η λέξη «θα» σημαίνει: Μικρή λέξη που δείχνει το μέλλον",
+        "practice_links": [
+          "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": "Αν ___ περισσότερο χρόνο, θα ταξιδεύαμε.",
+        "opts": [
+          "έχουμε",
+          "είχαμε",
+          "θα έχουμε"
+        ],
+        "ans": 1,
+        "level": "b1",
+        "theme": "el-b1-ypothetiko-toy-parontos",
+        "ruleHint": "Μη πραγματικό παρόν: αν + παρατατικός.",
         "practice_links": [
           "https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
         ]

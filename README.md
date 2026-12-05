@@ -22,11 +22,13 @@ Lesson content is dynamically integrated from **COSYdata** and **COSYplatform**:
 
 ### Greek B1 lesson exercises
 `data/greek_b1_lesson_exercises.js` maps the 65 Greek B1 lessons to 260 practice
-questions: three cloze questions taken from each lesson's reading examples and one
-grammar question from the lesson's B1 grammar topic. The grammar picker shows the
-65 lessons grouped by unit when Greek B1 is selected. Regenerate the file with
-`python3 scripts/build-greek-b1-exercises.py` after changing a lesson, and validate
-it with `node scripts/test-greek-b1-exercises.js`.
+questions: three vocabulary meaning questions built from each lesson's own word
+list and one grammar question from the lesson's B1 grammar topic. Every question
+prompt is unique across the 65 sets. Glosses live in
+`data/greek_b1_lesson_glosses.json`; the grammar picker shows the 65 lessons
+grouped by unit when Greek B1 is selected. Regenerate the exercise file with
+`python3 scripts/build-greek-b1-exercises.py` after changing a lesson or gloss,
+and validate it with `node scripts/test-greek-b1-exercises.js`.
 
 ### Repository boundaries
 | Content | Owner |

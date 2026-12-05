@@ -21,6 +21,7 @@ const ids = new Set();
 const units = new Map();
 const grammarTopics = new Set();
 let questionCount = 0;
+const allQuestions = new Set();
 
 for (const lesson of lessons) {
   assert.ok(lesson.id && !ids.has(lesson.id), `duplicate or empty lesson id: ${lesson.id}`);
@@ -40,7 +41,9 @@ for (const lesson of lessons) {
 
   assert.strictEqual(lesson.questions.length, 4, `${lesson.id}: expected 4 questions`);
   const types = lesson.questions.map(question => question.type).sort();
-  assert.strictEqual(types.join(','), 'cloze,cloze,cloze,mc', `${lesson.id}: expected 3 cloze + 1 mc`);
+  assert.strictEqual(types.join(','), 'mc,mc,mc,mc', `${lesson.id}: expected four multiple-choice questions`);
+  assert.strictEqual(lesson.questions.filter(question => question.q.startsWith('Τι σημαίνει «')).length, 3,
+    `${lesson.id}: expected three vocabulary questions`);
 
   const seen = new Set();
   for (const question of lesson.questions) {
@@ -48,7 +51,7 @@ for (const lesson of lessons) {
     assert.strictEqual(question.level, 'b1', `${lesson.id}: question level must be b1`);
     assert.strictEqual(question.theme, lesson.id, `${lesson.id}: question theme must match the lesson`);
     assert.ok(question.q, `${lesson.id}: question text is empty`);
-    assert.ok(Array.isArray(question.opts) && question.opts.length >= 2, `${lesson.id}: question needs options`);
+    assert.ok(Array.isArray(question.opts) && question.opts.length >= 3, `${lesson.id}: question needs four options`);
     assert.ok(Number.isInteger(question.ans) && question.ans >= 0 && question.ans < question.opts.length,
       `${lesson.id}: answer index out of range`);
     assert.ok(question.opts[question.ans], `${lesson.id}: correct option is empty`);
@@ -59,12 +62,11 @@ for (const lesson of lessons) {
       `${lesson.id}: missing practice link`);
     assert.ok(question.practice_links.every(link => link === lesson.grammarUrl),
       `${lesson.id}: practice link must point at the lesson grammar page`);
-    if (question.type === 'cloze') {
-      assert.ok(question.sentence.includes('[ ___ ]'), `${lesson.id}: cloze sentence has no blank`);
-    }
-    const key = `${question.q}|${question.sentence || ''}|${question.opts.join('|')}`;
+    const key = `${question.q}|${question.opts.join('|')}`;
     assert.ok(!seen.has(key), `${lesson.id}: duplicate question`);
     seen.add(key);
+    assert.ok(!allQuestions.has(question.q), `${lesson.id}: question prompt repeats another lesson: ${question.q}`);
+    allQuestions.add(question.q);
   }
 }
 

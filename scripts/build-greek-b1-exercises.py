@@ -1,156 +1,170 @@
 #!/usr/bin/env python3
 """Build 65 Greek B1 lesson exercise sets from COSYplatform lesson JSON.
 
-Each set has three cloze questions taken from the lesson's reading examples
-and one grammar question from a curated B1 bank keyed by the lesson's grammar
-topic. The generated file is committed; rerun this script when the lessons
-change.
+Each set has three vocabulary questions built from the lesson's own words and
+one grammar question from a curated B1 bank keyed by the lesson's grammar
+topic. Glosses live in data/greek_b1_lesson_glosses.json so the generated file
+does not need a COSYdata checkout at runtime. The generated file is committed;
+rerun this script when the lessons or glosses change.
 """
 from __future__ import annotations
 
 import argparse
 import json
 import random
-import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_PLATFORM = ROOT.parent / "COSYplatform"
+GLOSSES_PATH = ROOT / "data" / "greek_b1_lesson_glosses.json"
 OUT = ROOT / "data" / "greek_b1_lesson_exercises.js"
-
-GREEK_WORD = re.compile(r"[^\W\d_]+", re.UNICODE)
-STOPWORDS = {
-    "και", "να", "το", "η", "ο", "τα", "οι", "του", "της", "των", "σε", "με",
-    "για", "από", "που", "είναι", "έχω", "έχει", "έχουν", "θα", "δεν", "μην",
-    "μια", "ένα", "ένας", "μία", "ως", "στο", "στη", "στην", "στον", "στους",
-    "στις", "ότι", "αν", "όταν", "αλλά", "ή", "πολύ", "πιο", "καλά", "καλό",
-    "αυτό", "αυτή", "αυτός", "αυτά", "μου", "σου", "μας", "σας", "τους",
-}
 
 GRAMMAR_BANK = {
     "ergasia-kai-viografiko": [
         ("Έχω ___ σε θέση πωλήσεων για τρία χρόνια.", ["εργαστεί", "εργάστηκα", "εργάζομαι"], 0, "Με το «έχω» σχηματίζεται παρακείμενος: έχω εργαστεί."),
         ("Το βιογραφικό μου ___ τις σπουδές και την εμπειρία μου.", ["περιλαμβάνει", "περιλαμβάνουν", "περιλαμβάνω"], 0, "Το υποκείμενο «το βιογραφικό» είναι ενικό."),
+        ("Το βιογραφικό ___ στα ελληνικά και στα αγγλικά.", ["είναι γραμμένο", "είναι γράφοντας", "έχει γράψει"], 0, "Το ρηματικό επίθετο με «είναι» δηλώνει κατάσταση."),
     ],
     "gnomi-kai-epicheirimata": [
         ("Κατά τη γνώμη μου, η πρόταση ___ δίκαιη.", ["είναι", "είσαι", "είμαστε"], 0, "Το υποκείμενο «η πρόταση» παίρνει γ' ενικό."),
         ("Συμφωνώ ___ αυτό που λες.", ["με", "σε", "για"], 0, "Το ρήμα «συμφωνώ» συντάσσεται με «με» + αιτιατική."),
+        ("Από τη μια είναι φθηνό, ___ την άλλη είναι αργό.", ["από", "σε", "για"], 0, "Η σταθερή δομή είναι «από τη μια... από την άλλη»."),
     ],
     "plagiakos-logos": [
         ("Μου είπε ότι ___ αύριο.", ["θα έρθει", "θα έρθω", "ήρθε"], 0, "Στον πλάγιο λόγο το πρόσωπο αλλάζει: αυτός θα έρθει."),
         ("Ρώτησε αν ___ χρόνο.", ["είχα", "έχω", "θα έχω"], 0, "Η αναφορά σε παρελθόν ζητά παρελθοντικό χρόνο."),
+        ("Μου ζήτησε ___ του έδινα τα στοιχεία.", ["να", "ότι", "αν"], 0, "Μετά το «ζήτησε» ακολουθεί «να» + υποτακτική."),
     ],
     "anaforikes-protaseis": [
         ("Ο άνθρωπος ___ μιλήσαμε είναι δημοσιογράφος.", ["για τον οποίο", "που", "ο οποίος"], 0, "Η αναφορική πρόταση χρειάζεται πρόθεση «για» + αιτιατική."),
         ("Το βιβλίο ___ διάβασα ήταν ενδιαφέρον.", ["που", "ο οποίος", "του οποίου"], 0, "Το «που» λειτουργεί ως αντικείμενο της αναφορικής πρότασης."),
+        ("Η πόλη ___ μεγάλωσα έχει αλλάξει.", ["στην οποία", "που", "η οποία"], 0, "Η αναφορική πρόταση χρειάζεται «σε» + αιτιατική: στην οποία."),
     ],
     "ekpaidefsi-kai-methodoi": [
         ("Η μέθοδος ___ χρησιμοποιεί ο δάσκαλος είναι αποτελεσματική.", ["που", "ο οποίος", "των οποίων"], 0, "Το «που» αναφέρεται στη «μέθοδο»."),
         ("Αν ___ περισσότερο, θα βελτιωθείς.", ["εξασκηθείς", "εξασκείς", "εξασκήσεις"], 0, "Μετά το «αν» για πιθανό μέλλον χρειάζεται υποτακτική."),
+        ("Ο δάσκαλος ζήτησε ___ την άσκηση στο σπίτι.", ["να κάνουμε", "κάνουμε", "κάναμε"], 0, "Μετά το «ζήτησε» ακολουθεί «να» + υποτακτική."),
     ],
     "dexiotites-kai-parousiasi": [
         ("Η παρουσίαση ___ σε τρία μέρη.", ["χωρίζεται", "χωρίζουν", "χωρίζω"], 0, "Το υποκείμενο «η παρουσίαση» είναι ενικό."),
         ("Θα ήθελα ___ το κύριο σημείο.", ["να τονίσω", "τονίζω", "τόνισα"], 0, "Μετά το «θα ήθελα» ακολουθεί «να» + υποτακτική."),
+        ("Η έκθεση ___ σε τρεις παραγράφους.", ["οργανώνεται", "οργανώνονται", "οργανώνω"], 0, "Το υποκείμενο «η έκθεση» είναι ενικό."),
     ],
     "syztisi-kai-epicheirimata": [
         ("Από τη μια είναι χρήσιμο, ___ την άλλη δαπανηρό.", ["από", "σε", "για"], 0, "Η σταθερή δομή είναι «από τη μια... από την άλλη»."),
         ("Το επιχείρημά μου ___ σε τρία στοιχεία.", ["στηρίζεται", "στηρίζουν", "στηρίζω"], 0, "Το υποκείμενο «το επιχείρημα» είναι ενικό."),
+        ("Στη συζήτηση ___ όλοι να πουν τη γνώμη τους.", ["μπορούν", "μπορεί", "μπορώ"], 0, "Το υποκείμενο «όλοι» είναι πληθυντικός."),
     ],
     "synentefxi-kai-exelixi": [
         ("Στην προηγούμενη θέση μου ___ τις πωλήσεις κατά 20%.", ["αύξησα", "αυξάνω", "έχω αυξήσει"], 0, "Ο αόριστος δηλώνει ολοκληρωμένη πράξη στο παρελθόν."),
         ("Θα ήθελα ___ για τις προοπτικές εξέλιξης.", ["να ρωτήσω", "ρωτάω", "ρώτησα"], 0, "Μετά το «θα ήθελα» ακολουθεί «να» + υποτακτική."),
+        ("Στη συνέντευξη χθες ___ για την εμπειρία μου.", ["μίλησα", "μιλάω", "θα μιλήσω"], 0, "Το «χθες» ζητά αόριστο."),
     ],
     "epanaliptiki-grammatiki": [
         ("Χθες ___ στο γραφείο όλη μέρα.", ["δούλεψα", "δουλεύω", "θα δουλέψω"], 0, "Το «χθες» ζητά αόριστο."),
         ("Έχω ___ τρεις φορές στην Αθήνα.", ["πάει", "πήγα", "πηγαίνω"], 0, "Με το «έχω» σχηματίζεται παρακείμενος: έχω πάει."),
+        ("Αν ___ περισσότερο, θα είχες περάσει.", ["είχες διαβάσει", "διάβασες", "διαβάζεις"], 0, "Μη πραγματικό παρελθόν: αν + υπερσυντέλικος."),
     ],
     "ypothetika-euches": [
         ("Αν είχα χρόνο, ___ μαζί σας.", ["θα ερχόμουν", "θα έρθω", "ερχόμουν"], 0, "Μη πραγματικό παρόν: αν + παρατατικός, θα + παρατατικός."),
         ("Μακάρι ___ καλύτερα αύριο.", ["να είναι", "είναι", "θα είναι"], 0, "Μετά το «μακάρι» ακολουθεί «να» + υποτακτική."),
+        ("Αν ___ πιο νωρίς, θα είχαμε προλάβει.", ["είχαμε φύγει", "φύγαμε", "φεύγουμε"], 0, "Μη πραγματικό παρελθόν: αν + υπερσυντέλικος."),
     ],
     "ypotaktiki-skopos": [
         ("Μελετάω ___ περάσω τις εξετάσεις.", ["για να", "ότι", "επειδή"], 0, "Ο σκοπός δηλώνεται με «για να» + υποτακτική."),
         ("Μίλησα δυνατά ___ με ακούσουν όλοι.", ["ώστε να", "ότι", "αν"], 0, "Ο σκοπός με αποτέλεσμα δηλώνεται με «ώστε να»."),
+        ("Ήρθα νωρίς ___ βρω θέση.", ["για να", "ότι", "επειδή"], 0, "Ο σκοπός δηλώνεται με «για να» + υποτακτική."),
     ],
     "ypiresies-ygeias": [
         ("Πήρα ___ στο νοσοκομείο.", ["ραντεβού", "ραντεβούς", "ραντεβού με"], 0, "Η σταθερή φράση είναι «παίρνω ραντεβού»."),
         ("Πρέπει ___ το έντυπο.", ["να συμπληρώσω", "συμπληρώνω", "συμπλήρωσα"], 0, "Μετά το «πρέπει» ακολουθεί «να» + υποτακτική."),
+        ("Το ραντεβού ___ για την Τρίτη.", ["κλείστηκε", "κλείστηκαν", "κλείνω"], 0, "Το υποκείμενο «το ραντεβού» είναι ενικό."),
     ],
     "paragogi-logou": [
         ("___ να προσθέσω ότι η πρόταση είναι σωστή.", ["Θα ήθελα", "Θέλω να", "Ήθελα"], 0, "Η ευγενική προσθήκη γίνεται με «θα ήθελα να»."),
         ("Συνοψίζοντας, ___ ότι το μέτρο βοηθά.", ["μπορούμε να πούμε", "μπορούμε πούμε", "λέμε ότι"], 0, "Μετά το «μπορούμε» ακολουθεί «να» + υποτακτική."),
+        ("Το κείμενο ___ σε τρεις παραγράφους.", ["χωρίζεται", "χωρίζονται", "χωρίζω"], 0, "Το υποκείμενο «το κείμενο» είναι ενικό."),
     ],
     "koinonia-kai-politismos": [
         ("Η πολιτιστική κληρονομιά ___ προστασία.", ["χρειάζεται", "χρειάζονται", "χρειάζομαι"], 0, "Το υποκείμενο «η κληρονομιά» είναι ενικό."),
         ("Οι κοινωνικές αλλαγές ___ χρόνο.", ["απαιτούν", "απαιτεί", "απαιτώ"], 0, "Το υποκείμενο «οι αλλαγές» είναι πληθυντικός."),
+        ("Η παράδοση ___ από γενιά σε γενιά.", ["μεταδίδεται", "μεταδίδονται", "μεταδίδω"], 0, "Το υποκείμενο «η παράδοση» είναι ενικό."),
     ],
     "mesa-kai-symmetochi": [
         ("Η είδηση ___ χθες.", ["δημοσιεύτηκε", "δημοσιεύτηκαν", "δημοσιεύω"], 0, "Το υποκείμενο «η είδηση» είναι ενικό."),
         ("Οι πολίτες ___ στη διαβούλευση.", ["συμμετέχουν", "συμμετέχει", "συμμετέχω"], 0, "Το υποκείμενο «οι πολίτες» είναι πληθυντικός."),
+        ("Η είδηση ___ από πολλές πηγές.", ["επιβεβαιώθηκε", "επιβεβαιώθηκαν", "επιβεβαιώνω"], 0, "Το υποκείμενο «η είδηση» είναι ενικό."),
     ],
     "rimatika-epitheta": [
         ("Το ___ έγγραφο είναι στο γραφείο.", ["υπογεγραμμένο", "υπογράφοντας", "υπογράφω"], 0, "Το ρηματικό επίθετο συμφωνεί με το «έγγραφο»."),
         ("Η ___ κατάσταση απαιτεί λύση.", ["επιδεινούμενη", "επιδεινώνοντας", "επιδεινώνω"], 0, "Η μετοχή ενεστώτα συμφωνεί με το «κατάσταση»."),
+        ("Το ___ κτίριο είναι καινούργιο.", ["ανακαινισμένο", "ανακαινίζοντας", "ανακαινίζω"], 0, "Το ρηματικό επίθετο συμφωνεί με το «κτίριο»."),
     ],
     "metoches": [
         ("___ το πρόβλημα, αποφάσισα να μιλήσω.", ["Βλέποντας", "Βλέπω", "Είδα"], 0, "Η μετοχή ενεστώτα δηλώνει ταυτόχρονη πράξη."),
         ("___ την εργασία, έφυγε.", ["Έχοντας τελειώσει", "Τελειώνοντας", "Τελείωσε"], 0, "Η μετοχή παρακειμένου δηλώνει προηγούμενη πράξη."),
+        ("___ τις οδηγίες, κατάλαβα το πρόβλημα.", ["Διαβάζοντας", "Διαβάζω", "Διάβασα"], 0, "Η μετοχή ενεστώτα δηλώνει ταυτόχρονη πράξη."),
     ],
     "pathitiki-enestota": [
         ("Η απόφαση ___ κάθε μέρα.", ["λαμβάνεται", "λαμβάνονται", "λαμβάνω"], 0, "Το υποκείμενο «η απόφαση» είναι ενικό."),
         ("Τα έγγραφα ___ από τον διευθυντή.", ["ελέγχονται", "ελέγχεται", "ελέγχω"], 0, "Το υποκείμενο «τα έγγραφα» είναι πληθυντικός."),
+        ("Το πρόβλημα ___ από την ομάδα.", ["αντιμετωπίζεται", "αντιμετωπίζονται", "αντιμετωπίζω"], 0, "Το υποκείμενο «το πρόβλημα» είναι ενικό."),
     ],
     "pathitiki-aoristos": [
         ("Η συμφωνία ___ χθες.", ["υπεγράφη", "υπογράφω", "υπογράφουν"], 0, "Ο παθητικός αόριστος δηλώνει ολοκληρωμένη πράξη."),
         ("Τα έργα ___ πέρσι.", ["ολοκληρώθηκαν", "ολοκληρώθηκε", "ολοκληρώνω"], 0, "Το υποκείμενο «τα έργα» είναι πληθυντικός."),
+        ("Το κτίριο ___ το 1990.", ["χτίστηκε", "χτίστηκαν", "χτίζω"], 0, "Το υποκείμενο «το κτίριο» είναι ενικό."),
     ],
     "perivallon-kai-technologia": [
         ("Η σπατάλη ενέργειας ___ πρόβλημα.", ["αποτελεί", "αποτελούν", "αποτελώ"], 0, "Το υποκείμενο «η σπατάλη» είναι ενικό."),
         ("Αν ___ την ανακύκλωση, θα μειωθούν τα απορρίμματα.", ["αυξήσουμε", "αυξάνουμε", "αυξήσαμε"], 0, "Μετά το «αν» για πιθανό μέλλον χρειάζεται υποτακτική."),
+        ("Η τεχνολογία μπορεί ___ την κατανάλωση ενέργειας.", ["να μειώσει", "μειώνει", "μείωσε"], 0, "Μετά το «μπορεί» ακολουθεί «να» + υποτακτική."),
     ],
     "psifiaki-asfaleia": [
         ("Ο κωδικός ___ κάθε μήνα.", ["αλλάζεται", "αλλάζονται", "αλλάζω"], 0, "Το υποκείμενο «ο κωδικός» είναι ενικό."),
         ("Τα δεδομένα ___ από την εταιρεία.", ["προστατεύονται", "προστατεύεται", "προστατεύω"], 0, "Το υποκείμενο «τα δεδομένα» είναι πληθυντικός."),
+        ("Ο κωδικός ___ από τον χρήστη.", ["αλλάζεται", "αλλάζονται", "αλλάζω"], 0, "Το υποκείμενο «ο κωδικός» είναι ενικό."),
     ],
     "ygeia-kai-euexia": [
         ("Ο γιατρός μού είπε ___ περισσότερο.", ["να ξεκουράζομαι", "ξεκουράζομαι", "ξεκουράστηκα"], 0, "Μετά το «είπε» ακολουθεί «να» + υποτακτική."),
         ("Η υγιεινή διατροφή ___ στην υγεία.", ["συμβάλλει", "συμβάλλουν", "συμβάλλω"], 0, "Το υποκείμενο «η διατροφή» είναι ενικό."),
+        ("Για να έχεις καλή υγεία, πρέπει ___ καθημερινά.", ["να ασκείσαι", "ασκείσαι", "ασκήσου"], 0, "Μετά το «πρέπει» ακολουθεί «να» + υποτακτική."),
     ],
     "syndesmoi-antithesis": [
         ("___ έβρεχε, βγήκαμε έξω.", ["Αν και", "Επειδή", "Ώστε"], 0, "Το «αν και» εισάγει εναντιωματική πρόταση."),
         ("Το σχέδιο είναι καλό, ___ ακριβό.", ["ωστόσο", "επομένως", "επειδή"], 0, "Το «ωστόσο» δηλώνει αντίθεση."),
+        ("___ είχε κουραστεί, συνέχισε να δουλεύει.", ["Παρόλο που", "Επειδή", "Ώστε"], 0, "Το «παρόλο που» δηλώνει παραχώρηση."),
     ],
     "syndesmoi-aitias": [
         ("Δεν ήρθα ___ ήμουν άρρωστος.", ["επειδή", "αν και", "ώστε"], 0, "Το «επειδή» εισάγει αιτία."),
         ("Άργησα ___ την κίνηση.", ["εξαιτίας", "αν και", "για να"], 0, "Το «εξαιτίας» ακολουθείται από αιτιατική."),
+        ("Δεν βγήκαμε ___ έβρεχε.", ["επειδή", "αν και", "ώστε"], 0, "Το «επειδή» εισάγει αιτία."),
     ],
     "ypotaktiki-rimata": [
         ("Θέλω ___ μάθω ελληνικά.", ["να", "ότι", "αν"], 0, "Μετά το «θέλω» ακολουθεί «να» + υποτακτική."),
         ("Ελπίζω ___ έρθεις.", ["να", "ότι", "για"], 0, "Το «ελπίζω» συντάσσεται με «να» + υποτακτική."),
+        ("Πρέπει ___ φύγουμε τώρα.", ["να", "ότι", "αν"], 0, "Μετά το «πρέπει» ακολουθεί «να» + υποτακτική."),
     ],
     "ypothetikoi-logoi": [
         ("Αν ___ χρόνο, θα ταξίδευα.", ["είχα", "έχω", "θα έχω"], 0, "Μη πραγματικό παρόν: αν + παρατατικός, θα + παρατατικός."),
         ("Αν ___ νωρίτερα, θα είχα προλάβει.", ["είχα φύγει", "έφυγα", "φεύγω"], 0, "Μη πραγματικό παρελθόν: αν + υπερσυντέλικος, θα + παρακείμενος."),
+        ("Αν ___ περισσότερο χρόνο, θα ταξιδεύαμε.", ["είχαμε", "έχουμε", "θα έχουμε"], 0, "Μη πραγματικό παρόν: αν + παρατατικός."),
     ],
 }
 
 
-def lesson_questions(lesson: dict, all_words: list[str], rng: random.Random) -> list[dict]:
-    vocab = [word for word in lesson.get("links", {}).get("vocabulary", []) if word]
-    vocab_set = {word.lower() for word in vocab}
-    single_words = [word for word in vocab if " " not in word and len(word) > 1]
-    global_single = [word for word in all_words if " " not in word and len(word) > 1]
-
-    examples: list[str] = []
-    for slide in lesson.get("slides", []):
-        if slide.get("stage") != "reading-listening":
+def lesson_questions(lesson: dict, glosses: dict[str, str], all_words: list[str], usage: dict[str, int], grammar_usage: dict[str, int], rng: random.Random) -> list[dict]:
+    vocab = []
+    seen = set()
+    for word in lesson.get("links", {}).get("vocabulary", []):
+        if not word or word in seen:
             continue
-        for element in slide.get("elements", []):
-            if element.get("type") != "blockquote":
-                continue
-            examples.extend(line.strip() for line in element.get("content", "").split("\n") if line.strip())
-    if len(examples) < 3:
-        raise SystemExit(f"{lesson['id']}: expected at least three reading examples, got {len(examples)}")
+        if word not in glosses:
+            raise SystemExit(f"{lesson['id']}: no gloss for {word!r}")
+        seen.add(word)
+        vocab.append(word)
+    if len(vocab) < 3:
+        raise SystemExit(f"{lesson['id']}: expected at least three vocabulary words, got {len(vocab)}")
 
     grammar = (lesson.get("links", {}).get("grammar") or [{}])[0]
     topic = grammar.get("topic_id", "")
@@ -159,42 +173,49 @@ def lesson_questions(lesson: dict, all_words: list[str], rng: random.Random) -> 
     if not bank:
         raise SystemExit(f"{lesson['id']}: no grammar bank for topic {topic!r}")
 
+    # Spread shared words across lessons so repeated vocabulary does not repeat
+    # the same question in several sets.
+    ordered = sorted(vocab, key=lambda word: (usage.get(word, 0), f"{lesson['id']}|{word}"))
+    targets = ordered[:3]
+    for word in targets:
+        usage[word] = usage.get(word, 0) + 1
+
     questions = []
-    for example in examples[:3]:
-        tokens = GREEK_WORD.findall(example)
-        candidates = [token for token in tokens if token.lower() in vocab_set]
-        if candidates:
-            target = max(candidates, key=len)
-        else:
-            content = [token for token in tokens if token.lower() not in STOPWORDS and len(token) >= 4]
-            target = max(content, key=len) if content else max(tokens, key=len)
-        blanked = re.sub(
-            r"(?<![^\W\d_])" + re.escape(target) + r"(?![^\W\d_])",
-            "[ ___ ]",
-            example,
-            count=1,
-        )
-        distractors = [word for word in single_words if word.lower() != target.lower()]
-        rng.shuffle(distractors)
-        options = [target] + distractors[:3]
-        while len(options) < 4:
-            extra = global_single[rng.randrange(len(global_single))]
-            if extra.lower() not in {option.lower() for option in options}:
-                options.append(extra)
+    for target in targets:
+        correct = glosses[target]
+        distractor_words = [word for word in vocab if word != target and glosses[word] != correct]
+        rng.shuffle(distractor_words)
+        options = [correct]
+        for word in distractor_words:
+            if glosses[word] not in options:
+                options.append(glosses[word])
+            if len(options) == 4:
+                break
+        if len(options) < 4:
+            fallback = [word for word in all_words if word != target and word in glosses]
+            rng.shuffle(fallback)
+            for word in fallback:
+                if glosses[word] not in options:
+                    options.append(glosses[word])
+                if len(options) == 4:
+                    break
+        if len(options) < 4:
+            raise SystemExit(f"{lesson['id']}: could not build four options for {target!r}")
         rng.shuffle(options)
         questions.append({
-            "type": "cloze",
-            "q": "Συμπληρώστε τη φράση:",
-            "sentence": blanked,
+            "type": "mc",
+            "q": f"Τι σημαίνει «{target}»;",
             "opts": options,
-            "ans": options.index(target),
+            "ans": options.index(correct),
             "level": "b1",
             "theme": lesson["id"],
-            "ruleHint": "Προσέξτε το νόημα και τη θέση της λέξης στην πρόταση.",
+            "ruleHint": f"Η λέξη «{target}» σημαίνει: {correct}",
             "practice_links": [grammar_url],
         })
 
-    grammar_question = bank[rng.randrange(len(bank))]
+    grammar_index = grammar_usage.get(topic, 0)
+    grammar_usage[topic] = grammar_index + 1
+    grammar_question = bank[grammar_index % len(bank)]
     prompt, options, correct, hint = grammar_question
     options = list(options)
     rng.shuffle(options)
@@ -210,7 +231,6 @@ def lesson_questions(lesson: dict, all_words: list[str], rng: random.Random) -> 
     })
     return questions
 
-
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--platform", type=Path, default=DEFAULT_PLATFORM)
@@ -220,6 +240,7 @@ def main() -> None:
     if len(files) != 65:
         raise SystemExit(f"expected 65 Greek B1 lessons, found {len(files)}")
 
+    glosses = json.loads(GLOSSES_PATH.read_text(encoding="utf-8"))
     all_words: list[str] = []
     lessons: list[dict] = []
     for path in files:
@@ -227,6 +248,8 @@ def main() -> None:
         all_words.extend(lesson.get("links", {}).get("vocabulary", []))
         lessons.append(lesson)
 
+    usage: dict[str, int] = {}
+    grammar_usage: dict[str, int] = {}
     output = []
     for lesson in lessons:
         rng = random.Random(lesson["id"])
@@ -237,7 +260,7 @@ def main() -> None:
             "canDo": lesson.get("canDo", ""),
             "grammar": (lesson.get("links", {}).get("grammar") or [{}])[0].get("topic_id", ""),
             "grammarUrl": (lesson.get("links", {}).get("grammar") or [{}])[0].get("manual_url", ""),
-            "questions": lesson_questions(lesson, all_words, rng),
+            "questions": lesson_questions(lesson, glosses, all_words, usage, grammar_usage, rng),
         })
 
     payload = json.dumps(output, ensure_ascii=False, indent=2)
