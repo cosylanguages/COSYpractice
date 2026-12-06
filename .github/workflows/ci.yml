@@ -23,6 +23,9 @@ jobs:
       - name: Validate the daily speaking and writing prompts
         run: node scripts/validate-daily-prompts.js
 
+      - name: Check for CEFR A0 references
+        run: node scripts/check-no-a0.js
+
       - name: Check CEFR outcome counts
         run: node scripts/check-cefr-outcomes.js
 
