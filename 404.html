@@ -4,7 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex">
-  <title>Page not found | COSYpractice</title>
+  <title data-translate-key="notfound_title">Page not found | COSYpractice</title>
+  <script>
+    (function () {
+      try {
+        var saved = (localStorage.getItem('cosy_ui_lang') || localStorage.getItem('cosy_last_language') || navigator.language || '').slice(0, 2).toLowerCase();
+        if (['en', 'fr', 'it', 'ru', 'el'].indexOf(saved) >= 0) document.documentElement.lang = saved;
+      } catch (e) {}
+    })();
+  </script>
   <script>
     // GitHub Pages serves this page for missing paths; keep relative assets working
     // both at /COSYpractice/ and in a local preview at the server root.
@@ -26,11 +34,12 @@
   <nav id="cosy-nav" aria-label="COSY sites"></nav>
   <main class="page" style="min-height:55vh">
     <p class="pm-kicker">404</p>
-    <h1 class="pm-title">Nothing to practise here.</h1>
-    <p class="pm-lede">That page does not exist, but plenty of exercises do.</p>
-    <p><a class="btn-start" style="display:inline-block;text-decoration:none" href="./">Back to practice</a></p>
+    <h1 class="pm-title" data-i18n="notfound_heading">Nothing to practise here.</h1>
+    <p class="pm-lede" data-i18n="notfound_lede">That page does not exist, but plenty of exercises do.</p>
+    <p><a class="btn-start" style="display:inline-block;text-decoration:none" href="./" data-i18n="notfound_back">Back to practice</a></p>
   </main>
   <footer id="cosy-footer"></footer>
+  <script src="js/practice-i18n.js"></script>
   <script src="js/shell.js"></script>
   <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
