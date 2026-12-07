@@ -69,12 +69,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Մենախոսություն",
     "task": "Ինքնաներկայացում",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -93,12 +87,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Նկարագրություն",
     "task": "Պարզ նկարագրություն",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -117,12 +105,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Մենախոսություն",
     "task": "Մարդկանց մասին",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -141,12 +123,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Երկխոսություն",
     "task": "Առօրյա թեմաներ",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -165,12 +141,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Նկարագրություն",
     "task": "Վայրի նկարագրություն",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -189,12 +159,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Մենախոսություն",
     "task": "Անցյալի պատմում",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -213,12 +177,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Նկարագրություն",
     "task": "Պատկերի նկարագրություն",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -237,12 +195,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Երկխոսություն",
     "task": "Խոսքային գործողություններ՝ բողոք",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -261,11 +213,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Բ1",
     "part": "Բանավոր մաս · Մենախոսություն",
     "task": "Մենախոսություն",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -284,11 +231,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Բ2",
     "part": "Բանավոր մաս · Փաստարկում",
     "task": "Հիմնավորված կարծիք",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -307,11 +249,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Բ2",
     "part": "Բանավոր մաս · Փաստարկում",
     "task": "Փաստարկում",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -330,11 +267,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Բ1",
     "part": "Բանավոր մաս · Երկխոսություն",
     "task": "Խնդիր և լուծում",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -353,10 +285,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Գ1",
     "part": "Բանավոր մաս · Փաստարկում",
     "task": "Կառուցվածքային փաստարկում",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -375,10 +303,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Գ2",
     "part": "Բանավոր մաս · Քննարկում",
     "task": "Վերացական քննարկում",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -397,10 +321,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Գ1",
     "part": "Բանավոր մաս · Մենախոսություն",
     "task": "Համոզիչ ելույթ",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -419,10 +339,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Գ2",
     "part": "Բանավոր մաս · Քննարկում",
     "task": "Սպեկուլյատիվ քննարկում",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -440,12 +356,6 @@
     "track": "general",
     "task": "Նայել և անվանել",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -463,12 +373,6 @@
     "track": "general",
     "task": "Նկարագրել սիրելի անկյունը",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -486,12 +390,6 @@
     "track": "general",
     "task": "Պատմել լուսանկարի պատմությունը",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -509,12 +407,6 @@
     "track": "general",
     "task": "Լուծել փոքր խնդիր",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -532,11 +424,6 @@
     "track": "general",
     "task": "Քննարկել առօրյա հարց",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -554,11 +441,6 @@
     "track": "general",
     "task": "Գաղափարներ իմ փողոցի համար",
     "activity": "brainstorm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -576,10 +458,6 @@
     "track": "general",
     "task": "Վերլուծել վերնագիր",
     "activity": "analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -597,10 +475,6 @@
     "track": "general",
     "task": "Ներկայացնել առաջարկ",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -618,10 +492,6 @@
     "track": "general",
     "task": "Քննարկել դպրոցն ու ազատ ժամանակը",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -639,11 +509,6 @@
     "track": "general",
     "task": "Վերլուծել, թե դպրոցն ինչն է գնահատում",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -662,12 +527,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Նկարագրություն",
     "task": "Նկարագրել նկարը",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -686,12 +545,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Մենախոսություն",
     "task": "Պատմություն նկարներով",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -710,12 +563,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Երկխոսություն",
     "task": "Գտնել ավելորդը",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -734,12 +581,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Նկարագրություն",
     "task": "Եղանակը",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -758,12 +599,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Երկխոսություն",
     "task": "Միասնական որոշում",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 90,
     "follow_ups": [
@@ -782,12 +617,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Մենախոսություն",
     "task": "Սովորությունների մասին",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -806,12 +635,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Նկարագրություն",
     "task": "Խանութում",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -830,12 +653,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Երկխոսություն",
     "task": "Հագուստի փոխանակում",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -854,11 +671,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Բ1",
     "part": "Բանավոր մաս · Մենախոսություն",
     "task": "Հաղթահարել դժվարությունը",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -877,11 +689,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Բ1",
     "part": "Բանավոր մաս · Փաստարկում",
     "task": "Համեմատություն և կարծիք",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -900,11 +707,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Բ1",
     "part": "Բանավոր մաս · Նկարագրություն",
     "task": "Համեմատել երկու նկար",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -923,11 +725,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Բ1",
     "part": "Բանավոր մաս · Երկխոսություն",
     "task": "Խնդիր և լուծում",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -946,10 +743,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Գ1",
     "part": "Բանավոր մաս · Քննարկում",
     "task": "Վերացական քննարկում",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -968,10 +761,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Գ1",
     "part": "Բանավոր մաս · Փաստարկում",
     "task": "Կառուցվածքային փաստարկ",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -990,10 +779,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Գ1",
     "part": "Բանավոր մաս · Մենախոսություն",
     "task": "Համոզիչ ելույթ",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1012,10 +797,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Գ1",
     "part": "Բանավոր մաս · Քննարկում",
     "task": "Բարդ քննարկում",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1033,12 +814,6 @@
     "track": "general",
     "task": "Համեմատել երկու առօրյա իր",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1056,12 +831,6 @@
     "track": "general",
     "task": "Հարցազրույց վերցնել մեկի օրվա մասին",
     "activity": "interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1079,11 +848,6 @@
     "track": "general",
     "task": "Խաղալ դժվար զրույց",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1101,10 +865,6 @@
     "track": "general",
     "task": "Համեմատել երկու փաստարկ",
     "activity": "compare",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1122,12 +882,6 @@
     "track": "general",
     "task": "Միասին պլան կազմել",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1145,12 +899,6 @@
     "track": "general",
     "task": "Ճամփորդության պլանավորում",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1168,12 +916,6 @@
     "task": "Առօրյա ռիթմ",
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Մենախոսություն",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1191,12 +933,6 @@
     "task": "Գների հարցում",
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Երկխոսություն",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1214,12 +950,6 @@
     "task": "Պայուսակի իրերը",
     "activity": "identify",
     "topic": "Պայուսակի իրերը",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1237,12 +967,6 @@
     "task": "Մտերիմ ընկերոջ նկարագրություն",
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Նկարագրություն",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1260,12 +984,6 @@
     "task": "Գրանցում բժշկի մոտ",
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Երկխոսություն",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1283,12 +1001,6 @@
     "task": "Սիրելի ուտեստ",
     "activity": "describe",
     "topic": "Սիրելի ուտեստ",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1306,11 +1018,6 @@
     "task": "Լեզու սովորելը ֆիլմերով",
     "exam": "Հայոց լեզվի իմացության քննություն · Բ1",
     "part": "Բանավոր մաս · Փաստարկում",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1328,11 +1035,6 @@
     "task": "Խորհուրդ աշխատանքի առաջարկի շուրջ",
     "exam": "Հայոց լեզվի իմացության քննություն · Բ1",
     "part": "Բանավոր մաս · Երկխոսություն",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1350,11 +1052,6 @@
     "task": "Երեխաները և օտար լեզուն",
     "activity": "discuss",
     "topic": "Երեխաները և օտար լեզուն",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1372,11 +1069,6 @@
     "task": "Լրատվամիջոցների անկախությունը",
     "exam": "Հայոց լեզվի իմացության քննություն · Գ1",
     "part": "Բանավոր մաս · Քննարկում",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1394,11 +1086,6 @@
     "task": "Բանավեճի բացում",
     "exam": "Հայոց լեզվի իմացության քննություն · Գ1",
     "part": "Բանավոր մաս · Մենախոսություն",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 180,
     "follow_ups": [
@@ -1416,11 +1103,6 @@
     "task": "Գրքի կամ ֆիլմի վերլուծություն",
     "activity": "analyse",
     "topic": "Գրքի կամ ֆիլմի վերլուծություն",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1438,12 +1120,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Նկարագրություն",
     "task": "Նկարի նկարագրություն",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1461,12 +1137,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Երկխոսություն",
     "task": "Մարդու մասին պատմել",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1484,12 +1154,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա1",
     "part": "Բանավոր մաս · Երկխոսություն",
     "task": "Առօրյա երկխոսություն",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1507,12 +1171,6 @@
     "track": "general",
     "task": "Դեպքի մասին պատմել",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1530,12 +1188,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Մենախոսություն",
     "task": "Տպավորության մասին պատմել",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1553,12 +1205,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Երկխոսություն",
     "task": "Ընտրություն և քննարկում",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1576,12 +1222,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Ա2",
     "part": "Բանավոր մաս · Նկարագրություն",
     "task": "Վայրի նկարագրություն",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1599,12 +1239,6 @@
     "track": "general",
     "task": "Վայրի նկարագրություն",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1622,11 +1256,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Բ2",
     "part": "Բանավոր մաս · Մենախոսություն",
     "task": "Նկարագրել և մեկնաբանել",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1644,11 +1273,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Բ1",
     "part": "Բանավոր մաս · Փաստարկում",
     "task": "Կարծիք պաշտպանել",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1666,11 +1290,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Բ1",
     "part": "Բանավոր մաս · Փաստարկում",
     "task": "Պատճառ և հետևանք",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1688,11 +1307,6 @@
     "track": "general",
     "task": "Գովազդի վերլուծություն",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1710,11 +1324,6 @@
     "track": "general",
     "task": "Ապրանք վերադարձնել",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1732,10 +1341,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Գ1",
     "part": "Բանավոր մաս · Փաստարկում",
     "task": "Ընդարձակ փաստարկում",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1753,10 +1358,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Գ2",
     "part": "Բանավոր մաս · Քննարկում",
     "task": "Քննադատական վերլուծություն",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1774,10 +1375,6 @@
     "exam": "Հայոց լեզվի իմացության քննություն · Գ1",
     "part": "Բանավոր մաս · Փաստարկում",
     "task": "Փաստարկում առարկություններով",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1795,10 +1392,6 @@
     "track": "general",
     "task": "Թեզիսի պաշտպանություն",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1816,10 +1409,6 @@
     "track": "general",
     "task": "Օբյեկտիվության քննարկում",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1837,10 +1426,6 @@
     "track": "general",
     "task": "Describe a school day",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1858,10 +1443,6 @@
     "track": "general",
     "task": "Talk about a favourite story",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [

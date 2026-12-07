@@ -1,5 +1,9 @@
 # Daily speaking and writing prompts: audit and repairs
 
+> Superseded in part: the site is adults-only since 2026-12-07. Audience tags
+> and the age-coverage work below were removed with the audience system; the
+> findings about images, partners, level fit and duplicates still stand.
+
 Audit of `data/daily/<lang>/{speaking,writing}.json` (14 languages) against how the
 COSYlanguages daily strip actually works: no images, no audio, no source texts, no
 teacher and usually no partner. The learner reads one prompt, speaks or writes alone,
@@ -22,8 +26,6 @@ node scripts/apply-daily-followups.js   # idempotent top-up from the question ba
 | Prompts that require an image, photo, chart, passage or lecture | 90+ cards | The learner cannot start: the material is not in the strip and there are no links |
 | Prompts that require a partner, examiner or second person | 25+ cards | The learner has nobody to talk to |
 | A1 prompts using past simple or conditionals | 16 cards | The grammar is A2, not beginner |
-| Adult-only topics tagged for young learners | 25 cards | A child receives work, tax, salary or compulsory-voting material |
-| Age coverage at B1-B2 | 1 `young` card in 9 languages | The same card rotates every day for a child |
 | Checklist reused across genres | Most writing cards | A report is told to "start and finish politely"; a scene is told to state a counterargument |
 
 ## What changed
@@ -74,27 +76,15 @@ English numbers-and-prices card), the prompt was rewritten in the present.
 Two replacement A1 cards were added to keep the coverage floor after the retagging:
 `en:writing:wy0` and `de:speaking:y0`.
 
-### 4. Age tagging and the switcher
+### 4. Audience tagging
 
-The daily strip now has a "For:" control above the level filter on the Speaking and
-Writing tabs: Everyone · Children · Teens · Adults · Seniors. It writes the same
-`cosy_audience_preference` key as `js/core/audience.js`, so the choice follows the visitor
-across the site, and it shows a short note when the nearest card is tagged for another age.
+The audience system was removed when the site became adults-only: there is no "For:"
+control, no `cosy_audience_preference` key and no audience field on a card. The strip
+ranks by level alone, so every card serves the same audience.
 
-Coverage by age is now:
-
-| Band | Children (`young`) | Teens | Adults | Seniors |
-|---|---|---|---|---|
-| A1 | every language | every language | every language | every language |
-| A2 | every language | every language | every language | every language |
-| B1-B2 | 3+ in the 9 thinner languages, 6+ in en/fr/it/ru/el | every language | every language | every language |
-| C1-C2 | none by design | 3-7 per language | every language | every language |
-
-A1 and A2 are deliberately shared: the topics (room, family, morning, food, clothes)
-work for every age, which matches the product assumption that beginner material is
-age-neutral. The 27 new B1-B2 school-and-stories cards give children a real rotation
-instead of a single repeated card. C1-C2 has no `young` card because an advanced child is
-rare; the strip then serves the B1-B2 young card and says so.
+A1 and A2 are deliberately concrete: rooms, family, morning routines, food and clothes.
+The B1-B2 cards widen the range without assuming a particular life outside work. Cards
+carry no audience tag, because the site is adults-only.
 
 ### 5. Per-language totals
 
@@ -146,5 +136,5 @@ them.
    files. They are only used when no curated card matches, which no longer happens, but
    they duplicate a few curated prompts and inflate the files. Removing them is safe once
    nothing else reads them by id.
-5. **C1-C2 for children.** There is no age-appropriate C1-C2 content. If a child reaches
-   that level, the fallback note explains why they see a B1-B2 card.
+5. **C1-C2 depth.** The advanced cards ask for concession, framing and evaluation, and
+   assume an adult who can argue a position.

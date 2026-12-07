@@ -69,12 +69,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · En em ginnig",
     "task": "En em ginnig",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -93,12 +87,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Deskrivadur",
     "task": "Deskrivadur simpl",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -117,12 +105,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Monolog",
     "task": "Komz eus an dud",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -141,12 +123,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Temoù pemdeziek",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -165,12 +141,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Deskrivadur",
     "task": "Deskrivañ ul lec'h",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -189,12 +159,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Monolog",
     "task": "Kontañ an amzer dremenet",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -213,12 +177,6 @@
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Deskrivadur",
     "task": "Deskrivañ ur skeudenn",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -237,12 +195,6 @@
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Oberoù yezh: klemm",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -261,11 +213,6 @@
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Monolog",
     "task": "Monolog",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -284,11 +231,6 @@
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Arguzenn",
     "task": "Menozh argaset",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -307,11 +249,6 @@
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Arguzenn",
     "task": "Arguzenniñ",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -330,11 +267,6 @@
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Kudenn ha diskoulm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -353,10 +285,6 @@
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Arguzenn",
     "task": "Arguzenn frammet",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -375,10 +303,6 @@
     "exam": "DAB 4 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Diviz difetis",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -397,10 +321,6 @@
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Monolog",
     "task": "Diskouezh youlek",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -419,10 +339,6 @@
     "exam": "DAB 4 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Diviz martezeadenn",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -440,12 +356,6 @@
     "track": "general",
     "task": "Sellout ha lavarout",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -463,12 +373,6 @@
     "track": "general",
     "task": "Deskrivañ ho korn muiañ-karet",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -486,12 +390,6 @@
     "track": "general",
     "task": "Kontañ istor ur poltred",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -509,12 +407,6 @@
     "track": "general",
     "task": "Diskoulmañ ur gudenn vihan",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -532,11 +424,6 @@
     "track": "general",
     "task": "Kaozeal diwar ur goulenn pemdez",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -554,11 +441,6 @@
     "track": "general",
     "task": "Menozioù evit ho straed",
     "activity": "brainstorm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -576,10 +458,6 @@
     "track": "general",
     "task": "Dielfennañ ur pennad-keloù",
     "activity": "analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -597,10 +475,6 @@
     "track": "general",
     "task": "Kinnig ur raktres",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -618,10 +492,6 @@
     "track": "general",
     "task": "Kaozeal diwar-benn ar skol hag an amzer vak",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -639,11 +509,6 @@
     "track": "general",
     "task": "Dielfennañ petra a bouezh ar skol",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -662,12 +527,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Deskrivadur",
     "task": "Deskrivadur ur skeudenn",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -686,12 +545,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Monolog",
     "task": "Kontadenn gant skeudennoù",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -710,12 +563,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Kavout an hini disheñvel",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -734,12 +581,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Deskrivadur",
     "task": "An amzer",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -758,12 +599,6 @@
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Diviz asambles",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 90,
     "follow_ups": [
@@ -782,12 +617,6 @@
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Monolog",
     "task": "Diwar-benn ar boazioù",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -806,12 +635,6 @@
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Deskrivadur",
     "task": "Er stal",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -830,12 +653,6 @@
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Eskemm dilhad",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -854,11 +671,6 @@
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Monolog",
     "task": "Trec'hiñ un diaester",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -877,11 +689,6 @@
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Arguzenn",
     "task": "Keñveriañ ha reiñ soñj",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -900,11 +707,6 @@
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Deskrivadur",
     "task": "Keñveriañ div skeudenn",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -923,11 +725,6 @@
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Kudenn ha diskoulm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -946,10 +743,6 @@
     "exam": "DAB 4 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Diviz difetis",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -968,10 +761,6 @@
     "exam": "DAB 4 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Arguzenn",
     "task": "Arguzenn frammet",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -990,10 +779,6 @@
     "exam": "DAB 4 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Monolog",
     "task": "Prezegenn gendrec'hus",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1012,10 +797,6 @@
     "exam": "DAB 4 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Diviz kemplezh",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1033,12 +814,6 @@
     "track": "general",
     "task": "Keñveriañ div dra pemdeziek",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1056,12 +831,6 @@
     "track": "general",
     "task": "Gaoulennata unan bennak diwar e zevezh",
     "activity": "interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1079,11 +848,6 @@
     "track": "general",
     "task": "C'hoari ur gaoz diaes",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1101,10 +865,6 @@
     "track": "general",
     "task": "Keñveriañ div arguzenn",
     "activity": "compare",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1122,12 +882,6 @@
     "track": "general",
     "task": "Ober ur steuñv asambles",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1145,12 +899,6 @@
     "track": "general",
     "task": "Steuñviñ ur veaj",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1168,12 +916,6 @@
     "task": "Ritm pemdeziek",
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Monolog",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1191,12 +933,6 @@
     "task": "Goulenn ar prizioù",
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1214,12 +950,6 @@
     "task": "Traoù ar sac'h",
     "activity": "identify",
     "topic": "Traoù ar sac'h",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1237,12 +967,6 @@
     "task": "Deskrivañ ur mignon",
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Deskrivadur",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1260,12 +984,6 @@
     "task": "Randevou gant ar medisin",
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1283,12 +1001,6 @@
     "task": "Meuz muiañ-karet",
     "activity": "describe",
     "topic": "Meuz muiañ-karet",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1306,11 +1018,6 @@
     "task": "Deskiñ yezh gant filmoù",
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Arguzenn",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1328,11 +1035,6 @@
     "task": "Ali diwar-benn ur c'hinnig labour",
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1350,11 +1052,6 @@
     "task": "Ar vugale hag ar yezhoù",
     "activity": "discuss",
     "topic": "Ar vugale hag ar yezhoù",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1372,11 +1069,6 @@
     "task": "Dizalc'hted ar media",
     "exam": "DAB 4 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1394,11 +1086,6 @@
     "task": "Digeriñ un diviz",
     "exam": "DAB 4 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Monolog",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 180,
     "follow_ups": [
@@ -1416,11 +1103,6 @@
     "task": "Dielfenn ur levr pe ur film",
     "activity": "analyse",
     "topic": "Dielfenn ur levr pe ur film",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1438,12 +1120,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Deskrivadur",
     "task": "Deskrivañ ur skeudenn",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1461,12 +1137,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · En em ginnig",
     "task": "Komz diwar-benn un den",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1484,12 +1154,6 @@
     "exam": "DAB 1 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Diviz pemdez",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1507,12 +1171,6 @@
     "track": "general",
     "task": "Kontañ ur soñj",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1530,12 +1188,6 @@
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Monolog",
     "task": "Kontañ ur skiant-prenet",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1553,12 +1205,6 @@
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Dibab ha diviz",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1576,12 +1222,6 @@
     "exam": "DAB 2 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Deskrivadur",
     "task": "Deskrivañ ul lec'h",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1599,12 +1239,6 @@
     "track": "general",
     "task": "Deskrivañ ul lec'h",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1622,11 +1256,6 @@
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Arguzenn",
     "task": "Deskrivañ ha displegañ",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1644,11 +1273,6 @@
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Arguzenn",
     "task": "Arguzenniñ ur mennozh",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1666,11 +1290,6 @@
     "exam": "DAB 3 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Arguzenn",
     "task": "Abeg hag efed",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1688,11 +1307,6 @@
     "track": "general",
     "task": "Dielfennañ ur bruderezh",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1710,11 +1324,6 @@
     "track": "general",
     "task": "Distreiñ ur produ",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1732,10 +1341,6 @@
     "exam": "DAB 4 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Diviz",
     "task": "Arguzenniñ en un doare ledan",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1753,10 +1358,6 @@
     "exam": "DAB 4 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Monolog",
     "task": "Dielfennadenn reizh",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1774,10 +1375,6 @@
     "exam": "DAB 4 · Diplom war ar Brezhoneg",
     "part": "Poelladenn gomz · Arguzenn",
     "task": "Arguzenniñ gant enebadurioù",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1795,10 +1392,6 @@
     "track": "general",
     "task": "Difenn un tezenn",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1816,10 +1409,6 @@
     "track": "general",
     "task": "Diviz diwar-benn an objektivelezh",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1837,10 +1426,6 @@
     "track": "general",
     "task": "Describe a school day",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1858,10 +1443,6 @@
     "track": "general",
     "task": "Talk about a favourite story",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [

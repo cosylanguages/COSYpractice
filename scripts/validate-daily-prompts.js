@@ -25,8 +25,8 @@
  * A card never names another language's exam.
  *
  * General-course cards (track: "general") practise speaking for its own sake and name no exam. They
- * carry an activity instead, and every curated speaking card carries the audiences it suits, so young
- * learners, teens, adults and seniors each get material that fits them.
+ * carry an activity instead. Every card is written for adults: the strip no longer ranks cards by
+ * audience, so a card never declares one.
  */
 'use strict';
 const fs = require('fs');
@@ -73,7 +73,6 @@ const TRACKS = ['exam', 'general'];
 // General-course speaking is organised by the activity a learner actually does, not by an exam task.
 const ACTIVITIES = ['brainstorm', 'analyse', 'describe', 'compare', 'discuss', 'narrate', 'role-play',
   'problem-solving', 'interview', 'plan', 'present', 'identify'];
-const AUDIENCES = ['young', 'teen', 'adult', 'senior'];
 // The daily strip is self-practice: it ships no pictures and no partner. A prompt may
 // ask about a photo the learner already has on their phone, but never about a picture
 // the page would have to supply.
@@ -132,13 +131,7 @@ for (const lang of fs.readdirSync(root).filter((d) => fs.statSync(path.join(root
           }
         }
 
-        if (!Array.isArray(e.audience) || e.audience.length === 0) {
-          errors.push(`${at}: curated speaking needs an audience list`);
-        } else if (e.audience.some((a) => !AUDIENCES.includes(a))) {
-          errors.push(`${at}: audience must use ${AUDIENCES.join(', ')}`);
-        } else if (new Set(e.audience).size !== e.audience.length) {
-          errors.push(`${at}: audience has duplicates`);
-        }
+        if (e.audience !== undefined) errors.push(`${at}: cards are written for adults and name no audience`);
 
         for (const key of ['prep_seconds', 'speak_seconds']) {
           if (!Number.isInteger(e[key]) || e[key] <= 0) errors.push(`${at}: ${key} must be a positive integer`);
@@ -195,11 +188,7 @@ for (const lang of fs.readdirSync(root).filter((d) => fs.statSync(path.join(root
         } else if (e.checklist.some((c) => typeof c !== 'string' || c.trim().length < 5)) {
           errors.push(`${at}: checklist entries must be short sentences`);
         }
-        if (!Array.isArray(e.audience) || e.audience.length === 0) {
-          errors.push(`${at}: curated writing needs an audience list`);
-        } else if (e.audience.some((a) => !AUDIENCES.includes(a))) {
-          errors.push(`${at}: audience must use ${AUDIENCES.join(', ')}`);
-        }
+        if (e.audience !== undefined) errors.push(`${at}: cards are written for adults and name no audience`);
         // Writing uses the same three-question block after the draft: what to check, what to add,
         // and what a reader would ask.
         if (!Array.isArray(e.follow_ups) || e.follow_ups.length !== 3) {

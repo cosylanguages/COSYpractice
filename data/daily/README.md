@@ -29,7 +29,6 @@ Curated speaking prompts carry the exam-style scaffolding the daily strip render
 | `follow_ups` | Three questions that extend the answer. They are the practice conversation, not a literal examiner script: the first ones may be hand-written for the card, the rest come from `data/daily/_question-bank.json` |
 | `track` | `"exam"` (default) or `"general"` — a general-course card has no exam and no part |
 | `activity` | For general cards, the speaking activity: `brainstorm`, `analyse`, `describe`, `compare`, `discuss`, `narrate`, `role-play`, `problem-solving`, `interview`, `plan`, `present`, `identify` |
-| `audience` | Who the card suits: any of `young`, `teen`, `adult`, `senior`. Empty means everyone |
 | `theme` | Optional. On French exam cards, the DELF/DALF category id from `data/exam/fr/delf-dalf-themes.json` that the prompt practises (for example `b2-environnement`). The catalogue holds the full theme list and the official task shapes for B1, B2, C1 and C2. |
 
 `exam` and `part` are required: a learner always sees which real exam task they are practising. Part names follow each
@@ -76,7 +75,6 @@ weeks to repeat.
   "prompt": "Name as many things as you can that you find in a kitchen. Try to say ten. Which ones do you use every day? What do you do with them?",
   "topic": "Name as many as you can", "level": "A1", "curated": true,
   "track": "general", "task": "Name as many as you can", "activity": "brainstorm",
-  "audience": ["young", "teen", "adult", "senior"],
   "prep_seconds": 10, "speak_seconds": 45,
   "follow_ups": ["Which one is the most useful?", "Which one is dangerous for children?", "What is in your kitchen that is not in mine?"] }
 ```
@@ -90,32 +88,17 @@ would change, who it helps.
 Wording is pitched to the band: A1 stays in the present simple with one clause per question; A2 adds the past and
 `will`; B1-B2 uses the perfect, conditionals and connectors; C1-C2 asks for concession, framing and evaluation.
 
-General cards are written for **all ages**. A1 and A2 are deliberately age-neutral: rooms, family, morning
-routines, food and clothes work for a child and an adult alike. From B1-B2 every language carries school-and-stories
-cards tagged `young` and `teen`, so a child gets a rotation rather than one repeated card. There is no C1-C2 card
-tagged `young`, because an advanced young learner is rare and the strip then serves the B1-B2 card instead (see the
-ranking table below) and says so. Nothing in either track assumes a gender, a relationship status, or an adult life:
-prompts say "work or school", "the people you live with", "your household".
+General cards are written for **adults**. Nothing in either track assumes a gender or a relationship status:
+prompts say "the people you live with" and "your household" rather than "husband", "wife" or "children". Cards carry
+no audience tag, because there is one audience.
 
 ### How the strip chooses a card
 
-`COSYlanguages/js/daily-strip.js` first works out the audience: a container's own `data-audience`, else the site-wide
-preference in `localStorage` (`cosy_audience_preference`: `children`, `teens`, `adults`, `seniors`, mapped onto
-`young`, `teen`, `adult`, `senior`), else `<html data-audience>`. The Speaking and Writing tabs also render a
-"Everyone / Children / Teens / Adults / Seniors" switcher, which writes the same preference, so the choice follows the
-visitor across the site. It then ranks cards by two things — how well the audience fits, and how close the level is to
-the chosen band — and takes the best:
-
-| | same band | nearest band first |
-|---|---|---|
-| names this audience | 1st | 4th |
-| names no audience (neutral) | 2nd | 5th |
-| names other audiences only | 3rd | 6th |
-
-Age comes before level on purpose. A twelve-year-old who picks C1-C2 is better served a B1-B2 card about school than
-an adult-only card about compulsory voting, because a level measures language, not maturity. The "what this level
-expects" guide describes the card actually shown, not the band the learner clicked, so the two never disagree.
-`data-track="general"` hides exam tasks and `data-track="exam"` hides course material; unset means both.
+`COSYlanguages/js/daily-strip.js` ranks cards by level: a curated card for the learner's own band comes first, then
+the nearest band, then the remaining cards. There is no audience preference to resolve and no audience switcher, so
+the same card serves every visitor. The "what this level expects" guide describes the card actually shown, not the
+band the learner clicked, so the two never disagree. `data-track="general"` hides exam tasks and `data-track="exam"`
+hides course material; unset means both.
 
 - `"curated": true` marks hand-written prompts that were written for one level band (`A1`, `A2`, `B1-B2`, `C1-C2`). When any curated
   prompt matches the learner's band, the strip chooses among those only; otherwise it chooses among all matching entries.

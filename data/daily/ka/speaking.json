@@ -69,12 +69,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · მონოლოგი",
     "task": "თვითწარდგენა",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -93,12 +87,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · აღწერა",
     "task": "მარტივი აღწერა",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -117,12 +105,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · მონოლოგი",
     "task": "ადამიანებზე საუბარი",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -141,12 +123,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · დიალოგი",
     "task": "ყოველდღიური თემები",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -165,12 +141,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · აღწერა",
     "task": "ადგილის აღწერა",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -189,12 +159,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · მონოლოგი",
     "task": "წარსულის მოყოლა",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -213,12 +177,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · აღწერა",
     "task": "სურათის აღწერა",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -237,12 +195,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · დიალოგი",
     "task": "მეტყველების აქტები: საჩივარი",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -261,11 +213,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B1",
     "part": "ზეპირი ნაწილი · მონოლოგი",
     "task": "მონოლოგი",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -284,11 +231,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B2",
     "part": "ზეპირი ნაწილი · არგუმენტაცია",
     "task": "დასაბუთებული აზრი",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -307,11 +249,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B2",
     "part": "ზეპირი ნაწილი · არგუმენტაცია",
     "task": "არგუმენტირება",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -330,11 +267,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B1",
     "part": "ზეპირი ნაწილი · დიალოგი",
     "task": "პრობლემა და გადაწყვეტა",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -353,10 +285,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C1",
     "part": "ზეპირი ნაწილი · არგუმენტაცია",
     "task": "სტრუქტურირებული არგუმენტაცია",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -375,10 +303,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C2",
     "part": "ზეპირი ნაწილი · დისკუსია",
     "task": "აბსტრაქტული დისკუსია",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -397,10 +321,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C1",
     "part": "ზეპირი ნაწილი · მონოლოგი",
     "task": "დამაჯერებელი გამოსვლა",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -419,10 +339,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C2",
     "part": "ზეპირი ნაწილი · დისკუსია",
     "task": "სპეკულაციური დისკუსია",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -440,12 +356,6 @@
     "track": "general",
     "task": "ყურება და დასახელება",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -463,12 +373,6 @@
     "track": "general",
     "task": "საყვარელი კუთხის აღწერა",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -486,12 +390,6 @@
     "track": "general",
     "task": "ფოტოს ისტორიის მოყოლა",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -509,12 +407,6 @@
     "track": "general",
     "task": "პატარა პრობლემის გადაჭრა",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -532,11 +424,6 @@
     "track": "general",
     "task": "ყოველდღიური საკითხის განხილვა",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -554,11 +441,6 @@
     "track": "general",
     "task": "იდეები ჩემი ქუჩისთვის",
     "activity": "brainstorm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -576,10 +458,6 @@
     "track": "general",
     "task": "სათაურის ანალიზი",
     "activity": "analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -597,10 +475,6 @@
     "track": "general",
     "task": "წინადადების წარდგენა",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -618,10 +492,6 @@
     "track": "general",
     "task": "სკოლისა და თავისუფალი დროის განხილვა",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -639,11 +509,6 @@
     "track": "general",
     "task": "სკოლის ღირებულებების ანალიზი",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -662,12 +527,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · აღწერა",
     "task": "სურათის აღწერა",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -686,12 +545,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · მონოლოგი",
     "task": "ამბავი სურათებით",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -710,12 +563,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · დიალოგი",
     "task": "ზედმეტის პოვნა",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -734,12 +581,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · აღწერა",
     "task": "ამინდი",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -758,12 +599,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · დიალოგი",
     "task": "ერთობლივი გადაწყვეტილება",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 90,
     "follow_ups": [
@@ -782,12 +617,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · მონოლოგი",
     "task": "ჩვევებზე",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -806,12 +635,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · აღწერა",
     "task": "მაღაზიაში",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -830,12 +653,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · დიალოგი",
     "task": "ტანსაცმლის გაცვლა",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -854,11 +671,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B1",
     "part": "ზეპირი ნაწილი · მონოლოგი",
     "task": "სირთულის გადალახვა",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -877,11 +689,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B1",
     "part": "ზეპირი ნაწილი · არგუმენტაცია",
     "task": "შედარება და აზრი",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -900,11 +707,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B1",
     "part": "ზეპირი ნაწილი · აღწერა",
     "task": "ორი სურათის შედარება",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -923,11 +725,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B1",
     "part": "ზეპირი ნაწილი · დიალოგი",
     "task": "პრობლემა და გადაწყვეტა",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -946,10 +743,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C1",
     "part": "ზეპირი ნაწილი · დისკუსია",
     "task": "აბსტრაქტული დისკუსია",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -968,10 +761,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C1",
     "part": "ზეპირი ნაწილი · არგუმენტაცია",
     "task": "სტრუქტურული არგუმენტი",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -990,10 +779,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C1",
     "part": "ზეპირი ნაწილი · მონოლოგი",
     "task": "დამაჯერებელი გამოსვლა",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1012,10 +797,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C1",
     "part": "ზეპირი ნაწილი · დისკუსია",
     "task": "რთული დისკუსია",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1033,12 +814,6 @@
     "track": "general",
     "task": "ორი ყოველდღიური რამის შედარება",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1056,12 +831,6 @@
     "track": "general",
     "task": "ინტერვიუ ვინმეს დღის შესახებ",
     "activity": "interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1079,11 +848,6 @@
     "track": "general",
     "task": "რთული საუბრის თამაში",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1101,10 +865,6 @@
     "track": "general",
     "task": "ორი არგუმენტის შედარება",
     "activity": "compare",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1122,12 +882,6 @@
     "track": "general",
     "task": "ერთად გეგმის შედგენა",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1145,12 +899,6 @@
     "track": "general",
     "task": "მოგზაურობის დაგეგმვა",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1168,12 +916,6 @@
     "task": "ყოველდღიური რიტმი",
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · მონოლოგი",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1191,12 +933,6 @@
     "task": "ფასების კითხვა",
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · დიალოგი",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1214,12 +950,6 @@
     "task": "ჩანთის ნივთები",
     "activity": "identify",
     "topic": "ჩანთის ნივთები",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1237,12 +967,6 @@
     "task": "ახლო მეგობრის აღწერა",
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · აღწერა",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1260,12 +984,6 @@
     "task": "ექიმთან რეგისტრაცია",
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · დიალოგი",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1283,12 +1001,6 @@
     "task": "საყვარელი კერძი",
     "activity": "describe",
     "topic": "საყვარელი კერძი",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1306,11 +1018,6 @@
     "task": "ენის სწავლა ფილმებით",
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B1",
     "part": "ზეპირი ნაწილი · არგუმენტაცია",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1328,11 +1035,6 @@
     "task": "რჩევა სამუშაო შეთავაზებაზე",
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B1",
     "part": "ზეპირი ნაწილი · დიალოგი",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1350,11 +1052,6 @@
     "task": "ბავშვები და უცხო ენა",
     "activity": "discuss",
     "topic": "ბავშვები და უცხო ენა",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1372,11 +1069,6 @@
     "task": "მედიის დამოუკიდებლობა",
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C1",
     "part": "ზეპირი ნაწილი · დისკუსია",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1394,11 +1086,6 @@
     "task": "დებატების გახსნა",
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C1",
     "part": "ზეპირი ნაწილი · მონოლოგი",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 180,
     "follow_ups": [
@@ -1416,11 +1103,6 @@
     "task": "წიგნის ან ფილმის ანალიზი",
     "activity": "analyse",
     "topic": "წიგნის ან ფილმის ანალიზი",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1438,12 +1120,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · აღწერა",
     "task": "სურათის აღწერა",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1461,12 +1137,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · დიალოგი",
     "task": "ადამიანზე საუბარი",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1484,12 +1154,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A1",
     "part": "ზეპირი ნაწილი · დიალოგი",
     "task": "ყოველდღიური დიალოგი",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1507,12 +1171,6 @@
     "track": "general",
     "task": "მოვლენაზე საუბარი",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1530,12 +1188,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · მონოლოგი",
     "task": "შთაბეჭდილებაზე საუბარი",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1553,12 +1205,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · დიალოგი",
     "task": "არჩევანი და განხილვა",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1576,12 +1222,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · A2",
     "part": "ზეპირი ნაწილი · აღწერა",
     "task": "ადგილის აღწერა",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1599,12 +1239,6 @@
     "track": "general",
     "task": "ადგილის აღწერა",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1622,11 +1256,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B2",
     "part": "ზეპირი ნაწილი · მონოლოგი",
     "task": "აღწერა და ინტერპრეტაცია",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1644,11 +1273,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B1",
     "part": "ზეპირი ნაწილი · არგუმენტაცია",
     "task": "აზრის დაცვა",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1666,11 +1290,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · B1",
     "part": "ზეპირი ნაწილი · არგუმენტაცია",
     "task": "მიზეზი და შედეგი",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1688,11 +1307,6 @@
     "track": "general",
     "task": "რეკლამის ანალიზი",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1710,11 +1324,6 @@
     "track": "general",
     "task": "პროდუქტის დაბრუნება",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1732,10 +1341,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C1",
     "part": "ზეპირი ნაწილი · დისკუსია",
     "task": "დეტალური არგუმენტაცია",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1753,10 +1358,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C2",
     "part": "ზეპირი ნაწილი · მონოლოგი",
     "task": "კრიტიკული ანალიზი",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1774,10 +1375,6 @@
     "exam": "ქართული ენის ცოდნის სერტიფიცირების გამოცდა · C1",
     "part": "ზეპირი ნაწილი · დისკუსია",
     "task": "არგუმენტაცია წინააღმდეგობებით",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1795,10 +1392,6 @@
     "track": "general",
     "task": "თეზისის დაცვა",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1816,10 +1409,6 @@
     "track": "general",
     "task": "ობიექტურობის განხილვა",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1837,10 +1426,6 @@
     "track": "general",
     "task": "Describe a school day",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1858,10 +1443,6 @@
     "track": "general",
     "task": "Talk about a favourite story",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [

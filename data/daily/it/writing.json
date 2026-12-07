@@ -72,12 +72,6 @@
     "word_min": 25,
     "word_max": 40,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni frase inizia con la maiuscola e finisce con il punto.",
       "Hai risposto a tutte le parti della consegna.",
@@ -102,12 +96,6 @@
     "word_min": 15,
     "word_max": 30,
     "write_minutes": 8,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni frase inizia con la maiuscola e finisce con il punto.",
       "Hai risposto a tutte le parti della consegna.",
@@ -132,12 +120,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Hai dato tutte le informazioni richieste.",
       "Hai collegato le idee con perché, e, ma o quindi.",
@@ -162,12 +144,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Hai dato tutte le informazioni richieste.",
       "Hai collegato le idee con perché, e, ma o quindi.",
@@ -192,12 +168,6 @@
     "word_min": 150,
     "word_max": 180,
     "write_minutes": 35,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",
@@ -222,12 +192,6 @@
     "word_min": 150,
     "word_max": 180,
     "write_minutes": 35,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",
@@ -252,11 +216,6 @@
     "word_min": 220,
     "word_max": 260,
     "write_minutes": 45,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "La tua posizione è chiara nell'introduzione e nella conclusione.",
       "Hai affrontato un argomento contrario.",
@@ -281,11 +240,6 @@
     "word_min": 250,
     "word_max": 300,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "La tua posizione è chiara nell'introduzione e nella conclusione.",
       "Hai affrontato un argomento contrario.",
@@ -310,12 +264,6 @@
     "word_min": 20,
     "word_max": 30,
     "write_minutes": 10,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni frase inizia con la maiuscola e finisce con il punto.",
       "Hai risposto a tutte le parti della consegna.",
@@ -340,12 +288,6 @@
     "word_min": 25,
     "word_max": 40,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni frase inizia con la maiuscola e finisce con il punto.",
       "Hai risposto a tutte le parti della consegna.",
@@ -370,12 +312,6 @@
     "word_min": 25,
     "word_max": 40,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni frase inizia con la maiuscola e finisce con il punto.",
       "Hai risposto a tutte le parti della consegna.",
@@ -400,12 +336,6 @@
     "word_min": 25,
     "word_max": 40,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni frase inizia con la maiuscola e finisce con il punto.",
       "Hai risposto a tutte le parti della consegna.",
@@ -430,12 +360,6 @@
     "word_min": 25,
     "word_max": 40,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni frase inizia con la maiuscola e finisce con il punto.",
       "Hai risposto a tutte le parti della consegna.",
@@ -460,12 +384,6 @@
     "word_min": 25,
     "word_max": 40,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni frase inizia con la maiuscola e finisce con il punto.",
       "Hai risposto a tutte le parti della consegna.",
@@ -490,12 +408,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Hai dato tutte le informazioni richieste.",
       "Hai collegato le idee con perché, e, ma o quindi.",
@@ -520,12 +432,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Hai dato tutte le informazioni richieste.",
       "Hai collegato le idee con perché, e, ma o quindi.",
@@ -550,12 +456,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Hai dato tutte le informazioni richieste.",
       "Hai collegato le idee con perché, e, ma o quindi.",
@@ -580,12 +480,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Hai dato tutte le informazioni richieste.",
       "Hai collegato le idee con perché, e, ma o quindi.",
@@ -610,12 +504,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Hai dato tutte le informazioni richieste.",
       "Hai collegato le idee con perché, e, ma o quindi.",
@@ -640,12 +528,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Hai dato tutte le informazioni richieste.",
       "Hai collegato le idee con perché, e, ma o quindi.",
@@ -670,12 +552,6 @@
     "word_min": 150,
     "word_max": 180,
     "write_minutes": 35,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",
@@ -700,12 +576,6 @@
     "word_min": 150,
     "word_max": 180,
     "write_minutes": 35,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",
@@ -730,12 +600,6 @@
     "word_min": 200,
     "word_max": 250,
     "write_minutes": 45,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",
@@ -760,11 +624,6 @@
     "word_min": 200,
     "word_max": 250,
     "write_minutes": 45,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",
@@ -789,11 +648,6 @@
     "word_min": 200,
     "word_max": 250,
     "write_minutes": 45,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",
@@ -818,11 +672,6 @@
     "word_min": 200,
     "word_max": 250,
     "write_minutes": 45,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",
@@ -847,11 +696,6 @@
     "word_min": 220,
     "word_max": 260,
     "write_minutes": 45,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "La tua posizione è chiara nell'introduzione e nella conclusione.",
       "Hai affrontato un argomento contrario.",
@@ -876,11 +720,6 @@
     "word_min": 220,
     "word_max": 260,
     "write_minutes": 45,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "La tua posizione è chiara nell'introduzione e nella conclusione.",
       "Hai affrontato un argomento contrario.",
@@ -905,11 +744,6 @@
     "word_min": 250,
     "word_max": 300,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "La tua posizione è chiara nell'introduzione e nella conclusione.",
       "Hai affrontato un argomento contrario.",
@@ -934,11 +768,6 @@
     "word_min": 250,
     "word_max": 300,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "La tua posizione è chiara nell'introduzione e nella conclusione.",
       "Hai affrontato un argomento contrario.",
@@ -963,11 +792,6 @@
     "word_min": 250,
     "word_max": 300,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "La tua posizione è chiara nell'introduzione e nella conclusione.",
       "Hai affrontato un argomento contrario.",
@@ -992,11 +816,6 @@
     "word_min": 250,
     "word_max": 300,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "La tua posizione è chiara nell'introduzione e nella conclusione.",
       "Hai affrontato un argomento contrario.",
@@ -1020,12 +839,6 @@
     "word_min": 20,
     "word_max": 40,
     "write_minutes": 10,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni frase inizia con la maiuscola e finisce con il punto.",
       "Hai risposto a tutte le parti della consegna.",
@@ -1049,12 +862,6 @@
     "word_min": 20,
     "word_max": 35,
     "write_minutes": 10,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni frase inizia con la maiuscola e finisce con il punto.",
       "Hai risposto a tutte le parti della consegna.",
@@ -1078,12 +885,6 @@
     "word_min": 15,
     "word_max": 30,
     "write_minutes": 8,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni frase inizia con la maiuscola e finisce con il punto.",
       "Hai risposto a tutte le parti della consegna.",
@@ -1107,12 +908,6 @@
     "word_min": 20,
     "word_max": 40,
     "write_minutes": 10,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni frase inizia con la maiuscola e finisce con il punto.",
       "Hai risposto a tutte le parti della consegna.",
@@ -1136,12 +931,6 @@
     "word_min": 60,
     "word_max": 90,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Hai dato tutte le informazioni richieste.",
       "Hai collegato le idee con perché, e, ma o quindi.",
@@ -1165,12 +954,6 @@
     "word_min": 50,
     "word_max": 70,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Hai dato tutte le informazioni richieste.",
       "Hai collegato le idee con perché, e, ma o quindi.",
@@ -1194,12 +977,6 @@
     "word_min": 50,
     "word_max": 70,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Hai dato tutte le informazioni richieste.",
       "Hai collegato le idee con perché, e, ma o quindi.",
@@ -1223,12 +1000,6 @@
     "word_min": 50,
     "word_max": 70,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Hai dato tutte le informazioni richieste.",
       "Hai collegato le idee con perché, e, ma o quindi.",
@@ -1252,12 +1023,6 @@
     "word_min": 120,
     "word_max": 160,
     "write_minutes": 25,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",
@@ -1281,12 +1046,6 @@
     "word_min": 90,
     "word_max": 110,
     "write_minutes": 20,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",
@@ -1310,11 +1069,6 @@
     "word_min": 140,
     "word_max": 180,
     "write_minutes": 30,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",
@@ -1338,12 +1092,6 @@
     "word_min": 140,
     "word_max": 180,
     "write_minutes": 30,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",
@@ -1367,11 +1115,6 @@
     "word_min": 240,
     "word_max": 280,
     "write_minutes": 45,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "La tua posizione è chiara nell'introduzione e nella conclusione.",
       "Hai affrontato un argomento contrario.",
@@ -1395,11 +1138,6 @@
     "word_min": 140,
     "word_max": 160,
     "write_minutes": 25,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "La tua posizione è chiara nell'introduzione e nella conclusione.",
       "Hai affrontato un argomento contrario.",
@@ -1423,11 +1161,6 @@
     "word_min": 200,
     "word_max": 260,
     "write_minutes": 40,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "La tua posizione è chiara nell'introduzione e nella conclusione.",
       "Hai affrontato un argomento contrario.",
@@ -1451,11 +1184,6 @@
     "word_min": 220,
     "word_max": 260,
     "write_minutes": 40,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "La tua posizione è chiara nell'introduzione e nella conclusione.",
       "Hai affrontato un argomento contrario.",
@@ -1479,11 +1207,6 @@
     "word_min": 90,
     "word_max": 120,
     "write_minutes": 20,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ogni paragrafo sviluppa una sola idea.",
       "Hai dato una ragione e un esempio per la tua opinione.",

@@ -68,12 +68,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 1 · Беседа по теме",
     "task": "Монолог: о себе",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -91,12 +85,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Простое описание",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -114,12 +102,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 1 · Беседа по теме",
     "task": "Бытовой вопрос",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -137,12 +119,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 1 · Беседа по теме",
     "task": "Бытовой вопрос",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -160,11 +136,6 @@
     "exam": "ТРКИ-1 (TORFL-I, B1)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Мнение и обоснование",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -182,11 +153,6 @@
     "exam": "ТРКИ-2 (TORFL-II, B2)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Мнение и обоснование",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -204,10 +170,6 @@
     "exam": "ТРКИ-3 (TORFL-III, C1)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Структурированное рассуждение",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -225,10 +187,6 @@
     "exam": "ТРКИ-3 (TORFL-III, C1)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Структурированное рассуждение",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -247,12 +205,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 1 · Беседа по теме",
     "task": "Монолог: о себе",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -271,12 +223,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Простое описание",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -295,12 +241,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 1 · Беседа по теме",
     "task": "О людях",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -319,12 +259,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 1 · Беседа по теме",
     "task": "Бытовые темы",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -343,12 +277,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 1 · Беседа по теме",
     "task": "Время и привычки",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -367,12 +295,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 3 · Ролевая игра",
     "task": "Речевые акты: покупка",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -391,12 +313,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Описание повседневности",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -415,12 +331,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Числа и количество",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -439,12 +349,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Описание места",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -463,12 +367,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Рассказ о прошлом",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -487,12 +385,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Описание изображения",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -511,12 +403,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 3 · Ролевая игра",
     "task": "Речевые акты: претензия",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -535,12 +421,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 1 · Беседа по теме",
     "task": "Выражение предпочтений",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -559,12 +439,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 1 · Беседа по теме",
     "task": "Планы на будущее",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -583,12 +457,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Ежедневные привычки",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -607,12 +475,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Рассказ и оценка",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -631,11 +493,6 @@
     "exam": "ТРКИ-1 (TORFL-I, B1)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Монолог по теме",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -654,11 +511,6 @@
     "exam": "ТРКИ-2 (TORFL-II, B2)",
     "part": "Задание 2 · Дискуссия",
     "task": "Аргументированное мнение",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -677,11 +529,6 @@
     "exam": "ТРКИ-2 (TORFL-II, B2)",
     "part": "Задание 2 · Дискуссия",
     "task": "Согласие / несогласие",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -700,11 +547,6 @@
     "exam": "ТРКИ-1 (TORFL-I, B1)",
     "part": "Задание 2 · Дискуссия",
     "task": "Проблема и решение",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -723,11 +565,6 @@
     "exam": "ТРКИ-2 (TORFL-II, B2)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Рассказ с рефлексией",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -746,11 +583,6 @@
     "exam": "ТРКИ-1 (TORFL-I, B1)",
     "part": "Задание 2 · Дискуссия",
     "task": "Сравнение",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -769,11 +601,6 @@
     "exam": "ТРКИ-2 (TORFL-II, B2)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Анализ тенденции",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -792,11 +619,6 @@
     "exam": "ТРКИ-2 (TORFL-II, B2)",
     "part": "Задание 2 · Дискуссия",
     "task": "Аргументация",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -815,10 +637,6 @@
     "exam": "ТРКИ-3 (TORFL-III, C1)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Структурированное рассуждение",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -837,10 +655,6 @@
     "exam": "ТРКИ-4 (TORFL-IV, C2)",
     "part": "Задание 2 · Дискуссия",
     "task": "Абстрактная дискуссия",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -859,10 +673,6 @@
     "exam": "ТРКИ-3 (TORFL-III, C1)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Убеждающая речь",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -881,10 +691,6 @@
     "exam": "ТРКИ-4 (TORFL-IV, C2)",
     "part": "Задание 2 · Дискуссия",
     "task": "Критическая оценка",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -903,10 +709,6 @@
     "exam": "ТРКИ-3 (TORFL-III, C1)",
     "part": "Задание 2 · Дискуссия",
     "task": "Академическая аргументация",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -925,10 +727,6 @@
     "exam": "ТРКИ-4 (TORFL-IV, C2)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Анализ политики",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -947,10 +745,6 @@
     "exam": "ТРКИ-3 (TORFL-III, C1)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Взвешенная аргументация",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -969,10 +763,6 @@
     "exam": "ТРКИ-4 (TORFL-IV, C2)",
     "part": "Задание 2 · Дискуссия",
     "task": "Спекулятивная дискуссия",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -990,12 +780,6 @@
     "track": "general",
     "task": "Посмотреть и назвать",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1013,12 +797,6 @@
     "track": "general",
     "task": "Описать любимое место",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1036,12 +814,6 @@
     "track": "general",
     "task": "Назвать как можно больше",
     "activity": "brainstorm",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1059,12 +831,6 @@
     "track": "general",
     "task": "Рассказать историю фотографии",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1082,12 +848,6 @@
     "track": "general",
     "task": "Спланировать вместе",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1105,12 +865,6 @@
     "track": "general",
     "task": "Решить небольшую проблему",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1128,11 +882,6 @@
     "track": "general",
     "task": "Обсудить бытовой вопрос",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1150,11 +899,6 @@
     "track": "general",
     "task": "Проанализировать магазин",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1172,11 +916,6 @@
     "track": "general",
     "task": "Идеи для своей улицы",
     "activity": "brainstorm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1194,10 +933,6 @@
     "track": "general",
     "task": "Проанализировать заголовок",
     "activity": "analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1215,10 +950,6 @@
     "track": "general",
     "task": "Обсудить общественное пространство",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1236,10 +967,6 @@
     "track": "general",
     "task": "Представить предложение",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1257,10 +984,6 @@
     "track": "general",
     "task": "Обсудить учёбу и свободное время",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1278,11 +1001,6 @@
     "track": "general",
     "task": "Проанализировать, что поощряет школа",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1301,10 +1019,6 @@
     "exam": "ТРКИ-3 (TORFL-III, C1)",
     "part": "Задание 3 · Развёрнутое высказывание",
     "task": "Развёрнутое высказывание",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 180,
     "follow_ups": [
@@ -1323,10 +1037,6 @@
     "exam": "ТРКИ-4 (TORFL-IV, C2)",
     "part": "Задание 3 · Полемика",
     "task": "Полемика",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 180,
     "follow_ups": [
@@ -1345,12 +1055,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 4 · Диалог по ситуации",
     "task": "Диалог по ситуации",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1369,11 +1073,6 @@
     "exam": "ТРКИ-1 (TORFL-I, B1)",
     "part": "Задание 3 · Ролевая игра",
     "task": "Ролевая игра",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1391,12 +1090,6 @@
     "track": "general",
     "task": "Сравнить две повседневные вещи",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1414,12 +1107,6 @@
     "track": "general",
     "task": "Взять интервью о дне человека",
     "activity": "interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1437,11 +1124,6 @@
     "track": "general",
     "task": "Разыграть трудный разговор",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1459,10 +1141,6 @@
     "track": "general",
     "task": "Сравнить два аргумента",
     "activity": "compare",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1480,12 +1158,6 @@
     "task": "Моё утро",
     "topic": "Моё утро",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1503,12 +1175,6 @@
     "task": "Два магазина",
     "topic": "Два магазина",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1526,12 +1192,6 @@
     "task": "Свободная суббота",
     "activity": "plan",
     "topic": "Свободная суббота",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1549,12 +1209,6 @@
     "task": "Небольшое предложение",
     "activity": "present",
     "topic": "Небольшое предложение",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1572,11 +1226,6 @@
     "task": "Общественное пространство",
     "activity": "discuss",
     "topic": "Памятники и память",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1594,12 +1243,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 3 · Ролевая игра",
     "task": "Ролевая игра",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1617,12 +1260,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 1 · Беседа по теме",
     "task": "Беседа по теме",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1640,12 +1277,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Монолог по картинке",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1663,12 +1294,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Монолог по картинке",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1686,12 +1311,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 4 · Диалог по ситуации",
     "task": "Диалог по ситуации",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1709,12 +1328,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 3 · Ролевая игра",
     "task": "Ролевая игра",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1732,12 +1345,6 @@
     "exam": "ТРКИ-1 (TORFL-I, B1)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Монолог по теме",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1755,12 +1362,6 @@
     "exam": "ТРКИ-2 (TORFL-II, B2)",
     "part": "Задание 2 · Дискуссия",
     "task": "Дискуссия",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1778,11 +1379,6 @@
     "exam": "ТРКИ-1 (TORFL-I, B1)",
     "part": "Задание 2 · Дискуссия",
     "task": "Дискуссия",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1800,11 +1396,6 @@
     "exam": "ТРКИ-3 (TORFL-III, C1)",
     "part": "Задание 3 · Развёрнутое высказывание",
     "task": "Развёрнутое высказывание",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1822,11 +1413,6 @@
     "exam": "ТРКИ-4 (TORFL-IV, C2)",
     "part": "Задание 3 · Полемика",
     "task": "Полемика",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1844,11 +1430,6 @@
     "exam": "ТРКИ-3 (TORFL-III, C1)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Монолог по теме",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1866,12 +1447,6 @@
     "track": "general",
     "task": "Называть и описывать",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1889,12 +1464,6 @@
     "track": "general",
     "task": "Говорить о еде",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1912,12 +1481,6 @@
     "track": "general",
     "task": "Сравнивать",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1935,12 +1498,6 @@
     "track": "general",
     "task": "Решить небольшую проблему",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1958,12 +1515,6 @@
     "track": "general",
     "task": "Объяснить процесс",
     "activity": "present",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1981,12 +1532,6 @@
     "track": "general",
     "task": "Обсудить повседневный вопрос",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2004,11 +1549,6 @@
     "track": "general",
     "task": "Анализировать идею",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2026,11 +1566,6 @@
     "track": "general",
     "task": "Занять позицию",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2048,12 +1583,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Описание картинки",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2071,12 +1600,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 1 · Беседа по теме",
     "task": "Рассказ о человеке",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2094,12 +1617,6 @@
     "exam": "ТЭУ (TEL A1)",
     "part": "Задание 3 · Ролевая игра",
     "task": "Диалог на вокзале",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2117,12 +1634,6 @@
     "track": "general",
     "task": "Рассказ о событии",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2140,12 +1651,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 2 · Монолог по картинке",
     "task": "Рассказ о впечатлении",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2163,12 +1668,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 4 · Диалог по ситуации",
     "task": "Выбор и обсуждение",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2186,12 +1685,6 @@
     "exam": "ТБУ (TBL A2)",
     "part": "Задание 1 · Беседа по теме",
     "task": "Описание места",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2209,12 +1702,6 @@
     "track": "general",
     "task": "Описание места",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2232,11 +1719,6 @@
     "exam": "ТРКИ-2 (TORFL-II, B2)",
     "part": "Задание 1 · Монолог по теме",
     "task": "Описание и истолкование",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2254,11 +1736,6 @@
     "exam": "ТРКИ-1 (TORFL-I, B1)",
     "part": "Задание 2 · Дискуссия",
     "task": "Аргументация мнения",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2276,11 +1753,6 @@
     "exam": "ТРКИ-2 (TORFL-II, B2)",
     "part": "Задание 2 · Дискуссия",
     "task": "Причины и следствия",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2298,11 +1770,6 @@
     "track": "general",
     "task": "Анализ рекламы",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2320,11 +1787,6 @@
     "track": "general",
     "task": "Возврат товара",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2342,10 +1804,6 @@
     "exam": "ТРКИ-3 (TORFL-III, C1)",
     "part": "Задание 3 · Развёрнутое высказывание",
     "task": "Развёрнутая аргументация",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2363,10 +1821,6 @@
     "exam": "ТРКИ-4 (TORFL-IV, C2)",
     "part": "Задание 3 · Полемика",
     "task": "Анализ проблемы",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2384,10 +1838,6 @@
     "exam": "ТРКИ-3 (TORFL-III, C1)",
     "part": "Задание 2 · Дискуссия",
     "task": "Спор с возражениями",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2405,10 +1855,6 @@
     "track": "general",
     "task": "Защита тезиса",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2426,10 +1872,6 @@
     "track": "general",
     "task": "Обсуждение объективности",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [

@@ -68,12 +68,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Παρουσίαση εαυτού",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -91,12 +85,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Απλή περιγραφή",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -114,12 +102,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Καθημερινή ερώτηση",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -137,12 +119,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Καθημερινή ερώτηση",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -160,11 +136,6 @@
     "exam": "Ελληνομάθεια Β1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Άποψη και τεκμηρίωση",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -182,11 +153,6 @@
     "exam": "Ελληνομάθεια Β2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Άποψη και τεκμηρίωση",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -204,10 +170,6 @@
     "exam": "Ελληνομάθεια Γ1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Δομημένη επιχειρηματολογία",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -225,10 +187,6 @@
     "exam": "Ελληνομάθεια Γ1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Δομημένη επιχειρηματολογία",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -247,12 +205,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Παρουσίαση σπιτιού",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -271,12 +223,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Απλή περιγραφή",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -295,12 +241,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Μιλώντας για ανθρώπους",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -319,12 +259,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Καθημερινά θέματα",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -343,12 +277,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Ώρες και συνήθειες",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -367,12 +295,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Γλωσσικές πράξεις: αγορές",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -391,12 +313,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Περιγραφή καθημερινότητας",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -415,12 +331,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Αριθμοί και ποσά",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -439,12 +349,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Περιγραφή τόπου",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -463,12 +367,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Αφήγηση στο παρελθόν",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -487,12 +385,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Περιγραφή εικόνας",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -511,12 +403,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Γλωσσικές πράξεις: παράπονο",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -535,12 +421,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Έκφραση προτιμήσεων",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -559,12 +439,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Μιλώντας για σχέδια",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -583,12 +457,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Καθημερινές συνήθειες",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -607,12 +475,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Αφήγηση και αξιολόγηση",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -631,11 +493,6 @@
     "exam": "Ελληνομάθεια Β1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Μονόλογος",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -654,11 +511,6 @@
     "exam": "Ελληνομάθεια Β2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Τεκμηριωμένη άποψη",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -677,11 +529,6 @@
     "exam": "Ελληνομάθεια Β2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Επιχειρηματολογία",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -700,11 +547,6 @@
     "exam": "Ελληνομάθεια Β1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Πρόβλημα και λύση",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -723,11 +565,6 @@
     "exam": "Ελληνομάθεια Β2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Αφήγηση με στοχασμό",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -746,11 +583,6 @@
     "exam": "Ελληνομάθεια Β1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Σύγκριση",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -769,11 +601,6 @@
     "exam": "Ελληνομάθεια Β2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Ανάλυση τάσης",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -792,11 +619,6 @@
     "exam": "Ελληνομάθεια Β2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Επιχειρηματολογία",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -815,10 +637,6 @@
     "exam": "Ελληνομάθεια Γ1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Δομημένη επιχειρηματολογία",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -837,10 +655,6 @@
     "exam": "Ελληνομάθεια Γ2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Αφηρημένη συζήτηση",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -859,10 +673,6 @@
     "exam": "Ελληνομάθεια Γ1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Πειστική ομιλία",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -881,10 +691,6 @@
     "exam": "Ελληνομάθεια Γ2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Κριτική αξιολόγηση",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -903,10 +709,6 @@
     "exam": "Ελληνομάθεια Γ1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Ακαδημαϊκή επιχειρηματολογία",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -925,10 +727,6 @@
     "exam": "Ελληνομάθεια Γ2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Ανάλυση πολιτικής",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -947,10 +745,6 @@
     "exam": "Ελληνομάθεια Γ1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Ισορροπημένη επιχειρηματολογία",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -969,10 +763,6 @@
     "exam": "Ελληνομάθεια Γ2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Εικαστική συζήτηση",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -990,12 +780,6 @@
     "track": "general",
     "task": "Κοιτάζω και ονομάζω",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1013,12 +797,6 @@
     "track": "general",
     "task": "Περιγράφω το αγαπημένο μου σημείο",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1036,12 +814,6 @@
     "track": "general",
     "task": "Ονομάζω όσο πιο πολλά μπορώ",
     "activity": "brainstorm",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1059,12 +831,6 @@
     "track": "general",
     "task": "Διηγούμαι μια φωτογραφία",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1082,12 +848,6 @@
     "track": "general",
     "task": "Σχεδιάζω μαζί",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1105,12 +865,6 @@
     "track": "general",
     "task": "Λύνω ένα μικρό πρόβλημα",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1128,11 +882,6 @@
     "track": "general",
     "task": "Συζητώ ένα καθημερινό θέμα",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1150,11 +899,6 @@
     "track": "general",
     "task": "Αναλύω ένα μαγαζί",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1172,11 +916,6 @@
     "track": "general",
     "task": "Ιδέες για τη γειτονιά μου",
     "activity": "brainstorm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1194,10 +933,6 @@
     "track": "general",
     "task": "Αναλύω έναν τίτλο",
     "activity": "analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1215,10 +950,6 @@
     "track": "general",
     "task": "Συζητώ τον δημόσιο χώρο",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1236,10 +967,6 @@
     "track": "general",
     "task": "Παρουσιάζω μια πρόταση",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1257,10 +984,6 @@
     "track": "general",
     "task": "Συζήτηση για σχολείο και ελεύθερο χρόνο",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1278,11 +1001,6 @@
     "track": "general",
     "task": "Ανάλυση του τι επιβραβεύει το σχολείο",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1301,12 +1019,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Περιγραφή εικόνας",
     "task": "Περιγραφή εικόνας",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1325,11 +1037,6 @@
     "exam": "Ελληνομάθεια Β1",
     "part": "Ενότητα 4 · Διάλογος σε κατάσταση",
     "task": "Διάλογος σε κατάσταση",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1348,11 +1055,6 @@
     "exam": "Ελληνομάθεια Β2",
     "part": "Ενότητα 4 · Ανάπτυξη θέσης",
     "task": "Ανάπτυξη θέσης",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1371,10 +1073,6 @@
     "exam": "Ελληνομάθεια Γ1",
     "part": "Ενότητα 4 · Σύνθεση και σχολιασμός",
     "task": "Σύνθεση και σχολιασμός",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
@@ -1392,12 +1090,6 @@
     "track": "general",
     "task": "Σύγκριση δύο καθημερινών πραγμάτων",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1415,12 +1107,6 @@
     "track": "general",
     "task": "Παίρνω συνέντευξη για την ημέρα κάποιου",
     "activity": "interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1438,11 +1124,6 @@
     "track": "general",
     "task": "Παίζω μια δύσκολη συζήτηση",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1460,10 +1141,6 @@
     "track": "general",
     "task": "Σύγκριση δύο επιχειρημάτων",
     "activity": "compare",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1481,12 +1158,6 @@
     "task": "Το πρωινό μου",
     "topic": "Το πρωινό μου",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1504,12 +1175,6 @@
     "task": "Δύο μαγαζιά",
     "topic": "Δύο μαγαζιά",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1527,12 +1192,6 @@
     "task": "Ένα ελεύθερο Σάββατο",
     "activity": "plan",
     "topic": "Ένα ελεύθερο Σάββατο",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1550,12 +1209,6 @@
     "task": "Μια μικρή πρόταση",
     "activity": "present",
     "topic": "Μια μικρή πρόταση",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1573,11 +1226,6 @@
     "task": "Τα όρια στον τουρισμό",
     "activity": "discuss",
     "topic": "Τα όρια στον τουρισμό",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1595,12 +1243,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Προφορική εξέταση",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1618,12 +1260,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Προφορική εξέταση",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1641,12 +1277,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Προφορική εξέταση",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1664,12 +1294,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Περιγραφή εικόνας",
     "task": "Περιγραφή εικόνας",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1687,12 +1311,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Προφορική εξέταση",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1710,12 +1328,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Προφορική εξέταση",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1733,12 +1345,6 @@
     "exam": "Ελληνομάθεια Β1",
     "part": "Ενότητα 4 · Ανάπτυξη θέσης",
     "task": "Ανάπτυξη θέσης",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1756,12 +1362,6 @@
     "exam": "Ελληνομάθεια Β2",
     "part": "Ενότητα 4 · Ανάπτυξη θέσης",
     "task": "Ανάπτυξη θέσης",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1779,11 +1379,6 @@
     "exam": "Ελληνομάθεια Β1",
     "part": "Ενότητα 4 · Διάλογος σε κατάσταση",
     "task": "Διάλογος σε κατάσταση",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1801,11 +1396,6 @@
     "exam": "Ελληνομάθεια Γ1",
     "part": "Ενότητα 4 · Σύνθεση και σχολιασμός",
     "task": "Σύνθεση και σχολιασμός",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1823,11 +1413,6 @@
     "exam": "Ελληνομάθεια Γ2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Προφορική εξέταση",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1845,11 +1430,6 @@
     "exam": "Ελληνομάθεια Γ1",
     "part": "Ενότητα 4 · Σύνθεση και σχολιασμός",
     "task": "Σύνθεση και σχολιασμός",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1867,12 +1447,6 @@
     "track": "general",
     "task": "Ονομάζω και περιγράφω",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1890,12 +1464,6 @@
     "track": "general",
     "task": "Μιλάω για το φαγητό",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1913,12 +1481,6 @@
     "track": "general",
     "task": "Συγκρίνω δύο πράγματα",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1936,12 +1498,6 @@
     "track": "general",
     "task": "Λύνω ένα μικρό πρόβλημα",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1959,12 +1515,6 @@
     "track": "general",
     "task": "Εξηγώ μια διαδικασία",
     "activity": "present",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1982,12 +1532,6 @@
     "track": "general",
     "task": "Συζητώ ένα καθημερινό ζήτημα",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2005,11 +1549,6 @@
     "track": "general",
     "task": "Αναλύω μια ιδέα",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2027,11 +1566,6 @@
     "track": "general",
     "task": "Παίρνω θέση",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2049,12 +1583,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Περιγραφή εικόνας",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2072,12 +1600,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Παρουσίαση προσώπου",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2095,12 +1617,6 @@
     "exam": "Ελληνομάθεια Α1",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Καθημερινός διάλογος",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2118,12 +1634,6 @@
     "track": "general",
     "task": "Αφήγηση γεγονότος",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2141,12 +1651,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Αφήγηση εμπειρίας",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2164,12 +1668,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Λήψη απόφασης",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2187,12 +1685,6 @@
     "exam": "Ελληνομάθεια Α2",
     "part": "Ενότητα 4 · Περιγραφή εικόνας",
     "task": "Περιγραφή τόπου",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2210,12 +1702,6 @@
     "track": "general",
     "task": "Περιγραφή τόπου",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2233,11 +1719,6 @@
     "exam": "Ελληνομάθεια Β2",
     "part": "Ενότητα 4 · Ανάπτυξη θέσης",
     "task": "Περιγραφή και ερμηνεία εικόνας",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2255,11 +1736,6 @@
     "exam": "Ελληνομάθεια Β1",
     "part": "Ενότητα 4 · Ανάπτυξη θέσης",
     "task": "Ανάπτυξη επιχειρήματος",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2277,11 +1753,6 @@
     "exam": "Ελληνομάθεια Β2",
     "part": "Ενότητα 4 · Ανάπτυξη θέσης",
     "task": "Αιτίες και συνέπειες",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2299,11 +1770,6 @@
     "track": "general",
     "task": "Ανάλυση διαφήμισης",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2321,11 +1787,6 @@
     "track": "general",
     "task": "Επιστροφή προϊόντος",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2343,10 +1804,6 @@
     "exam": "Ελληνομάθεια Γ1",
     "part": "Ενότητα 4 · Σύνθεση και σχολιασμός",
     "task": "Ανάπτυξη θέσης",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2364,10 +1821,6 @@
     "exam": "Ελληνομάθεια Γ2",
     "part": "Ενότητα 4 · Προφορική εξέταση",
     "task": "Κριτική ανάλυση",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2385,10 +1838,6 @@
     "exam": "Ελληνομάθεια Γ1",
     "part": "Ενότητα 4 · Σύνθεση και σχολιασμός",
     "task": "Επιχειρηματολογία με αντιρρήσεις",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2406,10 +1855,6 @@
     "track": "general",
     "task": "Υποστήριξη θέσης",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2427,10 +1872,6 @@
     "track": "general",
     "task": "Συζήτηση αντικειμενικότητας",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
