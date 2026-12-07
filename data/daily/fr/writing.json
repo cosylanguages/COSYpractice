@@ -72,12 +72,6 @@
     "word_min": 25,
     "word_max": 40,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque phrase commence par une majuscule et finit par un point.",
       "Vous avez répondu à toutes les parties de la consigne.",
@@ -102,12 +96,6 @@
     "word_min": 15,
     "word_max": 30,
     "write_minutes": 8,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque phrase commence par une majuscule et finit par un point.",
       "Vous avez répondu à toutes les parties de la consigne.",
@@ -132,12 +120,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Vous avez donné toutes les informations demandées.",
       "Vous avez relié les idées avec parce que, et, mais ou donc.",
@@ -162,12 +144,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Vous avez donné toutes les informations demandées.",
       "Vous avez relié les idées avec parce que, et, mais ou donc.",
@@ -192,12 +168,6 @@
     "word_min": 150,
     "word_max": 180,
     "write_minutes": 45,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -223,12 +193,6 @@
     "word_min": 150,
     "word_max": 180,
     "write_minutes": 45,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -254,11 +218,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 75,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Votre position est claire dans l'introduction et la conclusion.",
       "Vous avez traité un argument contraire.",
@@ -284,11 +243,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -315,12 +269,6 @@
     "word_min": 20,
     "word_max": 30,
     "write_minutes": 10,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque phrase commence par une majuscule et finit par un point.",
       "Vous avez répondu à toutes les parties de la consigne.",
@@ -345,12 +293,6 @@
     "word_min": 30,
     "word_max": 40,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque phrase commence par une majuscule et finit par un point.",
       "Vous avez répondu à toutes les parties de la consigne.",
@@ -375,12 +317,6 @@
     "word_min": 30,
     "word_max": 40,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque phrase commence par une majuscule et finit par un point.",
       "Vous avez répondu à toutes les parties de la consigne.",
@@ -405,12 +341,6 @@
     "word_min": 25,
     "word_max": 40,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque phrase commence par une majuscule et finit par un point.",
       "Vous avez répondu à toutes les parties de la consigne.",
@@ -435,12 +365,6 @@
     "word_min": 25,
     "word_max": 40,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque phrase commence par une majuscule et finit par un point.",
       "Vous avez répondu à toutes les parties de la consigne.",
@@ -465,12 +389,6 @@
     "word_min": 25,
     "word_max": 40,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque phrase commence par une majuscule et finit par un point.",
       "Vous avez répondu à toutes les parties de la consigne.",
@@ -495,12 +413,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Vous avez donné toutes les informations demandées.",
       "Vous avez relié les idées avec parce que, et, mais ou donc.",
@@ -525,12 +437,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Vous avez donné toutes les informations demandées.",
       "Vous avez relié les idées avec parce que, et, mais ou donc.",
@@ -555,12 +461,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Vous avez donné toutes les informations demandées.",
       "Vous avez relié les idées avec parce que, et, mais ou donc.",
@@ -585,12 +485,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Vous avez donné toutes les informations demandées.",
       "Vous avez relié les idées avec parce que, et, mais ou donc.",
@@ -615,12 +509,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Vous avez donné toutes les informations demandées.",
       "Vous avez relié les idées avec parce que, et, mais ou donc.",
@@ -645,12 +533,6 @@
     "word_min": 60,
     "word_max": 80,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Vous avez donné toutes les informations demandées.",
       "Vous avez relié les idées avec parce que, et, mais ou donc.",
@@ -675,12 +557,6 @@
     "word_min": 160,
     "word_max": 180,
     "write_minutes": 45,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -706,12 +582,6 @@
     "word_min": 160,
     "word_max": 180,
     "write_minutes": 45,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -737,12 +607,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -768,11 +632,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -798,12 +657,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -829,12 +682,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -860,11 +707,6 @@
     "word_min": 200,
     "word_max": 240,
     "write_minutes": 75,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Votre position est claire dans l'introduction et la conclusion.",
       "Vous avez traité un argument contraire.",
@@ -890,11 +732,6 @@
     "word_min": 240,
     "word_max": 280,
     "write_minutes": 75,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Votre position est claire dans l'introduction et la conclusion.",
       "Vous avez traité un argument contraire.",
@@ -920,11 +757,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -951,11 +783,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -982,11 +809,6 @@
     "word_min": 240,
     "word_max": 280,
     "write_minutes": 75,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Votre position est claire dans l'introduction et la conclusion.",
       "Vous avez traité un argument contraire.",
@@ -1012,11 +834,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -1042,12 +859,6 @@
     "word_min": 20,
     "word_max": 40,
     "write_minutes": 10,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque phrase commence par une majuscule et finit par un point.",
       "Vous avez répondu à toutes les parties de la consigne.",
@@ -1071,12 +882,6 @@
     "word_min": 20,
     "word_max": 35,
     "write_minutes": 10,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque phrase commence par une majuscule et finit par un point.",
       "Vous avez répondu à toutes les parties de la consigne.",
@@ -1100,12 +905,6 @@
     "word_min": 15,
     "word_max": 30,
     "write_minutes": 8,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque phrase commence par une majuscule et finit par un point.",
       "Vous avez répondu à toutes les parties de la consigne.",
@@ -1129,12 +928,6 @@
     "word_min": 20,
     "word_max": 40,
     "write_minutes": 10,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque phrase commence par une majuscule et finit par un point.",
       "Vous avez répondu à toutes les parties de la consigne.",
@@ -1158,12 +951,6 @@
     "word_min": 60,
     "word_max": 90,
     "write_minutes": 15,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Vous avez donné toutes les informations demandées.",
       "Vous avez relié les idées avec parce que, et, mais ou donc.",
@@ -1187,12 +974,6 @@
     "word_min": 50,
     "word_max": 70,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Vous avez donné toutes les informations demandées.",
       "Vous avez relié les idées avec parce que, et, mais ou donc.",
@@ -1216,12 +997,6 @@
     "word_min": 50,
     "word_max": 70,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Vous avez donné toutes les informations demandées.",
       "Vous avez relié les idées avec parce que, et, mais ou donc.",
@@ -1245,12 +1020,6 @@
     "word_min": 50,
     "word_max": 70,
     "write_minutes": 12,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Vous avez donné toutes les informations demandées.",
       "Vous avez relié les idées avec parce que, et, mais ou donc.",
@@ -1274,12 +1043,6 @@
     "word_min": 120,
     "word_max": 160,
     "write_minutes": 25,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -1304,12 +1067,6 @@
     "word_min": 90,
     "word_max": 110,
     "write_minutes": 20,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -1334,11 +1091,6 @@
     "word_min": 140,
     "word_max": 180,
     "write_minutes": 30,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -1363,12 +1115,6 @@
     "word_min": 140,
     "word_max": 180,
     "write_minutes": 30,
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -1392,11 +1138,6 @@
     "word_min": 240,
     "word_max": 280,
     "write_minutes": 45,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Votre position est claire dans l'introduction et la conclusion.",
       "Vous avez traité un argument contraire.",
@@ -1421,11 +1162,6 @@
     "word_min": 140,
     "word_max": 160,
     "write_minutes": 25,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Votre position est claire dans l'introduction et la conclusion.",
       "Vous avez traité un argument contraire.",
@@ -1450,11 +1186,6 @@
     "word_min": 200,
     "word_max": 260,
     "write_minutes": 40,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Votre position est claire dans l'introduction et la conclusion.",
       "Vous avez traité un argument contraire.",
@@ -1479,11 +1210,6 @@
     "word_min": 220,
     "word_max": 260,
     "write_minutes": 40,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Votre position est claire dans l'introduction et la conclusion.",
       "Vous avez traité un argument contraire.",
@@ -1508,11 +1234,6 @@
     "word_min": 90,
     "word_max": 120,
     "write_minutes": 20,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Chaque paragraphe développe une seule idée.",
       "Vous avez donné une raison et un exemple pour votre opinion.",
@@ -1540,11 +1261,6 @@
     "word_min": 80,
     "word_max": 100,
     "write_minutes": 20,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
@@ -1571,11 +1287,6 @@
     "word_min": 80,
     "word_max": 100,
     "write_minutes": 20,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
@@ -1602,11 +1313,6 @@
     "word_min": 120,
     "word_max": 150,
     "write_minutes": 25,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
@@ -1633,11 +1339,6 @@
     "word_min": 120,
     "word_max": 150,
     "write_minutes": 25,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
@@ -1664,11 +1365,6 @@
     "word_min": 80,
     "word_max": 100,
     "write_minutes": 20,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
@@ -1695,11 +1391,6 @@
     "word_min": 120,
     "word_max": 150,
     "write_minutes": 25,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
@@ -1726,11 +1417,6 @@
     "word_min": 120,
     "word_max": 150,
     "write_minutes": 25,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
@@ -1757,11 +1443,6 @@
     "word_min": 80,
     "word_max": 100,
     "write_minutes": 20,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
@@ -1788,11 +1469,6 @@
     "word_min": 120,
     "word_max": 150,
     "write_minutes": 25,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
@@ -1819,11 +1495,6 @@
     "word_min": 80,
     "word_max": 100,
     "write_minutes": 20,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
@@ -1850,11 +1521,6 @@
     "word_min": 120,
     "word_max": 150,
     "write_minutes": 25,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai répondu à toutes les parties de la consigne.",
       "J'ai organisé mon texte en paragraphes et utilisé des connecteurs simples (d'abord, ensuite, cependant).",
@@ -1881,11 +1547,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -1912,11 +1573,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -1943,11 +1599,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -1974,11 +1625,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -2005,11 +1651,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -2036,11 +1677,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -2067,11 +1703,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -2098,11 +1729,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -2129,11 +1755,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -2160,11 +1781,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -2191,11 +1807,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -2222,11 +1833,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -2253,11 +1859,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -2284,11 +1885,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 60,
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai clairement annoncé ma position et l'ai justifiée avec des exemples.",
       "J'ai traité au moins une objection ou un point de vue contraire.",
@@ -2315,10 +1911,6 @@
     "word_min": 200,
     "word_max": 240,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
@@ -2345,10 +1937,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
@@ -2375,10 +1963,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
@@ -2405,10 +1989,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
@@ -2435,10 +2015,6 @@
     "word_min": 200,
     "word_max": 240,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
@@ -2465,10 +2041,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
@@ -2495,10 +2067,6 @@
     "word_min": 200,
     "word_max": 240,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
@@ -2525,10 +2093,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
@@ -2555,10 +2119,6 @@
     "word_min": 200,
     "word_max": 240,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
@@ -2585,10 +2145,6 @@
     "word_min": 200,
     "word_max": 240,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
@@ -2615,10 +2171,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
@@ -2645,10 +2197,6 @@
     "word_min": 200,
     "word_max": 240,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
@@ -2675,10 +2223,6 @@
     "word_min": 200,
     "word_max": 240,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
@@ -2705,10 +2249,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
@@ -2735,10 +2275,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
@@ -2765,10 +2301,6 @@
     "word_min": 200,
     "word_max": 240,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
       "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
@@ -2795,10 +2327,6 @@
     "word_min": 240,
     "word_max": 260,
     "write_minutes": 75,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "Ma problématique est explicite et ma démonstration progresse logiquement.",
       "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
@@ -2825,10 +2353,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -2856,10 +2380,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -2887,10 +2407,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -2918,10 +2434,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -2949,10 +2461,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -2980,10 +2488,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -3011,10 +2515,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -3042,10 +2542,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -3073,10 +2569,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -3104,10 +2596,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -3135,10 +2623,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -3166,10 +2650,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
@@ -3197,10 +2677,6 @@
     "word_min": 700,
     "word_max": 800,
     "write_minutes": 210,
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",

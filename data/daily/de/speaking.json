@@ -69,12 +69,6 @@
     "exam": "Goethe-Zertifikat A1",
     "part": "Sprechen Teil 1 · Sich vorstellen",
     "task": "Sich vorstellen",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -93,12 +87,6 @@
     "exam": "Goethe-Zertifikat A1",
     "part": "Sprechen Teil 2 · Alltagsfragen",
     "task": "Einfache Beschreibung",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -117,12 +105,6 @@
     "exam": "ÖSD Zertifikat A1",
     "part": "Mündliche Prüfung · Kontaktgespräch",
     "task": "Über Personen sprechen",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -141,12 +123,6 @@
     "exam": "Goethe-Zertifikat A1",
     "part": "Sprechen Teil 2 · Alltagsfragen",
     "task": "Alltagsthemen",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -165,12 +141,6 @@
     "exam": "telc Deutsch A1",
     "part": "Mündliche Prüfung · Teil 1 · Sich vorstellen",
     "task": "Uhrzeiten und Gewohnheiten",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -189,12 +159,6 @@
     "exam": "Goethe-Zertifikat A1",
     "part": "Sprechen Teil 3 · Bitten und Reagieren",
     "task": "Sprachhandlungen: kaufen",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -213,12 +177,6 @@
     "exam": "telc Deutsch A1",
     "part": "Mündliche Prüfung · Teil 2 · Alltagsgespräch",
     "task": "Alltagsbeschreibung",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -237,12 +195,6 @@
     "exam": "Goethe-Zertifikat A1",
     "part": "Sprechen Teil 2 · Alltagsfragen",
     "task": "Zahlen und Mengen",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -261,12 +213,6 @@
     "exam": "Goethe-Zertifikat A2",
     "part": "Sprechen Teil 2 · Über ein Thema sprechen",
     "task": "Einen Ort beschreiben",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -285,12 +231,6 @@
     "exam": "telc Deutsch A2",
     "part": "Mündliche Prüfung · Teil 1 · Kontaktaufnahme",
     "task": "Vergangenes erzählen",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -309,12 +249,6 @@
     "exam": "ÖSD Zertifikat A2",
     "part": "Mündliche Prüfung · Bildbeschreibung",
     "task": "Ein Bild beschreiben",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -333,12 +267,6 @@
     "exam": "Goethe-Zertifikat A2",
     "part": "Sprechen Teil 3 · Gemeinsam etwas planen",
     "task": "Sprachhandlungen: reklamieren",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -357,12 +285,6 @@
     "exam": "telc Deutsch A2",
     "part": "Mündliche Prüfung · Teil 3 · Gemeinsam planen",
     "task": "Vorlieben ausdrücken",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -381,12 +303,6 @@
     "exam": "Goethe-Zertifikat A2",
     "part": "Sprechen Teil 3 · Gemeinsam etwas planen",
     "task": "Über Pläne sprechen",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -405,12 +321,6 @@
     "exam": "telc Deutsch A2",
     "part": "Mündliche Prüfung · Teil 2 · Alltagsgespräch",
     "task": "Alltagsroutinen",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -429,12 +339,6 @@
     "exam": "Goethe-Zertifikat A2",
     "part": "Sprechen Teil 2 · Über ein Thema sprechen",
     "task": "Erzählen und bewerten",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -453,11 +357,6 @@
     "exam": "Goethe-Zertifikat B1",
     "part": "Sprechen Teil 2 · Präsentation",
     "task": "Monolog",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -476,11 +375,6 @@
     "exam": "Goethe-Zertifikat B2",
     "part": "Sprechen Teil 1 · Vortrag",
     "task": "Stellung nehmen",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -499,11 +393,6 @@
     "exam": "telc Deutsch B2",
     "part": "Mündliche Prüfung · Teil 2 · Diskussion",
     "task": "Argumentieren",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -522,11 +411,6 @@
     "exam": "Goethe-Zertifikat B1",
     "part": "Sprechen Teil 3 · Feedback und Fragen",
     "task": "Problem und Lösung",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -545,11 +429,6 @@
     "exam": "Goethe-Zertifikat B2",
     "part": "Sprechen Teil 1 · Vortrag",
     "task": "Erzählen mit Reflexion",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -568,11 +447,6 @@
     "exam": "telc Deutsch B1",
     "part": "Mündliche Prüfung · Teil 3 · Gemeinsam etwas planen",
     "task": "Vergleichen",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -591,11 +465,6 @@
     "exam": "Goethe-Zertifikat B2",
     "part": "Sprechen Teil 2 · Diskussion",
     "task": "Einen Trend analysieren",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -614,11 +483,6 @@
     "exam": "telc Deutsch B2",
     "part": "Mündliche Prüfung · Teil 2 · Diskussion",
     "task": "Debatte",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -637,10 +501,6 @@
     "exam": "Goethe-Zertifikat C1",
     "part": "Sprechen Teil 1 · Vortrag",
     "task": "Strukturierte Erörterung",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -659,10 +519,6 @@
     "exam": "Goethe-Zertifikat C2",
     "part": "Sprechen Teil 1 · Vortrag",
     "task": "Abstrakte Diskussion",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -681,10 +537,6 @@
     "exam": "Goethe-Zertifikat C1",
     "part": "Sprechen Teil 1 · Vortrag",
     "task": "Überzeugungsrede",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -703,10 +555,6 @@
     "exam": "Goethe-Zertifikat C2",
     "part": "Sprechen Teil 2 · Diskussion",
     "task": "Kritische Bewertung",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -725,10 +573,6 @@
     "exam": "Goethe-Zertifikat C1",
     "part": "Sprechen Teil 2 · Diskussion",
     "task": "Akademische Argumentation",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -747,10 +591,6 @@
     "exam": "Goethe-Zertifikat C2",
     "part": "Sprechen Teil 2 · Diskussion",
     "task": "Politikanalyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -769,10 +609,6 @@
     "exam": "Goethe-Zertifikat C1",
     "part": "Sprechen Teil 2 · Diskussion",
     "task": "Abwägende Argumentation",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -791,10 +627,6 @@
     "exam": "Goethe-Zertifikat C2",
     "part": "Sprechen Teil 2 · Diskussion",
     "task": "Spekulative Diskussion",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -812,12 +644,6 @@
     "track": "general",
     "task": "Schauen und benennen",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -835,12 +661,6 @@
     "track": "general",
     "task": "Lieblingsplatz beschreiben",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -858,12 +678,6 @@
     "track": "general",
     "task": "So viel wie möglich benennen",
     "activity": "brainstorm",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -881,12 +695,6 @@
     "track": "general",
     "task": "Die Geschichte eines Fotos erzählen",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -904,12 +712,6 @@
     "track": "general",
     "task": "Gemeinsam planen",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -927,12 +729,6 @@
     "track": "general",
     "task": "Ein kleines Problem lösen",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -950,11 +746,6 @@
     "track": "general",
     "task": "Eine Alltagsfrage diskutieren",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -972,11 +763,6 @@
     "track": "general",
     "task": "Ein Geschäft analysieren",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -994,11 +780,6 @@
     "track": "general",
     "task": "Ideen für Ihre Straße",
     "activity": "brainstorm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1016,10 +797,6 @@
     "track": "general",
     "task": "Eine Schlagzeile analysieren",
     "activity": "analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1037,10 +814,6 @@
     "track": "general",
     "task": "Öffentlichen Raum diskutieren",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1058,10 +831,6 @@
     "track": "general",
     "task": "Einen Vorschlag vorstellen",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1079,10 +848,6 @@
     "track": "general",
     "task": "Schule und Freizeit diskutieren",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1100,11 +865,6 @@
     "track": "general",
     "task": "Analysieren, was Schule belohnt",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1123,12 +883,6 @@
     "exam": "Goethe-Zertifikat A2",
     "part": "Sprechen Teil 1 · Sich vorstellen",
     "task": "Sich vorstellen",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1147,11 +901,6 @@
     "exam": "Goethe-Zertifikat B1",
     "part": "Sprechen Teil 1 · Kontaktaufnahme",
     "task": "Kontaktaufnahme",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1170,12 +919,6 @@
     "exam": "telc Deutsch A1",
     "part": "Mündliche Prüfung · Teil 3 · Bitten und Reagieren",
     "task": "Bitten formulieren",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1194,11 +937,6 @@
     "exam": "telc Deutsch B1",
     "part": "Mündliche Prüfung · Teil 1 · Kontaktaufnahme",
     "task": "Kontaktaufnahme",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1216,12 +954,6 @@
     "track": "general",
     "task": "Zwei Alltagsdinge vergleichen",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1239,12 +971,6 @@
     "track": "general",
     "task": "Jemanden über seinen Tag befragen",
     "activity": "interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1262,11 +988,6 @@
     "track": "general",
     "task": "Ein schwieriges Gespräch spielen",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1284,10 +1005,6 @@
     "track": "general",
     "task": "Zwei Argumente vergleichen",
     "activity": "compare",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1305,12 +1022,6 @@
     "task": "Wohnung und Alltag",
     "exam": "Goethe-Zertifikat A1",
     "part": "Sprechen Teil 1 · Sich vorstellen",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1328,12 +1039,6 @@
     "task": "Einkaufen",
     "exam": "telc Deutsch A1",
     "part": "Mündliche Prüfung · Teil 2 · Alltagsgespräch",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1351,11 +1056,6 @@
     "task": "Vortrag halten",
     "exam": "Goethe-Zertifikat C2",
     "part": "Sprechen Teil 1 · Vortrag",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1373,11 +1073,6 @@
     "task": "Kontrovers diskutieren",
     "exam": "Goethe-Zertifikat C1",
     "part": "Sprechen Teil 2 · Diskussion",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1395,12 +1090,6 @@
     "task": "Mein Morgen",
     "topic": "Mein Morgen",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1418,12 +1107,6 @@
     "task": "Zwei Geschäfte",
     "topic": "Zwei Geschäfte",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1441,12 +1124,6 @@
     "task": "Ein freier Samstag",
     "topic": "Ein freier Samstag",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1464,12 +1141,6 @@
     "exam": "Goethe-Zertifikat A1",
     "part": "Sprechen Teil 2 · Alltagsfragen",
     "task": "Bild beschreiben",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1487,12 +1158,6 @@
     "exam": "Goethe-Zertifikat A1",
     "part": "Sprechen Teil 1 · Sich vorstellen",
     "task": "Über eine Person sprechen",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1510,12 +1175,6 @@
     "exam": "Goethe-Zertifikat A1",
     "part": "Sprechen Teil 3 · Bitten und Reagieren",
     "task": "In der Apotheke",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1533,12 +1192,6 @@
     "track": "general",
     "task": "Von einem Erlebnis erzählen",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1556,12 +1209,6 @@
     "exam": "Goethe-Zertifikat A2",
     "part": "Sprechen Teil 2 · Über ein Thema sprechen",
     "task": "Über eine Erfahrung berichten",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1579,12 +1226,6 @@
     "exam": "Goethe-Zertifikat A2",
     "part": "Sprechen Teil 3 · Gemeinsam etwas planen",
     "task": "Gemeinsam planen",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1602,12 +1243,6 @@
     "exam": "Goethe-Zertifikat A2",
     "part": "Sprechen Teil 2 · Über ein Thema sprechen",
     "task": "Einen Ort beschreiben",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1625,12 +1260,6 @@
     "track": "general",
     "task": "Einen Ort beschreiben",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1648,11 +1277,6 @@
     "exam": "Goethe-Zertifikat B1",
     "part": "Sprechen Teil 2 · Präsentation",
     "task": "Bild beschreiben und deuten",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1670,11 +1294,6 @@
     "exam": "Goethe-Zertifikat B2",
     "part": "Sprechen Teil 2 · Diskussion",
     "task": "Eine Position vertreten",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1692,11 +1311,6 @@
     "exam": "Goethe-Zertifikat B2",
     "part": "Sprechen Teil 2 · Diskussion",
     "task": "Ursachen und Folgen erklären",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1714,11 +1328,6 @@
     "track": "general",
     "task": "Eine Werbung analysieren",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1736,11 +1345,6 @@
     "track": "general",
     "task": "Ein Produkt zurückgeben",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1758,10 +1362,6 @@
     "exam": "Goethe-Zertifikat C1",
     "part": "Sprechen Teil 2 · Diskussion",
     "task": "Argumentieren",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1779,10 +1379,6 @@
     "exam": "Goethe-Zertifikat C2",
     "part": "Sprechen Teil 1 · Vortrag",
     "task": "Kritische Analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1800,10 +1396,6 @@
     "exam": "Goethe-Zertifikat C1",
     "part": "Sprechen Teil 2 · Diskussion",
     "task": "Argumentieren mit Einwänden",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1821,10 +1413,6 @@
     "track": "general",
     "task": "Eine These verteidigen",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1842,10 +1430,6 @@
     "track": "general",
     "task": "Über Objektivität diskutieren",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1863,10 +1447,6 @@
     "track": "general",
     "task": "Describe a school day",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1884,10 +1464,6 @@
     "track": "general",
     "task": "Talk about a favourite story",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1905,12 +1481,6 @@
     "track": "general",
     "task": "Describe your morning",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [

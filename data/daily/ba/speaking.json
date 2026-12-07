@@ -69,12 +69,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Монолог",
     "task": "Үҙеңде таныштырыу",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -93,12 +87,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Һүрәтләү",
     "task": "Ябай һүрәтләү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -117,12 +105,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Монолог",
     "task": "Кешеләр тураһында",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -141,12 +123,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Диалог",
     "task": "Көндәлек темалар",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -165,12 +141,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Һүрәтләү",
     "task": "Урынды һүрәтләү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -189,12 +159,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Монолог",
     "task": "Үткәнде һөйләү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -213,12 +177,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Һүрәтләү",
     "task": "Рәсемде һүрәтләү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -237,12 +195,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Диалог",
     "task": "Һөйләм ғәмәлдәре: зарланыу",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -261,11 +213,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B1",
     "part": "Ауыҙ-тел өлөшө · Монолог",
     "task": "Монолог",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -284,11 +231,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B2",
     "part": "Ауыҙ-тел өлөшө · Бәхәс",
     "task": "Нигеҙләнгән фекер",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -307,11 +249,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B2",
     "part": "Ауыҙ-тел өлөшө · Бәхәс",
     "task": "Аргументлау",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -330,11 +267,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B1",
     "part": "Ауыҙ-тел өлөшө · Диалог",
     "task": "Проблема һәм сиселеш",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -353,10 +285,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C1",
     "part": "Ауыҙ-тел өлөшө · Бәхәс",
     "task": "Структуралы аргумент",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -375,10 +303,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C2",
     "part": "Ауыҙ-тел өлөшө · Фекер алышыу",
     "task": "Абстракт фекерләшеү",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -397,10 +321,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C1",
     "part": "Ауыҙ-тел өлөшө · Монолог",
     "task": "Ышандырғыс сығыш",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -419,10 +339,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C2",
     "part": "Ауыҙ-тел өлөшө · Фекер алышыу",
     "task": "Фәрәзле фекерләшеү",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -440,12 +356,6 @@
     "track": "general",
     "task": "Ҡарау һәм атау",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -463,12 +373,6 @@
     "track": "general",
     "task": "Яратҡан мөйөштө һүрәтләү",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -486,12 +390,6 @@
     "track": "general",
     "task": "Фото тарихын һөйләү",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -509,12 +407,6 @@
     "track": "general",
     "task": "Бәләкәй мәсьәләне сисеү",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -532,11 +424,6 @@
     "track": "general",
     "task": "Көндәлек һорауҙы фекер алышыу",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -554,11 +441,6 @@
     "track": "general",
     "task": "Урам өсөн идеялар",
     "activity": "brainstorm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -576,10 +458,6 @@
     "track": "general",
     "task": "Исемдәмен анализлау",
     "activity": "analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -597,10 +475,6 @@
     "track": "general",
     "task": "Тәҡдимде тәҡдим итеү",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -618,10 +492,6 @@
     "track": "general",
     "task": "Мәктәп һәм буш ваҡыт тураһында фекер алышыу",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -639,11 +509,6 @@
     "track": "general",
     "task": "Мәктәп нимәне баһалай икәнен анализлау",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -662,12 +527,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Һүрәтләү",
     "task": "Һүрәтте тасуирлау",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -686,12 +545,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Монолог",
     "task": "Рәсем буйынса хикәйә",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -710,12 +563,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Диалог",
     "task": "Артыҡ әйберҙе табыу",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -734,12 +581,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Һүрәтләү",
     "task": "Һауа торошо",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -758,12 +599,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Диалог",
     "task": "Бергәләп ҡарар ҡабул итеү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 90,
     "follow_ups": [
@@ -782,12 +617,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Монолог",
     "task": "Ғәҙәттәр тураһында",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -806,12 +635,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Һүрәтләү",
     "task": "Магазинда",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -830,12 +653,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Диалог",
     "task": "Кейем алыштырыу",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -854,11 +671,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B1",
     "part": "Ауыҙ-тел өлөшө · Монолог",
     "task": "Ауырлыҡты еңеү",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -877,11 +689,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B1",
     "part": "Ауыҙ-тел өлөшө · Бәхәс",
     "task": "Сағыштырыу һәм фекер",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -900,11 +707,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B1",
     "part": "Ауыҙ-тел өлөшө · Һүрәтләү",
     "task": "Ике рәсемде сағыштырыу",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -923,11 +725,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B1",
     "part": "Ауыҙ-тел өлөшө · Диалог",
     "task": "Проблема һәм сиселеш",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -946,10 +743,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C1",
     "part": "Ауыҙ-тел өлөшө · Фекер алышыу",
     "task": "Абстракт фекер алышыу",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -968,10 +761,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C1",
     "part": "Ауыҙ-тел өлөшө · Бәхәс",
     "task": "Структуралы аргумент",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -990,10 +779,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C1",
     "part": "Ауыҙ-тел өлөшө · Монолог",
     "task": "Ышандырғыс сығыш",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1012,10 +797,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C1",
     "part": "Ауыҙ-тел өлөшө · Фекер алышыу",
     "task": "Ҡатмарлы фекер алышыу",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1033,12 +814,6 @@
     "track": "general",
     "task": "Ике көндәлек әйберҙе сағыштырыу",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1056,12 +831,6 @@
     "track": "general",
     "task": "Кешенән көнө тураһында интервью алыу",
     "activity": "interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1079,11 +848,6 @@
     "track": "general",
     "task": "Ауыр һөйләшеүҙе уйнау",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1101,10 +865,6 @@
     "track": "general",
     "task": "Ике аргументты сағыштырыу",
     "activity": "compare",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1122,12 +882,6 @@
     "track": "general",
     "task": "Бергә план төҙөү",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1145,12 +899,6 @@
     "track": "general",
     "task": "Сәйәхәтте планлаштырыу",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1168,12 +916,6 @@
     "task": "Көндәлек тәртип",
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Монолог",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1191,12 +933,6 @@
     "task": "Магазинда хаҡ һорау",
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Диалог",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1214,12 +950,6 @@
     "task": "Сумкалағы әйберҙәр",
     "activity": "identify",
     "topic": "Сумкалағы әйберҙәр",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1237,12 +967,6 @@
     "task": "Кеше һүрәтләү",
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Һүрәтләү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1260,12 +984,6 @@
     "task": "Табибҡа яҙылыу",
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Диалог",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1283,12 +1001,6 @@
     "task": "Яратҡан ризыҡ",
     "activity": "describe",
     "topic": "Яратҡан ризыҡ",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1306,11 +1018,6 @@
     "task": "Тел өйрәнеү ысулы",
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B1",
     "part": "Ауыҙ-тел өлөшө · Бәхәс",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1328,11 +1035,6 @@
     "task": "Эш тәҡдиме тураһында кәңәш",
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B1",
     "part": "Ауыҙ-тел өлөшө · Диалог",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1350,11 +1052,6 @@
     "task": "Сит тел һәм балалар",
     "activity": "discuss",
     "topic": "Сит тел һәм балалар",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1372,11 +1069,6 @@
     "task": "Матбуғат бәйһеҙлеге",
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C1",
     "part": "Ауыҙ-тел өлөшө · Фекер алышыу",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1394,11 +1086,6 @@
     "task": "Фекерҙе яҡлау сығышы",
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C1",
     "part": "Ауыҙ-тел өлөшө · Монолог",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 180,
     "follow_ups": [
@@ -1416,11 +1103,6 @@
     "task": "Китап йәки фильм анализы",
     "activity": "analyse",
     "topic": "Китап йәки фильм анализы",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1438,12 +1120,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Монолог",
     "task": "Рәсемде һүрәтләү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1461,12 +1137,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Диалог",
     "task": "Кеше тураһында һөйләү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1484,12 +1154,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A1",
     "part": "Ауыҙ-тел өлөшө · Диалог",
     "task": "Көндәлек диалог",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1507,12 +1171,6 @@
     "track": "general",
     "task": "Ваҡиға тураһында һөйләү",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1530,12 +1188,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Монолог",
     "task": "Тәьҫир тураһында һөйләү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1553,12 +1205,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Диалог",
     "task": "Һайлау һәм фекер алышыу",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1576,12 +1222,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · A2",
     "part": "Ауыҙ-тел өлөшө · Һүрәтләү",
     "task": "Урынды һүрәтләү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1599,12 +1239,6 @@
     "track": "general",
     "task": "Урынды һүрәтләү",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1622,11 +1256,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B2",
     "part": "Ауыҙ-тел өлөшө · Монолог",
     "task": "Рәсемде һүрәтләү һәм аңлатыу",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1644,11 +1273,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B1",
     "part": "Ауыҙ-тел өлөшө · Бәхәс",
     "task": "Фекерҙе яҡлау",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1666,11 +1290,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · B1",
     "part": "Ауыҙ-тел өлөшө · Бәхәс",
     "task": "Сәбәп һәм эҙемтә",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1688,11 +1307,6 @@
     "track": "general",
     "task": "Рекламаны анализлау",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1710,11 +1324,6 @@
     "track": "general",
     "task": "Тауарҙы ҡайтарыу",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1732,10 +1341,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C1",
     "part": "Ауыҙ-тел өлөшө · Фекер алышыу",
     "task": "Ентекле фекер йөрөтөү",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1753,10 +1358,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C1",
     "part": "Ауыҙ-тел өлөшө · Бәхәс",
     "task": "Проблеманы анализлау",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1774,10 +1375,6 @@
     "exam": "Башҡорт теле буйынса дәүләт имтиханы · C1",
     "part": "Ауыҙ-тел өлөшө · Фекер алышыу",
     "task": "Ҡаршы фекерҙәр менән бәхәс",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1795,10 +1392,6 @@
     "track": "general",
     "task": "Тезислы яҡлау",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1816,10 +1409,6 @@
     "track": "general",
     "task": "Объективлыҡты фекер алышыу",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1837,10 +1426,6 @@
     "track": "general",
     "task": "Describe a school day",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1858,10 +1443,6 @@
     "track": "general",
     "task": "Talk about a favourite story",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [

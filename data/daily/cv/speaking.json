@@ -69,12 +69,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Монолог",
     "task": "Хӑвна паллаштарни",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -93,12 +87,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Ҫырса кӑтартасси",
     "task": "Ансат ҫырса кӑтартасси",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -117,12 +105,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Монолог",
     "task": "Ҫынсем ҫинчен",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -141,12 +123,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Диалог",
     "task": "Кунсеренхи темӑсем",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -165,12 +141,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Ҫырса кӑтартасси",
     "task": "Вырӑна ҫырса кӑтартасси",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -189,12 +159,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Монолог",
     "task": "Иртни ҫинчен каласа пани",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -213,12 +177,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Ҫырса кӑтартасси",
     "task": "Ӳкерчӗке ҫырса кӑтартасси",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -237,12 +195,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Диалог",
     "task": "Пуплев ӗҫӗсем: ӳпкев",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -261,11 +213,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B1",
     "part": "Калаҫу пайӗ · Монолог",
     "task": "Монолог",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -284,11 +231,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B2",
     "part": "Калаҫу пайӗ · Тавлашу",
     "task": "Никӗсленӗ шухӑш",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -307,11 +249,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B2",
     "part": "Калаҫу пайӗ · Тавлашу",
     "task": "Аргументлани",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -330,11 +267,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B1",
     "part": "Калаҫу пайӗ · Диалог",
     "task": "Йывӑрлӑх тата татса пани",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -353,10 +285,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C1",
     "part": "Калаҫу пайӗ · Тавлашу",
     "task": "Йӗркеленӗ аргумент",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -375,10 +303,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C2",
     "part": "Калаҫу пайӗ · Сӳтсе явни",
     "task": "Абстракт сӳтсе явни",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -397,10 +321,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C1",
     "part": "Калаҫу пайӗ · Монолог",
     "task": "Ӑнлантарса паракан калаҫу",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -419,10 +339,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C2",
     "part": "Калаҫу пайӗ · Сӳтсе явни",
     "task": "Шухӑшласа сӳтсе явни",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -440,12 +356,6 @@
     "track": "general",
     "task": "Пӑхни тата ятлани",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -463,12 +373,6 @@
     "track": "general",
     "task": "Юратнӑ кӗтесе сӑнлани",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -486,12 +390,6 @@
     "track": "general",
     "task": "Фото историне калани",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -509,12 +407,6 @@
     "track": "general",
     "task": "Пӗчӗк йывӑрлӑха татса пани",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -532,11 +424,6 @@
     "track": "general",
     "task": "Кунсеренхи ыйтӑва сӳтсе явани",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -554,11 +441,6 @@
     "track": "general",
     "task": "Улица валли шухӑшсем",
     "activity": "brainstorm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -576,10 +458,6 @@
     "track": "general",
     "task": "Заголовока тишкерни",
     "activity": "analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -597,10 +475,6 @@
     "track": "general",
     "task": "Сӗнӗве кӑтартни",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -618,10 +492,6 @@
     "track": "general",
     "task": "Шкул тата ирӗклӗ вӑхӑт ҫинчен сӳтсе явани",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -639,11 +509,6 @@
     "track": "general",
     "task": "Шкул мӗнне хакланине тишкерни",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -662,12 +527,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Ҫырса кӑтартасси",
     "task": "Ӳкерчӗке ҫырса кӑтартасси",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -686,12 +545,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Монолог",
     "task": "Ӳкерчӗк тӑрӑх калав",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -710,12 +563,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Диалог",
     "task": "Ытлашши япалана тупни",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -734,12 +581,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Ҫырса кӑтартасси",
     "task": "Ҫанталӑк",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -758,12 +599,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Диалог",
     "task": "Пӗрле йышӑну тӑвасси",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 90,
     "follow_ups": [
@@ -782,12 +617,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Монолог",
     "task": "Йӑласем ҫинчен",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -806,12 +635,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Ҫырса кӑтартасси",
     "task": "Лавккӑра",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -830,12 +653,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Диалог",
     "task": "Тумтир улӑштарни",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -854,11 +671,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B1",
     "part": "Калаҫу пайӗ · Монолог",
     "task": "Йывӑрлӑха ҫӗнтерни",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -877,11 +689,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B1",
     "part": "Калаҫу пайӗ · Тавлашу",
     "task": "Танлаштару тата шухӑш",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -900,11 +707,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B1",
     "part": "Калаҫу пайӗ · Ҫырса кӑтартасси",
     "task": "Икӗ ӳкерчӗке танлаштарни",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -923,11 +725,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B1",
     "part": "Калаҫу пайӗ · Диалог",
     "task": "Ыйтӑвӗ тата татӑлӑвӗ",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -946,10 +743,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C1",
     "part": "Калаҫу пайӗ · Сӳтсе явни",
     "task": "Абстракт сӳтсе явни",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -968,10 +761,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C1",
     "part": "Калаҫу пайӗ · Тавлашу",
     "task": "Структурӑллӑ аргумент",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -990,10 +779,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C1",
     "part": "Калаҫу пайӗ · Монолог",
     "task": "Ӗнентерӳллӗ калаҫу",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1012,10 +797,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C1",
     "part": "Калаҫу пайӗ · Сӳтсе явни",
     "task": "Йывӑр сӳтсе явни",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1033,12 +814,6 @@
     "track": "general",
     "task": "Икӗ кунсеренхи япалана танлаштарни",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1056,12 +831,6 @@
     "track": "general",
     "task": "Ҫынран унӑн кунӗ ҫинчен ыйтни",
     "activity": "interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1079,11 +848,6 @@
     "track": "general",
     "task": "Йывӑр калаҫӑва выляни",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1101,10 +865,6 @@
     "track": "general",
     "task": "Икӗ аргумента танлаштарни",
     "activity": "compare",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1122,12 +882,6 @@
     "track": "general",
     "task": "Пӗрле план тӑвасси",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1145,12 +899,6 @@
     "track": "general",
     "task": "Ҫул ҫӳревне планлаштарни",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1168,12 +916,6 @@
     "task": "Кунсеренхи йӗрке",
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Монолог",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1191,12 +933,6 @@
     "task": "Лавккӑра хак ыйтни",
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Диалог",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1214,12 +950,6 @@
     "task": "Хутаҫури япаласем",
     "activity": "identify",
     "topic": "Хутаҫури япаласем",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1237,12 +967,6 @@
     "task": "Ҫын ҫырса кӑтартни",
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Ҫырса кӑтартасси",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1260,12 +984,6 @@
     "task": "Тухтӑр ҫине ҫырӑнни",
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Диалог",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1283,12 +1001,6 @@
     "task": "Юратнӑ апат",
     "activity": "describe",
     "topic": "Юратнӑ апат",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1306,11 +1018,6 @@
     "task": "Чӗлхе вӗренмелли мел",
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B1",
     "part": "Калаҫу пайӗ · Тавлашу",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1328,11 +1035,6 @@
     "task": "Ӗҫ сӗнӗвӗ ҫинчен канаш",
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B1",
     "part": "Калаҫу пайӗ · Диалог",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1350,11 +1052,6 @@
     "task": "Ют чӗлхе тата ачасем",
     "activity": "discuss",
     "topic": "Ют чӗлхе тата ачасем",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1372,11 +1069,6 @@
     "task": "Хаҫат ирӗклӗхӗ",
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C1",
     "part": "Калаҫу пайӗ · Сӳтсе явни",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1394,11 +1086,6 @@
     "task": "Шухӑша хӳтӗлекен калаҫу",
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C1",
     "part": "Калаҫу пайӗ · Монолог",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 180,
     "follow_ups": [
@@ -1416,11 +1103,6 @@
     "task": "Кӗнеке е фильм тишкерни",
     "activity": "analyse",
     "topic": "Кӗнеке е фильм тишкерни",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1438,12 +1120,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Ҫырса кӑтартасси",
     "task": "Ӳкерчӗке сӑнласа пани",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1461,12 +1137,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Диалог",
     "task": "Ҫын ҫинчен калаҫни",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1484,12 +1154,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A1",
     "part": "Калаҫу пайӗ · Диалог",
     "task": "Кун кулленхи диалог",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1507,12 +1171,6 @@
     "track": "general",
     "task": "Пулӑма ҫинчен калаҫни",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1530,12 +1188,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Монолог",
     "task": "Туйӑм ҫинчен калаҫни",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1553,12 +1205,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Диалог",
     "task": "Суйлав тата калаҫу",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1576,12 +1222,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · A2",
     "part": "Калаҫу пайӗ · Ҫырса кӑтартасси",
     "task": "Вырӑна сӑнласа пани",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1599,12 +1239,6 @@
     "track": "general",
     "task": "Вырӑна сӑнласа пани",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1622,11 +1256,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B2",
     "part": "Калаҫу пайӗ · Монолог",
     "task": "Ӳкерчӗке сӑнлани тата ӑнлантарни",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1644,11 +1273,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B1",
     "part": "Калаҫу пайӗ · Тавлашу",
     "task": "Шухӑша хӳтӗлени",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1666,11 +1290,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · B1",
     "part": "Калаҫу пайӗ · Тавлашу",
     "task": "Сӑлтав тата тӗллев",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1688,11 +1307,6 @@
     "track": "general",
     "task": "Рекламана тишкерни",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1710,11 +1324,6 @@
     "track": "general",
     "task": "Тавара тавӑрни",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1732,10 +1341,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C1",
     "part": "Калаҫу пайӗ · Сӳтсе явни",
     "task": "Тӗплӗ шухӑшлани",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1753,10 +1358,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C1",
     "part": "Калаҫу пайӗ · Тавлашу",
     "task": "Ыйтӑва тишкерни",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1774,10 +1375,6 @@
     "exam": "Чӑваш чӗлхипе патшалӑх экзаменӗ · C1",
     "part": "Калаҫу пайӗ · Сӳтсе явни",
     "task": "Хирӗҫ шухӑшсемпе тавлашу",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1795,10 +1392,6 @@
     "track": "general",
     "task": "Тезиса хӳтӗлени",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1816,10 +1409,6 @@
     "track": "general",
     "task": "Объективлӑха сӳтсе явни",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1837,10 +1426,6 @@
     "track": "general",
     "task": "Describe a school day",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1858,10 +1443,6 @@
     "track": "general",
     "task": "Talk about a favourite story",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [

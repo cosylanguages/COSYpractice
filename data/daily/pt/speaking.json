@@ -69,12 +69,6 @@
     "exam": "CAPLE CIPLE (A1)",
     "part": "Produção e interação orais · Apresentação",
     "task": "Apresentação pessoal",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -93,12 +87,6 @@
     "exam": "CAPLE CIPLE (A1)",
     "part": "Produção e interação orais · Descrição",
     "task": "Descrição simples",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -117,12 +105,6 @@
     "exam": "CAPLE CIPLE (A1)",
     "part": "Produção e interação orais · Interação",
     "task": "Falar de pessoas",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -141,12 +123,6 @@
     "exam": "CAPLE CIPLE (A1)",
     "part": "Produção e interação orais · Tema do dia a dia",
     "task": "Temas do dia a dia",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -165,12 +141,6 @@
     "exam": "Celpe-Bras",
     "part": "Interação face a face · Elemento 1",
     "task": "Horas e rotinas",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -189,12 +159,6 @@
     "exam": "CAPLE CIPLE (A1)",
     "part": "Produção e interação orais · Situação simulada",
     "task": "Atos de fala: comprar",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -213,12 +177,6 @@
     "exam": "CAPLE CIPLE (A1)",
     "part": "Produção e interação orais · Descrição",
     "task": "Descrição do quotidiano",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -237,12 +195,6 @@
     "exam": "Celpe-Bras",
     "part": "Interação face a face · Elemento 2",
     "task": "Números e quantidades",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -261,12 +213,6 @@
     "exam": "CAPLE DEPLE (A2)",
     "part": "Produção e interação orais · Descrição de lugar",
     "task": "Descrever um lugar",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -285,12 +231,6 @@
     "exam": "Celpe-Bras",
     "part": "Interação face a face · Elemento 1",
     "task": "Narrar no passado",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -309,12 +249,6 @@
     "exam": "CAPLE DEPLE (A2)",
     "part": "Produção e interação orais · Descrição de imagem",
     "task": "Descrever uma imagem",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -333,12 +267,6 @@
     "exam": "CAPLE DEPLE (A2)",
     "part": "Produção e interação orais · Situação simulada",
     "task": "Atos de fala: reclamação",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -357,12 +285,6 @@
     "exam": "Celpe-Bras",
     "part": "Interação face a face · Elemento 2",
     "task": "Exprimir preferências",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -381,12 +303,6 @@
     "exam": "CAPLE DEPLE (A2)",
     "part": "Produção e interação orais · Planos",
     "task": "Falar de planos",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -405,12 +321,6 @@
     "exam": "Celpe-Bras",
     "part": "Interação face a face · Elemento 3",
     "task": "Rotinas diárias",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -429,12 +339,6 @@
     "exam": "CAPLE DEPLE (A2)",
     "part": "Produção e interação orais · Narração",
     "task": "Narrar e avaliar",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -453,11 +357,6 @@
     "exam": "CAPLE DIPLE (B1)",
     "part": "Produção e interação orais · Monólogo",
     "task": "Monólogo",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -476,11 +375,6 @@
     "exam": "CAPLE DIPLE (B2)",
     "part": "Produção e interação orais · Tomada de posição",
     "task": "Tomar posição",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -499,11 +393,6 @@
     "exam": "Celpe-Bras",
     "part": "Interação face a face · Elemento 2",
     "task": "Argumentar",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -522,11 +411,6 @@
     "exam": "CAPLE DIPLE (B1)",
     "part": "Produção e interação orais · Problema e solução",
     "task": "Problema e solução",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -545,11 +429,6 @@
     "exam": "CAPLE DIPLE (B2)",
     "part": "Produção e interação orais · Narração com reflexão",
     "task": "Narrar com reflexão",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -568,11 +447,6 @@
     "exam": "Celpe-Bras",
     "part": "Interação face a face · Elemento 3",
     "task": "Comparar",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -591,11 +465,6 @@
     "exam": "CAPLE DIPLE (B2)",
     "part": "Produção e interação orais · Análise de tendência",
     "task": "Analisar uma tendência",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -614,11 +483,6 @@
     "exam": "CAPLE DIPLE (B2)",
     "part": "Produção e interação orais · Debate",
     "task": "Debate",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -637,10 +501,6 @@
     "exam": "CAPLE DAPLE (C1)",
     "part": "Produção e interação orais · Argumentação",
     "task": "Argumentação estruturada",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -659,10 +519,6 @@
     "exam": "CAPLE DUPLE (C2)",
     "part": "Produção e interação orais · Discussão abstrata",
     "task": "Discussão abstrata",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -681,10 +537,6 @@
     "exam": "CAPLE DAPLE (C1)",
     "part": "Produção e interação orais · Discurso persuasivo",
     "task": "Discurso persuasivo",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -703,10 +555,6 @@
     "exam": "CAPLE DUPLE (C2)",
     "part": "Produção e interação orais · Avaliação crítica",
     "task": "Avaliação crítica",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -725,10 +573,6 @@
     "exam": "CAPLE DAPLE (C1)",
     "part": "Produção e interação orais · Debate académico",
     "task": "Debate académico",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -747,10 +591,6 @@
     "exam": "CAPLE DUPLE (C2)",
     "part": "Produção e interação orais · Análise de políticas",
     "task": "Análise de políticas",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -769,10 +609,6 @@
     "exam": "CAPLE DAPLE (C1)",
     "part": "Produção e interação orais · Argumentação matizada",
     "task": "Argumentação matizada",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -791,10 +627,6 @@
     "exam": "CAPLE DUPLE (C2)",
     "part": "Produção e interação orais · Discussão especulativa",
     "task": "Discussão especulativa",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -812,12 +644,6 @@
     "track": "general",
     "task": "Olhar e nomear",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -835,12 +661,6 @@
     "track": "general",
     "task": "Descrever o seu canto preferido",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -858,12 +678,6 @@
     "track": "general",
     "task": "Nomear o máximo possível",
     "activity": "brainstorm",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -881,12 +695,6 @@
     "track": "general",
     "task": "Contar a história de uma fotografia",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -904,12 +712,6 @@
     "track": "general",
     "task": "Planear em conjunto",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -927,12 +729,6 @@
     "track": "general",
     "task": "Resolver um problema",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -950,11 +746,6 @@
     "track": "general",
     "task": "Discutir uma questão do dia a dia",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -972,11 +763,6 @@
     "track": "general",
     "task": "Analisar uma loja",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -994,11 +780,6 @@
     "track": "general",
     "task": "Ideias para a sua rua",
     "activity": "brainstorm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1016,10 +797,6 @@
     "track": "general",
     "task": "Analisar um título",
     "activity": "analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1037,10 +814,6 @@
     "track": "general",
     "task": "Discutir o espaço público",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1058,10 +831,6 @@
     "track": "general",
     "task": "Apresentar uma proposta",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1079,10 +848,6 @@
     "track": "general",
     "task": "Discutir escola e tempo livre",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1100,11 +865,6 @@
     "track": "general",
     "task": "Analisar o que a escola premeia",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1123,11 +883,6 @@
     "exam": "CAPLE DIPLE (B2)",
     "part": "Produção e interação orais · Interação",
     "task": "Interação com o examinador",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1146,10 +901,6 @@
     "exam": "CAPLE DAPLE (C1)",
     "part": "Produção e interação orais · Síntese e comentário",
     "task": "Síntese e comentário",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
@@ -1168,11 +919,6 @@
     "exam": "Celpe-Bras",
     "part": "Interação face a face · Elemento 4",
     "task": "Interação a partir de um texto",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1191,12 +937,6 @@
     "exam": "CAPLE DEPLE (A2)",
     "part": "Produção e interação orais · Instruções",
     "task": "Dar instruções",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1214,12 +954,6 @@
     "track": "general",
     "task": "Comparar duas coisas do dia a dia",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1237,12 +971,6 @@
     "track": "general",
     "task": "Entrevistar alguém sobre o seu dia",
     "activity": "interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1260,11 +988,6 @@
     "track": "general",
     "task": "Representar uma conversa difícil",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1282,10 +1005,6 @@
     "track": "general",
     "task": "Comparar dois argumentos",
     "activity": "compare",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1303,12 +1022,6 @@
     "task": "A casa",
     "exam": "CAPLE CIPLE (A1)",
     "part": "Produção e interação orais · Descrição",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1326,12 +1039,6 @@
     "task": "Na loja",
     "exam": "Celpe-Bras",
     "part": "Interação face a face · Elemento 3",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1349,11 +1056,6 @@
     "task": "Debate urbano",
     "exam": "CAPLE DUPLE (C2)",
     "part": "Produção e interação orais · Discussão especulativa",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1371,11 +1073,6 @@
     "task": "Argumentação",
     "exam": "CAPLE DAPLE (C1)",
     "part": "Produção e interação orais · Argumentação matizada",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1393,12 +1090,6 @@
     "task": "A minha manhã",
     "topic": "A minha manhã",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1416,12 +1107,6 @@
     "task": "Duas lojas",
     "topic": "Duas lojas",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1439,12 +1124,6 @@
     "task": "Um sábado livre",
     "topic": "Um sábado livre",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1462,12 +1141,6 @@
     "task": "Experiência recente",
     "exam": "CAPLE DEPLE (A2)",
     "part": "Produção e interação orais · Narração",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1485,12 +1158,6 @@
     "exam": "CAPLE CIPLE (A1)",
     "part": "Produção e interação orais · Descrição",
     "task": "Descrever uma imagem",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1508,12 +1175,6 @@
     "exam": "CAPLE CIPLE (A1)",
     "part": "Produção e interação orais · Apresentação",
     "task": "Falar de uma pessoa",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1531,12 +1192,6 @@
     "exam": "CAPLE CIPLE (A1)",
     "part": "Produção e interação orais · Interação",
     "task": "Diálogo na estação",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1554,12 +1209,6 @@
     "track": "general",
     "task": "Contar uma memória",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1577,12 +1226,6 @@
     "exam": "CAPLE DEPLE (A2)",
     "part": "Produção e interação orais · Descrição de imagem",
     "task": "Contar uma experiência",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1600,12 +1243,6 @@
     "exam": "CAPLE DEPLE (A2)",
     "part": "Produção e interação orais · Instruções",
     "task": "Tomar uma decisão",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1623,12 +1260,6 @@
     "exam": "CAPLE DEPLE (A2)",
     "part": "Produção e interação orais · Descrição de lugar",
     "task": "Descrever um lugar",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1646,12 +1277,6 @@
     "track": "general",
     "task": "Descrever um lugar",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1669,11 +1294,6 @@
     "exam": "CAPLE DIPLE (B2)",
     "part": "Produção e interação orais · Análise de tendência",
     "task": "Descrever e interpretar uma imagem",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1691,11 +1311,6 @@
     "exam": "CAPLE DIPLE (B1)",
     "part": "Produção e interação orais · Monólogo",
     "task": "Defender uma opinião",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1713,11 +1328,6 @@
     "exam": "CAPLE DIPLE (B2)",
     "part": "Produção e interação orais · Problema e solução",
     "task": "Explicar causas e consequências",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1735,11 +1345,6 @@
     "track": "general",
     "task": "Analisar um anúncio",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1757,11 +1362,6 @@
     "track": "general",
     "task": "Devolver um produto",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1779,10 +1379,6 @@
     "exam": "CAPLE DAPLE (C1)",
     "part": "Produção e interação orais · Argumentação",
     "task": "Argumentar",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1800,10 +1396,6 @@
     "exam": "CAPLE DAPLE (C1)",
     "part": "Produção e interação orais · Debate académico",
     "task": "Análise crítica",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1821,10 +1413,6 @@
     "exam": "CAPLE DAPLE (C1)",
     "part": "Produção e interação orais · Argumentação matizada",
     "task": "Argumentar com matizes",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1842,10 +1430,6 @@
     "track": "general",
     "task": "Defender uma tese",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1863,10 +1447,6 @@
     "track": "general",
     "task": "Discutir a objetividade",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1884,10 +1464,6 @@
     "track": "general",
     "task": "Describe a school day",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1905,10 +1481,6 @@
     "track": "general",
     "task": "Talk about a favourite story",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [

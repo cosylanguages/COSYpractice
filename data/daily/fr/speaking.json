@@ -68,12 +68,6 @@
     "exam": "DELF A1",
     "part": "Part 1 · Entretien dirigé",
     "task": "Se présenter",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -91,12 +85,6 @@
     "exam": "DELF A1",
     "part": "Part 1 · Entretien dirigé",
     "task": "Description simple",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -114,12 +102,6 @@
     "exam": "DELF A2",
     "part": "Part 2 · Monologue suivi",
     "task": "Exprimer ses goûts",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -137,12 +119,6 @@
     "exam": "DELF A2",
     "part": "Part 2 · Monologue suivi",
     "task": "Exprimer ses goûts",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -160,11 +136,6 @@
     "exam": "DELF B1",
     "part": "Part 3 · Expression d'un point de vue",
     "task": "Avis et justification",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -183,11 +154,6 @@
     "exam": "DELF B2",
     "part": "Part 1 · Monologue suivi",
     "task": "Avis et justification",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -206,10 +172,6 @@
     "exam": "DALF C1",
     "part": "Part 1 · Exposé",
     "task": "Argumentation structurée",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -228,10 +190,6 @@
     "exam": "DALF C1",
     "part": "Part 1 · Exposé",
     "task": "Argumentation structurée",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -251,12 +209,6 @@
     "exam": "DELF A1",
     "part": "Part 1 · Entretien dirigé",
     "task": "Entretien dirigé",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -275,12 +227,6 @@
     "exam": "DELF A1",
     "part": "Part 2 · Échange d'informations",
     "task": "Description simple",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -299,12 +245,6 @@
     "exam": "TCF",
     "part": "Tâche 1 · Entretien dirigé",
     "task": "Parler de ses proches",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -323,12 +263,6 @@
     "exam": "DELF A1",
     "part": "Part 2 · Échange d'informations",
     "task": "Thèmes du quotidien",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -347,12 +281,6 @@
     "exam": "DELF A1",
     "part": "Part 1 · Entretien dirigé",
     "task": "Heures et habitudes",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -371,12 +299,6 @@
     "exam": "DELF A1",
     "part": "Part 3 · Dialogue simulé",
     "task": "Actes de parole : acheter",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -395,12 +317,6 @@
     "exam": "DELF A1",
     "part": "Part 2 · Échange d'informations",
     "task": "Description du quotidien",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -419,12 +335,6 @@
     "exam": "DELF A1",
     "part": "Part 2 · Échange d'informations",
     "task": "Nombres et quantités",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -443,12 +353,6 @@
     "exam": "DELF A2",
     "part": "Part 2 · Monologue suivi",
     "task": "Décrire un lieu",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -467,12 +371,6 @@
     "exam": "DELF A2",
     "part": "Part 2 · Monologue suivi",
     "task": "Récit au passé",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -491,12 +389,6 @@
     "exam": "DELF A2",
     "part": "Part 2 · Monologue suivi",
     "task": "Décrire une image",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -515,12 +407,6 @@
     "exam": "DELF A2",
     "part": "Part 3 · Exercice en interaction",
     "task": "Actes de parole : réclamation",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -539,12 +425,6 @@
     "exam": "DELF A2",
     "part": "Part 2 · Monologue suivi",
     "task": "Exprimer ses goûts",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -563,12 +443,6 @@
     "exam": "TCF",
     "part": "Tâche 1 · Entretien dirigé",
     "task": "Parler de ses projets",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -587,12 +461,6 @@
     "exam": "DELF A2",
     "part": "Part 2 · Monologue suivi",
     "task": "Habitudes quotidiennes",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -611,12 +479,6 @@
     "exam": "DELF A2",
     "part": "Part 2 · Monologue suivi",
     "task": "Récit et appréciation",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -635,11 +497,6 @@
     "exam": "DELF B1",
     "part": "Part 3 · Expression d'un point de vue",
     "task": "Monologue suivi",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -659,11 +516,6 @@
     "exam": "DELF B2",
     "part": "Part 1 · Monologue suivi",
     "task": "Prise de position",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -683,11 +535,6 @@
     "exam": "DELF B2",
     "part": "Part 2 · Exercice en interaction",
     "task": "Argumenter",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -707,11 +554,6 @@
     "exam": "DELF B1",
     "part": "Part 2 · Exercice en interaction",
     "task": "Problème et solution",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -731,11 +573,6 @@
     "exam": "DELF B2",
     "part": "Part 1 · Monologue suivi",
     "task": "Récit et réflexion",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -755,11 +592,6 @@
     "exam": "DELF B1",
     "part": "Part 3 · Expression d'un point de vue",
     "task": "Comparer",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -779,11 +611,6 @@
     "exam": "DELF B2",
     "part": "Part 1 · Monologue suivi",
     "task": "Analyser une évolution",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -803,11 +630,6 @@
     "exam": "DELF B2",
     "part": "Part 2 · Exercice en interaction",
     "task": "Plaidoyer",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -827,10 +649,6 @@
     "exam": "DALF C1",
     "part": "Part 1 · Exposé",
     "task": "Argumentation structurée",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -850,10 +668,6 @@
     "exam": "DALF C2",
     "part": "Part 2 · Développement argumenté",
     "task": "Discussion abstraite",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -873,10 +687,6 @@
     "exam": "DALF C1",
     "part": "Part 1 · Exposé",
     "task": "Discours argumenté",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -896,10 +706,6 @@
     "exam": "DALF C2",
     "part": "Part 2 · Développement argumenté",
     "task": "Évaluation critique",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -919,10 +725,6 @@
     "exam": "DALF C1",
     "part": "Part 1 · Exposé",
     "task": "Débat académique",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -942,10 +744,6 @@
     "exam": "DALF C2",
     "part": "Part 2 · Développement argumenté",
     "task": "Analyse de politique publique",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -965,10 +763,6 @@
     "exam": "DALF C1",
     "part": "Part 1 · Exposé",
     "task": "Argumentation nuancée",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -988,10 +782,6 @@
     "exam": "DALF C2",
     "part": "Part 2 · Développement argumenté",
     "task": "Discussion spéculative",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1010,12 +800,6 @@
     "track": "general",
     "task": "Regarder et nommer",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1033,12 +817,6 @@
     "track": "general",
     "task": "Décrire son endroit préféré",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1056,12 +834,6 @@
     "track": "general",
     "task": "Nommer le plus possible",
     "activity": "brainstorm",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1079,12 +851,6 @@
     "track": "general",
     "task": "Raconter une photo",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1102,12 +868,6 @@
     "track": "general",
     "task": "Planifier ensemble",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1125,12 +885,6 @@
     "track": "general",
     "task": "Résoudre un problème",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1148,11 +902,6 @@
     "track": "general",
     "task": "Discuter d'une question du quotidien",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1170,11 +919,6 @@
     "track": "general",
     "task": "Analyser l'agencement d'un magasin",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1192,11 +936,6 @@
     "track": "general",
     "task": "Trouver des idées pour sa rue",
     "activity": "brainstorm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1214,10 +953,6 @@
     "track": "general",
     "task": "Analyser un titre de presse",
     "activity": "analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1235,10 +970,6 @@
     "track": "general",
     "task": "Discuter de l'espace public",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1256,10 +987,6 @@
     "track": "general",
     "task": "Présenter une proposition",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1277,10 +1004,6 @@
     "track": "general",
     "task": "Discuter école et temps libre",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1299,11 +1022,6 @@
     "track": "general",
     "task": "Analyser ce que l'école valorise",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1323,12 +1041,6 @@
     "exam": "DELF A2",
     "part": "Part 1 · Entretien dirigé",
     "task": "Se présenter et parler de soi",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1347,11 +1059,6 @@
     "exam": "DELF B1",
     "part": "Part 1 · Entretien dirigé",
     "task": "Entretien dirigé",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1371,11 +1078,6 @@
     "exam": "TCF",
     "part": "Tâche 2 · Exercice en interaction",
     "task": "Interaction avec le candidat",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1394,10 +1096,6 @@
     "exam": "TCF",
     "part": "Tâche 3 · Expression d'un point de vue",
     "task": "Argumenter sur un sujet abstrait",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1416,12 +1114,6 @@
     "track": "general",
     "task": "Comparer deux objets du quotidien",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1439,12 +1131,6 @@
     "track": "general",
     "task": "Interroger quelqu'un sur sa journée",
     "activity": "interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1462,11 +1148,6 @@
     "track": "general",
     "task": "Jouer une conversation difficile",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1484,10 +1165,6 @@
     "track": "general",
     "task": "Comparer deux arguments",
     "activity": "compare",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1505,12 +1182,6 @@
     "task": "Ma matinée",
     "topic": "Ma matinée",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1528,12 +1199,6 @@
     "task": "Deux magasins",
     "topic": "Deux magasins",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1551,12 +1216,6 @@
     "task": "Un samedi libre",
     "activity": "plan",
     "topic": "Un samedi libre",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1574,11 +1233,6 @@
     "task": "Une petite proposition",
     "activity": "present",
     "topic": "Une petite proposition",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1596,11 +1250,6 @@
     "task": "Les limites au tourisme",
     "activity": "discuss",
     "topic": "Les limites au tourisme",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1618,12 +1267,6 @@
     "exam": "DELF A1",
     "part": "Part 3 · Dialogue simulé",
     "task": "Dialogue simulé",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1641,12 +1284,6 @@
     "exam": "DELF A1",
     "part": "Part 2 · Échange d'informations",
     "task": "Échange d'informations",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1664,12 +1301,6 @@
     "exam": "TCF",
     "part": "Tâche 1 · Entretien dirigé",
     "task": "Entretien dirigé",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1687,12 +1318,6 @@
     "exam": "DELF A2",
     "part": "Part 2 · Monologue suivi",
     "task": "Monologue suivi",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1710,12 +1335,6 @@
     "exam": "DELF A2",
     "part": "Part 3 · Exercice en interaction",
     "task": "Exercice en interaction",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1733,12 +1352,6 @@
     "exam": "TCF",
     "part": "Tâche 2 · Exercice en interaction",
     "task": "Exercice en interaction",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1756,12 +1369,6 @@
     "exam": "DELF B1",
     "part": "Part 3 · Expression d'un point de vue",
     "task": "Expression d'un point de vue",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1780,12 +1387,6 @@
     "exam": "DELF B2",
     "part": "Part 2 · Exercice en interaction",
     "task": "Exercice en interaction",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1804,11 +1405,6 @@
     "exam": "TCF",
     "part": "Tâche 3 · Expression d'un point de vue",
     "task": "Expression d'un point de vue",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1827,11 +1423,6 @@
     "exam": "DALF C1",
     "part": "Part 1 · Exposé",
     "task": "Exposé",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1850,11 +1441,6 @@
     "exam": "DALF C2",
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1873,11 +1459,6 @@
     "exam": "DALF C1",
     "part": "Part 1 · Exposé",
     "task": "Entretien",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1896,12 +1477,6 @@
     "track": "general",
     "task": "Nommer et décrire",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1919,12 +1494,6 @@
     "track": "general",
     "task": "Parler de la nourriture",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1942,12 +1511,6 @@
     "track": "general",
     "task": "Comparer deux choses",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1965,12 +1528,6 @@
     "track": "general",
     "task": "Résoudre un petit problème",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1988,12 +1545,6 @@
     "track": "general",
     "task": "Expliquer un processus",
     "activity": "present",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2011,12 +1562,6 @@
     "track": "general",
     "task": "Discuter d'une question quotidienne",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2034,11 +1579,6 @@
     "track": "general",
     "task": "Analyser une idée",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2056,11 +1596,6 @@
     "track": "general",
     "task": "Prendre position",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2078,12 +1613,6 @@
     "exam": "DELF A1",
     "part": "Part 2 · Échange d'informations",
     "task": "Décrire une image",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2101,12 +1630,6 @@
     "exam": "DELF A1",
     "part": "Part 1 · Entretien dirigé",
     "task": "Parler d'une personne",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2124,12 +1647,6 @@
     "exam": "DELF A1",
     "part": "Part 3 · Dialogue simulé",
     "task": "Dialogue à la gare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2147,12 +1664,6 @@
     "track": "general",
     "task": "Raconter un souvenir",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2170,12 +1681,6 @@
     "exam": "DELF A2",
     "part": "Part 2 · Monologue suivi",
     "task": "Raconter une expérience",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2194,12 +1699,6 @@
     "exam": "DELF A2",
     "part": "Part 3 · Exercice en interaction",
     "task": "Faire un choix",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2217,12 +1716,6 @@
     "exam": "DELF A2",
     "part": "Part 2 · Monologue suivi",
     "task": "Décrire un lieu",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2241,12 +1734,6 @@
     "track": "general",
     "task": "Décrire un lieu",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2264,11 +1751,6 @@
     "exam": "DELF B2",
     "part": "Part 1 · Monologue suivi",
     "task": "Décrire et interpréter une image",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2287,11 +1769,6 @@
     "exam": "DELF B1",
     "part": "Part 3 · Expression d'un point de vue",
     "task": "Défendre une opinion",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2310,11 +1787,6 @@
     "exam": "DELF B2",
     "part": "Part 1 · Monologue suivi",
     "task": "Expliquer causes et conséquences",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2333,11 +1805,6 @@
     "track": "general",
     "task": "Analyser une publicité",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2355,11 +1822,6 @@
     "track": "general",
     "task": "Rapporter un article défectueux",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2377,10 +1839,6 @@
     "exam": "DALF C1",
     "part": "Part 1 · Exposé",
     "task": "Exposé argumenté",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2399,10 +1857,6 @@
     "exam": "DALF C2",
     "part": "Part 2 · Développement argumenté",
     "task": "Analyser une problématique",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2421,10 +1875,6 @@
     "exam": "DALF C1",
     "part": "Part 2 · Entretien",
     "task": "Argumenter et nuancer",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2443,10 +1893,6 @@
     "track": "general",
     "task": "Défendre une thèse",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2465,10 +1911,6 @@
     "track": "general",
     "task": "Discuter l'objectivité",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2489,11 +1931,6 @@
     "part": "Part 3 · Expression d'un point de vue",
     "task": "Expression d'un point de vue",
     "theme": "b1-apprentissage-francais",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
@@ -2513,11 +1950,6 @@
     "part": "Part 2 · Exercice en interaction",
     "task": "Exercice en interaction",
     "theme": "b1-vie-sociale",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 600,
     "speak_seconds": 300,
     "follow_ups": [
@@ -2537,11 +1969,6 @@
     "part": "Part 3 · Expression d'un point de vue",
     "task": "Expression d'un point de vue",
     "theme": "b1-vie-professionnelle",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
@@ -2561,11 +1988,6 @@
     "part": "Part 3 · Expression d'un point de vue",
     "task": "Expression d'un point de vue",
     "theme": "b1-vie-scolaire",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
@@ -2585,11 +2007,6 @@
     "part": "Part 3 · Expression d'un point de vue",
     "task": "Expression d'un point de vue",
     "theme": "b1-vie-familiale",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
@@ -2609,11 +2026,6 @@
     "part": "Part 1 · Entretien dirigé",
     "task": "Parler de soi",
     "theme": "b1-loisirs-culture",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 600,
     "speak_seconds": 180,
     "follow_ups": [
@@ -2633,11 +2045,6 @@
     "part": "Part 2 · Exercice en interaction",
     "task": "Exercice en interaction",
     "theme": "b1-consommation",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 600,
     "speak_seconds": 300,
     "follow_ups": [
@@ -2657,11 +2064,6 @@
     "part": "Part 1 · Entretien dirigé",
     "task": "Parler de soi",
     "theme": "b1-voyages",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 600,
     "speak_seconds": 180,
     "follow_ups": [
@@ -2681,11 +2083,6 @@
     "part": "Part 3 · Expression d'un point de vue",
     "task": "Expression d'un point de vue",
     "theme": "b1-sante",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
@@ -2705,11 +2102,6 @@
     "part": "Part 3 · Expression d'un point de vue",
     "task": "Expression d'un point de vue",
     "theme": "b1-environnement",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
@@ -2729,11 +2121,6 @@
     "part": "Part 3 · Expression d'un point de vue",
     "task": "Expression d'un point de vue",
     "theme": "b1-transports",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
@@ -2753,11 +2140,6 @@
     "part": "Part 1 · Monologue suivi",
     "task": "Monologue suivi",
     "theme": "b2-etudes",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 420,
     "follow_ups": [
@@ -2777,11 +2159,6 @@
     "part": "Part 1 · Monologue suivi",
     "task": "Monologue suivi",
     "theme": "b2-travail",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 420,
     "follow_ups": [
@@ -2801,11 +2178,6 @@
     "part": "Part 2 · Exercice en interaction",
     "task": "Exercice en interaction",
     "theme": "b2-sante",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 480,
     "follow_ups": [
@@ -2825,11 +2197,6 @@
     "part": "Part 1 · Monologue suivi",
     "task": "Monologue suivi",
     "theme": "b2-loisirs-culture",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 420,
     "follow_ups": [
@@ -2849,11 +2216,6 @@
     "part": "Part 1 · Monologue suivi",
     "task": "Monologue suivi",
     "theme": "b2-consommation",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 420,
     "follow_ups": [
@@ -2873,11 +2235,6 @@
     "part": "Part 2 · Exercice en interaction",
     "task": "Exercice en interaction",
     "theme": "b2-alimentation",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 480,
     "follow_ups": [
@@ -2897,11 +2254,6 @@
     "part": "Part 1 · Monologue suivi",
     "task": "Monologue suivi",
     "theme": "b2-relations-sociales",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 420,
     "follow_ups": [
@@ -2921,11 +2273,6 @@
     "part": "Part 1 · Monologue suivi",
     "task": "Monologue suivi",
     "theme": "b2-egalite",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 420,
     "follow_ups": [
@@ -2945,11 +2292,6 @@
     "part": "Part 2 · Exercice en interaction",
     "task": "Exercice en interaction",
     "theme": "b2-relations-familiales",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 480,
     "follow_ups": [
@@ -2969,11 +2311,6 @@
     "part": "Part 1 · Monologue suivi",
     "task": "Monologue suivi",
     "theme": "b2-environnement",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 420,
     "follow_ups": [
@@ -2993,11 +2330,6 @@
     "part": "Part 1 · Monologue suivi",
     "task": "Monologue suivi",
     "theme": "b2-medias-internet",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 420,
     "follow_ups": [
@@ -3017,11 +2349,6 @@
     "part": "Part 2 · Exercice en interaction",
     "task": "Exercice en interaction",
     "theme": "b2-transports",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 480,
     "follow_ups": [
@@ -3041,11 +2368,6 @@
     "part": "Part 1 · Monologue suivi",
     "task": "Monologue suivi",
     "theme": "b2-francophonie",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 420,
     "follow_ups": [
@@ -3065,11 +2387,6 @@
     "part": "Part 1 · Monologue suivi",
     "task": "Monologue suivi",
     "theme": "b2-tourisme",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 1800,
     "speak_seconds": 420,
     "follow_ups": [
@@ -3089,10 +2406,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "theme": "c1-famille",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
@@ -3112,10 +2425,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "theme": "c1-vie-societe",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
@@ -3135,10 +2444,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "theme": "c1-ecole",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
@@ -3158,10 +2463,6 @@
     "part": "Part 2 · Entretien",
     "task": "Entretien",
     "theme": "c1-travail",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 900,
     "follow_ups": [
@@ -3181,10 +2482,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "theme": "c1-urbanisme",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
@@ -3204,10 +2501,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "theme": "c1-environnement",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
@@ -3227,10 +2520,6 @@
     "part": "Part 2 · Entretien",
     "task": "Entretien",
     "theme": "c1-numerique",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 900,
     "follow_ups": [
@@ -3250,10 +2539,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "theme": "c1-consommation",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
@@ -3273,10 +2558,6 @@
     "part": "Part 2 · Entretien",
     "task": "Entretien",
     "theme": "c1-alimentation",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 900,
     "follow_ups": [
@@ -3296,10 +2577,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "theme": "c1-medias",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
@@ -3319,10 +2596,6 @@
     "part": "Part 2 · Entretien",
     "task": "Entretien",
     "theme": "c1-loisirs-culture",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 900,
     "follow_ups": [
@@ -3342,10 +2615,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "theme": "c1-tourisme",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
@@ -3365,10 +2634,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "theme": "c1-economie",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
@@ -3388,10 +2653,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "theme": "c1-sante",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
@@ -3411,10 +2672,6 @@
     "part": "Part 2 · Entretien",
     "task": "Entretien",
     "theme": "c1-recherche-spatiale",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 900,
     "follow_ups": [
@@ -3434,10 +2691,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "theme": "c1-science",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
@@ -3457,10 +2710,6 @@
     "part": "Part 1 · Exposé",
     "task": "Exposé",
     "theme": "c1-langues-francophonie",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
@@ -3480,10 +2729,6 @@
     "part": "Part 1 · Compte rendu",
     "task": "Compte rendu",
     "theme": "c2-ecole",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [
@@ -3503,10 +2748,6 @@
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
     "theme": "c2-vie-sociale-familiale",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [
@@ -3526,10 +2767,6 @@
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
     "theme": "c2-travail",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [
@@ -3549,10 +2786,6 @@
     "part": "Part 1 · Compte rendu",
     "task": "Compte rendu",
     "theme": "c2-medias-numerique",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [
@@ -3572,10 +2805,6 @@
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
     "theme": "c2-environnement",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [
@@ -3595,10 +2824,6 @@
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
     "theme": "c2-sante",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [
@@ -3618,10 +2843,6 @@
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
     "theme": "c2-culture-loisirs",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [
@@ -3641,10 +2862,6 @@
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
     "theme": "c2-consommation",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [
@@ -3664,10 +2881,6 @@
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
     "theme": "c2-urbanisme",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [
@@ -3687,10 +2900,6 @@
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
     "theme": "c2-science",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [
@@ -3710,10 +2919,6 @@
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
     "theme": "c2-economie",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [
@@ -3733,10 +2938,6 @@
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
     "theme": "c2-tourisme",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [
@@ -3756,10 +2957,6 @@
     "part": "Part 2 · Développement argumenté",
     "task": "Développement argumenté",
     "theme": "c2-langues-francophonie",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 3600,
     "speak_seconds": 600,
     "follow_ups": [

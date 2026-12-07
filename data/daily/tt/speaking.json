@@ -69,12 +69,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Монолог",
     "task": "Үзеңне таныштыру",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -93,12 +87,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Тасвирлау",
     "task": "Гади тасвирлау",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -117,12 +105,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Монолог",
     "task": "Кешеләр турында",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -141,12 +123,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Диалог",
     "task": "Көндәлек темалар",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -165,12 +141,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Тасвирлау",
     "task": "Урынны тасвирлау",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -189,12 +159,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Монолог",
     "task": "Үткәнне сөйләү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -213,12 +177,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Тасвирлау",
     "task": "Рәсемне тасвирлау",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -237,12 +195,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Диалог",
     "task": "Сөйләм гамәлләре: зарлану",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -261,11 +213,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · B1",
     "part": "Авызча өлеш · Монолог",
     "task": "Монолог",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -284,11 +231,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · B2",
     "part": "Авызча өлеш · Бәхәс",
     "task": "Нигезләнгән фикер",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -307,11 +249,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · B2",
     "part": "Авызча өлеш · Бәхәс",
     "task": "Аргументлау",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -330,11 +267,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · B1",
     "part": "Авызча өлеш · Диалог",
     "task": "Проблема һәм чишелеш",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -353,10 +285,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · C1",
     "part": "Авызча өлеш · Бәхәс",
     "task": "Структуралы аргумент",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -375,10 +303,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · C2",
     "part": "Авызча өлеш · Фикер алышу",
     "task": "Абстракт фикерләшү",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -397,10 +321,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · C1",
     "part": "Авызча өлеш · Монолог",
     "task": "Ышандыргыч чыгыш",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -419,10 +339,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · C2",
     "part": "Авызча өлеш · Фикер алышу",
     "task": "Фәрәзле фикерләшү",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -440,12 +356,6 @@
     "track": "general",
     "task": "Карау һәм атау",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -463,12 +373,6 @@
     "track": "general",
     "task": "Яраткан почмакны тасвирлау",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -486,12 +390,6 @@
     "track": "general",
     "task": "Фото тарихын сөйләү",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -509,12 +407,6 @@
     "track": "general",
     "task": "Кечкенә мәсьәләне чишү",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -532,11 +424,6 @@
     "track": "general",
     "task": "Көндәлек сорауны фикер алышу",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -554,11 +441,6 @@
     "track": "general",
     "task": "Урам өчен идеяләр",
     "activity": "brainstorm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -576,10 +458,6 @@
     "track": "general",
     "task": "Исемнәмәне анализлау",
     "activity": "analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -597,10 +475,6 @@
     "track": "general",
     "task": "Тәкъдимне тәкъдим итү",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -618,10 +492,6 @@
     "track": "general",
     "task": "Мәктәп һәм буш вакыт турында фикер алышу",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -639,11 +509,6 @@
     "track": "general",
     "task": "Мәктәп нәрсәне бәяли икәнен анализлау",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -662,12 +527,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Тасвирлау",
     "task": "Рәсемне тасвирлау",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -686,12 +545,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Монолог",
     "task": "Рәсем буенча хикәя",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -710,12 +563,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Диалог",
     "task": "Артык әйберне табу",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -734,12 +581,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Тасвирлау",
     "task": "Һава торышы",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -758,12 +599,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Диалог",
     "task": "Бергәләп карар кабул итү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 90,
     "follow_ups": [
@@ -782,12 +617,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Монолог",
     "task": "Гадәтләр турында",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -806,12 +635,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Тасвирлау",
     "task": "Кибеттә",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -830,12 +653,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Диалог",
     "task": "Кием алыштыру",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -854,11 +671,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · B1",
     "part": "Авызча өлеш · Монолог",
     "task": "Авырлыкны җиңү",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -877,11 +689,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · B1",
     "part": "Авызча өлеш · Бәхәс",
     "task": "Чагыштыру һәм фикер",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -900,11 +707,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · B1",
     "part": "Авызча өлеш · Тасвирлау",
     "task": "Ике рәсемне чагыштыру",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -923,11 +725,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · B1",
     "part": "Авызча өлеш · Диалог",
     "task": "Проблема һәм чишелеш",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -946,10 +743,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · C1",
     "part": "Авызча өлеш · Фикер алышу",
     "task": "Абстракт фикер алышу",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -968,10 +761,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · C1",
     "part": "Авызча өлеш · Бәхәс",
     "task": "Структуралы аргумент",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -990,10 +779,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · C1",
     "part": "Авызча өлеш · Монолог",
     "task": "Ышандыргыч чыгыш",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1012,10 +797,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · C1",
     "part": "Авызча өлеш · Фикер алышу",
     "task": "Катлаулы фикер алышу",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1033,12 +814,6 @@
     "track": "general",
     "task": "Ике көндәлек әйберне чагыштыру",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1056,12 +831,6 @@
     "track": "general",
     "task": "Кешедән көне турында интервью алу",
     "activity": "interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1079,11 +848,6 @@
     "track": "general",
     "task": "Авыр әңгәмәне уйнау",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1101,10 +865,6 @@
     "track": "general",
     "task": "Ике аргументны чагыштыру",
     "activity": "compare",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1122,12 +882,6 @@
     "track": "general",
     "task": "Бергә план төзү",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1145,12 +899,6 @@
     "track": "general",
     "task": "Сәяхәтне планлаштыру",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1168,12 +916,6 @@
     "task": "Көндәлек тәртип",
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Монолог",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1191,12 +933,6 @@
     "task": "Кибеттә бәя сорау",
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Диалог",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1214,12 +950,6 @@
     "task": "Сумкадагы әйберләр",
     "activity": "identify",
     "topic": "Сумкадагы әйберләр",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1237,12 +967,6 @@
     "task": "Кеше тасвирлау",
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Тасвирлау",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1260,12 +984,6 @@
     "task": "Табибка язылу",
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Диалог",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1283,12 +1001,6 @@
     "task": "Яраткан ризык",
     "activity": "describe",
     "topic": "Яраткан ризык",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1306,11 +1018,6 @@
     "task": "Тел өйрәнү ысулы",
     "exam": "Татар теле буенча дәүләт имтиханы · B1",
     "part": "Авызча өлеш · Бәхәс",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1328,11 +1035,6 @@
     "task": "Эш тәкъдиме турында киңәш",
     "exam": "Татар теле буенча дәүләт имтиханы · B1",
     "part": "Авызча өлеш · Диалог",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1350,11 +1052,6 @@
     "task": "Чит тел һәм балалар",
     "activity": "discuss",
     "topic": "Чит тел һәм балалар",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1372,11 +1069,6 @@
     "task": "Матбугат бәйсезлеге",
     "exam": "Татар теле буенча дәүләт имтиханы · C1",
     "part": "Авызча өлеш · Фикер алышу",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1394,11 +1086,6 @@
     "task": "Фикерне яклау чыгышы",
     "exam": "Татар теле буенча дәүләт имтиханы · C1",
     "part": "Авызча өлеш · Монолог",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 180,
     "follow_ups": [
@@ -1416,11 +1103,6 @@
     "task": "Китап яки фильм анализы",
     "activity": "analyse",
     "topic": "Китап яки фильм анализы",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1438,12 +1120,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Тасвирлау",
     "task": "Рәсемне тасвирлау",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1461,12 +1137,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Монолог",
     "task": "Кеше турында сөйләү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1484,12 +1154,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A1",
     "part": "Авызча өлеш · Диалог",
     "task": "Көндәлек диалог",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1507,12 +1171,6 @@
     "track": "general",
     "task": "Вакыйга турында сөйләү",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1530,12 +1188,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Монолог",
     "task": "Тәэсир турында сөйләү",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1553,12 +1205,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Диалог",
     "task": "Сайлау һәм фикер алышу",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1576,12 +1222,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · A2",
     "part": "Авызча өлеш · Тасвирлау",
     "task": "Урынны тасвирлау",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1599,12 +1239,6 @@
     "track": "general",
     "task": "Урынны тасвирлау",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1622,11 +1256,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · B2",
     "part": "Авызча өлеш · Монолог",
     "task": "Рәсемне тасвирлау һәм аңлату",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1644,11 +1273,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · B1",
     "part": "Авызча өлеш · Бәхәс",
     "task": "Фикерне яклау",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1666,11 +1290,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · B1",
     "part": "Авызча өлеш · Бәхәс",
     "task": "Сәбәп һәм нәтиҗә",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1688,11 +1307,6 @@
     "track": "general",
     "task": "Рекламаны анализлау",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1710,11 +1324,6 @@
     "track": "general",
     "task": "Товарны кайтару",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1732,10 +1341,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · C1",
     "part": "Авызча өлеш · Фикер алышу",
     "task": "Җентекле фикер йөртү",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1753,10 +1358,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · C1",
     "part": "Авызча өлеш · Бәхәс",
     "task": "Проблеманы анализлау",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1774,10 +1375,6 @@
     "exam": "Татар теле буенча дәүләт имтиханы · C1",
     "part": "Авызча өлеш · Фикер алышу",
     "task": "Каршы фикерләр белән бәхәс",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1795,10 +1392,6 @@
     "track": "general",
     "task": "Тезисны яклау",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1816,10 +1409,6 @@
     "track": "general",
     "task": "Объективлыкны фикер алышу",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1837,10 +1426,6 @@
     "track": "general",
     "task": "Describe a school day",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1858,10 +1443,6 @@
     "track": "general",
     "task": "Talk about a favourite story",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [

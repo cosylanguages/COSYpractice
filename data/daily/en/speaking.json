@@ -188,12 +188,6 @@
     "exam": "Cambridge Pre A1 Starters",
     "part": "Part 4 · Personal questions",
     "task": "Personal introduction",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -211,12 +205,6 @@
     "exam": "Cambridge Pre A1 Starters",
     "part": "Part 3 · Object cards",
     "task": "Describing objects",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -234,12 +222,6 @@
     "exam": "Trinity ISE Foundation",
     "part": "Conversation task",
     "task": "Everyday topics",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -257,12 +239,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 1 · Interview",
     "task": "Describing routines",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -280,12 +256,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 1 · Interview",
     "task": "Narrating a past event",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -303,12 +273,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 1 · Interview",
     "task": "Expressing preferences",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -326,11 +290,6 @@
     "exam": "Cambridge B1 Preliminary",
     "part": "Part 1 · Interview",
     "task": "Discussing change",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -348,11 +307,6 @@
     "exam": "Cambridge B2 First",
     "part": "Part 1 · Interview",
     "task": "Narrating a challenge",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -370,11 +324,6 @@
     "exam": "Trinity ISE II",
     "part": "Topic task",
     "task": "Comparing lifestyles",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -392,10 +341,6 @@
     "exam": "C1 Advanced (CAE)",
     "part": "Part 4 · Discussion",
     "task": "Structured argument",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -413,10 +358,6 @@
     "exam": "C1 Advanced (CAE)",
     "part": "Part 4 · Discussion",
     "task": "Critical analysis",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -434,10 +375,6 @@
     "exam": "C1 Advanced (CAE)",
     "part": "Part 4 · Discussion",
     "task": "Structured argument",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -456,12 +393,6 @@
     "exam": "IELTS",
     "part": "Part 1 · Introduction and interview",
     "task": "Personal introduction",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -480,12 +411,6 @@
     "exam": "Cambridge A1 Movers",
     "part": "Part 1 · Find the differences",
     "task": "Describing your surroundings",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -504,12 +429,6 @@
     "exam": "Trinity ISE Foundation",
     "part": "Topic task",
     "task": "Talking about people",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -528,12 +447,6 @@
     "exam": "Cambridge Pre A1 Starters",
     "part": "Part 4 · Personal questions",
     "task": "Everyday topics",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -552,12 +465,6 @@
     "exam": "Trinity ISE Foundation",
     "part": "Conversation task",
     "task": "Telling the time and routines",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -576,12 +483,6 @@
     "exam": "Cambridge A1 Movers",
     "part": "Part 4 · Personal questions",
     "task": "Functional language: transactions",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -600,12 +501,6 @@
     "exam": "Cambridge Pre A1 Starters",
     "part": "Part 4 · Personal questions",
     "task": "Simple description",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -624,12 +519,6 @@
     "exam": "Cambridge Pre A1 Starters",
     "part": "Part 1 · Scene picture",
     "task": "Numbers and quantities",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -648,12 +537,6 @@
     "exam": "IELTS",
     "part": "Part 1 · Introduction and interview",
     "task": "Describing a place",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -672,12 +555,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 1 · Interview",
     "task": "Narrating a past event",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -696,12 +573,6 @@
     "exam": "Trinity ISE I",
     "part": "Conversation task",
     "task": "Describing a picture",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -720,12 +591,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 2 · Discussion",
     "task": "Functional language: complaints",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -744,12 +609,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 2 · Discussion",
     "task": "Expressing preferences",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -768,12 +627,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 1 · Interview",
     "task": "Talking about plans",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -792,12 +645,6 @@
     "exam": "Trinity ISE I",
     "part": "Topic task",
     "task": "Everyday routines",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -816,12 +663,6 @@
     "exam": "IELTS",
     "part": "Part 1 · Introduction and interview",
     "task": "Narrating a past event",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -840,11 +681,6 @@
     "exam": "IELTS",
     "part": "Part 2 · Long turn (cue card)",
     "task": "Cue card talk",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -863,11 +699,6 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Opinion and justification",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -886,11 +717,6 @@
     "exam": "TOEFL iBT",
     "part": "Speaking Task 1 · Independent",
     "task": "Agree / disagree",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -909,11 +735,6 @@
     "exam": "Cambridge B2 First",
     "part": "Part 3 · Collaborative task",
     "task": "Problem and solution",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -932,11 +753,6 @@
     "exam": "Trinity ISE II",
     "part": "Conversation task",
     "task": "Narration with reflection",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -955,11 +771,6 @@
     "exam": "Cambridge B1 Preliminary",
     "part": "Part 4 · General conversation",
     "task": "Comparing and contrasting",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -978,11 +789,6 @@
     "exam": "TOEFL iBT",
     "part": "Speaking Task 2 · Read–Listen–Speak",
     "task": "Discussing a trend",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1001,11 +807,6 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Argumentation",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1024,10 +825,6 @@
     "exam": "C1 Advanced (CAE)",
     "part": "Part 4 · Discussion",
     "task": "Structured argument",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1046,10 +843,6 @@
     "exam": "C2 Proficiency (CPE)",
     "part": "Part 3 · Long turn and follow-up",
     "task": "Abstract discussion",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1068,10 +861,6 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Synthesis and position",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1090,10 +879,6 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Evaluating a claim",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1112,10 +897,6 @@
     "exam": "C1 Advanced (CAE)",
     "part": "Part 2 · Long turn",
     "task": "Persuasive speech",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1134,10 +915,6 @@
     "exam": "C1 Advanced (CAE)",
     "part": "Part 3 · Collaborative task",
     "task": "Academic argument",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1156,10 +933,6 @@
     "exam": "C2 Proficiency (CPE)",
     "part": "Part 3 · Long turn and follow-up",
     "task": "Policy analysis",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1178,10 +951,6 @@
     "exam": "ECPE",
     "part": "Part 4 · Expressing opinions",
     "task": "Balanced argument",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -1199,12 +968,6 @@
     "track": "general",
     "task": "Look and name",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1222,12 +985,6 @@
     "track": "general",
     "task": "Describe your favourite spot",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1245,12 +1002,6 @@
     "track": "general",
     "task": "Name as many as you can",
     "activity": "brainstorm",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1268,12 +1019,6 @@
     "track": "general",
     "task": "Tell the story of a photo",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1291,12 +1036,6 @@
     "track": "general",
     "task": "Plan something together",
     "activity": "plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1314,12 +1053,6 @@
     "track": "general",
     "task": "Solve a small problem",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1337,11 +1070,6 @@
     "track": "general",
     "task": "Discuss an everyday question",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1359,11 +1087,6 @@
     "track": "general",
     "task": "Analyse how a shop is arranged",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1381,11 +1104,6 @@
     "track": "general",
     "task": "Brainstorm ideas for your street",
     "activity": "brainstorm",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1403,10 +1121,6 @@
     "track": "general",
     "task": "Analyse a headline",
     "activity": "analyse",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1424,10 +1138,6 @@
     "track": "general",
     "task": "Discuss public space",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1445,10 +1155,6 @@
     "track": "general",
     "task": "Present a proposal",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1466,10 +1172,6 @@
     "track": "general",
     "task": "Discuss school and free time",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1487,11 +1189,6 @@
     "track": "general",
     "task": "Analyse how schools measure success",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1510,12 +1207,6 @@
     "exam": "Cambridge Pre A1 Starters",
     "part": "Part 2 · Object cards",
     "task": "Say what an object is and where it is",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1534,12 +1225,6 @@
     "exam": "Cambridge A1 Movers",
     "part": "Part 2 · Picture story",
     "task": "Tell a simple story from pictures",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1558,12 +1243,6 @@
     "exam": "Cambridge A1 Movers",
     "part": "Part 3 · Odd one out",
     "task": "Choose and explain",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1582,12 +1261,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 2 · Discussion",
     "task": "Collaborative decision",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1606,12 +1279,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 1 · Interview",
     "task": "Talking about habits and preferences",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1630,11 +1297,6 @@
     "exam": "Cambridge B1 Preliminary",
     "part": "Part 2 · Extended turn",
     "task": "Describe a photograph",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1653,11 +1315,6 @@
     "exam": "Cambridge B1 Preliminary",
     "part": "Part 3 · Discussion",
     "task": "Collaborative task",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 120,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1676,11 +1333,6 @@
     "exam": "Cambridge B2 First",
     "part": "Part 2 · Long turn",
     "task": "Compare two photographs",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1699,11 +1351,6 @@
     "exam": "Cambridge B2 First",
     "part": "Part 4 · Discussion",
     "task": "Discussion on the topic",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1722,11 +1369,6 @@
     "exam": "TOEFL iBT",
     "part": "Speaking Task 3 · Read–Listen–Speak",
     "task": "Academic concept summary",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1745,10 +1387,6 @@
     "exam": "TOEFL iBT",
     "part": "Speaking Task 4 · Listen–Speak",
     "task": "Lecture summary",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1767,10 +1405,6 @@
     "exam": "C1 Advanced (CAE)",
     "part": "Part 1 · Interview",
     "task": "Personal interview",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1789,10 +1423,6 @@
     "exam": "C2 Proficiency (CPE)",
     "part": "Part 1 · Interview",
     "task": "Personal interview",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1811,10 +1441,6 @@
     "exam": "C2 Proficiency (CPE)",
     "part": "Part 2 · Collaborative task",
     "task": "Collaborative decision with abstract prompt",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 120,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1833,10 +1459,6 @@
     "exam": "Trinity ISE III",
     "part": "Topic task",
     "task": "Interactive topic discussion",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 180,
     "follow_ups": [
@@ -1855,10 +1477,6 @@
     "exam": "Trinity ISE IV",
     "part": "Conversation task",
     "task": "Extended abstract conversation",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 180,
     "follow_ups": [
@@ -1877,10 +1495,6 @@
     "exam": "ECPE",
     "part": "Part 2 · Presentation with options",
     "task": "Structured presentation",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 120,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1899,10 +1513,6 @@
     "exam": "ECPE",
     "part": "Part 3 · Extended discussion",
     "task": "Extended discussion",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 120,
     "follow_ups": [
@@ -1920,12 +1530,6 @@
     "track": "general",
     "task": "Compare two everyday things",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -1943,12 +1547,6 @@
     "track": "general",
     "task": "Interview someone about their day",
     "activity": "interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
@@ -1966,11 +1564,6 @@
     "track": "general",
     "task": "Play a difficult conversation",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -1988,10 +1581,6 @@
     "track": "general",
     "task": "Compare two arguments",
     "activity": "compare",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2009,12 +1598,6 @@
     "task": "My morning",
     "topic": "My morning",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2032,12 +1615,6 @@
     "task": "Two shops",
     "topic": "Two shops",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2055,12 +1632,6 @@
     "task": "Weekend plan",
     "activity": "plan",
     "topic": "Weekend plan",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2078,11 +1649,6 @@
     "task": "A small proposal",
     "activity": "present",
     "topic": "A small proposal",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2100,11 +1666,6 @@
     "task": "Tourism limits",
     "activity": "discuss",
     "topic": "Tourism limits",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2122,12 +1683,6 @@
     "exam": "Cambridge Pre A1 Starters",
     "part": "Part 1 · Scene picture",
     "task": "Scene description",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2145,12 +1700,6 @@
     "exam": "Cambridge A1 Movers",
     "part": "Part 3 · Odd one out",
     "task": "Odd one out",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2168,12 +1717,6 @@
     "exam": "Trinity ISE Foundation",
     "part": "Conversation task",
     "task": "Personal conversation",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2191,12 +1734,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 1 · Interview",
     "task": "Interview",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2214,12 +1751,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 2 · Discussion",
     "task": "Discussion",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2237,12 +1768,6 @@
     "exam": "Trinity ISE I",
     "part": "Topic task",
     "task": "Topic talk",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2260,12 +1785,6 @@
     "exam": "Cambridge B1 Preliminary",
     "part": "Part 2 · Extended turn",
     "task": "Extended turn",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2283,12 +1802,6 @@
     "exam": "Cambridge B2 First",
     "part": "Part 3 · Collaborative task",
     "task": "Collaborative task",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2306,12 +1819,6 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Structured argument",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2329,11 +1836,6 @@
     "exam": "C1 Advanced (CAE)",
     "part": "Part 3 · Collaborative task",
     "task": "Collaborative task",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2351,11 +1853,6 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Abstract discussion",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2373,11 +1870,6 @@
     "exam": "TOEFL iBT",
     "part": "Speaking Task 1 · Independent",
     "task": "Independent response",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2395,12 +1887,6 @@
     "track": "general",
     "task": "Name and describe",
     "activity": "identify",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2418,12 +1904,6 @@
     "track": "general",
     "task": "Talk about food",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2441,12 +1921,6 @@
     "track": "general",
     "task": "Compare two things",
     "activity": "compare",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2464,12 +1938,6 @@
     "track": "general",
     "task": "Solve a small problem",
     "activity": "problem-solving",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2487,12 +1955,6 @@
     "track": "general",
     "task": "Explain a process",
     "activity": "present",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2510,12 +1972,6 @@
     "track": "general",
     "task": "Discuss an everyday question",
     "activity": "discuss",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2533,11 +1989,6 @@
     "track": "general",
     "task": "Analyse an idea",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2555,11 +2006,6 @@
     "track": "general",
     "task": "Take a position",
     "activity": "discuss",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2577,12 +2023,6 @@
     "exam": "Cambridge Pre A1 Starters",
     "part": "Part 2 · Object cards",
     "task": "Picture description",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2600,12 +2040,6 @@
     "exam": "Cambridge A1 Movers",
     "part": "Part 1 · Find the differences",
     "task": "Spotting differences",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2623,12 +2057,6 @@
     "exam": "Cambridge A1 Movers",
     "part": "Part 4 · Personal questions",
     "task": "Describing a person",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2646,12 +2074,6 @@
     "track": "general",
     "task": "Tell a story",
     "activity": "narrate",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
@@ -2669,12 +2091,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 1 · Interview",
     "task": "Talking about experiences",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2692,12 +2108,6 @@
     "exam": "Cambridge A2 Key",
     "part": "Part 2 · Discussion",
     "task": "Making a choice",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2715,12 +2125,6 @@
     "exam": "Trinity ISE I",
     "part": "Topic task",
     "task": "Describing a place",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2738,12 +2142,6 @@
     "track": "general",
     "task": "Describe a place",
     "activity": "describe",
-    "audience": [
-      "young",
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
@@ -2761,11 +2159,6 @@
     "exam": "Cambridge B1 Preliminary",
     "part": "Part 2 · Extended turn",
     "task": "Photo comparison",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2783,11 +2176,6 @@
     "exam": "Cambridge B2 First",
     "part": "Part 4 · Discussion",
     "task": "Weighing an argument",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2805,11 +2193,6 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Explaining causes and effects",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
@@ -2827,11 +2210,6 @@
     "track": "general",
     "task": "Analyse an advert",
     "activity": "analyse",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2849,11 +2227,6 @@
     "track": "general",
     "task": "Return a faulty item",
     "activity": "role-play",
-    "audience": [
-      "teen",
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
@@ -2871,10 +2244,6 @@
     "exam": "C1 Advanced (CAE)",
     "part": "Part 3 · Collaborative task",
     "task": "Collaborative problem-solving",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2892,10 +2261,6 @@
     "exam": "C2 Proficiency (CPE)",
     "part": "Part 3 · Long turn and follow-up",
     "task": "Evaluating a proposition",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2913,10 +2278,6 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Structured argument",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2934,10 +2295,6 @@
     "track": "general",
     "task": "Argue a case",
     "activity": "present",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
@@ -2955,10 +2312,6 @@
     "track": "general",
     "task": "Discuss objectivity",
     "activity": "discuss",
-    "audience": [
-      "adult",
-      "senior"
-    ],
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [

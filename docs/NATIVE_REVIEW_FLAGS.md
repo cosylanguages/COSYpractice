@@ -4,8 +4,9 @@ Reviewed: 2026-11-30
 
 Scope: all 14 languages in `data/daily/<lang>/speaking.json` and
 `writing.json` (1,000+ curated cards). The review checks structure, level fit,
-self-containedness, audience tags, duplicates and consistency between
-languages. It does **not** certify idiom, register, naturalness or cultural
+self-containedness, duplicates and consistency between languages. Audience
+tags no longer exist: the site is adults-only, so every card serves the same
+audience. It does **not** certify idiom, register, naturalness or cultural
 fit — that is what the native-speaker pass is for.
 
 ## What is already healthy
@@ -41,8 +42,8 @@ Fixed in this pass:
   self-introduction and documentary-review pairs are differentiated. No two
   curated cards in a user-facing band share the same prompt or the same three
   follow-ups.
-- **P6 — audience tags.** The 19 B1-B2 cards listed below no longer carry the
-  `young` tag; they stay available to teens, adults and seniors.
+- **P6 — audience tags.** The audience field was removed from every card when
+  the site became adults-only; cards are written for adults.
 - **P7 — Armenian typo.** `hy:writing:wx10` now reads "իրը".
 - **Validator.** `scripts/validate-daily-prompts.js` now rejects two cards in
   the same reachable band sharing a follow-up trio, and rejects prompts that
@@ -332,9 +333,8 @@ ceiling; for Russian it was exposed.
 - Russian: `ru:writing:wx16` (remote work), `ru:writing:wgx17` (bin
   collection).
 
-Fixed in the first pass: `young` was removed from these 19 cards. They remain
-available to teens, adults and seniors. Rewriting them to a school context is
-still an option if a young-learner version is wanted later.
+These 19 cards are ordinary adult prompts: the site has one audience, so no
+card carries an age tag.
 
 ## P7 — language-specific notes
 
