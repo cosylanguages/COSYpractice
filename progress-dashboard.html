@@ -200,7 +200,9 @@
             store.reset(); load();
         });
 
-        document.addEventListener('cosyI18nReady', function () { if (lastData) render(lastData); else load(); });
+        ['cosyI18nReady', 'cosyLanguageChanged'].forEach(function (ev) {
+            document.addEventListener(ev, function () { if (lastData) render(lastData); else load(); });
+        });
         load();
     })();
     </script>

@@ -240,13 +240,15 @@
         });
     }
 
-    document.addEventListener('cosyI18nReady', function () {
-        if (!lastUnitData) return;
-        deck.innerHTML = '';
-        score = 0;
-        total = 0;
-        leadIn.hidden = true;
-        renderUnit(lastUnitData);
+    ['cosyI18nReady', 'cosyLanguageChanged'].forEach(function (ev) {
+        document.addEventListener(ev, function () {
+            if (!lastUnitData) return;
+            deck.innerHTML = '';
+            score = 0;
+            total = 0;
+            leadIn.hidden = true;
+            renderUnit(lastUnitData);
+        });
     });
 
     restartBtn.addEventListener('click', function (e) {
