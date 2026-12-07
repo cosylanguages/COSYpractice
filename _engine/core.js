@@ -11,6 +11,10 @@
         return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0');
     }
 
+    function uiText(key, fallback) {
+        return (window.t && window.t(key)) || fallback;
+    }
+
     function playPracticeSound(type) {
         try {
             // Helper to get reaction sound URL
@@ -662,20 +666,20 @@
             const s = this.state;
 
             if (recentList) {
-                if (!s.history || s.history.length === 0) recentList.innerHTML = '<div class="info-card-empty">No sessions yet: start practising!</div>';
+                if (!s.history || s.history.length === 0) recentList.innerHTML = `<div class="info-card-empty">${(window.t && window.t('ui.no_sessions')) || 'No sessions yet: start practising!'}</div>`;
                 else recentList.innerHTML = s.history.map(session => `
                     <div class="recent-item">
                         <div class="ri-dot" style="background:var(--teal);"></div>
-                        <div class="ri-name">${session.lang.toUpperCase()} · ${session.cat}</div>
+                        <div class="ri-name">${session.lang.toUpperCase()} · ${window.COSY_I18N && window.COSY_I18N.catLabel ? window.COSY_I18N.catLabel(session.cat) : session.cat}</div>
                         <div class="ri-pts">+${session.pts} ✨</div>
                     </div>`).join('');
             }
             if (mistakeList) {
-                if (!s.mistakes || s.mistakes.length === 0) mistakeList.innerHTML = '<div class="info-card-empty">No mistakes saved yet: well done!</div>';
+                if (!s.mistakes || s.mistakes.length === 0) mistakeList.innerHTML = `<div class="info-card-empty">${(window.t && window.t('ui.no_mistakes')) || 'No mistakes saved yet: well done!'}</div>`;
                 else mistakeList.innerHTML = s.mistakes.slice(-5).reverse().map(m => `
                     <div class="mistake-item">
                         <div class="mi-word">${m.word}</div>
-                        <div class="mi-retry" onclick="window.cosyPractice.quickStart('${m.lang}', '${m.cat || 'vocab'}', '${m.level || 'all'}', '${m.theme || 'all'}')">retry</div>
+                        <div class="mi-retry" onclick="window.cosyPractice.quickStart('${m.lang}', '${m.cat || 'vocab'}', '${m.level || 'all'}', '${m.theme || 'all'}')">${(window.t && window.t('ui.retry_short')) || 'retry'}</div>
                     </div>`).join('');
             }
         },
@@ -813,7 +817,8 @@
             const comboWrap = document.getElementById('combo-wrap');
             if (comboWrap) comboWrap.style.display = 'none';
 
-            document.getElementById('pe-session-title').textContent = `${lang.toUpperCase()} · ${cat}${level !== 'all' ? ' · ' + level : ''}`;
+            const catLabel = window.COSY_I18N && window.COSY_I18N.catLabel ? window.COSY_I18N.catLabel(cat) : cat;
+            document.getElementById('pe-session-title').textContent = `${lang.toUpperCase()} · ${catLabel}${level !== 'all' ? ' · ' + level : ''}`;
             document.getElementById('score-count').textContent = '0';
             document.getElementById('streak-count').textContent = this.state.streak;
 
@@ -873,7 +878,7 @@
             const nextBtn = document.getElementById('pe-next');
             if (nextBtn) {
                 nextBtn.style.display = (form === 'type' || form === 'sc' || form === 'op' || form === 'np') ? 'inline-block' : 'none';
-                nextBtn.textContent = 'Next Word';
+                nextBtn.textContent = uiText('ui.next_word', 'Next Word');
             }
 
             const fb = document.getElementById('pe-fb');
@@ -1052,20 +1057,20 @@
             if (bridgeTitleEl && bridgeLinkEl) {
                 const themeKey = (sess.theme || '').toLowerCase();
                 if (themeKey.includes('mind') || themeKey.includes('psychology')) {
-                    bridgeTitleEl.textContent = "Take this to 'Mind Matters' Speaking Club 🧠";
-                    if (bridgeDescEl) bridgeDescEl.textContent = "Discuss psychology, human behavior, and emotions with C1/C2 peers!";
+                    bridgeTitleEl.textContent = uiText('ui.bridge_mind_title', "Take this to 'Mind Matters' Speaking Club 🧠");
+                    if (bridgeDescEl) bridgeDescEl.textContent = uiText('ui.bridge_mind_desc', "Discuss psychology, human behavior, and emotions with C1/C2 peers!");
                     bridgeLinkEl.href = "https://cosylanguages.github.io/COSYevents/";
                 } else if (themeKey.includes('society') || themeKey.includes('politics') || themeKey.includes('debate')) {
-                    bridgeTitleEl.textContent = "Take this to 'Debatable & Relatable' Club 🗣️";
-                    if (bridgeDescEl) bridgeDescEl.textContent = "Debate modern societal issues and perspectives in live small groups!";
+                    bridgeTitleEl.textContent = uiText('ui.bridge_debate_title', "Take this to 'Debatable & Relatable' Club 🗣️");
+                    if (bridgeDescEl) bridgeDescEl.textContent = uiText('ui.bridge_debate_desc', "Debate modern societal issues and perspectives in live small groups!");
                     bridgeLinkEl.href = "https://cosylanguages.github.io/COSYevents/";
                 } else if (themeKey.includes('science') || themeKey.includes('tech')) {
-                    bridgeTitleEl.textContent = "Take this to 'Keeping Up with Science' Club 🔬";
-                    if (bridgeDescEl) bridgeDescEl.textContent = "Explore breakthrough discoveries and tech trends in live discussions!";
+                    bridgeTitleEl.textContent = uiText('ui.bridge_science_title', "Take this to 'Keeping Up with Science' Club 🔬");
+                    if (bridgeDescEl) bridgeDescEl.textContent = uiText('ui.bridge_science_desc', "Explore breakthrough discoveries and tech trends in live discussions!");
                     bridgeLinkEl.href = "https://cosylanguages.github.io/COSYevents/";
                 } else {
-                    bridgeTitleEl.textContent = "Join a Live COSY Speaking Club Event 🎉";
-                    if (bridgeDescEl) bridgeDescEl.textContent = "Practice your new vocabulary in live A2–C2 conversations!";
+                    bridgeTitleEl.textContent = uiText('ui.join_club_title', "Join a Live COSY Speaking Club Event 🎉");
+                    if (bridgeDescEl) bridgeDescEl.textContent = uiText('ui.join_club_desc', "Practice your new vocabulary in live A2–C2 conversations!");
                     bridgeLinkEl.href = "https://cosylanguages.github.io/COSYevents/";
                 }
             }
@@ -1143,9 +1148,9 @@
             if (ruleHint) {
                 if (fb) {
                     fb.className = 'pe-feedback show ok';
-                    fb.innerHTML = `💡 <strong>Grammar Hint:</strong> ${ruleHint}`;
+                    fb.innerHTML = `${uiText('ui.grammar_hint_html', '💡 <strong>Grammar Hint:</strong>')} ${ruleHint}`;
                 }
-                showBottomFeedback(true, 'Grammar Rule Hint 💡', ruleHint);
+                showBottomFeedback(true, uiText('ui.grammar_rule_hint', 'Grammar Rule Hint 💡'), ruleHint);
             } else {
                 const answer = q?.ans || q?.item?.word || '';
                 if (!answer) return;
@@ -1157,7 +1162,7 @@
 
                 if (fb) {
                     fb.className = 'pe-feedback show ok';
-                    fb.innerHTML = `💡 Hint: ${hint}`;
+                    fb.innerHTML = `${uiText('ui.hint_prefix', '💡 Hint:')} ${hint}`;
                 }
             }
 
@@ -1211,7 +1216,7 @@
         }
         const timerEl = document.getElementById('speaking-timer');
         if (timerEl) {
-            timerEl.textContent = 'Tap mic to speak';
+            timerEl.textContent = uiText('ui.tap_mic', 'Tap mic to speak');
         }
         const submitBtn = document.getElementById('speaking-submit-btn');
         if (submitBtn) {
@@ -1251,7 +1256,7 @@
                 recordingSeconds = 0;
                 const timerEl = document.getElementById('speaking-timer');
                 if (timerEl) {
-                    timerEl.textContent = 'Recording: 0:00';
+                    timerEl.textContent = `${uiText('ui.recording', 'Recording')}: 0:00`;
                 }
                 recordingTimer = setInterval(() => {
                     recordingSeconds++;
@@ -1259,7 +1264,7 @@
                     const secs = recordingSeconds % 60;
                     const secsStr = secs < 10 ? '0' + secs : secs;
                     if (timerEl) {
-                        timerEl.textContent = `Recording: ${minutes}:${secsStr}`;
+                        timerEl.textContent = `${uiText('ui.recording', 'Recording')}: ${minutes}:${secsStr}`;
                     }
                     if (recordingSeconds >= 3) {
                         const submitBtn = document.getElementById('speaking-submit-btn');
@@ -1280,13 +1285,13 @@
                 }
                 const timerEl = document.getElementById('speaking-timer');
                 if (timerEl) {
-                    timerEl.textContent = 'Recording (simulated): 0:00';
+                    timerEl.textContent = `${uiText('ui.recording_simulated', 'Recording (simulated)')}: 0:00`;
                 }
                 recordingSeconds = 0;
                 recordingTimer = setInterval(() => {
                     recordingSeconds++;
                     if (timerEl) {
-                        timerEl.textContent = `Recording (simulated): 0:0${recordingSeconds}`;
+                        timerEl.textContent = `${uiText('ui.recording_simulated', 'Recording (simulated)')}: 0:0${recordingSeconds}`;
                     }
                     if (recordingSeconds >= 3) {
                         const submitBtn = document.getElementById('speaking-submit-btn');
@@ -1323,7 +1328,7 @@
 
         const timerEl = document.getElementById('speaking-timer');
         if (timerEl) {
-            timerEl.textContent = `Recorded successfully (${recordingSeconds}s)`;
+            timerEl.textContent = `${uiText('ui.recorded_success', 'Recorded successfully')} (${recordingSeconds}s)`;
         }
 
         const submitBtn = document.getElementById('speaking-submit-btn');
@@ -1453,7 +1458,7 @@
     window.cosySubmitAudioRecording = function() {
         window.cosyCleanupAudio();
         engine.awardPoints(15); // Bonus score for completing a speaking recording!
-        showBottomFeedback(true, 'Submission Successful! 🚀', '+15 PTS Perfect accent and speech rhythm matched.', 1500);
+        showBottomFeedback(true, uiText('ui.submission_success', 'Submission Successful! 🚀'), uiText('ui.submission_success_desc', '+15 PTS Perfect accent and speech rhythm matched.'), 1500);
     };
 
     engine.getSRSMap = getSRSMap;
@@ -1498,6 +1503,11 @@
 
     // Expose engine
     window.cosyPracticeEngine = engine;
+
+    ['cosyI18nReady', 'cosyLanguageChanged'].forEach(ev => document.addEventListener(ev, () => {
+        if (engine.populateRecentAndMistakes) engine.populateRecentAndMistakes();
+        if (engine.updateUI) engine.updateUI();
+    }));
 
     // Keep in-memory state in sync when the daily-challenge writer updates the
     // shared points/streak keys, so the next save does not clobber them.
@@ -1553,7 +1563,7 @@
             if (ruleHint) {
                 desc += `<br><span style="display:inline-block; margin-top:4px; font-weight:600; color:#047857;">💡 ${ruleHint}</span>`;
             }
-            showBottomFeedback(true, 'Correct!', desc, 2500);
+            showBottomFeedback(true, uiText('ui.correct', 'Correct!'), desc, 2500);
         } else {
             engine.recordMistake(q);
             if (fb) {
@@ -1561,11 +1571,11 @@
                 fb.innerHTML = '❌ Incorrect.' + (ruleHint ? `<br><small style="opacity:0.9;">💡 ${ruleHint}</small>` : '');
             }
             const correctOpt = q.opts ? q.opts[ans] : '';
-            let desc = correctOpt ? `Correct answer: ${correctOpt}` : '';
+            let desc = correctOpt ? `${uiText('ui.correct_answer', 'Correct answer:')} ${correctOpt}` : '';
             if (ruleHint) {
-                desc += `<br><span style="display:inline-block; margin-top:4px; font-weight:600; color:var(--coral);">💡 Rule: ${ruleHint}</span>`;
+                desc += `<br><span style="display:inline-block; margin-top:4px; font-weight:600; color:var(--coral);">💡 ${uiText('ui.rule', 'Rule:')} ${ruleHint}</span>`;
             }
-            showBottomFeedback(false, 'Incorrect', desc);
+            showBottomFeedback(false, uiText('ui.incorrect', 'Incorrect'), desc);
         }
     };
 
@@ -1603,19 +1613,19 @@
                 fb.className = 'pe-feedback show ok';
                 fb.innerHTML = '✅ Correct! +10 pts';
             }
-            showBottomFeedback(true, 'Correct!', '+10 PTS 🎉', 1200);
+            showBottomFeedback(true, uiText('ui.correct', 'Correct!'), uiText('ui.plus_10_pts', '+10 PTS 🎉'), 1200);
         } else {
             engine.recordMistake(q);
             if (fb) {
                 fb.className = 'pe-feedback show bad';
                 fb.innerHTML = '❌ Incorrect.';
             }
-            let desc = `Correct answer: ${q.ans ? 'True' : 'False'}`;
+            let desc = `${uiText('ui.correct_answer', 'Correct answer:')} ${q.ans ? uiText('ui.true', 'True') : uiText('ui.false', 'False')}`;
             const ruleHint = q.ruleHint || q.item?.ruleHint || q.item?.usage_hint || q.item?.grammar_note;
             if (ruleHint) {
-                desc += `<br><span style="display:inline-block; margin-top:4px; font-weight:600; color:var(--coral);">💡 Rule: ${ruleHint}</span>`;
+                desc += `<br><span style="display:inline-block; margin-top:4px; font-weight:600; color:var(--coral);">💡 ${uiText('ui.rule', 'Rule:')} ${ruleHint}</span>`;
             }
-            showBottomFeedback(false, 'Incorrect', desc);
+            showBottomFeedback(false, uiText('ui.incorrect', 'Incorrect'), desc);
         }
     };
 
@@ -1645,7 +1655,7 @@
                 fb.className = 'pe-feedback show ok';
                 fb.innerHTML = '✅ Correct! +10 pts';
             }
-            showBottomFeedback(true, 'Correct!', '+10 PTS 🎉');
+            showBottomFeedback(true, uiText('ui.correct', 'Correct!'), uiText('ui.plus_10_pts', '+10 PTS 🎉'));
         } else {
             engine.recordMistake(q);
             inp.classList.add('wrong');
@@ -1656,7 +1666,7 @@
                 fb.className = 'pe-feedback show bad';
                 fb.innerHTML = '❌ Answer: ' + correctAnswer;
             }
-            showBottomFeedback(false, 'Incorrect', `Correct answer: ${correctAnswer}`);
+            showBottomFeedback(false, uiText('ui.incorrect', 'Incorrect'), `${uiText('ui.correct_answer', 'Correct answer:')} ${correctAnswer}`);
         }
     };
 
@@ -1705,7 +1715,7 @@
                 fb.className = 'pe-feedback show ok';
                 fb.innerHTML = '✅ Correct! +10 pts';
             }
-            showBottomFeedback(true, 'Correct!', '+10 PTS 🎉', 600);
+            showBottomFeedback(true, uiText('ui.correct', 'Correct!'), uiText('ui.plus_10_pts', '+10 PTS 🎉'), 600);
         } else {
             engine.recordMistake(q);
             if (!isReduced) {
@@ -1715,7 +1725,7 @@
                 fb.className = 'pe-feedback show bad';
                 fb.innerHTML = '❌ Incorrect.';
             }
-            showBottomFeedback(false, 'Incorrect', `Correct answer: ${q.ans}`, 600);
+            showBottomFeedback(false, uiText('ui.incorrect', 'Incorrect'), `${uiText('ui.correct_answer', 'Correct answer:')} ${q.ans}`, 600);
         }
     };
 
@@ -1795,7 +1805,7 @@
 
                 if (engine.mpMatchedCount === 4) {
                     engine.awardPoints(10);
-                    showBottomFeedback(true, 'Match Complete!', '+10 PTS 🎉 All pairs matched successfully.', 1500);
+                    showBottomFeedback(true, uiText('ui.match_complete', 'Match Complete!'), uiText('ui.match_complete_desc', '+10 PTS 🎉 All pairs matched successfully.'), 1500);
                 }
             } else {
                 // Incorrect Match!

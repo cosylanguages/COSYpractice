@@ -122,13 +122,24 @@
         rendered = true;
         const promptEl = document.getElementById('speakingPrompt');
 
-        // data files first (learner's language); the English bank below is the fallback
+        // data files first (learner's language); English UI may fall back to the English bank
         const source = window.COSY_DailySource;
         const flat = source && dailyData && dailyCtx ? source.buildChallenge(dailyCtx.category, dailyData, currentLevel, dailyCtx.dayOfYear, dailyCtx.pickIdx) : null;
         if (flat) { renderFlatChallenge(flat); return; }
 
-        if (!currentChallenge || !currentChallenge.levels || !currentChallenge.levels[currentLevel]) {
+        const uiLang = (window.COSY_I18N && window.COSY_I18N.currentLang) || 'en';
+        if (uiLang !== 'en' || !currentChallenge || !currentChallenge.levels || !currentChallenge.levels[currentLevel]) {
+            const cat = dailyCtx ? dailyCtx.category : 'speaking';
+            document.getElementById('typeBadge').textContent = label('daily.cat.' + cat, cat);
+            document.getElementById('cardNum').textContent = dailyCtx ? '#' + dailyCtx.dayOfYear : '';
+            document.getElementById('challengeTitle').textContent = label('daily.title.' + cat, '');
+            document.getElementById('challengeSubtitle').textContent = label('daily.subtitle.' + cat, '');
             if (promptEl) promptEl.textContent = label('daily.prompt_unavailable', "Today's prompt is unavailable right now. Try again in a moment.");
+            document.getElementById('speakingTip').textContent = '💡 ' + label('daily.tip.label', 'Tip') + ': ' + label('daily.tip.' + cat, '');
+            document.getElementById('microLabel').textContent = label('ui.micro_task_4917', 'Micro-task');
+            document.getElementById('microTitle').textContent = label('daily.micro.' + cat + '.title', '');
+            document.getElementById('microInstruction').textContent = label('daily.micro.' + cat + '.instruction', '');
+            document.getElementById('microExample').textContent = '';
             return;
         }
 

@@ -73,7 +73,7 @@
         <p class="pg-sub" id="pg-sub" data-i18n="progress_loading">Loading course progress…</p>
 
         <div class="pg-toolbar">
-            <span class="pg-streak" id="pg-streak">🔥 0 day streak</span>
+            <span class="pg-streak" id="pg-streak">🔥</span>
             <button type="button" class="btn btn-secondary" id="pg-reset" data-i18n="progress_reset">Reset progress</button>
         </div>
 
@@ -102,7 +102,13 @@
         }
         function courseLabel(course) { return tr('course_' + course, course); }
 
-        function fail(msg) { console.error('[Progress]', msg); errEl.textContent = tr('progress_error', 'Could not load curriculum stats'); errEl.hidden = false; subEl.textContent = tr('progress_error', 'Could not load curriculum stats'); }
+        function fail(msg) {
+            console.error('[Progress]', msg);
+            if (lastData) return;
+            errEl.textContent = tr('progress_error', 'Could not load curriculum stats');
+            errEl.hidden = false;
+            subEl.textContent = tr('progress_error', 'Could not load curriculum stats');
+        }
 
         function renderStreak() {
             var s = store.getStreakInfo();
@@ -111,6 +117,7 @@
 
         function render(data) {
             lastData = data;
+            errEl.hidden = true;
             subEl.textContent = tr('progress_rule', "Level-up rule: ≥80% of a level's practice items reviewed AND average mastery ≥3 (mature).");
             coursesEl.innerHTML = '';
             var courses = (data && data.courses) ? data.courses : {};

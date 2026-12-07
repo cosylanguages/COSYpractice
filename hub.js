@@ -26,7 +26,7 @@
 
     function allLabel(label) {
         const short = window.t && window.t('theme_all_short');
-        return short ? `${short} : ${label}` : `All ${label}`;
+        return short ? `${short} ${label}` : `All ${label}`;
     }
 
     function updateThemeLabel() {
@@ -459,6 +459,7 @@
             updateSubThemes();
             updateHandoffLinks();
             refreshCategoryCounts();
+            renderThemeProgressTrackers();
             return;
         }
 
@@ -610,7 +611,7 @@
 
             if (startBtn) {
                 startBtn.disabled = true;
-                startBtn.textContent = 'Loading... ⏳';
+                startBtn.textContent = (window.t && window.t('ui.loading')) || 'Loading... ⏳';
             }
 
             try {
@@ -622,7 +623,7 @@
             } finally {
                 if (startBtn) {
                     startBtn.disabled = false;
-                    startBtn.textContent = 'Start Practice 🚀';
+                    startBtn.textContent = (window.t && window.t('ui.start_practice')) || 'Start Practice 🚀';
                 }
             }
 
@@ -711,7 +712,8 @@
         startMistakeReview() {
             const engine = window.cosyPracticeEngine;
             if (!engine || !engine.state.mistakes || engine.state.mistakes.length === 0) {
-                const msg = "No mistakes saved yet: well done! Practice new themes to test your skills. 🌟";
+                const msg = (window.t && window.t('ui.no_mistakes_review'))
+                    || "No mistakes saved yet: well done! Practice new themes to test your skills. 🌟";
                 if (window.COSY && window.COSY.showToast) window.COSY.showToast(msg, false);
                 else alert(msg);
                 return;
@@ -874,6 +876,7 @@
     function initSetupUI() {
         ['cosyI18nReady', 'cosyLanguageChanged'].forEach(ev => document.addEventListener(ev, () => {
             try { updateThemes(); } catch (e) { /* setup not ready */ }
+            try { renderThemeProgressTrackers(); } catch (e) { /* setup not ready */ }
             refreshMoreLangAria();
         }));
         // Render progress trackers

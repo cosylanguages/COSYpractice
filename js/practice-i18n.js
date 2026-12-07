@@ -86,7 +86,13 @@
       .then(function (d) { dict = d; current = lang; document.documentElement.lang = lang; apply(); watch(); done && done(); });
   }
 
-  window.COSY_I18N = { get currentLang() { return current; } };
+  window.COSY_I18N = {
+    get currentLang() { return current; },
+    catLabel: function (cat) {
+      var key = String(cat || '').toLowerCase().replace(/[\s_]+/g, '-');
+      return (dict._cats && dict._cats[key]) || cat;
+    }
+  };
 
   function init() { load(detect(), function () { document.dispatchEvent(new CustomEvent('cosyI18nReady', { detail: { lang: current } })); }); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
