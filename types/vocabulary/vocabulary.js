@@ -213,6 +213,12 @@
         }
     };
 
+    window.cosyGetGrammarThemes = function (lang) {
+        const key = (lang || 'en').toUpperCase();
+        const items = (QUESTIONS[key] && QUESTIONS[key].Grammar) || [];
+        return [...new Set(items.map(item => item.theme).filter(Boolean))];
+    };
+
     function getQuestions(lang, catInput, level, theme, subTheme) {
         const langKey = (lang || 'EN').toUpperCase();
         const cat = (catInput === 'vocab' || catInput === 'vocabulary' || catInput === 'Vocabulary') ? 'Vocabulary'
@@ -256,8 +262,8 @@
 
             // Curated grammar items: English and French confusion-pair banks bundled with practice.
             const pairsData = isFrench ? window.COSY_FRENCH_GRAMMAR_CONFUSION_PAIRS
-                : isGreek ? null
-                : window.COSY_GRAMMAR_CONFUSION_PAIRS;
+                : (langKey === 'EN') ? window.COSY_GRAMMAR_CONFUSION_PAIRS
+                : null;
 
             if (modularItems.length === 0 && pairsData) {
                 if (normLvl !== 'all' && pairsData[normLvl]) {

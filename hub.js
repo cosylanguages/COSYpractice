@@ -350,17 +350,21 @@
                 return;
             }
 
-            themeSelect.innerHTML = '<option value="all">All Grammar Categories</option>';
+            themeSelect.innerHTML = '<option value="all">' + ((window.t && window.t('grammar_all_categories')) || 'All Grammar Categories') + '</option>';
 
-            const pairsData = window.COSY_GRAMMAR_CONFUSION_PAIRS || {};
+            const pairsData = selectedLang === 'fr' ? (window.COSY_FRENCH_GRAMMAR_CONFUSION_PAIRS || {})
+                : selectedLang === 'en' ? (window.COSY_GRAMMAR_CONFUSION_PAIRS || {})
+                : null;
             let availablePairs = [];
 
-            if (normLvl !== 'all' && pairsData[normLvl]) {
-                availablePairs = pairsData[normLvl];
-            } else {
-                Object.values(pairsData).forEach(arr => {
-                    availablePairs.push(...arr);
-                });
+            if (pairsData) {
+                if (normLvl !== 'all' && pairsData[normLvl]) {
+                    availablePairs = pairsData[normLvl];
+                } else {
+                    Object.values(pairsData).forEach(arr => {
+                        availablePairs.push(...arr);
+                    });
+                }
             }
 
             if (availablePairs.length > 0) {
@@ -374,19 +378,12 @@
                         themeSelect.appendChild(opt);
                     }
                 });
-            } else if (window.COSY_GRAMMAR_TOPICS) {
-                let topicsList = [];
-                if (normLvl !== 'all' && window.COSY_GRAMMAR_TOPICS[normLvl]) {
-                    topicsList = window.COSY_GRAMMAR_TOPICS[normLvl];
-                } else {
-                    Object.values(window.COSY_GRAMMAR_TOPICS).forEach(arr => {
-                        topicsList.push(...arr);
-                    });
-                }
-                topicsList.forEach(t => {
+            } else {
+                const themes = window.cosyGetGrammarThemes ? window.cosyGetGrammarThemes(selectedLang) : [];
+                themes.forEach(t => {
                     const opt = document.createElement('option');
                     opt.value = t;
-                    opt.textContent = t.replace(/-/g, ' ');
+                    opt.textContent = themeLabel(t);
                     themeSelect.appendChild(opt);
                 });
             }
@@ -776,11 +773,33 @@
         let categoryItems = [];
 
         if (selectedCat === 'grammar') {
-            const grammarPairs = window.COSY_GRAMMAR_CONFUSION_PAIRS || {};
-            if (normLvl !== 'all' && grammarPairs[normLvl]) {
-                categoryItems = grammarPairs[normLvl];
+            const grammarPairs = selectedLang === 'fr' ? (window.COSY_FRENCH_GRAMMAR_CONFUSION_PAIRS || {})
+                : selectedLang === 'en' ? (window.COSY_GRAMMAR_CONFUSION_PAIRS || {})
+                : null;
+            if (grammarPairs) {
+                if (normLvl !== 'all' && grammarPairs[normLvl]) {
+                    categoryItems = grammarPairs[normLvl];
+                } else {
+                    Object.values(grammarPairs).forEach(arr => categoryItems.push(...arr));
+                }
             } else {
-                Object.values(grammarPairs).forEach(arr => categoryItems.push(...arr));
+                const themes = window.cosyGetGrammarThemes ? window.cosyGetGrammarThemes(selectedLang) : [];
+                listEl.innerHTML = themes.map(theme => {
+                    const progress = mastery[theme] || 0;
+                    const progressColor = progress < 30 ? 'var(--coral)' : progress < 70 ? 'var(--gold)' : 'var(--teal)';
+                    return `
+                        <div class="progress-tracker-row" style="cursor: pointer;" onclick="window.cosyPractice.quickStart('${selectedLang}', '${selectedCat}', '${normLvl}', '${theme}')">
+                            <div class="progress-tracker-info">
+                                <span class="tracker-theme-name">${themeLabel(theme)}</span>
+                                <span class="tracker-theme-val" style="color: ${progressColor}">${progress}%</span>
+                            </div>
+                            <div class="tracker-progress-bg">
+                                <div class="tracker-progress-bar" style="width: ${progress}%; background: ${progressColor};"></div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+                return;
             }
         }
 
@@ -954,6 +973,16 @@
         if (window.COSY_GRAMMAR_CONFUSION_PAIRS) {
             const allPairs = Object.values(window.COSY_GRAMMAR_CONFUSION_PAIRS).flat().map(p => p.id.toLowerCase());
             if (allPairs.includes(lower) || allPairs.includes(normHyphen) || allPairs.includes(normUnderscore)) return true;
+        }
+
+        if (window.COSY_FRENCH_GRAMMAR_CONFUSION_PAIRS) {
+            const allPairs = Object.values(window.COSY_FRENCH_GRAMMAR_CONFUSION_PAIRS).flat().map(p => p.id.toLowerCase());
+            if (allPairs.includes(lower) || allPairs.includes(normHyphen) || allPairs.includes(normUnderscore)) return true;
+        }
+
+        if (window.cosyGetGrammarThemes) {
+            const langThemes = window.cosyGetGrammarThemes(selectedLang).map(t => t.toLowerCase());
+            if (langThemes.includes(lower) || langThemes.includes(normHyphen) || langThemes.includes(normUnderscore)) return true;
         }
 
         if (window.COSY_GRAMMAR_TOPICS) {
@@ -1135,13 +1164,16 @@
             if (lang === 'el' && window.COSY_GREEK_B1_LESSON_SETS && window.COSY_GREEK_B1_LESSON_SETS[theme]) {
                 match = { id: theme };
             } else {
-                const bank = (lang === 'fr') ? window.COSY_FRENCH_GRAMMAR_CONFUSION_PAIRS : window.COSY_GRAMMAR_CONFUSION_PAIRS;
+                const bank = (lang === 'fr') ? window.COSY_FRENCH_GRAMMAR_CONFUSION_PAIRS
+                    : (lang === 'en') ? window.COSY_GRAMMAR_CONFUSION_PAIRS
+                    : null;
                 const norm = v => String(v || '').toLowerCase().replace(/-/g, '_');
                 const wanted = norm(theme);
                 match = Object.values(bank || {}).flat().find(p => norm(p.id) === wanted || norm(p.label) === wanted);
             }
-            // A theme from another language's bank must not produce an empty session.
-            theme = match ? match.id : 'all';
+            // Keep a static theme from this language; otherwise a theme from another bank would empty the session.
+            const staticThemes = window.cosyGetGrammarThemes ? window.cosyGetGrammarThemes(lang) : [];
+            theme = match ? match.id : (staticThemes.indexOf(theme) >= 0 ? theme : 'all');
             subtheme = '';
         }
 
