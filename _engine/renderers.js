@@ -234,7 +234,7 @@
 
         renderType() {
             return `<div class="type-wrap">
-                <input class="type-input" id="type-in" placeholder="Type your answer..." onkeydown="if(event.key==='Enter')checkType()">
+                <input class="type-input" id="type-in" placeholder="${(window.t && window.t('ui.type_answer')) || 'Type your answer...'}" onkeydown="if(event.key==='Enter')checkType()">
                 <button class="btn-start" onclick="checkType()">Check</button>
             </div>`;
         },

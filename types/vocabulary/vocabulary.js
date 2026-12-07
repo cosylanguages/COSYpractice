@@ -379,6 +379,49 @@
         }
     }
 
+    function distractorValue(candidate, matchType) {
+        if (matchType === 'definition') {
+            return candidate.definitions?.[0]?.text || candidate.definition || candidate.subtext;
+        }
+        return candidate.word || candidate.topic || candidate.phrase;
+    }
+
+    function pickDistractors(item, pool, matchType, targetText, count) {
+        const targetKey = String(targetText || '').toLowerCase();
+        const targetIsPhrase = /\s/.test(String(targetText || '').trim());
+        const itemForm = item.form || item.pos;
+        const scored = [];
+
+        pool.forEach(candidate => {
+            if (candidate.id ? candidate.id === item.id : candidate === item) return;
+            const value = distractorValue(candidate, matchType);
+            if (!value || String(value).toLowerCase() === targetKey) return;
+
+            let score = Math.random() * 2;
+            const candidateForm = candidate.form || candidate.pos;
+            if (itemForm && candidateForm && itemForm === candidateForm) score += 12;
+            if (item.theme && candidate.theme && item.theme === candidate.theme) score += 5;
+            if (item.level && candidate.level && item.level === candidate.level) score += 2;
+            if (matchType !== 'definition') {
+                const candidateIsPhrase = /\s/.test(String(value).trim());
+                if (candidateIsPhrase !== targetIsPhrase) score -= 8;
+            }
+            scored.push({ value, score });
+        });
+
+        scored.sort((a, b) => b.score - a.score);
+        const seen = new Set([targetKey]);
+        const picked = [];
+        for (const candidate of scored) {
+            const key = String(candidate.value).toLowerCase();
+            if (seen.has(key)) continue;
+            seen.add(key);
+            picked.push(candidate.value);
+            if (picked.length === count) break;
+        }
+        return picked;
+    }
+
     function buildMCQuestion(item, pool) {
         let matchType = 'definition';
 
@@ -407,24 +450,10 @@
             qText = `"${itemWord}" = ?`;
         }
 
-        // Pull distractors
-        let distractors = [];
-        if (matchType === 'definition') {
-            distractors = pool
-                .filter(p => (p.id ? p.id !== item.id : p !== item))
-                .map(p => p.definitions?.[0]?.text || p.definition || p.subtext)
-                .filter(Boolean)
-                .sort(() => Math.random() - 0.5);
-        } else {
-            distractors = pool
-                .filter(p => (p.id ? p.id !== item.id : p !== item))
-                .map(p => p.word || p.topic || p.phrase)
-                .filter(Boolean)
-                .sort(() => Math.random() - 0.5);
-        }
-
-        distractors = [...new Set(distractors)].filter(d => d && d.toLowerCase() !== targetText.toLowerCase());
-        distractors = distractors.slice(0, 2);
+        // Prefer distractors that share the target's part of speech, theme and level.
+        // For synonym/antonym questions this keeps a single word from being offered
+        // next to an unrelated idiom or phrase.
+        let distractors = pickDistractors(item, pool, matchType, targetText, 2);
 
         const fallbackDefs = ['Alternative meaning or option', 'Related expression or concept'];
         const fallbackWords = ['Option B', 'Option C'];
@@ -956,7 +985,8 @@
                 errorMsg.classList.remove('error-banner-hidden');
                 errorMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
             } else {
-                const msg = "No exercises found for this combination. Try All Levels or a different theme.";
+                const msg = (window.t && window.t('ui.no_exercises_found_for_this_a7df'))
+                    || "No exercises found for this combination. Try All Levels or a different theme.";
                 if (window.COSY && window.COSY.showToast) {
                     window.COSY.showToast(msg, true);
                 } else {

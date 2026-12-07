@@ -21,6 +21,7 @@
     var params = new URLSearchParams(window.location.search);
     var lang = params.get('lang') || 'en';
     var unit = params.get('unit') || 'to-be';
+    if (unit === 'all') unit = 'to-be';
 
     var deck = document.getElementById('ccq-deck');
     var leadIn = document.getElementById('ccq-lead-in');

@@ -786,7 +786,8 @@
 
         startSession(lang, cat, level, theme, isChallenge, qs) {
             if (!qs || qs.length === 0) {
-                const msg = "No exercises found for this combination. Try 'All Themes' or a different level.";
+                const msg = (window.t && window.t('ui.no_exercises_found_for_this_a7df'))
+                    || "No exercises found for this combination. Try 'All Themes' or a different level.";
                 if (window.COSY && window.COSY.showToast) window.COSY.showToast(msg, true);
                 else alert(msg);
                 return;

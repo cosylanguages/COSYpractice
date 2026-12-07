@@ -3,6 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // Set the document language before deferred shared widgets (ecosystem strip,
+    // daily directory) render, so their labels follow the saved interface language.
+    (function () {
+      try {
+        var saved = (localStorage.getItem('cosy_ui_lang') || localStorage.getItem('cosy_last_language') || navigator.language || '').slice(0, 2).toLowerCase();
+        if (['en', 'fr', 'it', 'ru', 'el'].indexOf(saved) >= 0) document.documentElement.lang = saved;
+      } catch (e) {}
+    })();
+  </script>
   <title data-translate-key="practice_title">Free practice | COSYpractice</title>
   <meta name="description" content="Vocabulary, grammar and speaking exercises in 5 languages. A daily challenge, COSY points and streaks. Free, no account needed.">
   <link rel="canonical" href="https://cosylanguages.github.io/COSYpractice/">
@@ -143,7 +153,7 @@
   </section>
 
   <!-- Daily directory: link out to every repo's daily surface, keeping each element in its owner. -->
-  <div data-daily-directory data-compact="true" data-self="practice" data-lang="en"></div>
+  <div data-daily-directory data-compact="true" data-self="practice"></div>
 
   <!-- 1. Start a session -->
   <section id="setup-section" class="setup-panel setup-panel-spaced" aria-labelledby="setup-title">

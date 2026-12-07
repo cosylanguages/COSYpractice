@@ -36,6 +36,8 @@
  "ui.complete_challenge_50_xp_6f9b": "Завершить задание ⚔️",
  "ui.complete_today_s_special_tas_9350": "Выполните задание дня и получите бонусные очки!",
  "ui.concept_check_2734": "Проверка понимания 💡",
+ "ui.concept_check_english_only": "Проверка понимания доступна только на английском.",
+ "ui.type_answer": "Введите ответ…",
  "ui.continue_button": "Продолжить",
  "ui.correct_today_0ad3": "Верно сегодня",
  "ui.current_session_c620": "Текущее занятие",
@@ -112,7 +114,17 @@
   "No sessions yet: start practising!": "Занятий пока нет — начните практиковаться!",
   "No mistakes saved yet: well done!": "Ошибок пока нет — отлично!",
   "Join a Live COSY Speaking Club Event 🎉": "Присоединяйтесь к живому событию разговорного клуба COSY 🎉",
-  "Practice your new vocabulary in live A2–C2 conversations!": "Практикуйте новую лексику в живых разговорах уровней A2–C2!"
+  "Practice your new vocabulary in live A2–C2 conversations!": "Практикуйте новую лексику в живых разговорах уровней A2–C2!",
+  "All Rooms": "Все помещения",
+  "All rooms": "Все помещения",
+  "🌐 Other Languages...": "🌐 Другие языки…",
+  "Starter (A1)": "Начальный (A1)",
+  "Elementary (A2)": "Элементарный (A2)",
+  "Intermediate (B1)": "Средний (B1)",
+  "Upper-Intermediate (B2)": "Выше среднего (B2)",
+  "Advanced (C1)": "Продвинутый (C1)",
+  "Proficiency (C2)": "Свободный (C2)",
+  "Pronounce: \"": "Произнесите: \""
  },
  "_patterns": [
   [

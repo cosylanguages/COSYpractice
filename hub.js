@@ -269,6 +269,17 @@
     function updateThemes() {
         const themeSelect = document.getElementById('theme-filter');
         if (!themeSelect) return;
+
+        // Concept Check lessons only exist for English in COSYplatform.
+        const conceptPill = document.querySelector('.cat-pill[data-value="Concept-Check"]');
+        if (conceptPill) conceptPill.hidden = selectedLang !== 'en';
+        if (selectedLang !== 'en' && (selectedCat === 'concept-check' || selectedCat === 'concept_check')) {
+            selectedCat = 'vocab';
+            document.querySelectorAll('.cat-pill').forEach(p => {
+                p.classList.toggle('active', String(p.dataset.value || '').toLowerCase() === 'vocabulary');
+            });
+        }
+
         updateThemeLabel();
 
         if (selectedCat === 'concept-check' || selectedCat === 'concept_check') {
@@ -538,7 +549,8 @@
         }
 
         const currentVal = roomSelect.value;
-        roomSelect.innerHTML = '<option value="all">All Rooms</option>';
+        const allRooms = (window.t && window.t('ui.all_rooms_33cb')) || 'All Rooms';
+        roomSelect.innerHTML = '<option value="all">' + allRooms + '</option>';
         Array.from(rooms).sort().forEach(r => {
             const opt = document.createElement('option');
             opt.value = r;
@@ -635,7 +647,15 @@
             else selectLang(l);
 
             if (cat && (cat.toLowerCase().includes('concept') || cat.toLowerCase().includes('ccq'))) {
-                window.location.href = `types/concept-check/index.html?lang=${l}&unit=${theme || 'to-be'}`;
+                if (l !== 'en') {
+                    const msg = (window.t && window.t('ui.concept_check_english_only'))
+                        || 'Concept Check is available in English only.';
+                    if (window.COSY && window.COSY.showToast) window.COSY.showToast(msg, true);
+                    else alert(msg);
+                    return;
+                }
+                const unit = theme && theme !== 'all' ? theme : 'to-be';
+                window.location.href = `types/concept-check/index.html?lang=${l}&unit=${encodeURIComponent(unit)}`;
                 return;
             }
 

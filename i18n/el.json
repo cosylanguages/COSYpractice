@@ -36,6 +36,8 @@
  "ui.complete_challenge_50_xp_6f9b": "Ολοκλήρωση πρόκλησης ⚔️",
  "ui.complete_today_s_special_tas_9350": "Ολοκληρώστε τη σημερινή πρόκληση για μπόνους πόντους!",
  "ui.concept_check_2734": "Έλεγχος κατανόησης 💡",
+ "ui.concept_check_english_only": "Ο έλεγχος κατανόησης είναι διαθέσιμος μόνο στα αγγλικά.",
+ "ui.type_answer": "Γράψτε την απάντησή σας…",
  "ui.continue_button": "Συνέχεια",
  "ui.correct_today_0ad3": "Σωστές σήμερα",
  "ui.current_session_c620": "Τρέχουσα συνεδρία",
@@ -112,7 +114,17 @@
   "No sessions yet: start practising!": "Δεν υπάρχουν συνεδρίες ακόμη — ξεκινήστε!",
   "No mistakes saved yet: well done!": "Δεν υπάρχουν αποθηκευμένα λάθη — μπράβο!",
   "Join a Live COSY Speaking Club Event 🎉": "Συμμετάσχετε σε μια εκδήλωση της λέσχης συνομιλίας COSY 🎉",
-  "Practice your new vocabulary in live A2–C2 conversations!": "Εξασκηθείτε στο νέο λεξιλόγιο σε ζωντανές συζητήσεις A2–C2!"
+  "Practice your new vocabulary in live A2–C2 conversations!": "Εξασκηθείτε στο νέο λεξιλόγιο σε ζωντανές συζητήσεις A2–C2!",
+  "All Rooms": "Όλοι οι χώροι",
+  "All rooms": "Όλοι οι χώροι",
+  "🌐 Other Languages...": "🌐 Άλλες γλώσσες…",
+  "Starter (A1)": "Αρχάριος (A1)",
+  "Elementary (A2)": "Στοιχειώδης (A2)",
+  "Intermediate (B1)": "Μέσος (B1)",
+  "Upper-Intermediate (B2)": "Άνω μέσος (B2)",
+  "Advanced (C1)": "Προχωρημένος (C1)",
+  "Proficiency (C2)": "Ευχέρεια (C2)",
+  "Pronounce: \"": "Προφέρετε: \""
  },
  "_patterns": [
   [

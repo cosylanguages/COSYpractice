@@ -36,6 +36,8 @@
  "ui.complete_challenge_50_xp_6f9b": "Terminer le défi ⚔️",
  "ui.complete_today_s_special_tas_9350": "Relevez le défi du jour pour gagner des points bonus !",
  "ui.concept_check_2734": "Vérification du sens 💡",
+ "ui.concept_check_english_only": "La vérification du sens est disponible en anglais uniquement.",
+ "ui.type_answer": "Écrivez votre réponse…",
  "ui.continue_button": "Continuer",
  "ui.correct_today_0ad3": "Réussites aujourd’hui",
  "ui.current_session_c620": "Séance en cours",
@@ -112,7 +114,17 @@
   "No sessions yet: start practising!": "Aucune séance pour l’instant : lancez-vous !",
   "No mistakes saved yet: well done!": "Aucune erreur enregistrée : bravo !",
   "Join a Live COSY Speaking Club Event 🎉": "Rejoignez un événement du club de conversation COSY 🎉",
-  "Practice your new vocabulary in live A2–C2 conversations!": "Pratiquez votre nouveau vocabulaire lors de conversations en direct A2–C2 !"
+  "Practice your new vocabulary in live A2–C2 conversations!": "Pratiquez votre nouveau vocabulaire lors de conversations en direct A2–C2 !",
+  "All Rooms": "Toutes les pièces",
+  "All rooms": "Toutes les pièces",
+  "🌐 Other Languages...": "🌐 Autres langues…",
+  "Starter (A1)": "Débutant (A1)",
+  "Elementary (A2)": "Élémentaire (A2)",
+  "Intermediate (B1)": "Intermédiaire (B1)",
+  "Upper-Intermediate (B2)": "Intermédiaire supérieur (B2)",
+  "Advanced (C1)": "Avancé (C1)",
+  "Proficiency (C2)": "Maîtrise (C2)",
+  "Pronounce: \"": "Prononcez : \""
  },
  "_patterns": [
   [
