@@ -33,18 +33,33 @@
 
     var score = 0;
     var total = 0;
+    var lastUnitData = null;
+
+    function tr(key, fallback) {
+        return (window.t && window.t(key)) || fallback;
+    }
+
+    function fmt(key, fallback, vars) {
+        var out = tr(key, fallback);
+        Object.keys(vars || {}).forEach(function (name) {
+            out = out.replace(new RegExp('\\{' + name + '\\}', 'g'), vars[name]);
+        });
+        return out;
+    }
 
     function fail(msg) {
+        if (msg) console.error('[CCQ]', msg);
+        var display = tr('ccq_error_connection', 'Could not load lesson data. Please check your connection and try again.');
         if (errorEl) {
-            errorEl.textContent = msg || 'Could not load lesson data. Please check your connection and try again.';
+            errorEl.textContent = display;
             errorEl.hidden = false;
         }
-        if (unitLabel) unitLabel.textContent = 'Could not load lesson';
+        if (unitLabel) unitLabel.textContent = tr('ccq_error_lesson', 'Could not load lesson');
         if (deck) {
             deck.innerHTML = '<div class="ccq-error-card" style="padding:1.5rem; text-align:center; background:rgba(196,82,42,0.08); border:1px solid rgba(196,82,42,0.3); border-radius:12px; margin-top:1rem;">' +
-                '<p style="margin:0 0 1rem 0; color:var(--ccq-bad-line,#c4522a); font-weight:600;">⚠️ Concept Check Unavailable</p>' +
-                '<p style="font-size:0.9rem; margin-bottom:1rem;">' + (msg || 'Unable to retrieve lesson questions.') + '</p>' +
-                '<button type="button" onclick="location.reload()" class="ccq-btn" style="cursor:pointer; padding:8px 16px;">Retry Loading 🔄</button>' +
+                '<p style="margin:0 0 1rem 0; color:var(--ccq-bad-line,#c4522a); font-weight:600;">' + tr('ccq_error_unavailable', '⚠️ Concept Check Unavailable') + '</p>' +
+                '<p style="font-size:0.9rem; margin-bottom:1rem;">' + tr('ccq_error_retrieve', 'Unable to retrieve lesson questions.') + '</p>' +
+                '<button type="button" onclick="location.reload()" class="ccq-btn" style="cursor:pointer; padding:8px 16px;">' + tr('ccq_error_retry', 'Retry Loading') + ' 🔄</button>' +
                 '</div>';
         }
     }
@@ -87,7 +102,7 @@
 
         var target = document.createElement('div');
         target.className = 'ccq-target';
-        target.textContent = 'Target: ' + targetText;
+        target.textContent = fmt('ccq_target', 'Target: {target}', { target: targetText });
         card.appendChild(target);
 
         var q = document.createElement('p');
@@ -108,14 +123,14 @@
         function markCorrect() {
             card.classList.add('is-correct');
             feedback.classList.add('ok');
-            feedback.innerHTML = '✓ Correct. <b>' + answer + '</b>';
+            feedback.innerHTML = fmt('ccq_correct', '✓ Correct. <b>{answer}</b>', { answer: answer });
             score++;
             updateScore();
         }
         function markWrong(chosen) {
             card.classList.add('is-wrong');
             feedback.classList.add('no');
-            feedback.innerHTML = '✗ Not quite. Expected: <b>' + answer + '</b>';
+            feedback.innerHTML = fmt('ccq_not_quite', '✗ Not quite. Expected: <b>{answer}</b>', { answer: answer });
             updateScore();
         }
 
@@ -125,7 +140,7 @@
                 btn.type = 'button';
                 btn.className = 'ccq-btn';
                 btn.setAttribute('data-pick', pick);
-                btn.textContent = pick === 'yes' ? '✓ Yes' : '✗ No';
+                btn.textContent = pick === 'yes' ? tr('ccq_yes', '✓ Yes') : tr('ccq_no', '✗ No');
                 btn.addEventListener('click', function () {
                     if (answered) return;
                     answered = true;
@@ -145,13 +160,13 @@
             var input = document.createElement('input');
             input.type = 'text';
             input.className = 'ccq-btn';
-            input.setAttribute('placeholder', 'Type your answer…');
+            input.setAttribute('placeholder', tr('ccq_placeholder', 'Type your answer…'));
             input.style.flex = '1';
             input.style.minWidth = '160px';
             var submit = document.createElement('button');
             submit.type = 'button';
             submit.className = 'ccq-btn';
-            submit.textContent = 'Check';
+            submit.textContent = tr('ccq_check', 'Check');
             submit.addEventListener('click', function () {
                 if (answered) return;
                 answered = true;
@@ -177,15 +192,16 @@
     }
 
     function updateScore() {
-        scoreEl.textContent = 'Score: ' + score + ' / ' + total;
+        scoreEl.textContent = fmt('ccq_score', 'Score: {score} / {total}', { score: score, total: total });
     }
 
     function renderUnit(data) {
+        lastUnitData = data;
         if (!data) {
-            fail('Invalid unit lesson data received.');
+            fail(tr('ccq_error_invalid', 'Invalid unit lesson data received.'));
             return;
         }
-        unitLabel.textContent = (data.unitId || unit) + ' — Concept Check';
+        unitLabel.textContent = fmt('ccq_unit', '{unit} — Concept Check', { unit: data.unitId || unit });
         if (data.leadIn) {
             if (typeof data.leadIn === 'object') {
                 leadInText.textContent = data.leadIn.content || data.leadIn.title || '';
@@ -199,7 +215,7 @@
             total = ccqs.length;
             updateScore();
             if (!ccqs.length) {
-                deck.innerHTML = '<p class="ccq-error">No CCQs in this lesson yet.</p>';
+                deck.innerHTML = '<p class="ccq-error">' + tr('ccq_no_ccqs', 'No CCQs in this lesson yet.') + '</p>';
                 return;
             }
             ccqs.forEach(function (ccq, i) {
@@ -223,6 +239,15 @@
             fail(e.message);
         });
     }
+
+    document.addEventListener('cosyI18nReady', function () {
+        if (!lastUnitData) return;
+        deck.innerHTML = '';
+        score = 0;
+        total = 0;
+        leadIn.hidden = true;
+        renderUnit(lastUnitData);
+    });
 
     restartBtn.addEventListener('click', function (e) {
         e.preventDefault();

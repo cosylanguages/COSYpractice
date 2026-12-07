@@ -21,6 +21,10 @@
         return LEVEL_MAP[l] || (['a1', 'a2', 'b1', 'b2', 'c1', 'c2'].includes(l) ? l : 'a1');
     }
 
+    function tr(key, fallback) {
+        return (window.t && window.t(key)) || fallback;
+    }
+
     /* ══════════════════════════════════════
        QUESTION DATA (Static Fallbacks)
     ══════════════════════════════════════ */
@@ -807,13 +811,13 @@
                         });
 
                         if (selectedMode === 'emoji') {
-                            qText = "🧩 Match the words with their images";
+                            qText = tr('instruction_match_images', '🧩 Match the words with their images');
                         } else if (selectedMode === 'transcription') {
-                            qText = "🧩 Match the words with their pronunciation symbols";
+                            qText = tr('instruction_match_pronunciation', '🧩 Match the words with their pronunciation symbols');
                         } else if (selectedMode === 'antonym') {
-                            qText = "🧩 Match the words with their opposites (antonyms)";
+                            qText = tr('instruction_match_opposites', '🧩 Match the words with their opposites (antonyms)');
                         } else {
-                            qText = "🧩 Match the words with their definitions";
+                            qText = tr('instruction_match_definitions', '🧩 Match the words with their definitions');
                         }
 
                         ans = pairs;
@@ -860,7 +864,7 @@
                         if (!ex?.text) {
                             type = 'type';
                         } else {
-                            qText = `🧩 (${item.word})`;
+                            qText = `${tr('instruction_reorder', '🧩 Reorder the sentence:')} (${item.word})`;
                             ans = ex.text;
                         }
                     } else if (type === 'cloze') {
@@ -875,7 +879,7 @@
                         } else {
                             const regex = new RegExp(item.word, 'gi');
                             const sentenceWithBlank = ex.text.replace(regex, '[ ___ ]');
-                            qText = `Fill in the blank: ${sentenceWithBlank}`;
+                            qText = `${tr('instruction_fill_blank', 'Fill in the blank:')} ${sentenceWithBlank}`;
 
                             const distractors = pool
                                 .filter(p => p.id !== item.id && p.word)
@@ -904,7 +908,7 @@
                     }
 
                     if (!qText) {
-                        qText = `Practice: ${item.word}`;
+                        qText = `${tr('instruction_practice', 'Practice:')} ${item.word}`;
                     }
 
                     let morphologicalHint = null;

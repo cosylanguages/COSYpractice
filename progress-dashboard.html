@@ -3,14 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Progress by course | COSYpractice</title>
-    <meta name="description" content="Cross-course progress with CEFR level-up tracking, based on spaced-repetition mastery.">
+    <title data-translate-key="progress_title">Progress by course | COSYpractice</title>
+    <meta name="description" data-translate-key="progress_description" content="Cross-course progress with CEFR level-up tracking, based on spaced-repetition mastery.">
     <link rel="canonical" href="https://cosylanguages.github.io/COSYpractice/progress-dashboard.html">
-    <meta property="og:title" content="Progress by course | COSYpractice">
-    <meta property="og:description" content="Cross-course progress with CEFR level-up tracking, based on spaced-repetition mastery.">
+    <meta property="og:title" data-translate-key="progress_title" content="Progress by course | COSYpractice">
+    <meta property="og:description" data-translate-key="progress_description" content="Cross-course progress with CEFR level-up tracking, based on spaced-repetition mastery.">
     <meta property="og:url" content="https://cosylanguages.github.io/COSYpractice/progress-dashboard.html">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#FAF7F2">
+    <script>
+      (function () {
+        try {
+          var saved = (localStorage.getItem('cosy_ui_lang') || localStorage.getItem('cosy_last_language') || navigator.language || '').slice(0, 2).toLowerCase();
+          if (['en', 'fr', 'it', 'ru', 'el'].indexOf(saved) >= 0) document.documentElement.lang = saved;
+        } catch (e) {}
+      })();
+    </script>
     <link rel="icon" href="/COSYpractice/images/cosylanguages-192.png" type="image/png" sizes="192x192">
     <link rel="manifest" href="manifest.json">
     <script src="https://cosylanguages.github.io/COSYlanguages/shared/js/cosy-theme.js"></script>
@@ -56,22 +64,23 @@
   <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3">
 </head>
 <body class="pm">
-  <a href="#main" class="skip-link">Skip to Content</a>
+  <a href="#main" class="skip-link" data-i18n="progress_skip">Skip to Content</a>
 <div data-ecosystem-strip data-self="practice"></div>
 <nav id="cosy-nav" aria-label="COSY sites"></nav>
     <main class="pg-app" id="main" tabindex="-1">
-        <a href="index.html" class="pg-back">← Back to Practice</a>
-        <h1>📊 Cross-Course Progress</h1>
-        <p class="pg-sub" id="pg-sub">Loading course progress…</p>
+        <a href="index.html" class="pg-back" data-i18n="progress_back">← Back to Practice</a>
+        <h1 data-i18n="progress_heading">📊 Cross-Course Progress</h1>
+        <p class="pg-sub" id="pg-sub" data-i18n="progress_loading">Loading course progress…</p>
 
         <div class="pg-toolbar">
             <span class="pg-streak" id="pg-streak">🔥 0 day streak</span>
-            <button type="button" class="btn btn-secondary" id="pg-reset">Reset progress</button>
+            <button type="button" class="btn btn-secondary" id="pg-reset" data-i18n="progress_reset">Reset progress</button>
         </div>
 
         <div id="pg-courses"></div>
-        <p class="pg-error" id="pg-error" hidden></p>
+        <p class="pg-error" id="pg-error" data-i18n="progress_error" hidden></p>
     </main>
+    <script src="js/practice-i18n.js"></script>
     <script src="_engine/progress.js"></script>
     <script>
     (function () {
@@ -81,22 +90,34 @@
         var subEl = document.getElementById('pg-sub');
         var errEl = document.getElementById('pg-error');
         var streakEl = document.getElementById('pg-streak');
+        var lastData = null;
 
-        function fail(msg) { errEl.textContent = msg; errEl.hidden = false; subEl.textContent = 'Could not load curriculum stats'; }
+        function tr(key, fallback) { return (window.t && window.t(key)) || fallback; }
+        function fmt(key, fallback, vars) {
+            var out = tr(key, fallback);
+            Object.keys(vars || {}).forEach(function (name) {
+                out = out.replace(new RegExp('\\{' + name + '\\}', 'g'), vars[name]);
+            });
+            return out;
+        }
+        function courseLabel(course) { return tr('course_' + course, course); }
+
+        function fail(msg) { console.error('[Progress]', msg); errEl.textContent = tr('progress_error', 'Could not load curriculum stats'); errEl.hidden = false; subEl.textContent = tr('progress_error', 'Could not load curriculum stats'); }
 
         function renderStreak() {
             var s = store.getStreakInfo();
-            streakEl.textContent = '🔥 ' + s.streakDays + '-day streak · ' + s.todayCount + ' reviewed today';
+            streakEl.textContent = fmt('progress_streak', '🔥 {n}-day streak · {m} reviewed today', { n: s.streakDays, m: s.todayCount });
         }
 
         function render(data) {
-            subEl.textContent = 'Level-up rule: ≥80% of a level\'s practice items reviewed AND average mastery ≥3 (mature).';
+            lastData = data;
+            subEl.textContent = tr('progress_rule', "Level-up rule: ≥80% of a level's practice items reviewed AND average mastery ≥3 (mature).");
             coursesEl.innerHTML = '';
             var courses = (data && data.courses) ? data.courses : {};
             var grandReviewed = 0;
             Object.keys(courses).forEach(function (course) {
                 var wrap = document.createElement('section'); wrap.className = 'pg-course';
-                var h = document.createElement('h2'); h.textContent = course + ' course'; wrap.appendChild(h);
+                var h = document.createElement('h2'); h.textContent = fmt('progress_course', '{course} course', { course: courseLabel(course) }); wrap.appendChild(h);
                 courses[course].forEach(function (lv) {
                     var total = lv.total_items || lv.available_lessons || lv.authored_lessons || lv.lessons || 0;
                     var st = store.getLevelStatus(course, lv.level, total);
@@ -106,19 +127,19 @@
                     var name = document.createElement('span'); name.className = 'pg-level-name';
                     name.textContent = lv.level;
                     var badge = document.createElement('span');
-                    if (st.readyToLevelUp) { badge.className = 'pg-badge ready'; badge.textContent = '✓ Ready to level up'; }
-                    else if (st.reviewed > 0) { badge.className = 'pg-badge progress'; badge.textContent = 'In progress'; }
-                    else { badge.className = 'pg-badge locked'; badge.textContent = 'Not started'; }
+                    if (st.readyToLevelUp) { badge.className = 'pg-badge ready'; badge.textContent = tr('progress_ready', '✓ Ready to level up'); }
+                    else if (st.reviewed > 0) { badge.className = 'pg-badge progress'; badge.textContent = tr('progress_in_progress', 'In progress'); }
+                    else { badge.className = 'pg-badge locked'; badge.textContent = tr('progress_not_started', 'Not started'); }
                     top.appendChild(name); top.appendChild(badge);
                     var bar = document.createElement('div'); bar.className = 'pg-bar';
                     var fill = document.createElement('span'); fill.style.width = Math.min(100, st.reviewPct) + '%'; bar.appendChild(fill);
                     var meta = document.createElement('div'); meta.className = 'pg-meta';
-                    var parts = [st.reviewed + ' / ' + st.total + ' practice items reviewed'];
-                    if (lv.authored_lessons) parts.push(lv.authored_lessons + ' authored lessons');
-                    if (lv.draft_lessons) parts.push(lv.draft_lessons + ' drafts');
-                    if (lv.placeholder_lessons) parts.push(lv.placeholder_lessons + ' planned');
-                    parts.push('mastery ' + st.masteryAvg + '/5');
-                    parts.push(st.mature + ' mature');
+                    var parts = [fmt('progress_reviewed', '{n} / {total} practice items reviewed', { n: st.reviewed, total: st.total })];
+                    if (lv.authored_lessons) parts.push(fmt('progress_authored', '{n} authored lessons', { n: lv.authored_lessons }));
+                    if (lv.draft_lessons) parts.push(fmt('progress_drafts', '{n} drafts', { n: lv.draft_lessons }));
+                    if (lv.placeholder_lessons) parts.push(fmt('progress_planned', '{n} planned', { n: lv.placeholder_lessons }));
+                    parts.push(fmt('progress_mastery', 'mastery {n}/5', { n: st.masteryAvg }));
+                    parts.push(fmt('progress_mature', '{n} mature', { n: st.mature }));
                     meta.textContent = parts.join(' · ');
                     row.appendChild(top); row.appendChild(bar); row.appendChild(meta);
                     wrap.appendChild(row);
@@ -126,7 +147,7 @@
                 coursesEl.appendChild(wrap);
             });
             if (grandReviewed === 0) {
-                subEl.textContent += ' No practice recorded yet — start a session and it will appear here.';
+                subEl.textContent += tr('progress_no_practice', ' No practice recorded yet — start a session and it will appear here.');
             }
             renderStreak();
         }
@@ -175,10 +196,11 @@
         }
 
         document.getElementById('pg-reset').addEventListener('click', function () {
-            if (!confirm('Reset all saved progress? This cannot be undone.')) return;
+            if (!confirm(tr('progress_reset_confirm', 'Reset all saved progress? This cannot be undone.'))) return;
             store.reset(); load();
         });
 
+        document.addEventListener('cosyI18nReady', function () { if (lastData) render(lastData); else load(); });
         load();
     })();
     </script>

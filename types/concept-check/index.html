@@ -3,14 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Concept check | COSYpractice</title>
-    <meta name="description" content="Short yes/no and factual questions that check you understand the meaning, with no translation.">
+    <title data-translate-key="ccq_title">Concept check | COSYpractice</title>
+    <meta name="description" data-translate-key="ccq_description" content="Short yes/no and factual questions that check you understand the meaning, with no translation.">
     <link rel="canonical" href="https://cosylanguages.github.io/COSYpractice/types/concept-check/index.html">
-    <meta property="og:title" content="Concept check | COSYpractice">
-    <meta property="og:description" content="Short yes/no and factual questions that check you understand the meaning, with no translation.">
+    <meta property="og:title" data-translate-key="ccq_title" content="Concept check | COSYpractice">
+    <meta property="og:description" data-translate-key="ccq_description" content="Short yes/no and factual questions that check you understand the meaning, with no translation.">
     <meta property="og:url" content="https://cosylanguages.github.io/COSYpractice/types/concept-check/index.html">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#FAF7F2">
+    <script>
+      (function () {
+        try {
+          var saved = (localStorage.getItem('cosy_ui_lang') || localStorage.getItem('cosy_last_language') || navigator.language || '').slice(0, 2).toLowerCase();
+          if (['en', 'fr', 'it', 'ru', 'el'].indexOf(saved) >= 0) document.documentElement.lang = saved;
+        } catch (e) {}
+      })();
+    </script>
     <link rel="icon" href="/COSYpractice/images/cosylanguages-192.png" type="image/png" sizes="192x192">
     <script src="https://cosylanguages.github.io/COSYlanguages/shared/js/cosy-theme.js"></script>
     <link rel="stylesheet" href="../../css/core.css">
@@ -23,14 +31,14 @@
 <nav id="cosy-nav" aria-label="COSY sites"></nav>
         <main id="main-content" class="ccq-app">
         <header class="ccq-header">
-            <a href="../../index.html" class="ccq-back">← Back to Practice</a>
-            <h1>💡 Concept Check Practice</h1>
-            <p class="ccq-subtitle" id="ccq-unit-label">Loading lesson…</p>
+            <a href="../../index.html" class="ccq-back" data-i18n="ccq_back">← Back to Practice</a>
+            <h1 data-i18n="ccq_heading">💡 Concept Check Practice</h1>
+            <p class="ccq-subtitle" id="ccq-unit-label" data-i18n="ccq_loading">Loading lesson…</p>
         </header>
 
         <!-- Lead-in / context -->
         <section class="box ccq-lead-in" id="ccq-lead-in" hidden>
-            <h3>👀 Context &amp; Lead-in</h3>
+            <h3 data-i18n="ccq_lead_in">👀 Context &amp; Lead-in</h3>
             <p id="ccq-lead-in-text"></p>
         </section>
 
@@ -40,14 +48,15 @@
         <!-- Progress -->
         <footer class="ccq-progress">
             <span id="ccq-score">Score: 0 / 0</span>
-            <a href="#" id="ccq-restart" class="btn btn-secondary">Restart 🔄</a>
+            <a href="#" id="ccq-restart" class="btn btn-secondary" data-i18n="ccq_restart">Restart 🔄</a>
         </footer>
 
-        <p class="ccq-error" id="ccq-error" hidden></p>
+        <p class="ccq-error" id="ccq-error" data-i18n="ccq_error_connection" hidden></p>
     </main>
 
     <footer id="cosy-footer"></footer>
     <script src="../../js/shell.js"></script>
+    <script src="../../js/practice-i18n.js"></script>
     <script src="concept-check.js"></script>
   <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>

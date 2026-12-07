@@ -14,6 +14,21 @@
         return String(value || '').replace(/[_-]+/g, ' ').trim().replace(/\b\w/g, c => c.toUpperCase());
     }
 
+    function themeLabel(value) {
+        const raw = String(value || '');
+        return (window.t && window.t('theme_' + raw)) || formatCategoryLabel(raw);
+    }
+
+    function subthemeLabel(value) {
+        const raw = String(value || '');
+        return (window.t && window.t('subtheme_' + raw)) || formatCategoryLabel(raw);
+    }
+
+    function allLabel(label) {
+        const short = window.t && window.t('theme_all_short');
+        return short ? `${short} : ${label}` : `All ${label}`;
+    }
+
     function updateThemeLabel() {
         const label = document.getElementById('theme-filter-label');
         if (!label) return;
@@ -383,26 +398,26 @@
 
         if (selectedCat === 'vocab' || selectedCat === 'vocabulary') {
             const currentVal = themeSelect.value;
-            const allLabel = (window.t && (window.t('category_all') || window.t('theme_all'))) || 'All categories';
-            themeSelect.innerHTML = '<option value="all">' + allLabel + '</option>';
-            themeSelect.options[0].dataset.baseLabel = allLabel;
+            const allCategoriesLabel = (window.t && (window.t('category_all') || window.t('theme_all'))) || 'All categories';
+            themeSelect.innerHTML = '<option value="all">' + allCategoriesLabel + '</option>';
+            themeSelect.options[0].dataset.baseLabel = allCategoriesLabel;
 
             if (window.COSY_THEMES_SCHEMA && window.COSY_THEMES_SCHEMA.themes) {
                 Object.keys(window.COSY_THEMES_SCHEMA.themes).sort().forEach(t => {
                     const group = document.createElement('optgroup');
-                    group.label = formatCategoryLabel(t);
+                    group.label = themeLabel(t);
                     group.dataset.baseLabel = group.label;
 
                     const allInTheme = document.createElement('option');
                     allInTheme.value = t;
-                    allInTheme.textContent = 'All ' + formatCategoryLabel(t);
+                    allInTheme.textContent = allLabel(themeLabel(t));
                     allInTheme.dataset.baseLabel = allInTheme.textContent;
                     group.appendChild(allInTheme);
 
                     (window.COSY_THEMES_SCHEMA.themes[t] || []).slice().sort().forEach(st => {
                         const opt = document.createElement('option');
                         opt.value = `${t}/${st}`;
-                        opt.textContent = formatCategoryLabel(st);
+                        opt.textContent = subthemeLabel(st);
                         opt.dataset.baseLabel = opt.textContent;
                         group.appendChild(opt);
                     });
@@ -413,7 +428,7 @@
                 Object.keys(window.COSY_THEME_TREE).forEach(t => {
                     const opt = document.createElement('option');
                     opt.value = t;
-                    opt.textContent = (window.t && window.t('theme_' + t)) || t.replace(/_/g, ' ');
+                    opt.textContent = themeLabel(t);
                     opt.dataset.baseLabel = opt.textContent;
                     themeSelect.appendChild(opt);
                 });
@@ -514,11 +529,11 @@
             return;
         }
 
-        subSelect.innerHTML = `<option value="">All ${formatCategoryLabel(theme)}</option>`;
+        subSelect.innerHTML = `<option value="">${allLabel(themeLabel(theme))}</option>`;
         subThemes.forEach(st => {
             const opt = document.createElement('option');
             opt.value = st;
-            opt.textContent = formatCategoryLabel(st);
+            opt.textContent = subthemeLabel(st);
             subSelect.appendChild(opt);
         });
 
