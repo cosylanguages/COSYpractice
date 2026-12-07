@@ -139,7 +139,7 @@
 
         const levelData = currentChallenge.levels[currentLevel];
         if (promptEl) promptEl.textContent = levelData?.prompt || label('daily.prompt_unavailable', "Today's prompt is unavailable right now. Try again in a moment.");
-        document.getElementById('speakingTip').textContent = '💡 ' + label('daily.tip.label', 'Tip') + ': ' + (levelData?.tip || 'Focus on practice and consistency.');
+        document.getElementById('speakingTip').textContent = '💡 ' + label('daily.tip.label', 'Tip') + ': ' + (levelData?.tip || label('daily.tip_fallback', 'Focus on practice and consistency.'));
 
         document.getElementById('microLabel').textContent = label('ui.micro_task_4917', 'Micro-task');
         document.getElementById('microTitle').textContent = levelData?.micro?.title || label('ui.quick_drill', 'Quick Drill');

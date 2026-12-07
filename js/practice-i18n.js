@@ -28,6 +28,7 @@
     });
     document.querySelectorAll('[data-i18n]').forEach(function (el) { var v = window.t(el.getAttribute('data-i18n')); if (v) el.textContent = v; });
     document.querySelectorAll('[data-i18n-aria-label]').forEach(function (el) { var v = window.t(el.getAttribute('data-i18n-aria-label')); if (v) el.setAttribute('aria-label', v); });
+    document.querySelectorAll('[data-i18n-title]').forEach(function (el) { var v = window.t(el.getAttribute('data-i18n-title')); if (v) el.setAttribute('title', v); });
   }
 
 
