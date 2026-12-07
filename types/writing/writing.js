@@ -38,14 +38,18 @@
         localStorage.setItem('dc_weekly_progress', JSON.stringify(state.weeklyProgress));
     }
 
+    function uiLocale() {
+        const code = (window.COSY_I18N && window.COSY_I18N.currentLang) || 'en';
+        return code === 'en' ? 'en-GB' : code;
+    }
+
     function init() {
         const today = new Date();
         const dayOfWeek = today.getDay();
 
         // Update header info
         const paintDate = () => {
-            const code = (window.COSY_I18N && window.COSY_I18N.currentLang) || 'en';
-            const loc = code === 'en' ? 'en-GB' : code;
+            const loc = uiLocale();
             document.getElementById('dayBadge').textContent = today.toLocaleDateString(loc, { weekday: 'long' });
             document.getElementById('dateLine').textContent = today.toLocaleDateString(loc, { day: 'numeric', month: 'long', year: 'numeric' });
         };
@@ -54,6 +58,8 @@
         document.addEventListener('cosyLanguageChanged', paintDate);
         document.addEventListener('cosyI18nReady', updateUI);
         document.addEventListener('cosyLanguageChanged', updateUI);
+        document.addEventListener('cosyI18nReady', renderWeekGrid);
+        document.addEventListener('cosyLanguageChanged', renderWeekGrid);
 
         // Load Challenge
         const category = window.DAILY_SCHEDULE[dayOfWeek];
@@ -160,7 +166,7 @@
     function renderWeekGrid() {
         const grid = document.getElementById('weekGrid');
         grid.innerHTML = '';
-        const dayNames = ['S', 'M', 'T', 'W', 'T', 'F', 'S'];
+        const loc = uiLocale();
         const state = loadState();
         const today = new Date();
         const currentDay = today.getDay();
@@ -179,7 +185,7 @@
             const cell = document.createElement('div');
             cell.className = 'day-cell';
             cell.innerHTML = `
-                <div class="day-name">${dayNames[i]}</div>
+                <div class="day-name">${date.toLocaleDateString(loc, { weekday: 'narrow' })}</div>
                 <div class="day-dot ${isDone ? 'done' : ''} ${isToday ? 'current' : ''}">
                     ${isDone ? '✓' : date.getDate()}
                 </div>

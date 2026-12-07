@@ -847,8 +847,16 @@
         }).join('');
     }
 
+    function refreshMoreLangAria() {
+        const select = document.getElementById('more-lang-select');
+        if (select) select.setAttribute('aria-label', (window.t && window.t('ui.more_languages_aria')) || 'More languages (coming soon)');
+    }
+
     function initSetupUI() {
-        ['cosyI18nReady', 'cosyLanguageChanged'].forEach(ev => document.addEventListener(ev, () => { try { updateThemes(); } catch (e) { /* setup not ready */ } }));
+        ['cosyI18nReady', 'cosyLanguageChanged'].forEach(ev => document.addEventListener(ev, () => {
+            try { updateThemes(); } catch (e) { /* setup not ready */ }
+            refreshMoreLangAria();
+        }));
         // Render progress trackers
         renderThemeProgressTrackers();
 
@@ -871,11 +879,11 @@
             if (comingSoonLangs.length) {
             html += `
                 <div class="lang-more-wrap ${isSelectedInMore ? 'active' : ''}">
-                    <select id="more-lang-select" class="lang-more-select" aria-label="More Languages (Coming Soon)">
+                    <select id="more-lang-select" class="lang-more-select" aria-label="${(window.t && window.t('ui.more_languages_aria')) || 'More languages (coming soon)'}">
                         <option value="" disabled ${!isSelectedInMore ? 'selected' : ''}>🌐 Other Languages...</option>
                         ${comingSoonLangs.map(l => {
                             const flagText = l.badge || l.icon || (l.flag && !l.flag.startsWith('<') ? l.flag : l.code.toUpperCase());
-                            return `<option value="${l.code}" ${l.code === selectedLang ? 'selected' : ''}>${flagText} ${l.native} (${l.name})</option>`;
+                            return `<option value="${l.code}" ${l.code === selectedLang ? 'selected' : ''}>${flagText} ${l.native}</option>`;
                         }).join('')}
                     </select>
                 </div>
@@ -889,6 +897,7 @@
             });
 
             const moreSelect = document.getElementById('more-lang-select');
+            refreshMoreLangAria();
             if (moreSelect) {
                 moreSelect.onchange = (e) => {
                     const val = e.target.value;
