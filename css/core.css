@@ -14,7 +14,7 @@
   --sage-ink: #375742;
   --on-brand: #FFFFFF;
 }
-html[data-theme="dark"], body.theme-dark {
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
   --coral-ink: #F08968;
   --sage-ink: #A8BCA9;
 }
@@ -24,3 +24,9 @@ input::placeholder, textarea::placeholder {
   color: color-mix(in srgb, currentColor 70%, transparent);
   opacity: 1;
 }
+
+/* Light-only policy: dark mode removed; hide now-inert theme toggles. */
+#cosy-theme-toggle, .cosy-theme-toggle-btn, .cosy-theme-fab, #theme-btn,
+[data-cosy-theme-toggle], .cg-theme-btn, .dh-theme-btn, .ex-theme-btn,
+.st-theme-btn, .vd-theme-btn, #bn-theme, .theme-toggle, #themeToggle,
+[data-theme-toggle], .theme-switch { display: none !important; }

@@ -5,7 +5,7 @@
   --ccq-bad-surface: #FBE9DF;
   --ccq-bad-line: #9C4520;
 }
-html[data-theme="dark"], body.theme-dark {
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
   --ccq-ok-ink: #9ED8B4;
   --ccq-ok-surface: #1D3226;
   --ccq-bad-ink: #F0A184;

@@ -244,7 +244,7 @@
     border: none;
     padding: 0.8rem;
     border-radius: 1rem;
-    font-family: 'DM Sans', sans-serif;
+    font-family: var(--cosy-font-sans);
     font-size: 0.9rem;
     font-weight: 500;
     color: var(--ink-muted);
@@ -378,7 +378,7 @@
     border: none;
     padding: 0.6rem 1.2rem;
     border-radius: 100px;
-    font-family: 'DM Sans', sans-serif;
+    font-family: var(--cosy-font-sans);
     font-weight: 500;
     cursor: pointer;
     transition: opacity 0.2s;
