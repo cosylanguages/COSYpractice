@@ -40,6 +40,7 @@
   <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/daily-directory.css?v=20261202-3">
   <link rel="stylesheet" href="css/shell.css">
   <link rel="stylesheet" href="css/practice-modern.css">
+  <link rel="stylesheet" href="css/study.css">
   <link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v=20261202-3">
 </head>
 <body class="practice-page-new pm">
@@ -231,6 +232,9 @@
     <div id="stats-empty-state" class="stats-empty-banner" data-i18n="ui.start_your_first_session_to_7504">Start your first session to begin your streak 🔥</div>
   </div>
 
+  <!-- Study modes: flashcards, learn, test, match, write, spaced review (works for everyone; sign-in adds sync) -->
+  <section id="study-section" aria-labelledby="study-title"></section>
+
   <!-- Practice Engine Area -->
   <div id="practice-section" class="practice-engine hidden">
     <div class="pe-topbar">
@@ -378,11 +382,28 @@
 <script src="data/grammar_confusion_pairs.js"></script>
 <script src="data/french_grammar_confusion_pairs.js"></script>
 <script src="data/greek_b1_lesson_exercises.js"></script>
+<script src="_engine/study/cards.js"></script>
+<script src="_engine/study/scheduler.js"></script>
+<script src="_engine/study/modes.js"></script>
+<script src="_engine/study/store.js"></script>
+<script src="_engine/study/supabase-adapter.js"></script>
+<script src="_engine/study/loader.js"></script>
+<script src="_engine/study/config.js"></script>
+<script src="_engine/study/boot.js"></script>
+<script src="_engine/study/ui.js"></script>
 <script src="hub.js"></script>
 <script src="types/vocabulary/vocabulary.js"></script>
 <script src="types/writing/daily_data.js"></script>
 <script src="types/writing/daily_source.js"></script>
 <script src="types/writing/writing.js"></script>
+<script>
+  (function () {
+    var S = window.COSYStudy, el = document.getElementById('study-section');
+    if (!S || !S.boot || !S.ui || !el) return;
+    var app = S.boot.start();
+    if (app) S.ui.mount(el, app);
+  })();
+</script>
 <script src="https://cosylanguages.github.io/COSYlanguages/js/daily-directory.js" defer></script>
 
   <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js?v=20261202-3" defer></script>

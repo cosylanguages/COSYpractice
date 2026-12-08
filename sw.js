@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cosypractice-v14';
+const CACHE_NAME = 'cosypractice-v15';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -10,6 +10,7 @@ const ASSETS_TO_CACHE = [
   './css/practice-modern.css',
   './css/daily.css',
   './css/shell.css',
+  './css/study.css',
   './js/languages.js',
   './js/theme-data.js',
   './js/theme-aliases.js',
@@ -23,6 +24,15 @@ const ASSETS_TO_CACHE = [
   './_engine/core.js',
   './_engine/renderers.js',
   './_engine/progress.js',
+  './_engine/study/cards.js',
+  './_engine/study/scheduler.js',
+  './_engine/study/modes.js',
+  './_engine/study/store.js',
+  './_engine/study/supabase-adapter.js',
+  './_engine/study/loader.js',
+  './_engine/study/config.js',
+  './_engine/study/boot.js',
+  './_engine/study/ui.js',
   './types/vocabulary/vocabulary.js',
   './types/writing/daily_data.js',
   './types/writing/daily_source.js',
