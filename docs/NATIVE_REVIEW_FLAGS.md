@@ -471,3 +471,12 @@ node scripts/validate-daily-prompts.js
 node scripts/test-speaking-coverage.js
 node scripts/test-writing-coverage.js
 ```
+
+## Study modes strings (2026-12-08)
+
+The `study.*` keys in `i18n/fr.json`, `it.json`, `ru.json` and `el.json` were
+written by Claude, not by native speakers. They need a native-speaker pass,
+especially: the mode names (`study.mode_*`), "Know it / Still learning"
+(`study.know_it`, `study.still_learning`), the spaced-repetition grades
+(`study.g_*`) and the question labels (`study.q_*`). The English source is
+`i18n/en.json`.
