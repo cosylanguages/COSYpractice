@@ -1,13 +1,13 @@
 /* Study modes. Uses the shared COSY tokens with safe fallbacks; dark mode flips the local variables. */
 .study-root {
+  /* Every colour comes from a shared token that already flips in dark mode, so no theme selector is needed here. */
   --st-ink: var(--ink, #1c1917); --st-soft: var(--ink-soft, #44403c); --st-muted: var(--ink-muted, #5a5a50);
-  --st-bg: var(--warm-white, #fffdf8); --st-line: var(--border, rgba(74,107,80,.25)); --st-accent: #375742; --st-on: #fff;
-  --st-ok: #1f6b3a; --st-ok-bg: #e4f3e8; --st-bad: #a3281c; --st-bad-bg: #fbe8e5; --st-warn-bg: #fff3cd; --st-warn: #5b4500;
+  --st-bg: var(--warm-white, #fffdf8); --st-line: var(--border, rgba(74,107,80,.25));
+  --st-accent: var(--sage-ink, #375742); --st-on: var(--warm-white, #fff);
+  --st-ok: var(--sage-ink, #1f6b3a); --st-bad: var(--coral-ink, #a3281c);
+  --st-ok-bg: color-mix(in srgb, var(--st-ok) 14%, transparent); --st-bad-bg: color-mix(in srgb, var(--st-bad) 14%, transparent);
+  --st-warn-bg: color-mix(in srgb, var(--st-bad) 10%, transparent); --st-warn: var(--st-ink);
   color: var(--st-ink); max-width: 880px; margin-inline: auto;
-}
-html[data-theme="dark"] .study-root, body.theme-dark .study-root {
-  --st-ink: #e8f0e9; --st-soft: #c9d6cc; --st-muted: #b8c7bb; --st-bg: #1a241d; --st-line: rgba(255,255,255,.18);
-  --st-accent: #8fbf9a; --st-on: #10170f; --st-ok: #8fdca5; --st-ok-bg: #173323; --st-bad: #ffb3a8; --st-bad-bg: #3b1c18; --st-warn-bg: #3a3112; --st-warn: #f3dc8a;
 }
 #study-section { margin: 1.5rem 0; }
 .st-head { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: flex-start; margin-bottom: 1rem; }
@@ -23,7 +23,7 @@ html[data-theme="dark"] .study-root, body.theme-dark .study-root {
 .st-field { display: flex; flex-direction: column; gap: .3rem; min-width: 0; }
 .st-label { font-size: .8rem; font-weight: 700; color: var(--st-muted); text-transform: uppercase; letter-spacing: .05em; }
 .st-select, .st-input { font: inherit; padding: .55rem .7rem; border: 1px solid var(--st-line); border-radius: 12px; background: transparent; color: inherit; min-height: 44px; width: 100%; box-sizing: border-box; }
-.st-select option { color: #1c1917; background: #fff; }
+.st-select option { color: var(--st-ink); background: var(--st-bg); }
 .st-input { font-size: 1.1rem; }
 .st-pills, .st-seg { display: flex; gap: .4rem; flex-wrap: wrap; }
 .st-pill-btn, .st-seg-btn { font: inherit; padding: .45rem .9rem; border: 1px solid var(--st-line); border-radius: 999px; background: transparent; color: inherit; cursor: pointer; min-height: 40px; }
