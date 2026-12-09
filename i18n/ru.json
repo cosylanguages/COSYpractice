@@ -877,5 +877,17 @@
  "study.hint_used": "подсказка использована",
  "study.hint_cost": "У письменных вопросов есть кнопка подсказки. Верный ответ после подсказки даёт пол-балла.",
  "study.hinted_n": "С подсказкой: {n}",
- "study.accents_must": "Не совсем. Ударения и диакритика должны совпадать."
+ "study.accents_must": "Не совсем. Ударения и диакритика должны совпадать.",
+ "study.progress_bar": "Прогресс",
+ "study.sr_correct": "правильный ответ",
+ "study.sr_yours": "ваш ответ, неверный",
+ "study.match_board": "Поле соответствия: пар — {n}",
+ "study.match_help": "Выберите слово, затем его значение. Найденные пары убираются.",
+ "study.side_word": "слово",
+ "study.side_meaning": "значение",
+ "study.sr_selected": "Выбрано: {t}",
+ "study.sr_deselected": "Выбор отменён",
+ "study.sr_matched": "сопоставлено",
+ "study.sr_match": "Верно. Осталось пар: {n}",
+ "study.sr_mismatch": "Не пара. Попробуйте ещё"
 }

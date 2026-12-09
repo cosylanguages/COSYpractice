@@ -483,3 +483,5 @@ especially: the mode names (`study.mode_*`), "Know it / Still learning"
 
 Added with the typing upgrades: `study.accents`, `study.acc_*`, `study.hint*`, `study.correct_hint`,
 `study.also_accepted`, `study.hint_used`, `study.hint_cost`, `study.hinted_n`, `study.accents_must` (fr, it, ru, el are unreviewed).
+
+Screen-reader strings (unreviewed fr/it/ru/el): `study.sr_*`, `study.match_board`, `study.match_help`, `study.side_*`, `study.progress_bar`.

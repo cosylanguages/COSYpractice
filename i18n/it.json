@@ -877,5 +877,17 @@
  "study.hint_used": "aiuto usato",
  "study.hint_cost": "Le domande scritte hanno un pulsante di aiuto. Una risposta corretta dopo un aiuto vale mezzo punto.",
  "study.hinted_n": "Con un aiuto: {n}",
- "study.accents_must": "Non proprio. Gli accenti devono coincidere."
+ "study.accents_must": "Non proprio. Gli accenti devono coincidere.",
+ "study.progress_bar": "Avanzamento",
+ "study.sr_correct": "risposta corretta",
+ "study.sr_yours": "la tua risposta, sbagliata",
+ "study.match_board": "Tabella di abbinamento: {n} coppie",
+ "study.match_help": "Scegli una parola, poi il suo significato. Le coppie trovate vengono rimosse.",
+ "study.side_word": "parola",
+ "study.side_meaning": "significato",
+ "study.sr_selected": "Selezionato: {t}",
+ "study.sr_deselected": "Selezione annullata",
+ "study.sr_matched": "abbinato",
+ "study.sr_match": "Abbinato. Restano {n} coppie",
+ "study.sr_mismatch": "Non è una coppia. Riprova"
 }

@@ -272,9 +272,12 @@
       var bar = h('div', { class: 'st-bar' },
         btn('← ' + T('study.back', 'Back'), 'st-ghost', close, { id: 'study-exit' }),
         h('div', { class: 'st-bar-t', text: T(info.title[0], info.title[1]) }),
-        h('div', { class: 'st-meter', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-valuenow': '0' }, h('div', { class: 'st-meter-fill' })));
+        h('div', { class: 'st-meter', role: 'progressbar', 'aria-label': T('study.progress_bar', 'Progress'), 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-valuenow': '0' }, h('div', { class: 'st-meter-fill' })));
       var body = h('div', { class: 'st-body' });
-      append(els.stage, bar, body);
+      // One polite live region for the whole stage: new nodes with role=status are announced unreliably,
+      // text changed inside an existing region is announced by every screen reader.
+      var live = h('div', { class: 'st-sr', 'aria-live': 'polite', 'aria-atomic': 'true', id: 'study-live' });
+      append(els.stage, bar, body, live);
       var meter = bar.querySelector('.st-meter'), fill = bar.querySelector('.st-meter-fill');
       var keyHandlers = [];
       var timers = [];
@@ -286,6 +289,10 @@
           fill.style.width = p + '%'; meter.setAttribute('aria-valuenow', String(p));
         },
         onKey: function (fn) { keyHandlers = [fn]; },
+        announce: function (msg) {
+          live.textContent = '';
+          timers.push(setTimeout(function () { live.textContent = msg; }, 60));
+        },
         later: function (fn, ms) { var t = setTimeout(fn, ms); timers.push(t); return t; },
         every: function (fn, ms) { var t = setInterval(fn, ms); timers.push(t); return t; },
         grade: function (card, g) { store.grade(card, g); },
@@ -329,6 +336,7 @@
         o.extra || null,
         h('div', { class: 'st-actions' }, (o.buttons || []).map(function (b, i) { return btn(b[0], b[1], b[2], i === 0 ? { 'data-autofocus': 'true' } : null); })));
       ctx.body.appendChild(box);
+      ctx.announce(o.title + (o.big ? '. ' + o.big : ''));
       focusSoon(box.querySelector('[data-autofocus]'));
     }
 
@@ -388,7 +396,7 @@
       var kind = res.correct ? 'ok' : (res.close ? 'close' : 'bad');
       var title = res.correct ? (res.hinted ? T('study.correct_hint', 'Correct, with a hint') : T('study.correct', 'Correct!'))
         : (res.close ? (res.reason === 'accent' ? T('study.almost_accent', 'Almost. Check the accents.') : T('study.almost_typo', 'Almost. Small typo.')) : (res.reason === 'accent' ? T('study.accents_must', 'Not quite. The accents must match.') : T('study.not_quite', 'Not quite')));
-      var box = h('div', { class: 'st-fb ' + kind, role: 'status' },
+      var box = h('div', { class: 'st-fb ' + kind },
         h('div', { class: 'st-fb-t', text: title }),
         !res.correct ? h('div', { class: 'st-fb-row' }, h('span', { text: T('study.you_wrote', 'You wrote') + ': ' }), h('b', { class: 'st-given', text: res.given || '—' })) : null,
         h('div', { class: 'st-fb-row' }, h('span', { text: T('study.answer', 'Answer') + ': ' }), h('b', { text: res.expected })),
@@ -412,7 +420,9 @@
         clear(ctx.body);
         if (!cur) return end();
         ctx.setProgress(cur.index * 100 / cur.total);
-        var face = h('button', { type: 'button', class: 'st-fcard' + (cur.flipped ? ' flipped' : ''), 'aria-label': T('study.flip', 'Flip card'), 'data-autofocus': 'true',
+        var face = h('button', { type: 'button', class: 'st-fcard' + (cur.flipped ? ' flipped' : ''), 'data-autofocus': 'true',
+          // The name carries the card text: a fixed label such as "Flip card" would hide it from screen readers.
+          'aria-label': (cur.flipped ? T('study.back_side', 'Meaning') : T('study.front_side', 'Term')) + ': ' + (cur.flipped ? cur.back : cur.front) + '. ' + T('study.flip', 'Flip card'),
           onclick: function () { fc.flip(); draw(); } },
           h('span', { class: 'st-fcard-side', text: cur.flipped ? T('study.back_side', 'Meaning') : T('study.front_side', 'Term') }),
           h('span', { class: 'st-fcard-text', text: cur.flipped ? cur.back : cur.front }),
@@ -474,6 +484,7 @@
           override: api.override ? function () { var r = api.override(); go(Object.assign({}, res, { correct: true }), r); } : null
         });
         slot.appendChild(node);
+        ctx.announce(Array.prototype.map.call(node.querySelectorAll('.st-fb-t, .st-fb-row'), function (x) { return x.textContent; }).join('. '));
         focusSoon(node.querySelector('[data-autofocus]'));
         if (res.correct) ctx.later(function () { go(res); }, 900);
       }
@@ -489,13 +500,14 @@
         var res = answerFn(i), buttons = opts.querySelectorAll('button');
         buttons.forEach(function (b, k) {
           b.disabled = true;
-          if (k === q.answerIndex) b.classList.add('right');
-          else if (k === i) b.classList.add('wrong');
+          if (k === q.answerIndex) { b.classList.add('right'); b.appendChild(h('span', { class: 'st-sr', text: ' (' + T('study.sr_correct', 'correct answer') + ')' })); }
+          else if (k === i) { b.classList.add('wrong'); b.appendChild(h('span', { class: 'st-sr', text: ' (' + T('study.sr_yours', 'your answer, wrong') + ')' })); }
         });
-        if (res.correct) { slot.appendChild(h('div', { class: 'st-fb ok', role: 'status', text: T('study.correct', 'Correct!') })); ctx.later(function () { after(res); }, 700); }
+        if (res.correct) { slot.appendChild(h('div', { class: 'st-fb ok', text: T('study.correct', 'Correct!') })); ctx.announce(T('study.correct', 'Correct!')); ctx.later(function () { after(res); }, 700); }
         else {
           var nb = h('button', { type: 'button', class: 'st-btn st-primary', text: T('study.continue', 'Continue'), 'data-autofocus': 'true', onclick: function () { after(res); } });
-          slot.appendChild(h('div', { class: 'st-fb bad', role: 'status' }, h('div', { class: 'st-fb-t', text: T('study.not_quite', 'Not quite') }), h('div', { class: 'st-actions' }, nb)));
+          slot.appendChild(h('div', { class: 'st-fb bad' }, h('div', { class: 'st-fb-t', text: T('study.not_quite', 'Not quite') }), h('div', { class: 'st-actions' }, nb)));
+          ctx.announce(T('study.not_quite', 'Not quite') + '. ' + T('study.answer', 'Answer') + ': ' + q.options[q.answerIndex]);
           focusSoon(nb);
         }
       }
@@ -600,7 +612,8 @@
         if (!cur) return end();
         var done = r.summary().reviewed;
         ctx.setProgress(total0 ? Math.min(100, done * 100 / (done + cur.remaining)) : 100);
-        var face = h('button', { type: 'button', class: 'st-fcard' + (cur.flipped ? ' flipped' : ''), 'aria-label': T('study.flip', 'Flip card'), 'data-autofocus': 'true',
+        var face = h('button', { type: 'button', class: 'st-fcard' + (cur.flipped ? ' flipped' : ''), 'data-autofocus': 'true',
+          'aria-label': (cur.flipped ? T('study.back_side', 'Meaning') : T('study.front_side', 'Term')) + ': ' + (cur.flipped ? cur.back : cur.front) + '. ' + T('study.flip', 'Flip card'),
           onclick: function () { r.flip(); draw(); } },
           cur.isNew ? h('span', { class: 'st-badge', text: T('study.new', 'New') }) : null,
           h('span', { class: 'st-fcard-text', text: cur.flipped ? cur.back : cur.front }),
@@ -654,32 +667,47 @@
         var game = M.createMatch(ctx.cards, { pairs: pairs, now: now, onGrade: ctx.grade });
         var key = 'match:' + st.lang + ':' + st.kind + ':' + st.level + ':' + st.theme + ':' + game.pairs;
         var timer = h('div', { class: 'st-timer', role: 'timer', 'aria-live': 'off', text: '0.0s' });
-        var board = h('div', { class: 'st-board', style: 'grid-template-columns: repeat(' + (game.pairs > 6 ? 4 : 2) + ', minmax(0, 1fr))' });
+        var board = h('div', { class: 'st-board', role: 'group', 'aria-label': T('study.match_board', 'Match board: {n} pairs', { n: game.pairs }), style: 'grid-template-columns: repeat(' + (game.pairs > 6 ? 4 : 2) + ', minmax(0, 1fr))' });
         var nodes = {};
         game.tiles.forEach(function (t) {
-          var b = h('button', { type: 'button', class: 'st-tile', text: t.text, 'data-side': t.side, onclick: function () { pick(t); } });
+          var b = h('button', { type: 'button', class: 'st-tile', text: t.text, 'data-side': t.side, 'aria-pressed': 'false', onclick: function () { pick(t); } });
           nodes[t.id] = b; board.appendChild(b);
+          label(t);
         });
-        clear(ctx.body); append(ctx.body, timer, board);
+        clear(ctx.body); append(ctx.body, h('p', { class: 'st-sr', text: T('study.match_help', 'Pick a word, then pick its meaning. Matched pairs are removed.') }), timer, board);
         ctx.setProgress(0);
         var matched = 0;
         ctx.every(function () { if (!game.isDone()) timer.textContent = fmtMs(game.elapsed()); }, 100);
+        // The visible text stays the name; the side and state are added so a screen reader hears them.
+        function label(t, state) {
+          var side = t.side === 'term' ? T('study.side_word', 'word') : T('study.side_meaning', 'meaning');
+          nodes[t.id].setAttribute('aria-label', t.text + ', ' + side + (state ? ', ' + state : ''));
+        }
+        function resetSel() { Object.keys(nodes).forEach(function (id) { nodes[id].classList.remove('sel'); nodes[id].setAttribute('aria-pressed', 'false'); }); }
         function pick(t) {
           var res = game.pick(t.id);
-          if (res.status === 'selected') { Object.keys(nodes).forEach(function (id) { nodes[id].classList.remove('sel'); }); nodes[t.id].classList.add('sel'); nodes[t.id].setAttribute('aria-pressed', 'true'); }
-          else if (res.status === 'deselected') nodes[t.id].classList.remove('sel');
-          else if (res.status === 'match' || res.status === 'done') {
-            res.tiles.forEach(function (x) { nodes[x.id].className = 'st-tile done'; nodes[x.id].disabled = true; });
+          if (res.status === 'selected') {
+            resetSel(); nodes[t.id].classList.add('sel'); nodes[t.id].setAttribute('aria-pressed', 'true');
+            ctx.announce(T('study.sr_selected', 'Selected: {t}', { t: t.text }));
+          } else if (res.status === 'deselected') {
+            resetSel(); ctx.announce(T('study.sr_deselected', 'Selection cleared'));
+          } else if (res.status === 'match' || res.status === 'done') {
+            resetSel();
+            res.tiles.forEach(function (x) { nodes[x.id].className = 'st-tile done'; nodes[x.id].disabled = true; label(x, T('study.sr_matched', 'matched')); });
             matched += 1; ctx.setProgress(matched * 100 / game.pairs);
             if (res.status === 'done') finish();
+            else ctx.announce(T('study.sr_match', 'Matched. {n} pairs left', { n: game.pairs - matched }));
           } else if (res.status === 'mismatch') {
+            resetSel();
             res.tiles.forEach(function (x) { nodes[x.id].className = 'st-tile wrong'; });
+            ctx.announce(T('study.sr_mismatch', 'Not a match. Try again'));
             ctx.later(function () { res.tiles.forEach(function (x) { if (!nodes[x.id].disabled) nodes[x.id].className = 'st-tile'; }); }, 450);
           }
         }
         function finish() {
           var r = game.result(), prev = store.best(key), record = store.putBest(key, r.totalMs, true);
           timer.textContent = fmtMs(r.totalMs);
+          ctx.announce(T('study.match_done', 'Matched!') + ' ' + fmtMs(r.totalMs));
           ctx.save(r.pairs, r.pairs - r.mistakes, { totalMs: r.totalMs, mistakes: r.mistakes });
           ctx.later(function () {
             resultsScreen(ctx, {
@@ -775,7 +803,7 @@
             h('ul', null, wrong.map(function (r) { return h('li', null, describe(r)); }))) : null;
           resultsScreen(ctx, { title: res.pct >= 80 ? T('study.great', 'Great work!') : T('study.test_done', 'Test complete'), big: res.pct + '%', lines: [fmtPts(res.score) + ' / ' + res.total].concat(breakdown), extra: review,
             buttons: [[T('study.new_test', 'New test'), 'st-primary', ctx.restart], [T('study.done', 'Done'), 'st-ghost', close]] });
-          try { rootEl.scrollIntoView({ block: 'start' }); } catch (e) { /* ignore */ }
+          try { rootEl.scrollIntoView({ block: 'start', behavior: (win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches) ? 'instant' : 'auto' }); } catch (e) { /* ignore */ }
         }
         function describe(r) {
           var q = r.question, you = T('study.you_wrote', 'You wrote'), ans = T('study.answer', 'Answer');

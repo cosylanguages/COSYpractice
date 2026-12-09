@@ -1,0 +1,121 @@
+{
+ "title": "Master Guide to Confusing English Grammar Usage (A vs B)",
+ "language": "en",
+ "levels": {
+  "a1_a2": [
+   {
+    "id": "a-vs-an",
+    "level": "A1",
+    "point": "a vs an",
+    "core_difference": "Use 'a' before consonant sounds; use 'an' before vowel sounds.",
+    "usage_a": "Use 'a' when the next word begins with a consonant sound (e.g. a car, a university /j-sound/).",
+    "usage_b": "Use 'an' when the next word begins with a vowel sound (e.g. an apple, an hour /silent h/).",
+    "examples": [
+     "I bought a car yesterday.",
+     "She has an apple in her bag.",
+     "He studied at a university.",
+     "We waited for an hour."
+    ],
+    "quick_logic": "Listen to the first sound, not the first letter.",
+    "common_mistakes": [
+     "❌ a hour → ✓ an hour",
+     "❌ an university → ✓ a university"
+    ],
+    "memory_trick": "Sound determines the article: Vowel sound = AN, Consonant sound = A."
+   },
+   {
+    "id": "a-vs-the",
+    "level": "A1",
+    "point": "a / an vs the vs zero article (Ø)",
+    "core_difference": "a/an = non-specific singular countable; the = specific/known; Ø = general plural/uncountable.",
+    "usage_a": "Use a/an when introducing something for the first time or any one of a category.",
+    "usage_b": "Use the when both speaker and listener know exactly which specific item is meant.",
+    "examples": [
+     "I saw a dog in the park.",
+     "The dog was barking at me.",
+     "Ø Dogs are loyal animals."
+    ],
+    "quick_logic": "Ask 'Which one?' → If clear, use THE. If general/any, use A/AN or Ø.",
+    "common_mistakes": [
+     "❌ I like the dogs in general. → ✓ I like dogs."
+    ],
+    "memory_trick": "First time = A/AN, Second time = THE."
+   },
+   {
+    "id": "present-simple-vs-continuous",
+    "level": "A1",
+    "point": "Present Simple vs Present Continuous",
+    "core_difference": "Present Simple = habits, routines, facts. Present Continuous = actions happening right now or temporary situations.",
+    "usage_a": "Present Simple for permanent truths and regular habits (always, usually, every day).",
+    "usage_b": "Present Continuous for active events happening right now or temporary phases (this week, currently).",
+    "examples": [
+     "She works in London.",
+     "She is working from home this week.",
+     "Water boils at 100°C."
+    ],
+    "quick_logic": "Routine/Permanent = Simple. Right now/Temporary = Continuous.",
+    "common_mistakes": [
+     "❌ I am knowing him. → ✓ I know him. (Stative verbs don't take continuous)"
+    ],
+    "memory_trick": "Always/Usually → Simple. Right now → Continuous."
+   },
+   {
+    "id": "because-vs-so",
+    "level": "A1",
+    "point": "because vs so",
+    "core_difference": "Use 'because' to state the reason/cause (Why?); use 'so' to state the result/effect (What happened next?).",
+    "usage_a": "Use 'because' followed by the cause/reason for an action.",
+    "usage_b": "Use 'so' followed by the outcome or result of a situation.",
+    "examples": [
+     "I stayed home because I was sick.",
+     "I was sick, so I stayed home.",
+     "She is happy because it's her birthday.",
+     "It's her birthday, so she is happy."
+    ],
+    "quick_logic": "Cause comes after 'because'. Result comes after 'so'.",
+    "common_mistakes": [
+     "❌ It was cold, because I put on my coat. → ✓ It was cold, so I put on my coat.",
+     "❌ I stayed home so I was tired. → ✓ I stayed home because I was tired."
+    ],
+    "memory_trick": "Because = Back to cause (Why?). So = So what happened next? (Result)."
+   },
+   {
+    "id": "past-simple-vs-present-perfect",
+    "level": "A2",
+    "point": "Past Simple vs Present Perfect",
+    "core_difference": "Past Simple = finished action in a finished time. Present Perfect = past action connected to the present.",
+    "usage_a": "Past Simple with specific finished time markers (yesterday, last year, in 2020, ago).",
+    "usage_b": "Present Perfect for life experiences, unfinished time (today, this week), or present results.",
+    "examples": [
+     "I visited Rome in 2019.",
+     "I have visited Rome three times.",
+     "She lost her keys yesterday.",
+     "She has lost her keys (she doesn't have them now)."
+    ],
+    "quick_logic": "Finished time word? → Past Simple. Connection to now? → Present Perfect.",
+    "common_mistakes": [
+     "❌ I have seen him yesterday. → ✓ I saw him yesterday."
+    ],
+    "memory_trick": "Yesterday closes the door (Past Simple). Present Perfect keeps the door open."
+   },
+   {
+    "id": "will-vs-going-to",
+    "level": "A2",
+    "point": "Will vs Be Going To",
+    "core_difference": "Will = instant decisions/promises/predictions. Going to = prior plans/intentions & evidence-based predictions.",
+    "usage_a": "Use 'will' when deciding on the spot or offering help.",
+    "usage_b": "Use 'going to' when a plan was made before speaking or when present evidence points to the outcome.",
+    "examples": [
+     "The phone is ringing. I'll get it!",
+     "Look at those dark clouds! It's going to rain.",
+     "We are going to buy a new car next month."
+    ],
+    "quick_logic": "Decided now? → WILL. Decided before / Evidence now? → GOING TO.",
+    "common_mistakes": [
+     "❌ I decided yesterday. I will visit him tomorrow. → ✓ I am going to visit him."
+    ],
+    "memory_trick": "Will = Instant Spark. Going to = Pre-planned Path."
+   }
+  ]
+ }
+}

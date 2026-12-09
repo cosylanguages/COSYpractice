@@ -662,5 +662,17 @@
  "study.hint_used": "hint used",
  "study.hint_cost": "Written questions have a hint button. A correct answer after a hint scores half a point.",
  "study.hinted_n": "Answered with a hint: {n}",
- "study.accents_must": "Not quite. The accents must match."
+ "study.accents_must": "Not quite. The accents must match.",
+ "study.progress_bar": "Progress",
+ "study.sr_correct": "correct answer",
+ "study.sr_yours": "your answer, wrong",
+ "study.match_board": "Match board: {n} pairs",
+ "study.match_help": "Pick a word, then pick its meaning. Matched pairs are removed.",
+ "study.side_word": "word",
+ "study.side_meaning": "meaning",
+ "study.sr_selected": "Selected: {t}",
+ "study.sr_deselected": "Selection cleared",
+ "study.sr_matched": "matched",
+ "study.sr_match": "Matched. {n} pairs left",
+ "study.sr_mismatch": "Not a match. Try again"
 }

@@ -1,0 +1,22 @@
+{
+ "fr:dejeuner:verb": "a1/food.json",
+ "fr:cafe:noun": "a1/food.json",
+ "fr:the:noun": "a1/food.json",
+ "fr:biere:noun": "a1/food.json",
+ "fr:oeuf:noun": "a1/food.json",
+ "fr:pates:noun": "a1/food.json",
+ "fr:faim:noun": "a1/food.json",
+ "fr:pain:noun": "a1/food.json",
+ "fr:eau:noun": "a1/food.json",
+ "fr:lait:noun": "a1/food.json",
+ "fr:identite:noun": "a1/general.json",
+ "fr:reussite:noun": "a1/general.json",
+ "fr:clientele:noun": "a1/general.json",
+ "fr:probleme:noun": "a1/general.json",
+ "fr:idee:noun": "a1/general.json",
+ "fr:fete:noun": "a1/general.json",
+ "fr:montre:noun": "a1/general.json",
+ "fr:sommeil:noun": "a1/general.json",
+ "fr:affaires:noun": "a1/general.json",
+ "fr:boulot:noun": "a1/general.json"
+}

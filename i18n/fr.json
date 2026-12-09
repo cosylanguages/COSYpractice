@@ -877,5 +877,17 @@
  "study.hint_used": "indice utilisé",
  "study.hint_cost": "Les questions écrites ont un bouton d'indice. Une bonne réponse après un indice vaut un demi-point.",
  "study.hinted_n": "Avec un indice : {n}",
- "study.accents_must": "Pas tout à fait. Les accents doivent être exacts."
+ "study.accents_must": "Pas tout à fait. Les accents doivent être exacts.",
+ "study.progress_bar": "Progression",
+ "study.sr_correct": "bonne réponse",
+ "study.sr_yours": "votre réponse, fausse",
+ "study.match_board": "Plateau d'association : {n} paires",
+ "study.match_help": "Choisissez un mot, puis son sens. Les paires trouvées disparaissent.",
+ "study.side_word": "mot",
+ "study.side_meaning": "sens",
+ "study.sr_selected": "Sélectionné : {t}",
+ "study.sr_deselected": "Sélection annulée",
+ "study.sr_matched": "associé",
+ "study.sr_match": "Associé. Il reste {n} paires",
+ "study.sr_mismatch": "Ce n'est pas une paire. Réessayez"
 }
