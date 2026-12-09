@@ -10,7 +10,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -80,7 +80,7 @@ jobs:
         run: node scripts/check-local-refs.js
 
       - name: Check out the canonical COSYdata taxonomy
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: cosylanguages/COSYdata
           path: .cosy/COSYdata
@@ -101,7 +101,7 @@ jobs:
         run: node scripts/check-grammar-coverage.js
 
       - name: Check out the canonical COSYmanuals pages
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: cosylanguages/COSYmanuals
           path: .cosy/COSYmanuals
@@ -112,7 +112,7 @@ jobs:
         run: node scripts/check-practice-links.js
 
       - name: Check out the shared COSYlanguages registry
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: cosylanguages/COSYlanguages
           path: .cosy/COSYlanguages
@@ -123,7 +123,7 @@ jobs:
         run: node scripts/check-shared-languages.js
 
       - name: Check out the canonical COSYplatform curriculum
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: cosylanguages/COSYplatform
           path: .cosy/COSYplatform
@@ -145,7 +145,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
