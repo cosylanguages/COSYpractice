@@ -40,6 +40,12 @@ A different account on the same browser starts from an empty local copy; the fir
 - **Accents.** "Accents when typing" has three settings: forgive (accent-only differences are correct), warn
   (default: wrong but shown as "almost", with an "I was right" button) and strict (wrong, no override). Saved per browser.
 
+## Accessibility
+
+Card text is the accessible name of a flashcard; Match tiles say whether they are a word or a meaning and are
+`aria-pressed` while selected; answers, matches and results are announced through one polite live region; right and wrong
+answers carry text and a symbol as well as colour; `prefers-reduced-motion` turns animation off; forced-colors mode has its own states.
+
 ## Scheduling
 
 SM-2-like: boxes 0-5, grades again/hard/good/easy, 10 minute relearn, intervals capped at 365 days.
@@ -48,4 +54,9 @@ Every mode reports grades; only the scheduler decides due dates. Legacy `cosy_sr
 ## Tests
 
 `node scripts/test-study-{core,modes,store,supabase,loader,boot}.js` (run in CI).
+Browser tests: `tests/e2e/study.e2e.js` drives every mode in headless Chromium against committed fixtures
+(`tests/e2e/fixtures`, no real network), runs axe-core on each screen, checks reduced motion, and runs the account
+tier against a fake Supabase client. CI runs it as the `e2e` job. Locally:
+`npm i --no-save playwright axe-core && npx playwright install chromium && node tests/e2e/study.e2e.js`.
+
 Set `COSYMANUALS_GRAMMAR_DIR` to a COSYmanuals `data/grammar` folder to also check the real files.

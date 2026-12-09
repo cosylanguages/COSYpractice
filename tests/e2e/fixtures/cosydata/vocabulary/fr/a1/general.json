@@ -1,0 +1,172 @@
+[
+ {
+  "id": "fr:identite:noun",
+  "word": "identité",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Ce qui définit une personne."
+  ],
+  "examples": [
+   "Mon identité est importante pour moi."
+  ],
+  "theme": "Vocabulaire général",
+  "transcription": "/i.dɑ̃.ti.te/",
+  "sub_theme": "Divers"
+ },
+ {
+  "id": "fr:reussite:noun",
+  "word": "réussite",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Le fait de gagner ou d'être content."
+  ],
+  "examples": [
+   "C'est une réussite."
+  ],
+  "theme": "Vocabulaire général",
+  "transcription": "/ʁe.y.sit/",
+  "emoji": "🏆",
+  "sub_theme": "Divers"
+ },
+ {
+  "id": "fr:clientele:noun",
+  "word": "clientèle",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Ensemble des clients."
+  ],
+  "examples": [
+   "Une clientèle fidèle."
+  ],
+  "theme": "Vocabulaire général",
+  "transcription": "/kli.jɑ̃.tɛl/",
+  "emoji": "👥",
+  "sub_theme": "Divers"
+ },
+ {
+  "id": "fr:probleme:noun",
+  "word": "problème",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Situation difficile qui demande une solution."
+  ],
+  "examples": [
+   "Nous avons trouvé la solution à ce problème."
+  ],
+  "theme": "Vocabulaire général",
+  "transcription": "/pʁɔ.blɛm/",
+  "emoji": "🧩",
+  "sub_theme": "Objets courants"
+ },
+ {
+  "id": "fr:idee:noun",
+  "word": "idée",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Une pensée."
+  ],
+  "examples": [
+   "C'est une très bonne idée d'aller au parc."
+  ],
+  "theme": "Vocabulaire général",
+  "transcription": "/i.de/",
+  "emoji": "💡",
+  "sub_theme": "Objets courants"
+ },
+ {
+  "id": "fr:fete:noun",
+  "word": "fête",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Une rencontre pour un jour heureux."
+  ],
+  "examples": [
+   "Toute la famille est réunie pour la fête."
+  ],
+  "theme": "Vocabulaire général",
+  "transcription": "/fɛt/",
+  "emoji": "🎉",
+  "sub_theme": "Objets courants"
+ },
+ {
+  "id": "fr:montre:noun",
+  "word": "montre",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Petite horloge que l'on porte au bras."
+  ],
+  "examples": [
+   "Ma montre indique exactement midi.",
+   "Elle regarde sa montre."
+  ],
+  "theme": "Vocabulaire général",
+  "transcription": "/mɔ̃tʁ/",
+  "emoji": "⌚",
+  "sub_theme": "Divers"
+ },
+ {
+  "id": "fr:sommeil:noun",
+  "word": "sommeil",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Le calme naturel dont votre corps a besoin chaque nuit."
+  ],
+  "examples": [
+   "Le sommeil est important pour la santé."
+  ],
+  "theme": "Vocabulaire général",
+  "transcription": "/sɔ.mɛj/",
+  "emoji": "😴",
+  "sub_theme": "Divers"
+ },
+ {
+  "id": "fr:affaires:noun",
+  "word": "affaires",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Activités commerciales."
+  ],
+  "examples": [
+   "Il voyage pour les affaires."
+  ],
+  "theme": "Vocabulaire général",
+  "transcription": "/a.fɛʁ/",
+  "emoji": "💼",
+  "sub_theme": "Divers"
+ },
+ {
+  "id": "fr:boulot:noun",
+  "word": "boulot",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Un mot familier pour le travail."
+  ],
+  "examples": [
+   "J'ai trop de boulot."
+  ],
+  "theme": "Vocabulaire général",
+  "transcription": "/bu.lo/",
+  "emoji": "🛠️",
+  "sub_theme": "Divers"
+ }
+]

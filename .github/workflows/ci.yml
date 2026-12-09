@@ -137,3 +137,34 @@ jobs:
         env:
           COSYPLATFORM_DIR: ${{ github.workspace }}/.cosy/COSYplatform
         run: node scripts/audit-cando-coverage.js
+
+  e2e:
+    name: study screen (browser)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # Test-only tools, pinned and not saved: the site itself has no build step or dependencies.
+      - name: Install Playwright and axe-core
+        run: |
+          npm install --no-save --no-package-lock playwright@1.63.0 axe-core@4.10.2
+          npx playwright install --with-deps chromium
+
+      - name: Study screen browser tests (all modes, accessibility, reduced motion, account sync)
+        run: node tests/e2e/study.e2e.js
+
+      - name: Keep failure screenshots
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-output
+          path: tests/e2e/out
+          if-no-files-found: ignore

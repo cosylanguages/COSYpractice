@@ -1,0 +1,240 @@
+[
+ {
+  "id": "en:family:noun",
+  "word": "family",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a group of related people living together"
+  ],
+  "examples": [
+   "I love my family very much."
+  ],
+  "theme": "family",
+  "transcription": "/ˈfæm.əl.i/",
+  "emoji": "👨‍👩‍👧‍👦",
+  "sub_theme": "immediate_family"
+ },
+ {
+  "id": "en:mother:noun",
+  "word": "mother",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a female parent of a child"
+  ],
+  "examples": [
+   "My mother cooks delicious food."
+  ],
+  "theme": "family",
+  "transcription": "/ˈmʌð.ə/",
+  "emoji": "👩",
+  "sub_theme": "immediate_family"
+ },
+ {
+  "id": "en:father:noun",
+  "word": "father",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a male parent of a child"
+  ],
+  "examples": [
+   "My father works in an office."
+  ],
+  "theme": "family",
+  "transcription": "/ˈfɑː.ðə/",
+  "emoji": "👨",
+  "sub_theme": "immediate_family"
+ },
+ {
+  "id": "en:parent:noun",
+  "word": "parent",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a mother or father person"
+  ],
+  "examples": [
+   "Each parent loves their child."
+  ],
+  "theme": "family",
+  "transcription": "/ˈpeə.rənt/",
+  "emoji": "🧑",
+  "sub_theme": "immediate_family"
+ },
+ {
+  "id": "en:son:noun",
+  "word": "son",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a male child of parents"
+  ],
+  "examples": [
+   "Their son goes to primary school."
+  ],
+  "theme": "family",
+  "transcription": "/sʌn/",
+  "emoji": "👦",
+  "sub_theme": "immediate_family"
+ },
+ {
+  "id": "en:daughter:noun",
+  "word": "daughter",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a female child of parents"
+  ],
+  "examples": [
+   "Our daughter plays piano very well."
+  ],
+  "theme": "family",
+  "transcription": "/ˈdɔː.tə/",
+  "emoji": "👧",
+  "sub_theme": "immediate_family"
+ },
+ {
+  "id": "en:child:noun",
+  "word": "child",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a young human boy or girl"
+  ],
+  "examples": [
+   "The child ran into the garden."
+  ],
+  "theme": "family",
+  "transcription": "/tʃaɪld/",
+  "emoji": "👶",
+  "sub_theme": "immediate_family"
+ },
+ {
+  "id": "en:baby:noun",
+  "word": "baby",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a very young infant child"
+  ],
+  "examples": [
+   "The little baby sleeps peacefully now."
+  ],
+  "theme": "family",
+  "transcription": "/ˈbeɪ.bi/",
+  "emoji": "👶",
+  "sub_theme": "immediate_family"
+ },
+ {
+  "id": "en:brother:noun",
+  "word": "brother",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a boy or man with same parents"
+  ],
+  "examples": [
+   "My brother plays soccer with me."
+  ],
+  "theme": "family",
+  "transcription": "/ˈbrʌð.ə/",
+  "emoji": "👦",
+  "sub_theme": "immediate_family"
+ },
+ {
+  "id": "en:sister:noun",
+  "word": "sister",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a girl or woman with same parents"
+  ],
+  "examples": [
+   "My sister reads books at home."
+  ],
+  "theme": "family",
+  "transcription": "/ˈsɪs.tə/",
+  "emoji": "👧",
+  "sub_theme": "immediate_family"
+ },
+ {
+  "id": "en:grandmother:noun",
+  "word": "grandmother",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "the mother of your father or mother"
+  ],
+  "examples": [
+   "Grandmother baked a sweet apple cake."
+  ],
+  "theme": "family",
+  "transcription": "/ˈɡræn.mʌð.ə/",
+  "emoji": "👵",
+  "sub_theme": "extended_family"
+ },
+ {
+  "id": "en:grandfather:noun",
+  "word": "grandfather",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "the father of your father or mother"
+  ],
+  "examples": [
+   "My grandfather tells great stories."
+  ],
+  "theme": "family",
+  "transcription": "/ˈɡræn.fɑː.ðə/",
+  "emoji": "👴",
+  "sub_theme": "extended_family"
+ },
+ {
+  "id": "en:grandparent:noun",
+  "word": "grandparent",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a parent of your parent"
+  ],
+  "examples": [
+   "My grandparent lives in a village."
+  ],
+  "theme": "family",
+  "transcription": "/ˈɡræn.peə.rənt/",
+  "emoji": "👴👵",
+  "sub_theme": "extended_family"
+ },
+ {
+  "id": "en:grandson:noun",
+  "word": "grandson",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a son of your son or daughter"
+  ],
+  "examples": [
+   "Their grandson visits every Sunday."
+  ],
+  "theme": "family",
+  "transcription": "/ˈɡræn.sʌn/",
+  "emoji": "👦",
+  "sub_theme": "extended_family"
+ }
+]

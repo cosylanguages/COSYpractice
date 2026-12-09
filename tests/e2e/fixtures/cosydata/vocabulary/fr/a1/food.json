@@ -1,0 +1,171 @@
+[
+ {
+  "id": "fr:dejeuner:verb",
+  "word": "déjeuner",
+  "language": "fr",
+  "form": "verb",
+  "level": "A1",
+  "definitions": [
+   "Prendre le repas de midi."
+  ],
+  "examples": [
+   "Nous déjeunons ensemble à midi."
+  ],
+  "theme": "Nourriture & Boissons",
+  "transcription": "/de.ʒœ.ne/",
+  "emoji": "🍽️",
+  "sub_theme": "Général"
+ },
+ {
+  "id": "fr:cafe:noun",
+  "word": "café",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Boisson chaude faite avec des grains."
+  ],
+  "examples": [
+   "Elle prend un café noir le matin."
+  ],
+  "theme": "Nourriture & Boissons",
+  "transcription": "/ka.fe/",
+  "emoji": "☕",
+  "sub_theme": "Général"
+ },
+ {
+  "id": "fr:the:noun",
+  "word": "thé",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Boisson chaude faite avec des feuilles."
+  ],
+  "examples": [
+   "Nous buvons du thé vert au citron."
+  ],
+  "theme": "Nourriture & Boissons",
+  "transcription": "/te/",
+  "emoji": "🍵",
+  "sub_theme": "Général"
+ },
+ {
+  "id": "fr:biere:noun",
+  "word": "bière",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Une boisson jaune."
+  ],
+  "examples": [
+   "Il boit une bière fraîche en terrasse."
+  ],
+  "theme": "Nourriture & Boissons",
+  "transcription": "/bjɛʁ/",
+  "emoji": "🍺",
+  "sub_theme": "Général"
+ },
+ {
+  "id": "fr:oeuf:noun",
+  "word": "œuf",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Aliment pondu par la poule."
+  ],
+  "examples": [
+   "Elle mange un œuf au plat le matin."
+  ],
+  "theme": "Nourriture & Boissons",
+  "transcription": "/œf/",
+  "emoji": "🥚",
+  "sub_theme": "Général"
+ },
+ {
+  "id": "fr:pates:noun",
+  "word": "pâtes",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Nourriture faite avec de la farine et de l'eau."
+  ],
+  "examples": [
+   "Les enfants adorent manger des pâtes à la tomate."
+  ],
+  "theme": "Nourriture & Boissons",
+  "transcription": "/pɑt/",
+  "emoji": "🍝",
+  "sub_theme": "Général"
+ },
+ {
+  "id": "fr:faim:noun",
+  "word": "faim",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Le besoin de manger."
+  ],
+  "examples": [
+   "J'ai faim, on mange bientôt ?"
+  ],
+  "theme": "Nourriture & Boissons",
+  "transcription": "/fɛ̃/",
+  "sub_theme": "Repas"
+ },
+ {
+  "id": "fr:pain:noun",
+  "word": "pain",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Nourriture faite avec de la farine."
+  ],
+  "examples": [
+   "J'achète une baguette de pain chaud."
+  ],
+  "theme": "Nourriture & Boissons",
+  "transcription": "/pɛ̃/",
+  "emoji": "🍞",
+  "sub_theme": "Général"
+ },
+ {
+  "id": "fr:eau:noun",
+  "word": "eau",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Une chose que l'on boit."
+  ],
+  "examples": [
+   "Je bois un grand verre d'eau fraîche."
+  ],
+  "theme": "Nourriture & Boissons",
+  "transcription": "/o/",
+  "emoji": "💧",
+  "sub_theme": "Général"
+ },
+ {
+  "id": "fr:lait:noun",
+  "word": "lait",
+  "language": "fr",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Liquide blanc produit par la vache."
+  ],
+  "examples": [
+   "Il ajoute un peu de lait dans son café."
+  ],
+  "theme": "Nourriture & Boissons",
+  "transcription": "/lɛ/",
+  "emoji": "🥛",
+  "sub_theme": "Général"
+ }
+]

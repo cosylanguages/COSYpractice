@@ -1,0 +1,241 @@
+[
+ {
+  "id": "en:dessert:noun",
+  "word": "dessert",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "Sweet food eaten at the end of a meal."
+  ],
+  "examples": [
+   "We had chocolate cake for dessert.",
+   "What is for dessert?"
+  ],
+  "theme": "food",
+  "transcription": "/dɪˈzɜːt/",
+  "emoji": "🍰",
+  "sub_theme": "meals"
+ },
+ {
+  "id": "en:cafe:noun",
+  "word": "café",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a small restaurant serving coffee cakes"
+  ],
+  "examples": [
+   "Drink tea at the corner café."
+  ],
+  "theme": "food",
+  "transcription": "/ˈkæf.eɪ/",
+  "emoji": "☕",
+  "sub_theme": "general"
+ },
+ {
+  "id": "en:cook:noun",
+  "word": "cook",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a person who prepares food"
+  ],
+  "examples": [
+   "The cook made fresh soup."
+  ],
+  "theme": "food",
+  "transcription": "/kʊk/",
+  "emoji": "👨‍🍳",
+  "sub_theme": "general"
+ },
+ {
+  "id": "en:waiter:noun",
+  "word": "waiter",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a person who serves food and drinks in a restaurant"
+  ],
+  "examples": [
+   "The waiter brought our plates."
+  ],
+  "theme": "food",
+  "transcription": "/ˈweɪ.tə/",
+  "emoji": "👨‍🍳",
+  "sub_theme": "general"
+ },
+ {
+  "id": "en:ice:noun",
+  "word": "ice",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "water when it is frozen"
+  ],
+  "examples": [
+   "Put ice in my glass of water."
+  ],
+  "theme": "food",
+  "transcription": "/aɪs/",
+  "emoji": "🧊",
+  "sub_theme": "general"
+ },
+ {
+  "id": "en:cake:noun",
+  "word": "cake",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a sweet food often eaten at parties"
+  ],
+  "examples": [
+   "We ate chocolate cake at the party."
+  ],
+  "theme": "food",
+  "transcription": "/keɪk/",
+  "emoji": "🎂",
+  "sub_theme": "general"
+ },
+ {
+  "id": "en:water:noun",
+  "word": "water",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "the clear liquid that people drink"
+  ],
+  "examples": [
+   "Drink fresh water every morning."
+  ],
+  "theme": "food",
+  "transcription": "/ˈwɔː.tə/",
+  "emoji": "💧",
+  "sub_theme": "general"
+ },
+ {
+  "id": "en:salt:noun",
+  "word": "salt",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a white substance used to add flavor to food"
+  ],
+  "examples": [
+   "Add salt to your soup."
+  ],
+  "theme": "food",
+  "transcription": "/sɒlt/",
+  "emoji": "🧂",
+  "sub_theme": "general"
+ },
+ {
+  "id": "en:orange:noun",
+  "word": "orange",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a round citrus fruit with sweet juice"
+  ],
+  "examples": [
+   "She peeled a sweet orange."
+  ],
+  "theme": "food",
+  "transcription": "/ˈɒr.ɪndʒ/",
+  "emoji": "🍊",
+  "sub_theme": "general"
+ },
+ {
+  "id": "en:food:noun",
+  "word": "food",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "things that people and animals eat"
+  ],
+  "examples": [
+   "Fresh food keeps you healthy."
+  ],
+  "theme": "food",
+  "transcription": "/fuːd/",
+  "emoji": "🍲",
+  "sub_theme": "general"
+ },
+ {
+  "id": "en:bill:noun",
+  "word": "bill",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "A document that shows how much you need to pay for something."
+  ],
+  "examples": [
+   "Pay the restaurant bill now."
+  ],
+  "theme": "food",
+  "transcription": "/bɪl/",
+  "emoji": "🧾",
+  "sub_theme": "general"
+ },
+ {
+  "id": "en:order:noun",
+  "word": "order",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a request for food or drinks at a restaurant"
+  ],
+  "examples": [
+   "The waiter took our order."
+  ],
+  "theme": "food",
+  "transcription": "/ˈɔː.də/",
+  "emoji": "📋",
+  "sub_theme": "general"
+ },
+ {
+  "id": "en:drink:noun",
+  "word": "drink",
+  "language": "en",
+  "form": "noun",
+  "level": "A1",
+  "definitions": [
+   "a liquid that you take, such as water or juice"
+  ],
+  "examples": [
+   "He ordered a cold drink."
+  ],
+  "theme": "food",
+  "transcription": "/drɪŋk/",
+  "emoji": "🥤",
+  "sub_theme": "general"
+ },
+ {
+  "id": "en:drank:verb",
+  "word": "drank",
+  "language": "en",
+  "form": "verb",
+  "level": "A1",
+  "definitions": [
+   "past tense form of drink"
+  ],
+  "examples": [
+   "He drank cold water after the run."
+  ],
+  "theme": "food",
+  "transcription": "/dræŋk/",
+  "emoji": "🥤",
+  "sub_theme": "meals"
+ }
+]
