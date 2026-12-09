@@ -49,6 +49,27 @@ jobs:
       - name: Test confusion-pair data loading
         run: node scripts/test-pair-loader.js
 
+      - name: Test study engine (core)
+        run: node scripts/test-study-core.js
+
+      - name: Test study engine (modes)
+        run: node scripts/test-study-modes.js
+
+      - name: Test study engine (store)
+        run: node scripts/test-study-store.js
+
+      - name: Test study engine (supabase)
+        run: node scripts/test-study-supabase.js
+
+      - name: Test study engine (loader)
+        run: node scripts/test-study-loader.js
+
+      - name: Test study engine (typing)
+        run: node scripts/test-study-typing.js
+
+      - name: Test study engine (boot)
+        run: node scripts/test-study-boot.js
+
       - name: Test Greek B1 lesson exercises
         run: node scripts/test-greek-b1-exercises.js
 

@@ -13,7 +13,8 @@ const URLS = [
   'https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css',
   'https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js',
   'https://raw.githubusercontent.com/cosylanguages/COSYdata/d7f14f823cc664cdf9986fa85c15e1c07d9c99ac/schemas/themes.json',
-  'https://raw.githubusercontent.com/cosylanguages/COSYplatform/72e2ca02a0753527a95fe26014e68b9bd80555d7/reference/grammar/en/lessons/to-be.json'
+  'https://raw.githubusercontent.com/cosylanguages/COSYplatform/72e2ca02a0753527a95fe26014e68b9bd80555d7/reference/grammar/en/lessons/to-be.json',
+  'https://raw.githubusercontent.com/cosylanguages/COSYmanuals/ec08a7b79db53e787876087e333c985df29fdfc8/data/grammar/confusions_en.json'
 ];
 
 function check(url) {
