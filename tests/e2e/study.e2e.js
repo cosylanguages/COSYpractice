@@ -196,7 +196,12 @@ const S = '#study-section ';
     // narrow screen, dark mode
     await page.setViewportSize({ width: 390, height: 800 });
     await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
-    t.ok(!(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)), 'no horizontal scroll at 390px');
+    // Only the study screen is ours to judge: nothing inside it may stick out of a phone-width window.
+    const wide = await page.evaluate(() => Array.from(document.querySelectorAll('#study-section *'))
+      .filter(e => e.getBoundingClientRect().width > 0 && e.getBoundingClientRect().right > innerWidth + 1 && !e.closest('.st-sr'))
+      .slice(0, 5).map(e => e.tagName.toLowerCase() + '.' + e.className + ' right=' + Math.round(e.getBoundingClientRect().right)));
+    t.ok(wide.length === 0, 'study screen fits a 390px window' + (wide.length ? ': ' + wide.join('; ') : ''));
+    await shot(page, 'mobile-home');
     await ctx.close();
   }
 
