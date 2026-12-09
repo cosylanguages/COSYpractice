@@ -111,3 +111,7 @@
   .st-match-row { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .st-meter-fill { transition: none; } }
+.st-hintline { white-space: pre; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 1.15rem; letter-spacing: .05em; min-height: 1.4em; color: var(--st-soft); overflow-wrap: anywhere; }
+.st-hintrow { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
+.st-note { color: var(--st-muted); font-size: .9rem; margin: 0 0 1rem; }
+.st-also { color: var(--st-soft); font-size: .9rem; }

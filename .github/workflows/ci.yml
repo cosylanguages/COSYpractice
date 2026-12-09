@@ -64,6 +64,9 @@ jobs:
       - name: Test study engine (loader)
         run: node scripts/test-study-loader.js
 
+      - name: Test study engine (typing)
+        run: node scripts/test-study-typing.js
+
       - name: Test study engine (boot)
         run: node scripts/test-study-boot.js
 

@@ -480,3 +480,6 @@ especially: the mode names (`study.mode_*`), "Know it / Still learning"
 (`study.know_it`, `study.still_learning`), the spaced-repetition grades
 (`study.g_*`) and the question labels (`study.q_*`). The English source is
 `i18n/en.json`.
+
+Added with the typing upgrades: `study.accents`, `study.acc_*`, `study.hint*`, `study.correct_hint`,
+`study.also_accepted`, `study.hint_used`, `study.hint_cost`, `study.hinted_n`, `study.accents_must` (fr, it, ru, el are unreviewed).

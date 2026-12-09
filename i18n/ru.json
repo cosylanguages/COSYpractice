@@ -865,5 +865,17 @@
  "study.q_tf": "Верно или нет?",
  "study.q_pick_def": "Выберите значение",
  "study.q_pick_term": "Выберите слово",
- "study.q_self": "Вы это знали?"
+ "study.q_self": "Вы это знали?",
+ "study.accents": "Ударения и диакритика при вводе",
+ "study.acc_ignore": "Не учитывать",
+ "study.acc_almost": "Предупреждать",
+ "study.acc_strict": "Строго",
+ "study.hint": "Подсказка: первая буква",
+ "study.hint_more": "Ещё буквы",
+ "study.correct_hint": "Верно, с подсказкой",
+ "study.also_accepted": "Также принимается",
+ "study.hint_used": "подсказка использована",
+ "study.hint_cost": "У письменных вопросов есть кнопка подсказки. Верный ответ после подсказки даёт пол-балла.",
+ "study.hinted_n": "С подсказкой: {n}",
+ "study.accents_must": "Не совсем. Ударения и диакритика должны совпадать."
 }

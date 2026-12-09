@@ -45,10 +45,24 @@
    */
   function typedQ(card, direction, extra) {
     var tp = cards.typedPair(card, direction === 'audio' ? 'audio' : null);
+    var answers = [tp.answer].concat(tp.accepted || []).reduce(function (all, a) { return all.concat(cards.alternatives(a)); }, []);
     return Object.assign({
       type: 'write', cardId: card.id, card: card, prompt: tp.prompt, audio: tp.audio || null,
-      answer: tp.answer, labelKey: tp.labelKey, label: tp.label
+      answer: tp.answer, answers: answers, labelKey: tp.labelKey, label: tp.label,
+      hintLevel: 0, hintMax: cards.maxHintLevel(cards.alternatives(tp.answer)[0] || tp.answer)
     }, extra || {});
+  }
+
+  /** Check a typed answer against every accepted answer, with the mode's accent setting. */
+  function checkTyped(q, value, opts) {
+    return cards.checkAnswer(value, q.answers || q.answer, { accents: opts.accents, ignoreAccents: opts.ignoreAccents });
+  }
+
+  /** Reveal one more letter of the current typed question. Returns { text, level, max } or null. */
+  function revealHint(q) {
+    if (!q || q.type !== 'write' || !q.hintMax || q.hintLevel >= q.hintMax) return null;
+    q.hintLevel += 1;
+    return { text: cards.hintText(cards.alternatives(q.answer)[0] || q.answer, q.hintLevel), level: q.hintLevel, max: q.hintMax };
   }
 
   function sliceDeck(list, opts, rng) {
@@ -181,17 +195,19 @@
         return { correct: idx === q.answerIndex, close: false, expected: q.options[q.answerIndex], given: q.options[idx] };
       }
       if (q.type === 'write') {
-        var r = cards.checkAnswer(value, q.answer, { ignoreAccents: opts.ignoreAccents });
-        return { correct: r.correct, close: r.close, reason: r.reason, expected: q.answer, given: String(value == null ? '' : value) };
+        var r = checkTyped(q, value, opts);
+        return { correct: r.correct, close: r.close, reason: r.reason, expected: q.answer, accepted: r.accepted,
+          hinted: q.hintLevel > 0, given: String(value == null ? '' : value) };
       }
       return { correct: !!value, close: false, expected: q.back, given: null };
     }
 
-    function apply(id, correct) {
+    function apply(id, correct, hintedNow) {
       var s = st[id], c = map[id];
       if (correct) {
         roundStats.correct += 1; s.stage += 1;
-        if (s.stage >= 2) { s.mastered = true; onGrade(c, s.misses ? 'hard' : 'good', { mode: 'learn' }); }
+        if (hintedNow) s.hinted = true;
+        if (s.stage >= 2) { s.mastered = true; onGrade(c, (s.misses || s.hinted) ? 'hard' : 'good', { mode: 'learn' }); }
         else queue.push(id);
       } else {
         roundStats.wrong += 1; s.misses += 1; s.stage = 0; missed[id] = true;
@@ -223,11 +239,13 @@
           snap: { s: Object.assign({}, st[q.cardId]), queue: queue.slice(), stats: Object.assign({}, roundStats), missed: !!missed[q.cardId] }
         };
         queue.shift(); current = null;
-        apply(q.cardId, res.correct);
+        apply(q.cardId, res.correct, res.hinted);
         if (!queue.length) endRound();
         var s = st[q.cardId];
         return Object.assign({ question: q, card: q.card, mastered: s.mastered, phase: phase }, res);
       },
+      /** Show one more letter of the current typed answer; the card then counts as "hard" if it is answered. */
+      hint: function () { return revealHint(current || this.question()); },
       /** "I was right": turn the last wrong typed answer into a correct one. */
       override: function () {
         if (!last || last.res.correct || last.q.type !== 'write') return null;
@@ -237,7 +255,7 @@
         if (!last.snap.missed) delete missed[id];
         phase = 'question'; current = null;
         queue.shift();
-        apply(id, true);
+        apply(id, true, last.res.hinted);
         if (!queue.length) endRound();
         last = { q: last.q, res: Object.assign({}, last.res, { correct: true, overridden: true }), snap: last.snap };
         return { card: last.q.card, mastered: st[id].mastered, phase: phase };
@@ -270,12 +288,13 @@
 
     function build(card) { return typedQ(card, direction); }
 
-    function settle(id, correct, skipped) {
+    function settle(id, correct, skipped, hinted) {
       var s = st[id], c = map[id];
       answered += 1;
       if (correct) {
         s.done = true; s.correct = true;
-        if (s.misses === 0) { firstTry += 1; onGrade(c, 'good', { mode: 'write' }); } else onGrade(c, 'hard', { mode: 'write' });
+        if (hinted) s.hinted = true;
+        if (s.misses === 0 && !hinted) { firstTry += 1; onGrade(c, 'good', { mode: 'write' }); } else onGrade(c, 'hard', { mode: 'write' });
       } else {
         s.misses += 1;
         if (!s.reported) { s.reported = true; onGrade(c, 'again', { mode: 'write' }); }
@@ -294,12 +313,12 @@
       answer: function (text) {
         var q = current || this.question();
         if (!q) return null;
-        var r = cards.checkAnswer(text, q.answer, { ignoreAccents: opts.ignoreAccents });
-        last = { q: q, r: r, queue: queue.slice(), s: Object.assign({}, st[q.cardId]), answered: answered, firstTry: firstTry };
+        var r = checkTyped(q, text, opts);
+        last = { q: q, r: r, hinted: q.hintLevel > 0, queue: queue.slice(), s: Object.assign({}, st[q.cardId]), answered: answered, firstTry: firstTry };
         queue.shift(); current = null;
-        settle(q.cardId, r.correct, false);
-        return { question: q, card: q.card, correct: r.correct, close: r.close, reason: r.reason, expected: q.answer,
-          given: String(text == null ? '' : text), done: queue.length === 0 };
+        settle(q.cardId, r.correct, false, q.hintLevel > 0);
+        return { question: q, card: q.card, correct: r.correct, close: r.close, reason: r.reason, expected: q.answer, accepted: r.accepted,
+          hinted: q.hintLevel > 0, given: String(text == null ? '' : text), done: queue.length === 0 };
       },
       skip: function () {
         var q = current || this.question();
@@ -308,13 +327,14 @@
         settle(q.cardId, false, true);
         return { question: q, card: q.card, correct: false, close: false, expected: q.answer, given: '', done: queue.length === 0 };
       },
+      hint: function () { return revealHint(current || this.question()); },
       override: function () {
         if (!last || last.r.correct) return null;
         var id = last.q.cardId;
         queue = last.queue.slice(); st[id] = Object.assign({}, last.s); answered = last.answered; firstTry = last.firstTry;
         current = null; queue.shift();
-        settle(id, true, false);
-        last = { q: last.q, r: { correct: true }, queue: last.queue, s: last.s, answered: last.answered, firstTry: last.firstTry };
+        settle(id, true, false, last.hinted);
+        last = { q: last.q, r: { correct: true }, hinted: last.hinted, queue: last.queue, s: last.s, answered: last.answered, firstTry: last.firstTry };
         return { card: map[id], done: queue.length === 0 };
       },
       progress: function () {
@@ -324,6 +344,7 @@
       summary: function () {
         var right = pool.filter(function (c) { return st[c.id].correct; });
         return { total: pool.length, correct: right.length, firstTry: firstTry,
+          hinted: pool.filter(function (c) { return st[c.id].hinted; }).length,
           wrongCards: pool.filter(function (c) { return !st[c.id].correct; }) };
       }
     };
@@ -385,7 +406,7 @@
     questions = cards.shuffle(questions, rng);
     questions.forEach(function (q, i) { q.index = i; });
 
-    var given = {}, result = null;
+    var given = {}, result = null, HINT_COST = 0.5;
 
     function mark(q, v) {
       if (q.type === 'mc') {
@@ -397,8 +418,9 @@
         return { correct: ok, points: ok ? 1 : 0, max: 1, expected: q.isTrue, given: typeof v === 'boolean' ? v : null };
       }
       if (q.type === 'write') {
-        var r = cards.checkAnswer(v, q.answer, { ignoreAccents: opts.ignoreAccents });
-        return { correct: r.correct, close: r.close, points: r.correct ? 1 : 0, max: 1, expected: q.answer, given: v == null ? '' : String(v) };
+        var r = checkTyped(q, v, opts), hinted = q.hintLevel > 0;
+        return { correct: r.correct, close: r.close, reason: r.reason, hinted: hinted, accepted: r.accepted,
+          points: r.correct ? (hinted ? HINT_COST : 1) : 0, max: 1, expected: q.answer, given: v == null ? '' : String(v) };
       }
       var map2 = v || {}, pts = 0;
       q.cardIds.forEach(function (id) { if (map2[id] === id) pts += 1; });
@@ -410,6 +432,8 @@
       isEmpty: function () { return questions.length === 0; },
       questions: questions,
       answer: function (index, value) { if (!result && questions[index]) given[index] = value; },
+      /** Reveal one more letter on a written question. A hinted correct answer scores half a point. */
+      hint: function (index) { return result ? null : revealHint(questions[index]); },
       unanswered: function () { return questions.filter(function (q) { return given[q.index] === undefined; }).length; },
       finish: function () {
         if (result) return result;
@@ -423,7 +447,7 @@
           if (r.type === 'match') {
             r.question.cards.forEach(function (c) { onGrade(c, (r.given && r.given[c.id] === c.id) ? 'good' : 'again', { mode: 'test' }); });
           } else {
-            onGrade(r.question.card, r.correct ? 'good' : 'again', { mode: 'test' });
+            onGrade(r.question.card, r.correct ? (r.hinted ? 'hard' : 'good') : 'again', { mode: 'test' });
           }
         });
         var byType = {};

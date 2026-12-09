@@ -65,7 +65,7 @@
         var themes = {};
         all.forEach(function (it) { var t = it && (it.theme || it._raw_theme); if (t) themes[t] = (themes[t] || 0) + 1; });
         var pool = theme === 'all' ? all : utils.getVocabPool(lang, id, theme, 'all', { excludeExtra: true });
-        var list = cards.dedupe(pool.map(function (it) { return cards.fromVocabItem(it, lang); }).filter(Boolean));
+        var list = cards.attachAccepted(cards.dedupe(pool.map(function (it) { return cards.fromVocabItem(it, lang); }).filter(Boolean)));
         return {
           cards: list,
           themes: Object.keys(themes).sort().map(function (t) { return { id: t, count: themes[t] }; })
@@ -84,7 +84,7 @@
         p.catch(function () { delete grammarCache[lang]; });   // a failed load can be retried
       }
       return p.then(function (json) {
-        return { cards: cards.dedupe(cards.fromGrammarConfusions(json, lang, { level: opts.level })), themes: [] };
+        return { cards: cards.attachAccepted(cards.dedupe(cards.fromGrammarConfusions(json, lang, { level: opts.level }))), themes: [] };
       });
     }
 

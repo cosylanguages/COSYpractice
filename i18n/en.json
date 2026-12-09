@@ -650,5 +650,17 @@
  "study.q_tf": "True or false?",
  "study.q_pick_def": "Choose the meaning",
  "study.q_pick_term": "Choose the word",
- "study.q_self": "Did you know it?"
+ "study.q_self": "Did you know it?",
+ "study.accents": "Accents when typing",
+ "study.acc_ignore": "Forgive accents",
+ "study.acc_almost": "Warn about accents",
+ "study.acc_strict": "Strict accents",
+ "study.hint": "Hint: first letter",
+ "study.hint_more": "More letters",
+ "study.correct_hint": "Correct, with a hint",
+ "study.also_accepted": "Also accepted",
+ "study.hint_used": "hint used",
+ "study.hint_cost": "Written questions have a hint button. A correct answer after a hint scores half a point.",
+ "study.hinted_n": "Answered with a hint: {n}",
+ "study.accents_must": "Not quite. The accents must match."
 }
