@@ -100,14 +100,20 @@
    *   correct  exact match after normalisation (case, spacing, edge punctuation, apostrophes)
    *   close    not correct, but only an accent difference or a one/two-letter typo away.
    *            The UI shows these as "almost" and offers an "I was right" override.
-   * Pass { ignoreAccents: true } to treat accent-only differences as correct.
+   * Accent handling, opts.accents:
+   *   "ignore"  accent-only differences are correct
+   *   "almost"  (default) wrong but reported as close, with an "I was right" override
+   *   "strict"  wrong, not close: the learner has to get the accents right
+   * opts.ignoreAccents: true is the older spelling of accents: "ignore".
+   * `expected` may be one answer, "a / b", or an array: any of them is correct.
    */
   function checkAnswer(input, expected, opts) {
     opts = opts || {};
     var given = normalize(input);
     var alts = alternatives(expected);
     var shown = alts.length ? alts[0] : '';
-    var out = { correct: false, close: false, reason: null, given: given, expected: shown };
+    var mode = opts.accents || (opts.ignoreAccents ? 'ignore' : 'almost');
+    var out = { correct: false, close: false, reason: null, given: given, expected: shown, accepted: alts.slice(1) };
     if (!given || !alts.length) return out;
 
     var norm = alts.map(normalize);
@@ -116,8 +122,8 @@
     var bare = stripMarks(given), i;
     for (i = 0; i < norm.length; i++) {
       if (stripMarks(norm[i]) === bare) {
-        if (opts.ignoreAccents) { out.correct = true; return out; }
-        out.close = true; out.reason = 'accent'; return out;
+        if (mode === 'ignore') { out.correct = true; return out; }
+        out.close = mode !== 'strict'; out.reason = 'accent'; return out;
       }
     }
     for (i = 0; i < norm.length; i++) {
@@ -254,6 +260,77 @@
     return list.length + '-' + (h >>> 0).toString(36);
   }
 
+  /**
+   * Cards that share the same prompt accept each other's answers: two words with the same meaning,
+   * two correct versions of the same wrong sentence. Sets card.accepted (a short list of strings).
+   * Safe to call more than once.
+   */
+  function attachAccepted(list) {
+    var groups = {};
+    list.forEach(function (c) {
+      var fwd = c.typedDirection === 'forward';
+      var key = c.kind + '|' + (fwd ? 'f' : 'r') + '|' + normalize(fwd ? c.term : c.definition);
+      var ans = fwd ? c.definition : c.term;
+      if (!normalize(ans)) return;
+      (groups[key] = groups[key] || []).push({ card: c, answer: ans });
+    });
+    Object.keys(groups).forEach(function (k) {
+      var g = groups[k];
+      g.forEach(function (e) {
+        var own = alternatives(e.answer).map(normalize), seen = {};
+        own.forEach(function (o) { seen[o] = true; });
+        e.card.accepted = [];
+        g.forEach(function (o) {
+          if (o === e) return;
+          alternatives(o.answer).forEach(function (a) {
+            var n = normalize(a);
+            if (n && !seen[n] && e.card.accepted.length < 6) { seen[n] = true; e.card.accepted.push(a); }
+          });
+        });
+      });
+    });
+    return list;
+  }
+
+  /** Letters (and digits) that a hint can hide or reveal. */
+  var LETTER = /[\p{L}\p{N}]/u;
+
+  function wordsOf(answer) { return String(answer == null ? '' : answer).split(/(\s+)/); }
+
+  function revealedCount(answer, level) {
+    var n = 0;
+    wordsOf(answer).forEach(function (w) {
+      var seen = 0;
+      Array.from(w).forEach(function (ch) { if (LETTER.test(ch)) { seen += 1; if (seen <= level) n += 1; } });
+    });
+    return n;
+  }
+
+  /** How many hint steps make sense: stop before more than about half of the letters are shown. */
+  function maxHintLevel(answer) {
+    var total = revealedCount(answer, 1e6), level = 1;
+    if (total < 2) return total ? 1 : 0;
+    while (level < 6 && revealedCount(answer, level + 1) <= Math.ceil(total / 2)) level += 1;
+    return level;
+  }
+
+  /**
+   * "colour" level 1 -> "c _ _ _ _ _", level 2 -> "c o _ _ _ _". For a sentence, every word shows its
+   * first `level` letters. Punctuation stays visible; word breaks are shown with a wider gap.
+   */
+  function hintText(answer, level) {
+    level = Math.max(1, level | 0);
+    return wordsOf(answer).map(function (w) {
+      if (/^\s+$/.test(w)) return '   ';
+      var seen = 0;
+      return Array.from(w).map(function (ch) {
+        if (!LETTER.test(ch)) return ch;
+        seen += 1;
+        return seen <= level ? ch : '_';
+      }).join(' ');
+    }).join('');
+  }
+
   /* ── Question builders (used by learn / test / write) ───────── */
 
   /** What to ask and what to expect when the learner types. */
@@ -261,6 +338,12 @@
     if (direction === 'audio' && card.kind === 'vocab') {
       return { prompt: null, audio: card.speak || card.term, answer: card.term, labelKey: 'study.q_listen', label: 'Type what you hear' };
     }
+    var tp = typedPairBase(card);
+    tp.accepted = card.accepted || [];
+    return tp;
+  }
+
+  function typedPairBase(card) {
     if (card.typedDirection === 'forward') {
       return card.kind === 'fix'
         ? { prompt: card.term, answer: card.definition, labelKey: 'study.q_fix_type', label: 'Correct the sentence' }
@@ -344,6 +427,7 @@
     levelShort: levelShort, parseMistake: parseMistake,
     fromVocabItem: fromVocabItem, fromGrammarConfusions: fromGrammarConfusions,
     dedupe: dedupe, signature: signature,
-    typedPair: typedPair, mcQuestion: mcQuestion, tfQuestion: tfQuestion
+    typedPair: typedPair, mcQuestion: mcQuestion, tfQuestion: tfQuestion,
+    alternatives: alternatives, attachAccepted: attachAccepted, hintText: hintText, maxHintLevel: maxHintLevel
   };
 });

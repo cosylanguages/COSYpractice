@@ -865,5 +865,17 @@
  "study.q_tf": "Vero o falso?",
  "study.q_pick_def": "Scegli il significato",
  "study.q_pick_term": "Scegli la parola",
- "study.q_self": "Lo sapevi?"
+ "study.q_self": "Lo sapevi?",
+ "study.accents": "Accenti quando scrivi",
+ "study.acc_ignore": "Ignora gli accenti",
+ "study.acc_almost": "Segnala gli accenti",
+ "study.acc_strict": "Accenti obbligatori",
+ "study.hint": "Aiuto: prima lettera",
+ "study.hint_more": "Più lettere",
+ "study.correct_hint": "Corretto, con un aiuto",
+ "study.also_accepted": "Accettato anche",
+ "study.hint_used": "aiuto usato",
+ "study.hint_cost": "Le domande scritte hanno un pulsante di aiuto. Una risposta corretta dopo un aiuto vale mezzo punto.",
+ "study.hinted_n": "Con un aiuto: {n}",
+ "study.accents_must": "Non proprio. Gli accenti devono coincidere."
 }

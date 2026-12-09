@@ -31,6 +31,15 @@ A different account on the same browser starts from an empty local copy; the fir
 3. Learners who already have a Supabase session for that project (same origin) are recognised automatically.
    This repo has no sign-in form of its own.
 
+## Typing: several answers, hints, accents
+
+- **More than one correct answer.** Cards with the same prompt accept each other's answers (two words with the same
+  meaning; two right versions of one wrong sentence), and `a / b` in an answer lists variants. Feedback shows "Also accepted".
+- **Hints.** Write, Learn and Test show a hint button on typed questions. Each press reveals one more letter (of every word
+  for sentences), up to about half. A correct answer after a hint is graded Hard in the scheduler; in a Test it scores half a point.
+- **Accents.** "Accents when typing" has three settings: forgive (accent-only differences are correct), warn
+  (default: wrong but shown as "almost", with an "I was right" button) and strict (wrong, no override). Saved per browser.
+
 ## Scheduling
 
 SM-2-like: boxes 0-5, grades again/hard/good/easy, 10 minute relearn, intervals capped at 365 days.

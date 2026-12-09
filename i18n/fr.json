@@ -865,5 +865,17 @@
  "study.q_tf": "Vrai ou faux ?",
  "study.q_pick_def": "Choisissez le sens",
  "study.q_pick_term": "Choisissez le mot",
- "study.q_self": "Le saviez-vous ?"
+ "study.q_self": "Le saviez-vous ?",
+ "study.accents": "Accents à la saisie",
+ "study.acc_ignore": "Ignorer les accents",
+ "study.acc_almost": "Signaler les accents",
+ "study.acc_strict": "Accents obligatoires",
+ "study.hint": "Indice : première lettre",
+ "study.hint_more": "Plus de lettres",
+ "study.correct_hint": "Correct, avec un indice",
+ "study.also_accepted": "Également accepté",
+ "study.hint_used": "indice utilisé",
+ "study.hint_cost": "Les questions écrites ont un bouton d'indice. Une bonne réponse après un indice vaut un demi-point.",
+ "study.hinted_n": "Avec un indice : {n}",
+ "study.accents_must": "Pas tout à fait. Les accents doivent être exacts."
 }

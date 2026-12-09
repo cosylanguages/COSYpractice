@@ -73,6 +73,7 @@
       try { if (win.gameUtils && win.gameUtils.speak) win.gameUtils.speak(text, lang); } catch (e) { /* speech is optional */ }
     }
     function canSpeak() { return !!(win.speechSynthesis && win.gameUtils && win.gameUtils.speak); }
+    function fmtPts(n) { return Number.isInteger(n) ? String(n) : n.toFixed(1); }
     function fmtMs(ms) {
       var s = Math.max(0, ms) / 1000, m = Math.floor(s / 60);
       return (m ? m + ':' + String((s % 60).toFixed(1)).padStart(4, '0') : s.toFixed(1)) + (m ? '' : 's');
@@ -82,7 +83,7 @@
     }
     function savePrefs() {
       try {
-        win.localStorage.setItem(PREFS_KEY, JSON.stringify({ lang: st.lang, kind: st.kind, level: st.level, direction: st.direction, size: st.size }));
+        win.localStorage.setItem(PREFS_KEY, JSON.stringify({ lang: st.lang, kind: st.kind, level: st.level, direction: st.direction, size: st.size, accents: st.accents }));
       } catch (e) { /* private mode */ }
     }
 
@@ -98,6 +99,7 @@
       level: LEVELS.indexOf(prefs.level) >= 0 ? prefs.level : 'all',
       theme: 'all', direction: ['forward', 'reverse', 'mixed', 'audio'].indexOf(prefs.direction) >= 0 ? prefs.direction : 'forward',
       size: prefs.size === 'all' ? 'all' : (Number(prefs.size) || 20),
+      accents: ['ignore', 'almost', 'strict'].indexOf(prefs.accents) >= 0 ? prefs.accents : 'almost',
       onlyStarred: false,
       cards: [], themes: [], loading: true, error: null, seq: 0,
       active: null
@@ -201,6 +203,7 @@
       append(els.opts,
         field(T('study.direction', 'Start with'), select('study-dir', dirs, st.direction, function (v) { st.direction = v; savePrefs(); }), 'study-dir'),
         field(T('study.size', 'Cards per session'), select('study-size', sizes, st.size, function (v) { st.size = v === 'all' ? 'all' : Number(v); savePrefs(); }), 'study-size'),
+        field(T('study.accents', 'Accents when typing'), select('study-accents', [['ignore', T('study.acc_ignore', 'Forgive accents')], ['almost', T('study.acc_almost', 'Warn about accents')], ['strict', T('study.acc_strict', 'Strict accents')]], st.accents, function (v) { st.accents = v; savePrefs(); }), 'study-accents'),
         h('label', { class: 'st-check', for: 'study-starred' }, star, h('span', { text: '★ ' + T('study.only_starred', 'Starred only') })));
     }
 
@@ -300,9 +303,13 @@
         keyHandlers.forEach(function (fn) { fn(e, tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT'); });
       }
       rootEl.addEventListener('keydown', onKeydown);
+      // After an answer the focused field is disabled and focus falls back to the page: Esc must still leave the mode.
+      function onDocEsc(e) { if (e.key === 'Escape' && !e.defaultPrevented && !rootEl.contains(e.target)) close(); }
+      doc.addEventListener('keydown', onDocEsc);
       st.active = {
         destroy: function () {
           rootEl.removeEventListener('keydown', onKeydown);
+          doc.removeEventListener('keydown', onDocEsc);
           timers.forEach(function (t) { clearTimeout(t); clearInterval(t); });
         }
       };
@@ -343,17 +350,35 @@
         card.hint ? h('div', { class: 'st-tip', text: '💡 ' + card.hint }) : null);
     }
 
+    /** A button that reveals one more letter each time, writing it into `line`. Returns the button. */
+    function hintButton(ask, line, input) {
+      var b = h('button', { type: 'button', class: 'st-btn st-ghost', text: '\uD83D\uDCA1 ' + T('study.hint', 'Hint: first letter') });
+      b.addEventListener('click', function () {
+        var r = ask();
+        if (!r) { b.disabled = true; return; }
+        line.textContent = r.text;
+        b.textContent = '\uD83D\uDCA1 ' + T('study.hint_more', 'More letters');
+        if (r.level >= r.max) b.disabled = true;
+        if (input) input.focus();
+      });
+      return b;
+    }
+
     function typedPanel(q, h2) {
       // h2: { submit(text), skip(), lang }
       var input = h('input', { type: 'text', class: 'st-input', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false',
         'aria-label': T('study.your_answer', 'Your answer'), lang: st.lang, 'data-autofocus': 'true' });
+      var hintLine = h('div', { class: 'st-hintline', 'aria-live': 'polite' });
+      var hintBtn = hintButton(function () { return h2.hint && h2.hint(); }, hintLine, input);
       var form = h('form', { class: 'st-typed', onsubmit: function (e) { e.preventDefault(); if (input.value.trim()) h2.submit(input.value); } },
         h('div', { class: 'st-qlabel', text: T(q.labelKey, q.label) }),
         q.prompt ? h('div', { class: 'st-prompt', text: q.prompt }) : null,
         q.audio ? h('button', { type: 'button', class: 'st-btn st-listen', text: '🔊 ' + T('study.play', 'Play'), onclick: function () { speak(q.audio, st.lang); } }) : null,
         input,
+        hintLine,
         h('div', { class: 'st-actions' },
           h('button', { type: 'submit', class: 'st-btn st-primary', text: T('study.check', 'Check') }),
+          h2.hint && q.hintMax ? hintBtn : null,
           btn(T('study.dont_know', "Don't know"), 'st-ghost', function () { h2.skip(); })));
       if (q.audio) setTimeout(function () { speak(q.audio, st.lang); }, 150);
       return form;
@@ -361,15 +386,16 @@
 
     function typedFeedback(res, handlers) {
       var kind = res.correct ? 'ok' : (res.close ? 'close' : 'bad');
-      var title = res.correct ? T('study.correct', 'Correct!')
-        : (res.close ? (res.reason === 'accent' ? T('study.almost_accent', 'Almost. Check the accents.') : T('study.almost_typo', 'Almost. Small typo.')) : T('study.not_quite', 'Not quite'));
+      var title = res.correct ? (res.hinted ? T('study.correct_hint', 'Correct, with a hint') : T('study.correct', 'Correct!'))
+        : (res.close ? (res.reason === 'accent' ? T('study.almost_accent', 'Almost. Check the accents.') : T('study.almost_typo', 'Almost. Small typo.')) : (res.reason === 'accent' ? T('study.accents_must', 'Not quite. The accents must match.') : T('study.not_quite', 'Not quite')));
       var box = h('div', { class: 'st-fb ' + kind, role: 'status' },
         h('div', { class: 'st-fb-t', text: title }),
         !res.correct ? h('div', { class: 'st-fb-row' }, h('span', { text: T('study.you_wrote', 'You wrote') + ': ' }), h('b', { class: 'st-given', text: res.given || '—' })) : null,
         h('div', { class: 'st-fb-row' }, h('span', { text: T('study.answer', 'Answer') + ': ' }), h('b', { text: res.expected })),
+        res.accepted && res.accepted.length ? h('div', { class: 'st-fb-row st-also' }, h('span', { text: T('study.also_accepted', 'Also accepted') + ': ' }), h('b', { text: res.accepted.join(', ') })) : null,
         h('div', { class: 'st-actions' },
           h('button', { type: 'button', class: 'st-btn st-primary', text: T('study.continue', 'Continue'), 'data-autofocus': 'true', onclick: handlers.next }),
-          !res.correct && handlers.override ? btn(T('study.i_was_right', 'I was right'), 'st-ghost', handlers.override) : null));
+          !res.correct && handlers.override && !(res.reason === 'accent' && st.accents === 'strict') ? btn(T('study.i_was_right', 'I was right'), 'st-ghost', handlers.override) : null));
       return box;
     }
 
@@ -434,7 +460,8 @@
       var slot = h('div', { class: 'st-slot' });
       var panel = typedPanel(q, {
         submit: function (text) { settle(api.answer(text)); },
-        skip: function () { settle(api.skip ? api.skip() : api.answer('')); }
+        skip: function () { settle(api.skip ? api.skip() : api.answer('')); },
+        hint: api.hint
       });
       var advanced = false;
       function go(r, extra) { if (advanced) return; advanced = true; after(r, extra); }
@@ -487,7 +514,7 @@
     }
 
     RUNNERS.learn = function (ctx) {
-      var l = M.createLearn(ctx.cards, { size: sizeOpt(), direction: st.direction, onGrade: ctx.grade });
+      var l = M.createLearn(ctx.cards, { size: sizeOpt(), direction: st.direction, accents: st.accents, onGrade: ctx.grade });
 
       function progressBar() { var p = l.progress(); ctx.setProgress(p.total ? p.mastered * 100 / p.total : 0); return p; }
 
@@ -504,7 +531,7 @@
           ctx.body.appendChild(mcStep(ctx, q, function (i) { return l.answer(i); }, next));
         } else if (q.type === 'write') {
           ctx.onKey(function () {});
-          ctx.body.appendChild(typedStep(ctx, q, { answer: function (t) { return l.answer(t); }, override: function () { return l.override(); } }, function () { next(); }));
+          ctx.body.appendChild(typedStep(ctx, q, { answer: function (t) { return l.answer(t); }, hint: function () { return l.hint(); }, override: function () { return l.override(); } }, function () { next(); }));
         } else {
           var back = h('div', { class: 'st-slot' });
           var show = btn(T('study.show_answer', 'Show answer'), 'st-primary', function () {
@@ -538,14 +565,14 @@
     };
 
     RUNNERS.write = function (ctx) {
-      var w = M.createWrite(ctx.cards, { size: sizeOpt(), direction: st.direction, onGrade: ctx.grade });
+      var w = M.createWrite(ctx.cards, { size: sizeOpt(), direction: st.direction, accents: st.accents, onGrade: ctx.grade });
       function next() {
         clear(ctx.body);
         var q = w.question(), p = w.progress();
         ctx.setProgress(p.total ? p.done * 100 / p.total : 0);
         if (!q) return finish();
         append(ctx.body, h('div', { class: 'st-meta', text: p.done + ' / ' + p.total }));
-        ctx.body.appendChild(typedStep(ctx, q, { answer: function (t) { return w.answer(t); }, skip: function () { return w.skip(); }, override: function () { return w.override(); } }, function () { next(); }));
+        ctx.body.appendChild(typedStep(ctx, q, { answer: function (t) { return w.answer(t); }, hint: function () { return w.hint(); }, skip: function () { return w.skip(); }, override: function () { return w.override(); } }, function () { next(); }));
         var f = ctx.body.querySelector('[data-autofocus]'); if (f) f.focus({ preventScroll: true });
       }
       function finish() {
@@ -555,7 +582,7 @@
         var extra = s.wrongCards.length ? h('div', { class: 'st-missed' }, h('h4', { text: T('study.to_revisit', 'To revisit') }),
           h('ul', null, s.wrongCards.map(function (c) { return h('li', null, h('b', { text: c.term }), ' — ', c.definition); }))) : null;
         resultsScreen(ctx, { title: T('study.write_done', 'Writing complete'), big: s.correct + ' / ' + s.total,
-          lines: [T('study.first_try_n', 'Right first time: {n}', { n: s.firstTry })], extra: extra,
+          lines: [T('study.first_try_n', 'Right first time: {n}', { n: s.firstTry })].concat(s.hinted ? [T('study.hinted_n', 'Answered with a hint: {n}', { n: s.hinted })] : []), extra: extra,
           buttons: [[T('study.restart', 'Start over'), 'st-primary', ctx.restart], [T('study.done', 'Done'), 'st-ghost', close]] });
       }
       ctx.onKey(function () {});
@@ -689,7 +716,7 @@
       });
 
       function paper(o) {
-        var t = M.createTest(ctx.cards, { total: o.total, types: o.types, direction: st.direction === 'audio' ? 'forward' : st.direction, onGrade: ctx.grade });
+        var t = M.createTest(ctx.cards, { total: o.total, types: o.types, direction: st.direction === 'audio' ? 'forward' : st.direction, accents: st.accents, onGrade: ctx.grade });
         var inputs = {};
         var list = h('ol', { class: 'st-paper' });
         var submit = h('button', { type: 'button', class: 'st-btn st-primary', 'data-autofocus': 'true', onclick: function () { grade(); } });
@@ -714,7 +741,9 @@
           } else if (q.type === 'write') {
             var inp = h('input', { type: 'text', class: 'st-input', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', lang: st.lang, 'aria-label': T('study.your_answer', 'Your answer'),
               oninput: function () { if (inp.value.trim()) t.answer(q.index, inp.value); else t.answer(q.index, undefined); updateSubmit(); } });
+            var hintLine = h('div', { class: 'st-hintline', 'aria-live': 'polite' });
             body.appendChild(inp);
+            if (q.hintMax) body.appendChild(h('div', { class: 'st-hintrow' }, hintButton(function () { return t.hint(q.index); }, hintLine, inp), hintLine));
           } else {
             var chosen = {};
             q.left.forEach(function (lft) {
@@ -732,18 +761,19 @@
         });
 
         clear(ctx.body);
-        append(ctx.body, h('div', { class: 'st-paper-wrap' }, list, h('div', { class: 'st-actions' }, submit)));
+        var hasHints = t.questions.some(function (q) { return q.type === 'write' && q.hintMax; });
+        append(ctx.body, h('div', { class: 'st-paper-wrap' }, hasHints ? h('p', { class: 'st-note', text: '\uD83D\uDCA1 ' + T('study.hint_cost', 'Written questions have a hint button. A correct answer after a hint scores half a point.') }) : null, list, h('div', { class: 'st-actions' }, submit)));
         updateSubmit();
 
         function grade() {
           var res = t.finish();
           ctx.setProgress(100);
-          ctx.save(res.total, res.score, { pct: res.pct, types: o.types });
-          var breakdown = Object.keys(res.byType).map(function (k) { var tn = types.filter(function (x) { return x[0] === k; })[0]; return (tn ? tn[1] : k) + ': ' + res.byType[k].points + ' / ' + res.byType[k].max; });
+          ctx.save(res.total, Math.round(res.score), { pct: res.pct, types: o.types });
+          var breakdown = Object.keys(res.byType).map(function (k) { var tn = types.filter(function (x) { return x[0] === k; })[0]; return (tn ? tn[1] : k) + ': ' + fmtPts(res.byType[k].points) + ' / ' + res.byType[k].max; });
           var wrong = res.rows.filter(function (r) { return r.points < r.max; });
           var review = wrong.length ? h('div', { class: 'st-missed' }, h('h4', { text: T('study.review_mistakes', 'Review your mistakes') }),
             h('ul', null, wrong.map(function (r) { return h('li', null, describe(r)); }))) : null;
-          resultsScreen(ctx, { title: res.pct >= 80 ? T('study.great', 'Great work!') : T('study.test_done', 'Test complete'), big: res.pct + '%', lines: [res.score + ' / ' + res.total].concat(breakdown), extra: review,
+          resultsScreen(ctx, { title: res.pct >= 80 ? T('study.great', 'Great work!') : T('study.test_done', 'Test complete'), big: res.pct + '%', lines: [fmtPts(res.score) + ' / ' + res.total].concat(breakdown), extra: review,
             buttons: [[T('study.new_test', 'New test'), 'st-primary', ctx.restart], [T('study.done', 'Done'), 'st-ghost', close]] });
           try { rootEl.scrollIntoView({ block: 'start' }); } catch (e) { /* ignore */ }
         }
@@ -752,7 +782,7 @@
           if (q.type === 'match') return h('span', null, h('b', { text: T('study.q_match', 'Match each pair') }), ' — ' + r.points + ' / ' + r.max + ': ', q.cards.map(function (c) { return c.term + ' = ' + c.definition; }).join('; '));
           if (q.type === 'tf') return h('span', null, h('b', { text: (q.prompt ? q.prompt + ' = ' : '') + q.shown }), ' — ' + ans + ': ' + (q.isTrue ? T('study.true', 'True') : T('study.false', 'False')));
           var given = r.answered ? String(r.given == null ? '' : r.given) : '—';
-          return h('span', null, h('b', { text: q.prompt || T(q.labelKey, q.label) }), ' — ' + you + ': ' + given + ' · ' + ans + ': ' + r.expected);
+          return h('span', null, h('b', { text: q.prompt || T(q.labelKey, q.label) }), ' — ' + you + ': ' + given + ' · ' + ans + ': ' + r.expected + (r.accepted && r.accepted.length ? ' (' + T('study.also_accepted', 'Also accepted') + ': ' + r.accepted.join(', ') + ')' : '') + (r.hinted ? ' · \uD83D\uDCA1 ' + T('study.hint_used', 'hint used') : ''));
         }
         ctx.onKey(function () {});
       }
