@@ -246,7 +246,7 @@
     "follow_ups": [
       "Who is with you on that day?",
       "What do you do in the evening?",
-      "What else could you add?"
+      "What time would your relaxing day start?"
     ]
   },
   {
@@ -270,7 +270,7 @@
     "follow_ups": [
       "What day do you suggest?",
       "What time do you meet?",
-      "What would you change?"
+      "Where would you meet your friend?"
     ]
   },
   {
@@ -528,7 +528,7 @@
     "follow_ups": [
       "Where are you staying?",
       "What did you do yesterday?",
-      "Which sentence is the most important?"
+      "What will you do before you leave?"
     ]
   },
   {
@@ -621,7 +621,7 @@
     "follow_ups": [
       "How long will you be away?",
       "What should your neighbour do if it rains?",
-      "What else could you add?"
+      "How will your neighbour get the key?"
     ]
   },
   {
@@ -645,7 +645,7 @@
     "follow_ups": [
       "Who was at the door?",
       "How did the story end?",
-      "Which sentence is the most important?"
+      "How did you feel when you opened the door?"
     ]
   },
   {
@@ -667,9 +667,9 @@
       "You started and finished the message politely."
     ],
     "follow_ups": [
-      "What did you order?",
+      "What did you eat at the café?",
       "Would you go back?",
-      "What would you change?"
+      "Who would you take there next time?"
     ]
   },
   {
@@ -693,7 +693,7 @@
     "follow_ups": [
       "Which sport did you choose?",
       "How much experience do you have?",
-      "What else could you add?"
+      "Which day would you like to train?"
     ]
   },
   {
@@ -717,7 +717,7 @@
     "follow_ups": [
       "Which part of town should they live in?",
       "What should they not worry about?",
-      "Which sentence is the most important?"
+      "What should they do first when they arrive?"
     ]
   },
   {
@@ -741,7 +741,7 @@
     "follow_ups": [
       "What will you bring?",
       "What time will you arrive?",
-      "What would you change?"
+      "What would you say if you cannot come?"
     ]
   },
   {
@@ -765,7 +765,7 @@
     "follow_ups": [
       "What does the bag look like?",
       "When did you stay at the hotel?",
-      "What else could you add?"
+      "What is your phone number or email?"
     ]
   },
   {
@@ -787,9 +787,9 @@
       "You started and finished the message politely."
     ],
     "follow_ups": [
-      "Who were you with?",
+      "Which people were with you last weekend?",
       "What did you enjoy most?",
-      "Which sentence is the most important?"
+      "What did you do in the evening?"
     ]
   },
   {
@@ -812,8 +812,8 @@
     ],
     "follow_ups": [
       "What can you do there?",
-      "When is the best time to visit?",
-      "What would you change?"
+      "Which season is best for that place?",
+      "What would make the place better for visitors?"
     ]
   },
   {
@@ -837,7 +837,7 @@
     "follow_ups": [
       "What was the present?",
       "How will you use it?",
-      "What else could you add?"
+      "When will you use the present first?"
     ]
   },
   {
