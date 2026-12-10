@@ -1227,8 +1227,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Qui s'y opposerait, et comment répondriez-vous ?",
-      "Quel détail compte le plus, et pourquoi ?",
-      "Comment cela a-t-il changé avec le temps ?"
+      "Qui profiterait le plus de ce changement ?",
+      "Combien de temps faudrait-il pour le mettre en place ?"
     ]
   },
   {
@@ -1554,7 +1554,7 @@
     "follow_ups": [
       "Qui travaille le plus dans ce débat ?",
       "Comment est-ce ailleurs ?",
-      "Quelle preuve soutient votre opinion ?"
+      "Quel exemple de magasin illustre votre opinion ?"
     ]
   },
   {
@@ -7335,9 +7335,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment concilier les intérêts en présence ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?"
+      "Quels salariés seraient les plus affectés par ces mesures ?",
+      "Comment concilier les intérêts des salariés et des employeurs ?",
+      "Quelle mesure professionnelle serait la plus rentable ?"
     ]
   },
   {
@@ -7352,9 +7352,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment concilier les intérêts en présence ?",
-      "Quels effets à long terme faut-il anticiper ?"
+      "Quels étudiants seraient les plus affectés par ces causes ?",
+      "Comment concilier les intérêts des étudiants et des enseignants ?",
+      "Quels effets à long terme sur les carrières faut-il anticiper ?"
     ]
   },
   {
@@ -7369,9 +7369,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment concilier les intérêts en présence ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?"
+      "Quels groupes seraient les plus touchés par ces changements de santé ?",
+      "Comment concilier les intérêts des patients et des soignants ?",
+      "Ces changements de santé sont-ils valables dans d’autres pays ?"
     ]
   },
   {
@@ -7386,9 +7386,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment concilier les intérêts en présence ?",
-      "Quelle nuance importante faudrait-il ajouter ?"
+      "Quels groupes seraient les plus affectés par ce modèle alimentaire ?",
+      "Comment concilier les intérêts des producteurs et des consommateurs ?",
+      "Quelle nuance sur le coût de l’alimentation faudrait-il ajouter ?"
     ]
   },
   {
@@ -7403,9 +7403,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment concilier les intérêts en présence ?",
-      "Comment répondriez-vous à une objection légitime ?"
+      "Quels groupes seraient les plus affectés par le sport ?",
+      "Comment concilier les intérêts du sport et de la santé ?",
+      "Comment répondriez-vous à une critique de la place du sport ?"
     ]
   },
   {
@@ -7420,9 +7420,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment concilier les intérêts en présence ?",
-      "Quel exemple contredit votre thèse, et comment l'expliquez-vous ?"
+      "Quels groupes seraient les plus affectés par les voyages ?",
+      "Comment concilier les intérêts des voyageurs et des habitants ?",
+      "Quel voyage contredit votre idée, et comment l’expliquez-vous ?"
     ]
   },
   {
@@ -7437,9 +7437,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment concilier les intérêts en présence ?",
-      "Quelle priorité choisiriez-vous si les moyens étaient limités ?"
+      "Quels groupes seraient les plus affectés par le tourisme ?",
+      "Comment concilier les intérêts des touristes et des habitants ?",
+      "Quelle priorité touristique choisiriez-vous avec un budget limité ?"
     ]
   },
   {
@@ -7454,9 +7454,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment concilier les intérêts en présence ?",
-      "Qu'est-ce qui rendrait votre argument plus convaincant ?"
+      "Quels groupes seraient les plus affectés par cette solution environnementale ?",
+      "Comment concilier les intérêts de l’économie et de l’environnement ?",
+      "Quelle preuve rendrait votre solution environnementale plus convaincante ?"
     ]
   },
   {
@@ -7471,9 +7471,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Quels effets à long terme faut-il anticiper ?"
+      "Quels groupes seraient les plus affectés par le recyclage ?",
+      "Quelle mesure de recyclage aurait le meilleur rapport coût-efficacité ?",
+      "Quels effets à long terme du recyclage faut-il anticiper ?"
     ]
   },
   {
@@ -7488,9 +7488,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?"
+      "Quels groupes seraient les plus affectés par ce plan de transport ?",
+      "Quelle mesure de transport aurait le meilleur rapport coût-efficacité ?",
+      "Ce plan de transport reste-t-il valable dans une autre ville ?"
     ]
   },
   {
@@ -7505,9 +7505,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Quelle nuance importante faudrait-il ajouter ?"
+      "Quels groupes seraient les plus affectés par la technologie ?",
+      "Quelle mesure technologique aurait le meilleur rapport coût-efficacité ?",
+      "Quelle nuance sur la technologie faudrait-il ajouter ?"
     ]
   },
   {
@@ -7522,9 +7522,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Comment répondriez-vous à une objection légitime ?"
+      "Quels groupes seraient les plus affectés par les réseaux sociaux ?",
+      "Quelle mesure sur les réseaux aurait le meilleur rapport coût-efficacité ?",
+      "Comment répondriez-vous à une critique des réseaux sociaux ?"
     ]
   },
   {
@@ -7539,9 +7539,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Quel exemple contredit votre thèse, et comment l'expliquez-vous ?"
+      "Quels groupes seraient les plus affectés par la vie en ligne ?",
+      "Quelle mesure pour la vie en ligne serait la plus rentable ?",
+      "Quel exemple contredit votre idée sur la vie en ligne ?"
     ]
   },
   {
@@ -7556,9 +7556,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Quelle priorité choisiriez-vous si les moyens étaient limités ?"
+      "Quels groupes seraient les plus affectés par les médias ?",
+      "Quelle mesure pour les médias serait la plus rentable ?",
+      "Quelle priorité médiatique choisiriez-vous avec un budget limité ?"
     ]
   },
   {
@@ -7573,9 +7573,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Qu'est-ce qui rendrait votre argument plus convaincant ?"
+      "Quels groupes seraient les plus affectés par la culture ?",
+      "Quelle mesure culturelle aurait le meilleur rapport coût-efficacité ?",
+      "Quelle preuve rendrait votre argument culturel plus convaincant ?"
     ]
   },
   {
@@ -7590,9 +7590,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quels effets à long terme faut-il anticiper ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?"
+      "Quels groupes seraient les plus affectés par la musique ?",
+      "Quels effets à long terme de la musique faut-il anticiper ?",
+      "Votre position sur la musique reste-t-elle valable ailleurs ?"
     ]
   },
   {
@@ -7607,9 +7607,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quels effets à long terme faut-il anticiper ?",
-      "Quelle nuance importante faudrait-il ajouter ?"
+      "Quels groupes seraient les plus affectés par le cinéma ?",
+      "Quels effets à long terme du cinéma faut-il anticiper ?",
+      "Quelle nuance sur le cinéma faudrait-il ajouter ?"
     ]
   },
   {
@@ -7624,9 +7624,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quels effets à long terme faut-il anticiper ?",
-      "Comment répondriez-vous à une objection légitime ?"
+      "Quels groupes seraient les plus affectés par la lecture ?",
+      "Quels effets à long terme de la lecture faut-il anticiper ?",
+      "Comment répondriez-vous à une critique de la lecture ?"
     ]
   },
   {
@@ -7641,9 +7641,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quels effets à long terme faut-il anticiper ?",
-      "Quel exemple contredit votre thèse, et comment l'expliquez-vous ?"
+      "Quels groupes seraient les plus affectés par les loisirs ?",
+      "Quels effets à long terme des loisirs faut-il anticiper ?",
+      "Quel exemple contredit votre idée sur les loisirs ?"
     ]
   },
   {
@@ -7658,9 +7658,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quels effets à long terme faut-il anticiper ?",
-      "Quelle priorité choisiriez-vous si les moyens étaient limités ?"
+      "Quels groupes seraient les plus affectés par le bénévolat ?",
+      "Quels effets à long terme du bénévolat faut-il anticiper ?",
+      "Quelle priorité de bénévolat choisiriez-vous avec un budget limité ?"
     ]
   },
   {
@@ -7675,9 +7675,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quels effets à long terme faut-il anticiper ?",
-      "Qu'est-ce qui rendrait votre argument plus convaincant ?"
+      "Quels groupes seraient les plus affectés par la vie associative ?",
+      "Quels effets à long terme de la vie associative faut-il anticiper ?",
+      "Quelle preuve rendrait votre argument associatif plus convaincant ?"
     ]
   },
   {
@@ -7692,9 +7692,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?",
-      "Quelle nuance importante faudrait-il ajouter ?"
+      "Quels groupes seraient les plus affectés par ce plan familial ?",
+      "Ce plan familial reste-t-il valable dans un autre contexte ?",
+      "Quelle nuance sur la famille faudrait-il ajouter ?"
     ]
   },
   {
@@ -7709,9 +7709,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?",
-      "Comment répondriez-vous à une objection légitime ?"
+      "Quels groupes seraient les plus affectés par les amitiés ?",
+      "Votre thèse sur les amis reste-t-elle valable ailleurs ?",
+      "Comment répondriez-vous à une critique de votre thèse sur les amis ?"
     ]
   },
   {
@@ -7726,9 +7726,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?",
-      "Quel exemple contredit votre thèse, et comment l'expliquez-vous ?"
+      "Quels groupes seraient les plus affectés par le logement ?",
+      "Votre position sur le logement reste-t-elle valable ailleurs ?",
+      "Quel exemple contredit votre idée sur le logement ?"
     ]
   },
   {
@@ -7743,9 +7743,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?",
-      "Quelle priorité choisiriez-vous si les moyens étaient limités ?"
+      "Quels groupes seraient les plus affectés par ces mesures urbaines ?",
+      "Ces mesures urbaines restent-elles valables dans une autre ville ?",
+      "Quelle priorité urbaine choisiriez-vous avec un budget limité ?"
     ]
   },
   {
@@ -7760,9 +7760,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?",
-      "Qu'est-ce qui rendrait votre argument plus convaincant ?"
+      "Quels groupes seraient les plus affectés par la campagne ?",
+      "Votre analyse de la campagne reste-t-elle valable ailleurs ?",
+      "Quelle preuve rendrait votre analyse rurale plus convaincante ?"
     ]
   },
   {
@@ -7777,9 +7777,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle nuance importante faudrait-il ajouter ?",
-      "Comment répondriez-vous à une objection légitime ?"
+      "Quels groupes seraient les plus affectés par l’argent ?",
+      "Quelle nuance sur l’argent faudrait-il ajouter ?",
+      "Comment répondriez-vous à une critique sur l’argent ?"
     ]
   },
   {
@@ -7794,9 +7794,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle nuance importante faudrait-il ajouter ?",
-      "Quel exemple contredit votre thèse, et comment l'expliquez-vous ?"
+      "Quels groupes seraient les plus affectés par ce modèle de travail ?",
+      "Quelle nuance sur le travail faudrait-il ajouter ?",
+      "Quel exemple contredit votre idée sur le travail ?"
     ]
   },
   {
@@ -7811,9 +7811,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle nuance importante faudrait-il ajouter ?",
-      "Quelle priorité choisiriez-vous si les moyens étaient limités ?"
+      "Quels groupes seraient les plus affectés par le chômage ?",
+      "Quelle nuance sur le chômage faudrait-il ajouter ?",
+      "Quelle priorité face au chômage choisiriez-vous avec un budget limité ?"
     ]
   },
   {
@@ -7828,9 +7828,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle nuance importante faudrait-il ajouter ?",
-      "Qu'est-ce qui rendrait votre argument plus convaincant ?"
+      "Quels groupes seraient les plus affectés par la formation ?",
+      "Quelle nuance sur la formation faudrait-il ajouter ?",
+      "Quelle preuve rendrait votre argument sur la formation plus convaincant ?"
     ]
   },
   {
@@ -7845,9 +7845,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment répondriez-vous à une objection légitime ?",
-      "Quel exemple contredit votre thèse, et comment l'expliquez-vous ?"
+      "Quels groupes seraient les plus affectés par l’école ?",
+      "Comment répondriez-vous à une critique de l’école ?",
+      "Quel exemple contredit votre idée sur l’école ?"
     ]
   },
   {
@@ -7862,9 +7862,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment répondriez-vous à une objection légitime ?",
-      "Quelle priorité choisiriez-vous si les moyens étaient limités ?"
+      "Quels groupes seraient les plus affectés par les langues ?",
+      "Comment répondriez-vous à une critique des langues ?",
+      "Quelle priorité linguistique choisiriez-vous avec un budget limité ?"
     ]
   },
   {
@@ -7879,9 +7879,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment répondriez-vous à une objection légitime ?",
-      "Qu'est-ce qui rendrait votre argument plus convaincant ?"
+      "Quels groupes seraient les plus affectés par l’immigration ?",
+      "Comment répondriez-vous à une critique de l’immigration ?",
+      "Quelle preuve rendrait votre argument migratoire plus convaincant ?"
     ]
   },
   {
@@ -7896,9 +7896,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quel exemple contredit votre thèse, et comment l'expliquez-vous ?",
-      "Quelle priorité choisiriez-vous si les moyens étaient limités ?"
+      "Quels groupes seraient les plus affectés par la diversité ?",
+      "Quel exemple contredit votre idée sur la diversité ?",
+      "Quelle priorité pour la diversité choisiriez-vous avec un budget limité ?"
     ]
   },
   {
@@ -7913,9 +7913,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quel exemple contredit votre thèse, et comment l'expliquez-vous ?",
-      "Qu'est-ce qui rendrait votre argument plus convaincant ?"
+      "Quels groupes seraient les plus affectés par les traditions ?",
+      "Quel exemple contredit votre idée sur les traditions ?",
+      "Quelle preuve rendrait votre argument sur les traditions plus convaincant ?"
     ]
   },
   {
@@ -7930,9 +7930,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle priorité choisiriez-vous si les moyens étaient limités ?",
-      "Qu'est-ce qui rendrait votre argument plus convaincant ?"
+      "Quels groupes seraient les plus affectés par les fêtes ?",
+      "Quelle priorité pour les fêtes choisiriez-vous avec un budget limité ?",
+      "Quelle preuve rendrait votre argument sur les fêtes plus convaincant ?"
     ]
   },
   {
@@ -7947,9 +7947,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment concilier les intérêts en présence ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Quels effets à long terme faut-il anticiper ?"
+      "Comment concilier les intérêts des restaurateurs et des clients ?",
+      "Quelle mesure gastronomique aurait le meilleur rapport coût-efficacité ?",
+      "Quels effets à long terme sur la gastronomie faut-il anticiper ?"
     ]
   },
   {
@@ -7964,9 +7964,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment concilier les intérêts en présence ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?"
+      "Comment concilier les intérêts de l’économie et du climat ?",
+      "Quelle mesure climatique aurait le meilleur rapport coût-efficacité ?",
+      "Votre position sur le climat reste-t-elle valable ailleurs ?"
     ]
   },
   {
@@ -7981,9 +7981,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment concilier les intérêts en présence ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Quelle nuance importante faudrait-il ajouter ?"
+      "Comment concilier les intérêts des producteurs et des usagers de l’énergie ?",
+      "Quelle mesure énergétique aurait le meilleur rapport coût-efficacité ?",
+      "Quelle nuance sur l’énergie faudrait-il ajouter ?"
     ]
   },
   {
@@ -7998,9 +7998,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment concilier les intérêts en présence ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Comment répondriez-vous à une objection légitime ?"
+      "Comment concilier les intérêts de l’industrie et de la pollution ?",
+      "Quelle mesure anti-pollution aurait le meilleur rapport coût-efficacité ?",
+      "Comment répondriez-vous à une critique de la lutte contre la pollution ?"
     ]
   },
   {
@@ -8015,9 +8015,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment concilier les intérêts en présence ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Quel exemple contredit votre thèse, et comment l'expliquez-vous ?"
+      "Comment concilier les intérêts des usagers et des riverains ?",
+      "Quelle mesure de mobilité aurait le meilleur rapport coût-efficacité ?",
+      "Quel exemple contredit votre idée sur la mobilité ?"
     ]
   },
   {
@@ -8032,9 +8032,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment concilier les intérêts en présence ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Quelle priorité choisiriez-vous si les moyens étaient limités ?"
+      "Comment concilier les intérêts des utilisateurs et des entreprises ?",
+      "Quelle mesure numérique aurait le meilleur rapport coût-efficacité ?",
+      "Quelle priorité numérique choisiriez-vous avec un budget limité ?"
     ]
   },
   {
@@ -8049,9 +8049,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment concilier les intérêts en présence ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?",
-      "Qu'est-ce qui rendrait votre argument plus convaincant ?"
+      "Comment concilier les intérêts des annonceurs et du public ?",
+      "Quelle mesure publicitaire aurait le meilleur rapport coût-efficacité ?",
+      "Quelle preuve rendrait votre argument sur la publicité plus convaincant ?"
     ]
   },
   {
@@ -8066,9 +8066,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment concilier les intérêts en présence ?",
-      "Quels effets à long terme faut-il anticiper ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?"
+      "Comment concilier les intérêts des consommateurs et des producteurs ?",
+      "Quels effets à long terme de la consommation faut-il anticiper ?",
+      "Votre position sur la consommation reste-t-elle valable ailleurs ?"
     ]
   },
   {
@@ -8083,9 +8083,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment concilier les intérêts en présence ?",
-      "Quels effets à long terme faut-il anticiper ?",
-      "Quelle nuance importante faudrait-il ajouter ?"
+      "Comment concilier les intérêts du travail et du temps libre ?",
+      "Quels effets à long terme du temps libre faut-il anticiper ?",
+      "Quelle nuance sur le temps libre faudrait-il ajouter ?"
     ]
   },
   {
