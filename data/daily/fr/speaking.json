@@ -175,7 +175,7 @@
     "follow_ups": [
       "Les outils numériques rapprochent-ils vraiment les gens ?",
       "Qu'avez-vous perdu avec ces changements ?",
-      "Quel est le contre-argument le plus fort à votre position ?"
+      "Quel contre-argument aux relations numériques est le plus fort ?"
     ],
     "theme": "c1-numerique"
   },
@@ -193,7 +193,7 @@
     "follow_ups": [
       "Une expression peut-elle mal vieillir ?",
       "Faut-il enseigner les idiomes aux débutants ?",
-      "Quelle preuve vous ferait changer d'avis ?"
+      "Quelle preuve sur les idiomes vous ferait changer d’avis ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -642,9 +642,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Quelles langues sont les plus menacées ?",
-      "Quel rôle pour l'école ?",
-      "Quelles sont les implications plus larges ?"
+      "Quelles langues sont les plus menacées par la mondialisation ?",
+      "Quel rôle l’école peut-elle jouer pour les langues ?",
+      "Quelles implications la mondialisation a-t-elle pour les locuteurs ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -682,7 +682,7 @@
     "follow_ups": [
       "Comment répondez-vous à l'argument de la dispersion des collections ?",
       "Qu'est-ce qu'une propriété légitime ?",
-      "Quelle preuve vous ferait changer d'avis ?"
+      "Quelle preuve sur la restitution vous ferait changer d’avis ?"
     ],
     "theme": "c1-loisirs-culture"
   },
@@ -720,7 +720,7 @@
     "follow_ups": [
       "Quel effet sur l'évaluation des étudiants ?",
       "Que perd-on sans l'amphithéâtre ?",
-      "Quel est le contre-argument le plus fort à votre position ?"
+      "Quel contre-argument aux vidéos en ligne est le plus fort ?"
     ],
     "theme": "c1-ecole"
   },
@@ -758,7 +758,7 @@
     "follow_ups": [
       "Qui doit financer l'entretien de ces centres ?",
       "Existe-t-il un nombre de visiteurs soutenable ?",
-      "Quelles sont les implications plus larges ?"
+      "Quelles implications le tourisme de masse a-t-il pour les centres historiques ?"
     ],
     "theme": "c1-tourisme"
   },
@@ -1091,7 +1091,7 @@
     "follow_ups": [
       "Comment mesurer la solidarité d'une équipe ?",
       "Que perd-on vraiment à distance ?",
-      "Quelle preuve vous ferait changer d'avis ?"
+      "Quelle preuve sur le travail à distance vous ferait changer d’avis ?"
     ],
     "theme": "b2-travail"
   },
@@ -1414,8 +1414,8 @@
     "speak_seconds": 150,
     "follow_ups": [
       "La lecture est-elle un luxe ?",
-      "Quel rôle pour l'école ?",
-      "Que remarquerait un autre point de vue ?"
+      "Quel rôle la famille peut-elle jouer dans la lecture ?",
+      "Que remarquerait un lecteur qui préfère l’image ?"
     ],
     "theme": "c1-loisirs-culture"
   },
@@ -1449,9 +1449,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Qui doit décider des limites ?",
+      "Qui doit fixer les limites du tourisme urbain ?",
       "Quel exemple vous convainc ?",
-      "Quelle hypothèse façonne votre description ?"
+      "Quelle hypothèse sur la ville ouverte façonne votre analyse ?"
     ],
     "theme": "c1-tourisme"
   },
@@ -1828,7 +1828,7 @@
     "follow_ups": [
       "Lequel de ces trois aspects compte le plus ?",
       "Une taxe sur la congestion serait-elle juste ?",
-      "Quelle preuve vous ferait changer d'avis ?"
+      "Quelle preuve sur les transports publics vous ferait changer d’avis ?"
     ],
     "theme": "c1-urbanisme"
   },
@@ -1864,7 +1864,7 @@
     "follow_ups": [
       "Où se situe la frontière entre régulation et censure ?",
       "Les utilisateurs peuvent-ils se protéger seuls ?",
-      "Quel est le contre-argument le plus fort à votre position ?"
+      "Quel contre-argument à la régulation des réseaux est le plus fort ?"
     ],
     "theme": "c1-numerique"
   },
@@ -2395,7 +2395,7 @@
     "follow_ups": [
       "Quelles conséquences pour l'autonomie des jeunes ?",
       "Faut-il encourager ou décourager ce retour ?",
-      "Que remarquerait un autre point de vue ?"
+      "Que remarquerait un jeune qui refuse de revenir chez ses parents ?"
     ]
   },
   {
@@ -2414,7 +2414,7 @@
     "follow_ups": [
       "Faut-il rendre le vote obligatoire ?",
       "Comment intéresser les jeunes à la vie publique ?",
-      "Qu'est-ce qui est laissé de côté, et pourquoi ?"
+      "Qu’est-ce qui est laissé de côté dans l’analyse du vote des jeunes ?"
     ]
   },
   {
@@ -2433,7 +2433,7 @@
     "follow_ups": [
       "Le professeur risque-t-il de devenir un simple accompagnateur ?",
       "Quelles inégalités ces méthodes peuvent-elles créer ?",
-      "Quel est le contre-argument le plus fort à votre position ?"
+      "Quel contre-argument à l’école numérique est le plus fort ?"
     ]
   },
   {
@@ -2452,7 +2452,7 @@
     "follow_ups": [
       "Faut-il légiférer ou laisser les entreprises négocier ?",
       "Comment protéger les salariés les plus vulnérables ?",
-      "Que remarquerait un autre point de vue ?"
+      "Que remarquerait un salarié qui tient à rester joignable ?"
     ]
   },
   {
@@ -2471,7 +2471,7 @@
     "follow_ups": [
       "Qui doit contrôler les données urbaines ?",
       "La technologie peut-elle remplacer la concertation citoyenne ?",
-      "Quelles sont les implications plus larges ?"
+      "Quelles implications la ville intelligente a-t-elle pour les libertés ?"
     ]
   },
   {
@@ -2490,7 +2490,7 @@
     "follow_ups": [
       "Comment financer la transition sans croissance ?",
       "Les pays les plus pauvres peuvent-ils suivre ce modèle ?",
-      "Quelle hypothèse façonne votre description ?"
+      "Quelle hypothèse sur la décroissance façonne votre analyse ?"
     ]
   },
   {
@@ -2509,7 +2509,7 @@
     "follow_ups": [
       "Faut-il taxer les services les plus gourmands ?",
       "Les entreprises sont-elles plus responsables que les particuliers ?",
-      "Que remarquerait un autre point de vue ?"
+      "Que remarquerait un usager qui se croit économe ?"
     ]
   },
   {
@@ -2528,7 +2528,7 @@
     "follow_ups": [
       "Les plateformes peuvent-elles s'autoréguler ?",
       "Comment protéger les petits commerçants ?",
-      "Quelles sont les implications plus larges ?"
+      "Quelles implications les faux avis ont-ils pour la confiance ?"
     ]
   },
   {
@@ -2547,7 +2547,7 @@
     "follow_ups": [
       "Le local est-il toujours plus écologique ?",
       "Quel rôle pour les circuits courts dans les villes ?",
-      "Quels compromis votre proposition implique-t-elle ?"
+      "Quels compromis le manger local implique-t-il ?"
     ]
   },
   {
@@ -2566,7 +2566,7 @@
     "follow_ups": [
       "L'éducation aux médias doit-elle commencer à l'école primaire ?",
       "Les plateformes doivent-elles être responsables des contenus ?",
-      "Que remarquerait un autre point de vue ?"
+      "Que remarquerait un journaliste qui défend les médias traditionnels ?"
     ]
   },
   {
@@ -2585,7 +2585,7 @@
     "follow_ups": [
       "Faut-il l'inscrire aux Jeux olympiques ?",
       "Quels risques pour la santé des joueurs ?",
-      "Quelles sont les implications plus larges ?"
+      "Quelles implications la reconnaissance de l’e-sport a-t-elle ?"
     ]
   },
   {
@@ -2602,9 +2602,9 @@
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
-      "Qui doit décider des limites ?",
+      "Qui doit fixer les limites du surtourisme ?",
       "Comment concilier économie touristique et vie locale ?",
-      "Quel est le contre-argument le plus fort à votre position ?"
+      "Quel contre-argument à la limitation des visiteurs est le plus fort ?"
     ]
   },
   {
@@ -2623,7 +2623,7 @@
     "follow_ups": [
       "Comment le financer ?",
       "Faut-il le réserver aux plus modestes ?",
-      "Que remarquerait un autre point de vue ?"
+      "Que remarquerait un économiste qui craint le revenu universel ?"
     ]
   },
   {
@@ -2642,7 +2642,7 @@
     "follow_ups": [
       "Faut-il informer les patients de tous les risques ?",
       "Quel rôle pour les assurances ?",
-      "Quelles sont les implications plus larges ?"
+      "Quelles implications la médecine prédictive a-t-elle pour les assurances ?"
     ]
   },
   {
@@ -2661,7 +2661,7 @@
     "follow_ups": [
       "La recherche spatiale détourne-t-elle des ressources utiles ?",
       "Quel avenir pour les vols habités ?",
-      "Quelle hypothèse façonne votre description ?"
+      "Quelle hypothèse sur le tourisme spatial façonne votre analyse ?"
     ]
   },
   {
@@ -2680,7 +2680,7 @@
     "follow_ups": [
       "Faut-il autoriser les implants à des fins non médicales ?",
       "Qui pourra accéder à ces technologies ?",
-      "Que remarquerait un autre point de vue ?"
+      "Que remarquerait une personne en situation de handicap ?"
     ]
   },
   {
@@ -2699,7 +2699,7 @@
     "follow_ups": [
       "Faut-il protéger la langue par la loi ?",
       "Le français peut-il rester une langue de création ?",
-      "Qu'est-ce qui est laissé de côté, et pourquoi ?"
+      "Qu’est-ce qui est laissé de côté dans le débat sur l’anglais ?"
     ]
   },
   {
@@ -8101,9 +8101,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quelle hypothèse concurrente faudrait-il examiner ?",
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?"
+      "Quelle tension sociale la vie professionnelle révèle-t-elle ?",
+      "Quel exemple illustre cette tension autour de la vie professionnelle ?",
+      "Comment cette tension sur la vie professionnelle pourrait-elle être apaisée ?"
     ]
   },
   {
@@ -8119,9 +8119,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quelle hypothèse concurrente faudrait-il examiner ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?"
+      "Quel argument pour les études supérieures retenez-vous ?",
+      "Quel argument contre les études supérieures retenez-vous ?",
+      "Quelle position personnelle défendez-vous sur les études supérieures ?"
     ]
   },
   {
@@ -8137,9 +8137,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quelle hypothèse concurrente faudrait-il examiner ?",
-      "Quelles valeurs sous-tendent votre position ?"
+      "Quelle contradiction interne la santé au quotidien révèle-t-elle ?",
+      "Qui est le plus touché par cette contradiction dans la santé au quotidien ?",
+      "Comment résoudre cette contradiction de la santé au quotidien sans simplifier ?"
     ]
   },
   {
@@ -8155,9 +8155,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quelle hypothèse concurrente faudrait-il examiner ?",
-      "Quel compromis serait à la fois juste et réaliste ?"
+      "Quelle dimension individuelle de l’alimentation décrivez-vous ?",
+      "Quelle dimension collective de l’alimentation décrivez-vous ?",
+      "Comment articuler ces deux dimensions de l’alimentation ?"
     ]
   },
   {
@@ -8173,9 +8173,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quelle hypothèse concurrente faudrait-il examiner ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?"
+      "Quelle condition rendrait le sport et la santé un levier de changement ?",
+      "Qui devrait porter ce changement dans le sport et la santé ?",
+      "Quel obstacle faudrait-il surmonter pour le sport et la santé ?"
     ]
   },
   {
@@ -8191,9 +8191,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quelle hypothèse concurrente faudrait-il examiner ?",
-      "Quelle objection vous paraît la plus difficile à réfuter ?"
+      "Quelle tension sociale les voyages révèle-t-elle ?",
+      "Quel exemple illustre cette tension autour de les voyages ?",
+      "Comment cette tension sur les voyages pourrait-elle être apaisée ?"
     ]
   },
   {
@@ -8209,9 +8209,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quelle hypothèse concurrente faudrait-il examiner ?",
-      "Quel exemple affaiblit votre thèse, et pourquoi ?"
+      "Quel argument pour le tourisme retenez-vous ?",
+      "Quel argument contre le tourisme retenez-vous ?",
+      "Quelle position personnelle défendez-vous sur le tourisme ?"
     ]
   },
   {
@@ -8227,9 +8227,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quelle hypothèse concurrente faudrait-il examiner ?",
-      "Que faudrait-il démontrer pour vous faire changer d'avis ?"
+      "Quelle contradiction interne l’environnement révèle-t-elle ?",
+      "Qui est le plus touché par cette contradiction dans l’environnement ?",
+      "Comment résoudre cette contradiction de l’environnement sans simplifier ?"
     ]
   },
   {
@@ -8245,9 +8245,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quelle hypothèse concurrente faudrait-il examiner ?",
-      "Quels effets non prévus faudrait-il surveiller ?"
+      "Quelle dimension individuelle de le recyclage décrivez-vous ?",
+      "Quelle dimension collective de le recyclage décrivez-vous ?",
+      "Comment articuler ces deux dimensions de le recyclage ?"
     ]
   },
   {
@@ -8263,9 +8263,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quelle hypothèse concurrente faudrait-il examiner ?",
-      "Comment rendre votre conclusion plus prudente sans la diluer ?"
+      "Quelle condition rendrait les transports un levier de changement ?",
+      "Qui devrait porter ce changement dans les transports ?",
+      "Quel obstacle faudrait-il surmonter pour les transports ?"
     ]
   },
   {
@@ -8281,9 +8281,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?"
+      "Quelle tension sociale la technologie révèle-t-elle ?",
+      "Quel exemple illustre cette tension autour de la technologie ?",
+      "Comment cette tension sur la technologie pourrait-elle être apaisée ?"
     ]
   },
   {
@@ -8299,9 +8299,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelles valeurs sous-tendent votre position ?"
+      "Quel argument pour les réseaux sociaux retenez-vous ?",
+      "Quel argument contre les réseaux sociaux retenez-vous ?",
+      "Quelle position personnelle défendez-vous sur les réseaux sociaux ?"
     ]
   },
   {
@@ -8317,9 +8317,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quel compromis serait à la fois juste et réaliste ?"
+      "Quelle contradiction interne la vie en ligne révèle-t-elle ?",
+      "Qui est le plus touché par cette contradiction dans la vie en ligne ?",
+      "Comment résoudre cette contradiction de la vie en ligne sans simplifier ?"
     ]
   },
   {
@@ -8335,9 +8335,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?"
+      "Quelle dimension individuelle de les médias décrivez-vous ?",
+      "Quelle dimension collective de les médias décrivez-vous ?",
+      "Comment articuler ces deux dimensions de les médias ?"
     ]
   },
   {
@@ -8353,9 +8353,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelle objection vous paraît la plus difficile à réfuter ?"
+      "Quelle condition rendrait la culture un levier de changement ?",
+      "Qui devrait porter ce changement dans la culture ?",
+      "Quel obstacle faudrait-il surmonter pour la culture ?"
     ]
   },
   {
@@ -8371,9 +8371,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quel exemple affaiblit votre thèse, et pourquoi ?"
+      "Quelle tension sociale la musique révèle-t-elle ?",
+      "Quel exemple illustre cette tension autour de la musique ?",
+      "Comment cette tension sur la musique pourrait-elle être apaisée ?"
     ]
   },
   {
@@ -8389,9 +8389,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Que faudrait-il démontrer pour vous faire changer d'avis ?"
+      "Quel argument pour le cinéma retenez-vous ?",
+      "Quel argument contre le cinéma retenez-vous ?",
+      "Quelle position personnelle défendez-vous sur le cinéma ?"
     ]
   },
   {
@@ -8407,9 +8407,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quels effets non prévus faudrait-il surveiller ?"
+      "Quelle contradiction interne la lecture révèle-t-elle ?",
+      "Qui est le plus touché par cette contradiction dans la lecture ?",
+      "Comment résoudre cette contradiction de la lecture sans simplifier ?"
     ]
   },
   {
@@ -8425,9 +8425,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment rendre votre conclusion plus prudente sans la diluer ?"
+      "Quelle dimension individuelle de les loisirs décrivez-vous ?",
+      "Quelle dimension collective de les loisirs décrivez-vous ?",
+      "Comment articuler ces deux dimensions de les loisirs ?"
     ]
   },
   {
@@ -8443,9 +8443,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quelles valeurs sous-tendent votre position ?"
+      "Quelle condition rendrait le bénévolat un levier de changement ?",
+      "Qui devrait porter ce changement dans le bénévolat ?",
+      "Quel obstacle faudrait-il surmonter pour le bénévolat ?"
     ]
   },
   {
@@ -8461,9 +8461,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quel compromis serait à la fois juste et réaliste ?"
+      "Quelle tension sociale la vie associative révèle-t-elle ?",
+      "Quel exemple illustre cette tension autour de la vie associative ?",
+      "Comment cette tension sur la vie associative pourrait-elle être apaisée ?"
     ]
   },
   {
@@ -8479,9 +8479,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sur quels faits précis repose votre analyse ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?"
+      "Quel argument pour la famille retenez-vous ?",
+      "Quel argument contre la famille retenez-vous ?",
+      "Quelle position personnelle défendez-vous sur la famille ?"
     ]
   },
   {
