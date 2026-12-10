@@ -1386,7 +1386,7 @@
     "follow_ups": [
       "What did you eat today?",
       "How do you feel now?",
-      "What would you change?"
+      "What will you do after dinner?"
     ]
   },
   {
@@ -1432,7 +1432,7 @@
     "follow_ups": [
       "What went wrong first?",
       "How did the day end?",
-      "Which sentence is the most important?"
+      "Which part of the day was the worst?"
     ]
   },
   {
@@ -1455,7 +1455,7 @@
     "follow_ups": [
       "Which dates do you need?",
       "Is breakfast included?",
-      "What would you change?"
+      "What would you ask about breakfast?"
     ]
   },
   {
@@ -1501,7 +1501,7 @@
     "follow_ups": [
       "How long does the walk take?",
       "What is next to the station?",
-      "Which sentence is the most important?"
+      "Which landmark will you mention first?"
     ]
   },
   {

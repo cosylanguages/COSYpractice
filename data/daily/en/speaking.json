@@ -1030,7 +1030,7 @@
     "follow_ups": [
       "What could go wrong, and how would you fix it?",
       "Who will do which job?",
-      "How much will it cost?"
+      "What will you wear to the celebration?"
     ]
   },
   {
@@ -1621,9 +1621,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "What if it rains?",
+      "What will you do if the weather is bad?",
       "Which part are you most looking forward to?",
-      "How much will it cost?"
+      "What will you need to buy?"
     ]
   },
   {
@@ -1892,7 +1892,7 @@
     "follow_ups": [
       "Do you cook at home?",
       "What is your favourite drink?",
-      "Why is that important to you?"
+      "Which of the three things did you enjoy most?"
     ]
   },
   {
@@ -1909,7 +1909,7 @@
     "follow_ups": [
       "What would you change back?",
       "Would you like to live somewhere else?",
-      "Why do you think so?"
+      "What would you like to change next?"
     ]
   },
   {
@@ -1926,7 +1926,7 @@
     "follow_ups": [
       "How do you usually plan your time?",
       "What do you do when you are late?",
-      "What would you do if it went wrong?"
+      "What will you say to your friend when you arrive?"
     ]
   },
   {
@@ -4337,7 +4337,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Who helped you?",
+      "What was the first step you took?",
       "What was the result?",
       "What did you learn?"
     ]
@@ -4546,7 +4546,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "How did you feel?",
-      "Who helped you?",
+      "What did you do to get help?",
       "How did it end?"
     ]
   },
@@ -4577,7 +4577,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What if it rains?",
+      "Where will you meet your friends?",
       "Who brings the food?",
       "What time will you meet?"
     ]
