@@ -1,0 +1,272 @@
+{
+  "it:speaking:c1": [
+    "Come ti chiami e da dove vieni?",
+    "Cosa ti piace fare nel tuo tempo libero?",
+    "Qual è la tua attività preferita del fine settimana?"
+  ],
+  "it:speaking:c2": [
+    "Quale oggetto vedi davanti a te?",
+    "Di che colore è?",
+    "A cosa serve questo oggetto?"
+  ],
+  "it:speaking:c9": [
+    "In quale città vivi?",
+    "Cosa fai durante la settimana?",
+    "Quale attività ti piace di più?"
+  ],
+  "it:speaking:c10": [
+    "Quali mobili ci sono in soggiorno?",
+    "Di che colore è il divano?",
+    "C’è un quadro o una finestra in soggiorno?"
+  ],
+  "it:speaking:c11": [
+    "Quante persone ci sono nella tua famiglia?",
+    "Come si chiamano i tuoi fratelli o le tue sorelle?",
+    "Che lavoro fanno i tuoi genitori?"
+  ],
+  "it:speaking:c12": [
+    "Cosa mangi di solito a colazione?",
+    "Cosa bevi a colazione?",
+    "Fai colazione a casa o al bar?"
+  ],
+  "it:speaking:c13": [
+    "A che ora ti alzi la mattina?",
+    "A che ora inizi a lavorare o a studiare?",
+    "A che ora vai a dormire la sera?"
+  ],
+  "it:speaking:c14": [
+    "Cosa ordini al bar?",
+    "Quanto costa un caffè?",
+    "Chiedi dell’acqua: come lo dici?"
+  ],
+  "it:speaking:c15": [
+    "Che tempo fa oggi?",
+    "Cosa indossi con questo tempo?",
+    "Ti piace questo tipo di giornata?"
+  ],
+  "it:speaking:c16": [
+    "Quali numeri ricordi meglio?",
+    "Quanto costa il pane?",
+    "Quanto hai speso questa settimana?"
+  ],
+  "it:speaking:g3": [
+    "Quali oggetti usi ogni giorno in cucina?",
+    "A cosa serve il frigorifero?",
+    "Qual è l’oggetto più utile per cucinare?"
+  ],
+  "it:speaking:c41": [
+    "Che regalo vuoi comprare?",
+    "Quanto vuoi spendere?",
+    "Per quale occasione è il regalo?"
+  ],
+  "it:speaking:c42": [
+    "A che ora ti alzi durante la settimana?",
+    "Cosa fai la mattina?",
+    "Cosa fai di solito la sera?"
+  ],
+  "it:speaking:c43": [
+    "Dove si trova la tua città?",
+    "Cosa si può visitare?",
+    "Cosa ti piace di più della tua città?"
+  ],
+  "it:speaking:gx5": [
+    "Quali vestiti indossi oggi?",
+    "Di che colore sono?",
+    "Qual è il tuo capo preferito?"
+  ],
+  "it:speaking:c53": [
+    "Quali oggetti ci sono nella tua camera?",
+    "Dove è il letto?",
+    "Cosa c’è vicino alla finestra?"
+  ],
+  "it:speaking:c54": [
+    "Come si chiama il tuo migliore amico?",
+    "Quanti anni ha il tuo migliore amico?",
+    "Cosa fate insieme?"
+  ],
+  "it:speaking:s03": [
+    "Quante persone ci sono nella tua famiglia oggi?",
+    "Con chi parli più spesso?",
+    "Che cosa fanno i tuoi familiari?"
+  ],
+  "it:speaking:s05": [
+    "A che ora ti alzi in un giorno normale?",
+    "Cosa fai di solito la mattina?",
+    "Cosa fai prima di andare a dormire?"
+  ],
+  "it:speaking:s06": [
+    "Quante stanze ci sono in casa tua?",
+    "Qual è la tua stanza preferita?",
+    "Perché ti piace quella stanza?"
+  ],
+  "it:speaking:s08": [
+    "Quali oggetti ci sono in cucina?",
+    "A cosa serve la padella?",
+    "Quale oggetto usi di più?"
+  ],
+  "it:speaking:s09": [
+    "Cosa indossi oggi?",
+    "Di che colore sono i tuoi vestiti?",
+    "Qual è il tuo colore preferito?"
+  ],
+  "it:speaking:s11": [
+    "Cosa ordini al bar per colazione?",
+    "Quanto costa il tè?",
+    "Come chiedi il conto?"
+  ],
+  "it:speaking:s15": [
+    "Dove hai conosciuto il tuo migliore amico?",
+    "Quanto spesso vi vedete con il tuo migliore amico?",
+    "Cosa fate insieme tu e il tuo migliore amico?"
+  ],
+  "it:speaking:s17": [
+    "Cosa farai sabato?",
+    "Cosa farai domenica?",
+    "Con chi ti vedrai?"
+  ],
+  "it:speaking:s18": [
+    "Dove vai nella serata libera?",
+    "Con chi vai?",
+    "Cosa porti con te per la serata?"
+  ],
+  "it:speaking:s20": [
+    "Quale piatto sai cucinare?",
+    "Quali ingredienti ti servono?",
+    "Come prepari questo piatto?"
+  ],
+  "it:speaking:s21": [
+    "Dov’è il bar che ti piace?",
+    "Cosa ordini in questo bar?",
+    "Perché ci vai spesso?"
+  ],
+  "it:speaking:s22": [
+    "Quale negozio frequenti spesso?",
+    "Cosa compri in questo negozio?",
+    "Perché ti piace?"
+  ],
+  "it:speaking:s23": [
+    "Quali app usi ogni giorno?",
+    "A cosa serve la tua app preferita?",
+    "Cosa fai senza telefono?"
+  ],
+  "it:speaking:s24": [
+    "Qual è la tua app preferita?",
+    "Quando usi questa app?",
+    "Perché ti piace questa app?"
+  ],
+  "it:speaking:s25": [
+    "Che regalo vuoi comprare per il tuo amico?",
+    "Dove lo compri?",
+    "Perché è un bel regalo?"
+  ],
+  "it:speaking:s26": [
+    "Dove si trova il mercato?",
+    "Cosa si può comprare?",
+    "Quando è aperto il mercato?"
+  ],
+  "it:speaking:s38": [
+    "Quale museo hai visitato?",
+    "Cosa ti è piaciuto di più?",
+    "Quanto costa il biglietto del museo?"
+  ],
+  "it:speaking:s39": [
+    "Che festa c’è nel tuo quartiere?",
+    "Quando succede la festa?",
+    "Chi viene alla festa?"
+  ],
+  "it:speaking:s40": [
+    "Cosa fa il tuo vicino?",
+    "Di cosa parlate tu e il tuo vicino?",
+    "Vi aiutate tu e il tuo vicino?"
+  ],
+  "it:speaking:s41": [
+    "Chi è questa persona?",
+    "Cosa fa?",
+    "Di cosa parlate tu e questa persona?"
+  ],
+  "it:speaking:s45": [
+    "Dove vuoi andare per la tua gita?",
+    "Perché vuoi andarci?",
+    "Cosa farai lì?"
+  ],
+  "it:speaking:s46": [
+    "Dove vuoi andare nel fine settimana ideale?",
+    "Con chi vai nel fine settimana ideale?",
+    "Cosa fai la sera del fine settimana ideale?"
+  ],
+  "it:speaking:s49": [
+    "Che lavoro fai tu?",
+    "Quando inizi a lavorare?",
+    "Cosa ti piace del tuo lavoro?"
+  ],
+  "it:speaking:s50": [
+    "Hai un animale domestico?",
+    "Come si chiama il tuo animale?",
+    "Cosa fate insieme tu e il tuo animale?"
+  ],
+  "it:speaking:s54": [
+    "Dov’è il tuo posto preferito?",
+    "Cosa fai lì?",
+    "Perché ti piace questo posto?"
+  ],
+  "it:speaking:s55": [
+    "A cosa ti serve il telefono?",
+    "Quanto lo usi?",
+    "Qual è la tua app preferita sul telefono?"
+  ],
+  "it:speaking:s59": [
+    "Cosa farai nel prossimo fine settimana?",
+    "Con chi ti vedrai nel prossimo fine settimana?",
+    "Dove andrai?"
+  ],
+  "it:speaking:s60": [
+    "Cosa indossi a casa?",
+    "Cosa metti quando esci?",
+    "Dove compri di solito i vestiti?"
+  ],
+  "it:speaking:s61": [
+    "Cosa vendono nel negozio vicino?",
+    "Quanto spesso ci vai?",
+    "Con chi ci vai?"
+  ],
+  "it:speaking:s62": [
+    "Cosa c’è vicino a casa tua?",
+    "Cosa ti piace del quartiere?",
+    "Cosa manca nel quartiere?"
+  ],
+  "it:speaking:s63": [
+    "In quale città vuoi fare la gita?",
+    "Cosa vedi in questa città?",
+    "Con chi vai in gita?"
+  ],
+  "it:speaking:s65": [
+    "Chi è la persona che ami?",
+    "Com’è?",
+    "Cosa fate insieme tu e la persona che ami?"
+  ],
+  "it:speaking:s67": [
+    "Dov’è il posto dove lavori o studi?",
+    "Cosa fai nel posto dove lavori o studi?",
+    "Cosa ti piace di questo posto?"
+  ],
+  "it:speaking:s72": [
+    "Qual è la differenza tra i due bar?",
+    "Quale bar ti piace di più?",
+    "Con chi vai in questi bar?"
+  ],
+  "it:speaking:s75": [
+    "Come viaggi più spesso?",
+    "Cosa ti piace del treno?",
+    "Cosa ti piace dell’autobus?"
+  ],
+  "it:speaking:s76": [
+    "Cosa ti fa male oggi?",
+    "Quando ti è comodo venire in ambulatorio?",
+    "Quale medico vuoi vedere?"
+  ],
+  "it:speaking:s78": [
+    "Quanto costa il biglietto per la mostra?",
+    "Dove è la mostra?",
+    "Quando chiude il museo?"
+  ]
+}
