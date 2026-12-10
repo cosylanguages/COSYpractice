@@ -835,9 +835,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Where is the line between persuasion and manipulation?",
-      "Would self-regulation work better?",
-      "What is the strongest counterargument to your position?"
+      "Which kinds of advertising language are manipulative enough to justify regulation?",
+      "How could a regulator distinguish persuasion from deception without policing taste?",
+      "What would a self-regulatory body need to do to be credible?"
     ]
   },
   {
@@ -925,9 +925,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Can protection turn into exclusion?",
-      "What has history taught us about language laws?",
-      "What evidence would change your mind?"
+      "Which part of language protection is legitimate, and which becomes exclusion?",
+      "How should minority language rights limit a national language law?",
+      "What historical example shows both the benefit and the danger of language legislation?"
     ]
   },
   {
@@ -943,9 +943,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Who should pay for the upkeep of those centres?",
-      "Is there a sustainable number of visitors?",
-      "Which assumption shapes the way you describe it?"
+      "Which policy would keep residents in a historic centre without freezing tourism?",
+      "How should visitors contribute to the upkeep of the places they visit?",
+      "What would 'enough tourism' mean in practice, and who should decide?"
     ]
   },
   {
@@ -1412,9 +1412,9 @@
     "prep_seconds": 10,
     "speak_seconds": 120,
     "follow_ups": [
-      "Is changing your mind a weakness or a strength?",
-      "How do you weigh new evidence?",
-      "What are the wider implications?"
+      "Which piece of evidence or experience did most to change your view?",
+      "What did you have to give up intellectually by changing your mind?",
+      "How should a person decide when a belief is worth revising?"
     ]
   },
   {
@@ -1430,9 +1430,9 @@
     "prep_seconds": 120,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which principle would be hardest to fund?",
-      "How would you persuade a sceptical council?",
-      "Who bears the cost, and who benefits?"
+      "Which principle would serve the widest range of people, and why?",
+      "How would you reconcile innovation with access if the budget were fixed?",
+      "What would a council need to see before choosing tradition?"
     ]
   },
   {
@@ -1466,9 +1466,9 @@
     "prep_seconds": 10,
     "speak_seconds": 180,
     "follow_ups": [
-      "What would a critic of that idea say?",
-      "How would you measure it in practice?",
-      "What are the wider implications?"
+      "Which group best tests a society's stated values, and why?",
+      "How could a society measure how well it treats its weakest members?",
+      "What would a critic who prioritises economic growth say?"
     ]
   },
   {
@@ -1484,9 +1484,9 @@
     "prep_seconds": 120,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the risks of your choice?",
-      "How would you handle staff resistance?",
-      "Who bears the cost, and who benefits?"
+      "Which option would do the least long-term damage to the company, and why?",
+      "How would you protect the employees most affected by your choice?",
+      "Which cost is easiest to underestimate in the short term?"
     ]
   },
   {
@@ -1502,9 +1502,9 @@
     "prep_seconds": 10,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your view?",
-      "How might culture be rebuilt remotely?",
-      "What is the strongest counterargument to your position?"
+      "Which part of workplace culture is hardest to sustain remotely, and why?",
+      "What evidence would show that remote work has weakened culture rather than changed it?",
+      "How could a company rebuild trust without forcing a return to the office?"
     ]
   },
   {
@@ -2244,9 +2244,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Who gains most from this change?",
-      "Should governments intervene, and how?",
-      "What would a different perspective notice?"
+      "Which tasks should AI take over, and which should remain human?",
+      "How should the gains from AI be shared between workers and owners?",
+      "What would meaningful work look like if routine tasks disappeared?"
     ]
   },
   {
@@ -8842,9 +8842,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What are the wider implications?",
-      "What would a critic from another tradition say?",
-      "How would you distinguish your position from a weaker version of it?"
+      "Which example best shows moral judgement depending on luck?",
+      "What would a more accurate account of moral luck change about blame?",
+      "Which tradition would reject the idea most strongly, and why?"
     ]
   },
   {
@@ -8859,9 +8859,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the wider implications?",
-      "How would you distinguish your position from a weaker version of it?",
-      "Which part of your answer is most vulnerable to criticism?"
+      "Which tension in algorithmic governance is hardest to resolve, and why?",
+      "How should accountability be allocated between designers, operators and users?",
+      "What would meaningful contestability look like for an automated decision?"
     ]
   },
   {
@@ -8876,9 +8876,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "What does your view imply for institutions, not just individuals?"
+      "Which harm of the attention economy most justifies public policy?",
+      "How could policy protect attention without treating adults as incapable?",
+      "What would the strongest libertarian objection be, and how would you answer it?"
     ]
   },
   {
@@ -8893,9 +8893,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the wider implications?",
-      "What does your view imply for institutions, not just individuals?",
-      "How would you test that claim in practice?"
+      "Which institution's loss of epistemic trust matters most, and why?",
+      "How has the speed of information changed the way trust is built?",
+      "What would a policy to rebuild epistemic trust need to avoid?"
     ]
   },
   {
@@ -8910,9 +8910,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What are the wider implications?",
-      "How would you test that claim in practice?",
-      "What is left out of your account, and why?"
+      "Which kind of cultural borrowing is harmful, and which is not?",
+      "How should intention and power imbalance be weighed against each other?",
+      "What would a critic who sees cultural exchange as mostly positive say?"
     ]
   },
   {
@@ -8927,9 +8927,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Who bears the cost, and who benefits?",
-      "What is left out of your account, and why?",
-      "Which tension in the question have you not resolved?"
+      "What does restorative justice demand of an offender that punishment does not?",
+      "Which demand on institutions is hardest to justify, and why?",
+      "What would a victim who rejects restorative justice say?"
     ]
   },
   {
@@ -8944,9 +8944,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "Which tension in the question have you not resolved?",
-      "What would it mean to take the opposing view seriously?"
+      "Which obligation to future generations is strongest, and why?",
+      "How should personal responsibility and collective obligation be divided?",
+      "What would a critic who prioritises present needs say?"
     ]
   },
   {
@@ -8961,9 +8961,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "What would it mean to take the opposing view seriously?",
-      "What is the strongest counterargument to your position?"
+      "Which part of the right to be forgotten cannot be solved by better rules?",
+      "How should the right balance individual privacy with public memory?",
+      "What would a critic who prioritises freedom of information say?"
     ]
   },
   {
@@ -8978,9 +8978,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "What is the strongest counterargument to your position?",
-      "Which assumption in your answer deserves closer scrutiny?"
+      "Which misunderstanding of universal basic services is most common?",
+      "What would a more accurate account include that critics usually omit?",
+      "Which objection to universal basic services is strongest?"
     ]
   },
   {
@@ -8995,9 +8995,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What trade-offs does your proposal involve?",
-      "Which assumption in your answer deserves closer scrutiny?",
-      "How would you respond to someone who rejects that premise?"
+      "Which ethical tension in neurotechnology is hardest to resolve, and why?",
+      "How should consent work when neural data can reveal more than the user intends?",
+      "What safeguard would be necessary before commercial use?"
     ]
   },
   {
@@ -9012,9 +9012,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Who bears the cost, and who benefits?",
-      "How would you respond to someone who rejects that premise?",
-      "What evidence would change your mind?"
+      "Which harm from synthetic media most justifies regulation?",
+      "How could policy protect public trust without banning legitimate creative work?",
+      "What would a critic worried about censorship say?"
     ]
   },
   {
@@ -9029,9 +9029,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "What evidence would change your mind?",
-      "Which consequence of that view matters most, and why?"
+      "Which consequence of climate reparations deserves most attention, and why?",
+      "How should responsibility be allocated between states, companies and individuals?",
+      "What would a critic who rejects historical responsibility say?"
     ]
   },
   {
@@ -9046,9 +9046,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What trade-offs does your proposal involve?",
-      "Which consequence of that view matters most, and why?",
-      "Where does your argument rely on a value judgement?"
+      "Which conflict in platform monopolies is deeper than market share?",
+      "How should competition policy address control over infrastructure and data?",
+      "What would a critic who says platforms face strong competition say?"
     ]
   },
   {
@@ -9063,9 +9063,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What trade-offs does your proposal involve?",
-      "Where does your argument rely on a value judgement?",
-      "What would a critic from another tradition say?"
+      "Which civic virtue is most necessary in a democracy, and why?",
+      "How should institutions cultivate civic virtue without indoctrinating citizens?",
+      "What would a critic who prioritises private liberty say?"
     ]
   },
   {
@@ -9080,9 +9080,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What are the wider implications?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "How would you test that claim in practice?"
+      "Which part of the meaning of work is personal, and which is collective?",
+      "How should society respond when paid work no longer provides meaning?",
+      "What would a critic who sees work mainly as a contract say?"
     ]
   },
   {
@@ -9097,9 +9097,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you measure success?",
-      "What does your view imply for institutions, not just individuals?",
-      "What is left out of your account, and why?"
+      "Which assumption about deliberative democracy is most vulnerable?",
+      "How could deliberation be protected from manipulation and unequal voice?",
+      "What would a critic who prefers voting to deliberation say?"
     ]
   },
   {
@@ -9114,9 +9114,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out, and why?",
-      "How would you test that claim in practice?",
-      "Which tension in the question have you not resolved?"
+      "Which misunderstanding of genetic privacy is most consequential?",
+      "How should genetic data be treated differently from other personal data?",
+      "What would a more accurate account mean for family members who share the same genes?"
     ]
   },
   {
@@ -9131,9 +9131,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
-      "What is left out of your account, and why?",
-      "What would it mean to take the opposing view seriously?"
+      "Which ethical tension in autonomous weapons is hardest to resolve, and why?",
+      "How should responsibility be assigned when a machine selects a target?",
+      "What would a critic who says autonomous weapons can be more humane say?"
     ]
   },
   {
@@ -9148,9 +9148,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "Which tension in the question have you not resolved?",
-      "What is the strongest counterargument to your position?"
+      "Which part of public policy would change most if care ethics shaped it?",
+      "How should care work be valued when it is unpaid or poorly paid?",
+      "What would a critic who prioritises impartial rules say?"
     ]
   },
   {
@@ -9165,9 +9165,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What trade-offs does your proposal involve?",
-      "What would it mean to take the opposing view seriously?",
-      "Which assumption in your answer deserves closer scrutiny?"
+      "Which consequence of changing public reason deserves most attention, and why?",
+      "How should public institutions respond when citizens disagree on basic values?",
+      "What would a critic who rejects the ideal of public reason say?"
     ]
   },
   {
@@ -9182,9 +9182,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What are the wider implications?",
-      "What is the strongest counterargument to your position?",
-      "How would you respond to someone who rejects that premise?"
+      "Which conflict over historical memory is deepest in contemporary society?",
+      "How should a society decide which memories to preserve publicly?",
+      "What would a critic who says memory should be left to historians say?"
     ]
   },
   {
@@ -9199,9 +9199,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "Which assumption in your answer deserves closer scrutiny?",
-      "What evidence would change your mind?"
+      "What does language extinction demand of institutions that individual speakers cannot supply?",
+      "Which demand on individuals is reasonable, and which is not?",
+      "What would a critic who sees language loss as unavoidable say?"
     ]
   },
   {
@@ -9216,9 +9216,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What would a different perspective notice?",
-      "How would you respond to someone who rejects that premise?",
-      "Which consequence of that view matters most, and why?"
+      "Which part of aesthetic value is a personal responsibility, and which is collective?",
+      "How should public funding decide what aesthetic value to support?",
+      "What would a critic who says beauty is entirely subjective say?"
     ]
   },
   {
@@ -9233,9 +9233,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "What evidence would change your mind?",
-      "Where does your argument rely on a value judgement?"
+      "Which assumption about institutional trust is most fragile?",
+      "What can rules do to rebuild trust, and what can they not do?",
+      "What would a critic who says trust is earned by performance, not rules, say?"
     ]
   },
   {
@@ -9250,9 +9250,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would a different perspective notice?",
-      "Which consequence of that view matters most, and why?",
-      "What would a critic from another tradition say?"
+      "Which misunderstanding of expertise is most dangerous?",
+      "What would a more accurate account of expertise require from experts and citizens?",
+      "What would a critic who distrusts experts say?"
     ]
   },
   {
@@ -9267,9 +9267,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What trade-offs does your proposal involve?",
-      "Where does your argument rely on a value judgement?",
-      "How would you distinguish your position from a weaker version of it?"
+      "Which tension between free speech and inclusion is hardest to resolve?",
+      "How should a university distinguish protest from suppression?",
+      "What would a critic who prioritises community safety say?"
     ]
   },
   {
@@ -9284,9 +9284,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who bears the cost, and who benefits?",
-      "What would a critic from another tradition say?",
-      "Which part of your answer is most vulnerable to criticism?"
+      "Which change in intimacy most needs public attention, and why?",
+      "How should policy protect vulnerable people without regulating private life?",
+      "What would a critic who says intimacy should stay outside policy say?"
     ]
   },
   {
@@ -9301,9 +9301,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What trade-offs does your proposal involve?",
-      "How would you distinguish your position from a weaker version of it?",
-      "What does your view imply for institutions, not just individuals?"
+      "Which consequence of changing consumer sovereignty deserves most attention?",
+      "How does consumer choice fail when information and power are unequal?",
+      "What would a critic who trusts markets to correct themselves say?"
     ]
   },
   {
@@ -9318,9 +9318,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out, and why?",
-      "How would you test that claim in practice?",
-      "What would it mean to take the opposing view seriously?"
+      "Which conflict in the tragedy of the commons is deeper than resource scarcity?",
+      "How should communities govern shared resources without heavy enforcement?",
+      "What would a critic who says the tragedy is overstated say?"
     ]
   },
   {
@@ -9335,9 +9335,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What trade-offs does your proposal involve?",
-      "What is left out of your account, and why?",
-      "What is the strongest counterargument to your position?"
+      "What does citizenship demand of individuals that identity alone does not?",
+      "How should institutions recognise multiple identities without fragmenting citizenship?",
+      "What would a critic who prioritises national cohesion say?"
     ]
   },
   {
@@ -9352,9 +9352,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What are the wider implications?",
-      "Which tension in the question have you not resolved?",
-      "Which assumption in your answer deserves closer scrutiny?"
+      "Which part of nostalgia is a personal responsibility, and which is collective?",
+      "How should politics use nostalgia without distorting history?",
+      "What would a critic who says nostalgia is mostly harmless say?"
     ]
   },
   {
@@ -9369,9 +9369,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out, and why?",
-      "What would it mean to take the opposing view seriously?",
-      "How would you respond to someone who rejects that premise?"
+      "Which ethical problem in storytelling cannot be solved by better rules?",
+      "How should storytellers balance truth with the need to engage an audience?",
+      "What would a critic who says stories should be free of moral limits say?"
     ]
   },
   {
@@ -9386,9 +9386,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you measure success?",
-      "What is the strongest counterargument to your position?",
-      "What evidence would change your mind?"
+      "Which misunderstanding of digital sovereignty is most consequential?",
+      "What would a more accurate account mean for small states and ordinary users?",
+      "What would a critic who favours open borders for data say?"
     ]
   },
   {
@@ -9403,9 +9403,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out, and why?",
-      "Which assumption in your answer deserves closer scrutiny?",
-      "Which consequence of that view matters most, and why?"
+      "Which tension in the purpose of education is hardest to resolve, and why?",
+      "How should schools balance preparation for work with preparation for citizenship?",
+      "What would a critic who prioritises economic productivity say?"
     ]
   },
   {
@@ -9420,9 +9420,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What trade-offs does your proposal involve?",
-      "How would you respond to someone who rejects that premise?",
-      "Where does your argument rely on a value judgement?"
+      "Which part of the moral status of animals most justifies public policy?",
+      "How should policy balance animal welfare with human livelihoods?",
+      "What would a critic who says animal suffering matters less than human needs say?"
     ]
   },
   {
@@ -9437,9 +9437,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What is left out, and why?",
-      "What evidence would change your mind?",
-      "What would a critic from another tradition say?"
+      "Which consequence of the changing distribution of attention deserves most attention?",
+      "How should institutions compete for attention without degrading public discourse?",
+      "What would a critic who says attention is a private matter say?"
     ]
   },
   {
@@ -9454,9 +9454,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "Which consequence of that view matters most, and why?",
-      "How would you distinguish your position from a weaker version of it?"
+      "Which conflict in the future of friendship is deeper than technology?",
+      "How has the meaning of friendship changed with digital contact?",
+      "What would a critic who says friendship is not a public issue say?"
     ]
   },
   {
@@ -9471,9 +9471,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "Where does your argument rely on a value judgement?",
-      "Which part of your answer is most vulnerable to criticism?"
+      "What does the authority of science require of institutions that it does not require of individuals?",
+      "How should scientific authority respond to uncertainty and disagreement?",
+      "What would a critic who distrusts scientific institutions say?"
     ]
   },
   {
@@ -9488,9 +9488,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the wider implications?",
-      "What would a critic from another tradition say?",
-      "What does your view imply for institutions, not just individuals?"
+      "Which part of the ethics of prediction is a personal responsibility, and which is collective?",
+      "How should institutions use predictions without treating them as certainties?",
+      "What would a critic who says prediction is too unreliable to govern say?"
     ]
   },
   {
@@ -9505,9 +9505,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What are the wider implications?",
-      "How would you distinguish your position from a weaker version of it?",
-      "How would you test that claim in practice?"
+      "Which assumption about data ownership is most problematic?",
+      "How should data rights be allocated among users, platforms and the public?",
+      "What would a critic who says data cannot be owned like property say?"
     ]
   },
   {
@@ -9522,9 +9522,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What trade-offs does your proposal involve?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "What is left out of your account, and why?"
+      "Which misunderstanding of merit is most damaging?",
+      "What would a more accurate account of merit mean for education and work?",
+      "What would a critic who says merit is mostly luck say?"
     ]
   },
   {
