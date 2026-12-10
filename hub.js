@@ -883,9 +883,14 @@
         renderThemeProgressTrackers();
 
         // Populate Languages with persistence (main languages visible, others in menu)
-        let storedLang = localStorage.getItem('cosy_practice_last_lang') || 'en';
-        if (!(window.COSY_LANGUAGES || []).some(l => l.code === storedLang)) storedLang = 'en';
+        const urlParams = new URLSearchParams(location.search);
+        const requestedLang = (urlParams.get('lang') || '').toLowerCase();
+        const requestedCat = (urlParams.get('cat') || '').toLowerCase();
+        const allLanguages = (window.COSY_LANGUAGES || []).concat(window.COSY_UPCOMING_LANGUAGES || []);
+        let storedLang = requestedLang || localStorage.getItem('cosy_practice_last_lang') || 'en';
+        if (!allLanguages.some(l => l.code === storedLang)) storedLang = 'en';
         selectedLang = storedLang;
+        if (['vocabulary', 'grammar', 'speaking'].includes(requestedCat)) selectedCat = requestedCat;
 
         const langContainer = document.getElementById('lang-pills');
         if (langContainer && window.COSY_LANGUAGES) {
@@ -954,6 +959,12 @@
         document.querySelectorAll('.cat-pill').forEach(p => p.addEventListener('click', () => selectCat(p)));
         updateThemes();
         updateHandoffLinks();
+        if (requestedCat) {
+            const catPill = Array.from(document.querySelectorAll('.cat-pill')).find(
+                p => String(p.dataset.value || '').toLowerCase() === requestedCat
+            );
+            if (catPill) selectCat(catPill);
+        }
     }
 
     // Expose progress rendering globally

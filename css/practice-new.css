@@ -1706,3 +1706,53 @@ body.projector-mode .pe-bb-action-btn {
   transform: translateY(1px);
   box-shadow: 0 1px 4px rgba(35, 56, 39, 0.15);
 }
+
+/* Per-language practice directory on the hub */
+.lang-directory {
+  max-width: 1100px;
+  margin: 2rem auto 0;
+  padding: 0 1.25rem;
+}
+.lang-directory-lede {
+  margin: .35rem 0 1rem;
+  color: var(--ink-soft, #57534e);
+  font-size: .95rem;
+}
+.lang-directory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: .6rem;
+}
+.lang-directory-grid a {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  padding: .7rem .8rem;
+  border: 1px solid var(--line, #e7e0d6);
+  border-radius: 12px;
+  background: var(--surface, #fff);
+  color: var(--ink, #1c1917);
+  text-decoration: none;
+  transition: border-color .18s ease, transform .18s ease;
+}
+.lang-directory-grid a:hover,
+.lang-directory-grid a:focus-visible {
+  border-color: var(--sage, #416b49);
+  transform: translateY(-1px);
+}
+.lang-directory-grid strong {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 8px;
+  background: var(--sage-mist, #e8f0e9);
+  color: var(--sage-dark, #234027);
+  font-size: .7rem;
+  font-weight: 900;
+}
+.lang-directory-grid span { font-size: .9rem; font-weight: 700; }
+@media (max-width: 520px) {
+  .lang-directory-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

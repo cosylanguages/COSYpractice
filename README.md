@@ -6,6 +6,7 @@ Live at https://cosylanguages.github.io/COSYpractice/
 ## What is here
 - `index.html` + `hub.js`: start a session, quick start, daily challenge, weak spots, projector mode.
 - `_engine/`: the exercise engine (sessions, scoring, feedback, renderers) and the cross-course SRS store (`progress.js`). `types/`: vocabulary, writing (daily challenge) and concept check.
+- `practice/<lang>/index.html`: a stable landing page for each of the 14 languages. It links vocabulary, grammar, speaking, the daily challenge, Word Lab and the dictionary; `index.html?lang=<code>&cat=<skill>` opens the hub with that language and skill selected. Regenerate with `node scripts/build-language-practice-pages.js`.
 - `progress-dashboard.html`: cross-course CEFR progress, stored in the browser.
 - `cognitive-immersion.html`: planning tools for immersion, spacing and retrieval practice.
 - `css/`: `core.css` pulls the shared foundation (fonts, tokens, base, layout) from COSYlanguages and keeps only practice components locally; `practice-new.css`, `daily.css`, `shell.css`, `practice-modern.css` are the design layer.
