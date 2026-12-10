@@ -1638,9 +1638,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who would object, and how would you answer them?",
-      "How has this changed over time?",
-      "How would you explain it to someone who has never seen it?"
+      "What is the change, and who would it help most?",
+      "What would it cost, and who should pay?",
+      "How would you persuade people who oppose it?"
     ]
   },
   {
@@ -1958,9 +1958,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Who works hardest in that debate?",
-      "How is it different in other countries?",
-      "How might this affect different groups?"
+      "What is the strongest argument for opening shops on Sundays?",
+      "Who would be harmed by Sunday opening?",
+      "What would you decide, and why?"
     ]
   },
   {
@@ -6983,9 +6983,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "What is the most important point you have made?",
-      "How does that affect people around you?"
+      "Which of your five ideas would reduce the most waste?",
+      "Which idea would be easiest to introduce?",
+      "What would make residents use the scheme?"
     ]
   },
   {
@@ -6999,9 +6999,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which detail matters most, and why?",
-      "Can you give a specific example?",
-      "What is a common misunderstanding about that?"
+      "Which reason for changing careers is most common, and why?",
+      "What makes a later career change harder?",
+      "How could employers support older career changers?"
     ]
   },
   {
@@ -7015,9 +7015,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "What would you say to someone who has not tried it?",
-      "Which part matters most to you, and why?"
+      "What does the project do, and who runs it?",
+      "Why does it work when similar projects fail?",
+      "What would it need to grow?"
     ]
   },
   {
@@ -7031,9 +7031,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which detail matters most, and why?",
-      "How does that affect people around you?",
-      "What made you choose that example?"
+      "Which gives better feedback, and why?",
+      "Which is better for learning at your own pace?",
+      "How could the two be combined?"
     ]
   },
   {
@@ -7047,9 +7047,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which detail matters most, and why?",
-      "What is a common misunderstanding about that?",
-      "How does that compare with your own experience?"
+      "What would society gain from compulsory community work?",
+      "Why might it be unfair to some people?",
+      "What would you propose instead?"
     ]
   },
   {
@@ -7063,9 +7063,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "Which part matters most to you, and why?",
-      "What would you say to someone who disagrees?"
+      "What decision did you have to defend?",
+      "What was the strongest criticism you faced?",
+      "How did you answer it?"
     ]
   },
   {
@@ -7079,9 +7079,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who else needs to agree?",
-      "What made you choose that example?",
-      "Why do you think that is the case?"
+      "What would you say first to set the rules?",
+      "How would you make sure both people are heard?",
+      "What would you do if one person interrupts?"
     ]
   },
   {
@@ -7095,9 +7095,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "How does that compare with your own experience?",
-      "What could be done to improve that?"
+      "How would you decide which tasks to cut?",
+      "Who would you tell, and what would you say?",
+      "What would you protect from cuts, and why?"
     ]
   },
   {
@@ -7111,9 +7111,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who else needs to agree?",
-      "What would you say to someone who disagrees?",
-      "How might that change in the future?"
+      "Which part of success is personal, and which is social?",
+      "How has your idea of success changed?",
+      "Which answer challenged you most, and why?"
     ]
   },
   {
@@ -7127,9 +7127,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might this affect different groups?",
-      "Why do you think that is the case?",
-      "What is the most important point you have made?"
+      "What would you do first, and why?",
+      "Which group would be hardest to persuade?",
+      "How would you measure whether the campaign worked?"
     ]
   },
   {
@@ -7143,9 +7143,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which detail matters most, and why?",
-      "What could be done to improve that?",
-      "Can you give a specific example?"
+      "Which benefit of a four-day week is strongest?",
+      "Which risk would employers worry about most?",
+      "What condition would make the idea work?"
     ]
   },
   {
@@ -7159,9 +7159,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "How might that change in the future?",
-      "What would you say to someone who has not tried it?"
+      "Which assumption about your generation is most common?",
+      "Why is it misleading?",
+      "What would change people's minds?"
     ]
   },
   {
@@ -7175,9 +7175,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which detail matters most, and why?",
-      "What would you say to someone who has not tried it?",
-      "What made you choose that example?"
+      "Which of your ideas would make the biggest difference at night?",
+      "Which idea would be cheapest to introduce?",
+      "Who should be involved in deciding?"
     ]
   },
   {
@@ -7191,9 +7191,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "How does that affect people around you?",
-      "How does that compare with your own experience?"
+      "Which reason for sharing misinformation is most common?",
+      "Which factor is hardest for platforms to solve?",
+      "What could schools do about it?"
     ]
   },
   {
@@ -7207,9 +7207,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How has this changed over time?",
-      "What is a common misunderstanding about that?",
-      "What would you say to someone who disagrees?"
+      "What does the person do that earns respect?",
+      "How do they handle disagreement?",
+      "When would their style not work?"
     ]
   },
   {
@@ -7223,9 +7223,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence supports your opinion?",
-      "Which part matters most to you, and why?",
-      "Why do you think that is the case?"
+      "Which matters more for a first job, and why?",
+      "Which matters more later in a career, and why?",
+      "How could employers judge both fairly?"
     ]
   },
   {
@@ -7239,9 +7239,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "What made you choose that example?",
-      "What could be done to improve that?"
+      "Which group would benefit most from a pedestrian-first city?",
+      "Which group would find the change hardest?",
+      "How could the city make the change fair?"
     ]
   },
   {
@@ -7255,9 +7255,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might this affect different groups?",
-      "How does that compare with your own experience?",
-      "How might that change in the future?"
+      "What was the project, and what went wrong?",
+      "What did you learn about planning?",
+      "What would you do differently first?"
     ]
   },
   {
@@ -7271,9 +7271,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "What would you say to someone who disagrees?",
-      "What is the most important point you have made?"
+      "What would you say to open the negotiation?",
+      "Which deadline is fixed, and which could move?",
+      "How would you respond if the client says no?"
     ]
   },
   {
@@ -7287,9 +7287,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the first step?",
-      "Why do you think that is the case?",
-      "Can you give a specific example?"
+      "Why are too few people using the service?",
+      "Which group would lose most if it closed?",
+      "What would you try first to save it?"
     ]
   },
   {
@@ -7303,9 +7303,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the first step?",
-      "What could be done to improve that?",
-      "What would you say to someone who has not tried it?"
+      "What belief did you change, and why?",
+      "What evidence or experience changed it?",
+      "What belief might you still need to question?"
     ]
   },
   {
@@ -7319,9 +7319,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What could go wrong, and how would you prepare?",
-      "How might that change in the future?",
-      "How does that affect people around you?"
+      "What question would you ask, and who would you ask?",
+      "How would you collect the data?",
+      "What might make the results misleading?"
     ]
   },
   {
@@ -7335,9 +7335,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence supports your opinion?",
-      "What is the most important point you have made?",
-      "What is a common misunderstanding about that?"
+      "What is the building, and why does it matter?",
+      "What would the town lose if it were replaced?",
+      "How would you answer the cost argument?"
     ]
   },
   {
@@ -7351,9 +7351,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might this affect different groups?",
-      "Can you give a specific example?",
-      "Which part matters most to you, and why?"
+      "Which thing does your community do well?",
+      "Why does it work?",
+      "What would another community need to copy it?"
     ]
   },
   {
@@ -7367,9 +7367,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which detail matters most, and why?",
-      "What is a common misunderstanding about that?",
-      "Why do you think that is the case?"
+      "Which welcome idea would help most in the first week?",
+      "Which idea would be easiest to organise?",
+      "What would make a new employee feel included after a month?"
     ]
   },
   {
@@ -7383,9 +7383,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How has this changed over time?",
-      "Which part matters most to you, and why?",
-      "What could be done to improve that?"
+      "Which cause of stress is most common at work or study?",
+      "Which cause can people control most easily?",
+      "What could an employer or school change?"
     ]
   },
   {
@@ -7399,9 +7399,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How has this changed over time?",
-      "What made you choose that example?",
-      "How might that change in the future?"
+      "What was the conversation about?",
+      "Which point made you reconsider?",
+      "What did you do differently afterwards?"
     ]
   },
   {
@@ -7415,9 +7415,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "How does that compare with your own experience?",
-      "What is the most important point you have made?"
+      "Which gives more detail, and why?",
+      "Which is easier to check for accuracy?",
+      "Which would you choose for a complex story?"
     ]
   },
   {
@@ -7431,9 +7431,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might this affect different groups?",
-      "What would you say to someone who disagrees?",
-      "Can you give a specific example?"
+      "What can failure teach that success cannot?",
+      "When can failure be harmful rather than useful?",
+      "Which personal example supports your view?"
     ]
   },
   {
@@ -7447,9 +7447,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might this affect different groups?",
-      "Why do you think that is the case?",
-      "What would you say to someone who has not tried it?"
+      "What changed unexpectedly?",
+      "How did you respond first?",
+      "What did you learn about adapting?"
     ]
   },
   {
@@ -7463,9 +7463,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence supports your opinion?",
-      "What could be done to improve that?",
-      "How does that affect people around you?"
+      "What decision did you have to explain?",
+      "How would you present the reasons?",
+      "How would you answer criticism?"
     ]
   },
   {
@@ -7479,9 +7479,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the first step?",
-      "How might that change in the future?",
-      "What is a common misunderstanding about that?"
+      "What would you do first to involve residents?",
+      "Which group would be hardest to involve?",
+      "How would you measure whether litter decreased?"
     ]
   },
   {
@@ -7495,9 +7495,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who else needs to agree?",
-      "What is the most important point you have made?",
-      "Which part matters most to you, and why?"
+      "What skill do you want to develop, and why?",
+      "What is the clearest next step?",
+      "What would help you keep practising?"
     ]
   },
   {
@@ -7511,9 +7511,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What could go wrong, and how would you prepare?",
-      "Can you give a specific example?",
-      "What made you choose that example?"
+      "What would you teach first?",
+      "Which example would you use?",
+      "How would you know the workshop worked?"
     ]
   },
   {
@@ -7527,9 +7527,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "What would you say to someone who has not tried it?",
-      "How does that compare with your own experience?"
+      "What is the problem, and who does it affect?",
+      "What is your solution, and what would it cost?",
+      "How would you persuade the town to try it?"
     ]
   },
   {
