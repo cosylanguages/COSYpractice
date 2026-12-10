@@ -981,8 +981,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Comment convaincriez-vous un voisin sceptique ?",
-      "Quelle hypothèse façonne votre description ?",
-      "Que remarquerait un autre point de vue ?"
+      "Quelle hypothèse sur le quartier façonne votre projet ?",
+      "Que remarquerait un habitant qui n’aime pas ce projet ?"
     ]
   },
   {
@@ -1571,7 +1571,7 @@
     "follow_ups": [
       "Qui est exclu de cette affirmation ?",
       "Que répondrait un urbaniste ?",
-      "Quel est le contre-argument le plus fort à votre position ?"
+      "Quel contre-argument à la ville piétonne est le plus fort ?"
     ]
   },
   {
@@ -8496,9 +8496,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quelles valeurs sous-tendent votre position ?"
+      "Quelle hypothèse sur la vie professionnelle vous semble la plus solide ?",
+      "Quel angle mort votre raisonnement sur la vie professionnelle laisse-t-il ?",
+      "Quelles valeurs sous-tendent votre position sur la vie professionnelle ?"
     ]
   },
   {
@@ -8513,9 +8513,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quel compromis serait à la fois juste et réaliste ?"
+      "Quel présupposé sur les études supérieures résiste le mieux à l’examen ?",
+      "Comment distingueriez-vous une cause d’une corrélation dans les études supérieures ?",
+      "Quel compromis sur les études supérieures serait juste et réaliste ?"
     ]
   },
   {
@@ -8530,9 +8530,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?"
+      "Quelle continuité de la santé au quotidien vous semble la plus réelle ?",
+      "Quelle rupture de la santé au quotidien relève surtout du discours ?",
+      "Comment votre analyse de la santé au quotidien changerait-elle ailleurs ?"
     ]
   },
   {
@@ -8547,9 +8547,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quelle objection vous paraît la plus difficile à réfuter ?"
+      "Quelle valeur oppose les deux conceptions de l’alimentation ?",
+      "Quelle objection à votre comparaison de l’alimentation est la plus difficile à réfuter ?",
+      "Quel exemple affaiblit votre thèse sur l’alimentation ?"
     ]
   },
   {
@@ -8564,9 +8564,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quel exemple affaiblit votre thèse, et pourquoi ?"
+      "Comment dépassez-vous l’opposition sur le sport et la santé ?",
+      "Quel angle mort votre réponse sur le sport et la santé laisse-t-il ?",
+      "Que faudrait-il démontrer pour vous faire changer d’avis sur le sport et la santé ?"
     ]
   },
   {
@@ -8581,9 +8581,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Que faudrait-il démontrer pour vous faire changer d'avis ?"
+      "Quelle distinction avez-vous découverte dans cet épisode de les voyages ?",
+      "Quel angle mort votre récit sur les voyages laisse-t-il ?",
+      "Quels effets non prévus de les voyages faudrait-il surveiller ?"
     ]
   },
   {
@@ -8598,9 +8598,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quels effets non prévus faudrait-il surveiller ?"
+      "Quelle concession sur le tourisme serait acceptable, et à quel prix ?",
+      "Quelles valeurs sous-tendent votre position sur le tourisme ?",
+      "Quels effets non prévus de le tourisme faudrait-il surveiller ?"
     ]
   },
   {
@@ -8615,9 +8615,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Comment rendre votre conclusion plus prudente sans la diluer ?"
+      "Quel effet pervers de votre politique sur l’environnement faut-il prévenir ?",
+      "Quel compromis sur l’environnement serait juste et réaliste ?",
+      "Comment rendre votre conclusion sur l’environnement plus prudente ?"
     ]
   },
   {
@@ -8632,9 +8632,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Quel compromis serait à la fois juste et réaliste ?"
+      "Quelle méthode répondrait à vos questions sur le recyclage ?",
+      "Quel angle mort votre recherche sur le recyclage laisse-t-elle ?",
+      "Quelles valeurs sous-tendent vos questions sur le recyclage ?"
     ]
   },
   {
@@ -8649,9 +8649,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?"
+      "Quel compromis sur les transports serait inévitable ?",
+      "Quelles valeurs sous-tendent votre stratégie pour les transports ?",
+      "Comment votre plan sur les transports changerait-il ailleurs ?"
     ]
   },
   {
@@ -8666,9 +8666,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Quelle objection vous paraît la plus difficile à réfuter ?"
+      "Quelle conclusion sur la technologie est solide ?",
+      "Quelle conclusion sur la technologie reste spéculative ?",
+      "Quelle objection à votre analyse de la technologie est la plus difficile à réfuter ?"
     ]
   },
   {
@@ -8683,9 +8683,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Quel exemple affaiblit votre thèse, et pourquoi ?"
+      "Quel paradoxe de les réseaux sociaux est le plus difficile à expliquer ?",
+      "Quel angle mort votre analyse de les réseaux sociaux laisse-t-il ?",
+      "Quel exemple affaiblit votre thèse sur les réseaux sociaux ?"
     ]
   },
   {
@@ -8700,9 +8700,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Que faudrait-il démontrer pour vous faire changer d'avis ?"
+      "Quelle hypothèse sur la vie en ligne vous semble la plus solide ?",
+      "Quel angle mort votre raisonnement sur la vie en ligne laisse-t-il ?",
+      "Quelles valeurs sous-tendent votre position sur la vie en ligne ?"
     ]
   },
   {
@@ -8717,9 +8717,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Quels effets non prévus faudrait-il surveiller ?"
+      "Quel présupposé sur les médias résiste le mieux à l’examen ?",
+      "Comment distingueriez-vous une cause d’une corrélation dans les médias ?",
+      "Quel compromis sur les médias serait juste et réaliste ?"
     ]
   },
   {
@@ -8734,9 +8734,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Comment rendre votre conclusion plus prudente sans la diluer ?"
+      "Quelle continuité de la culture vous semble la plus réelle ?",
+      "Quelle rupture de la culture relève surtout du discours ?",
+      "Comment votre analyse de la culture changerait-elle ailleurs ?"
     ]
   },
   {
@@ -8751,9 +8751,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quel compromis serait à la fois juste et réaliste ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?"
+      "Quelle valeur oppose les deux conceptions de la musique ?",
+      "Quelle objection à votre comparaison de la musique est la plus difficile à réfuter ?",
+      "Quel exemple affaiblit votre thèse sur la musique ?"
     ]
   },
   {
@@ -8768,9 +8768,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quel compromis serait à la fois juste et réaliste ?",
-      "Quelle objection vous paraît la plus difficile à réfuter ?"
+      "Comment dépassez-vous l’opposition sur le cinéma ?",
+      "Quel angle mort votre réponse sur le cinéma laisse-t-il ?",
+      "Que faudrait-il démontrer pour vous faire changer d’avis sur le cinéma ?"
     ]
   },
   {
@@ -8785,9 +8785,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quel compromis serait à la fois juste et réaliste ?",
-      "Quel exemple affaiblit votre thèse, et pourquoi ?"
+      "Quelle distinction avez-vous découverte dans cet épisode de la lecture ?",
+      "Quel angle mort votre récit sur la lecture laisse-t-il ?",
+      "Quels effets non prévus de la lecture faudrait-il surveiller ?"
     ]
   },
   {
@@ -8802,9 +8802,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quel compromis serait à la fois juste et réaliste ?",
-      "Que faudrait-il démontrer pour vous faire changer d'avis ?"
+      "Quelle concession sur les loisirs serait acceptable, et à quel prix ?",
+      "Quelles valeurs sous-tendent votre position sur les loisirs ?",
+      "Quels effets non prévus de les loisirs faudrait-il surveiller ?"
     ]
   },
   {
@@ -8819,9 +8819,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quel compromis serait à la fois juste et réaliste ?",
-      "Quels effets non prévus faudrait-il surveiller ?"
+      "Quel effet pervers de votre politique sur le bénévolat faut-il prévenir ?",
+      "Quel compromis sur le bénévolat serait juste et réaliste ?",
+      "Comment rendre votre conclusion sur le bénévolat plus prudente ?"
     ]
   },
   {
@@ -8836,9 +8836,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quel compromis serait à la fois juste et réaliste ?",
-      "Comment rendre votre conclusion plus prudente sans la diluer ?"
+      "Quelle méthode répondrait à vos questions sur la vie associative ?",
+      "Quel angle mort votre recherche sur la vie associative laisse-t-elle ?",
+      "Quelles valeurs sous-tendent vos questions sur la vie associative ?"
     ]
   },
   {
@@ -8853,9 +8853,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?",
-      "Quelle objection vous paraît la plus difficile à réfuter ?"
+      "Quel compromis sur la famille serait inévitable ?",
+      "Quelles valeurs sous-tendent votre stratégie pour la famille ?",
+      "Comment votre plan sur la famille changerait-il ailleurs ?"
     ]
   },
   {
@@ -8870,9 +8870,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?",
-      "Quel exemple affaiblit votre thèse, et pourquoi ?"
+      "Quelle conclusion sur les amis est solide ?",
+      "Quelle conclusion sur les amis reste spéculative ?",
+      "Quelle objection à votre analyse de les amis est la plus difficile à réfuter ?"
     ]
   },
   {
@@ -8887,9 +8887,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?",
-      "Que faudrait-il démontrer pour vous faire changer d'avis ?"
+      "Quel paradoxe de le logement est le plus difficile à expliquer ?",
+      "Quel angle mort votre analyse de le logement laisse-t-il ?",
+      "Quel exemple affaiblit votre thèse sur le logement ?"
     ]
   },
   {
@@ -8904,9 +8904,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?",
-      "Quels effets non prévus faudrait-il surveiller ?"
+      "Quelle hypothèse sur la ville vous semble la plus solide ?",
+      "Quel angle mort votre raisonnement sur la ville laisse-t-il ?",
+      "Quelles valeurs sous-tendent votre position sur la ville ?"
     ]
   },
   {
@@ -8921,9 +8921,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?",
-      "Comment rendre votre conclusion plus prudente sans la diluer ?"
+      "Quel présupposé sur la campagne résiste le mieux à l’examen ?",
+      "Comment distingueriez-vous une cause d’une corrélation dans la campagne ?",
+      "Quel compromis sur la campagne serait juste et réaliste ?"
     ]
   },
   {
@@ -8938,9 +8938,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelle objection vous paraît la plus difficile à réfuter ?",
-      "Quel exemple affaiblit votre thèse, et pourquoi ?"
+      "Quelle continuité de l’argent vous semble la plus réelle ?",
+      "Quelle rupture de l’argent relève surtout du discours ?",
+      "Comment votre analyse de l’argent changerait-elle ailleurs ?"
     ]
   },
   {
@@ -8955,9 +8955,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelle objection vous paraît la plus difficile à réfuter ?",
-      "Que faudrait-il démontrer pour vous faire changer d'avis ?"
+      "Quelle valeur oppose les deux conceptions de le travail ?",
+      "Quelle objection à votre comparaison de le travail est la plus difficile à réfuter ?",
+      "Quel exemple affaiblit votre thèse sur le travail ?"
     ]
   },
   {
@@ -8972,9 +8972,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelle objection vous paraît la plus difficile à réfuter ?",
-      "Quels effets non prévus faudrait-il surveiller ?"
+      "Comment dépassez-vous l’opposition sur le chômage ?",
+      "Quel angle mort votre réponse sur le chômage laisse-t-il ?",
+      "Que faudrait-il démontrer pour vous faire changer d’avis sur le chômage ?"
     ]
   },
   {
@@ -8989,9 +8989,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quelle objection vous paraît la plus difficile à réfuter ?",
-      "Comment rendre votre conclusion plus prudente sans la diluer ?"
+      "Quelle distinction avez-vous découverte dans cet épisode de la formation ?",
+      "Quel angle mort votre récit sur la formation laisse-t-il ?",
+      "Quels effets non prévus de la formation faudrait-il surveiller ?"
     ]
   },
   {
@@ -9006,9 +9006,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quel exemple affaiblit votre thèse, et pourquoi ?",
-      "Que faudrait-il démontrer pour vous faire changer d'avis ?"
+      "Quelle concession sur l’école serait acceptable, et à quel prix ?",
+      "Quelles valeurs sous-tendent votre position sur l’école ?",
+      "Quels effets non prévus de l’école faudrait-il surveiller ?"
     ]
   },
   {
@@ -9023,9 +9023,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quel exemple affaiblit votre thèse, et pourquoi ?",
-      "Quels effets non prévus faudrait-il surveiller ?"
+      "Quel effet pervers de votre politique sur les langues faut-il prévenir ?",
+      "Quel compromis sur les langues serait juste et réaliste ?",
+      "Comment rendre votre conclusion sur les langues plus prudente ?"
     ]
   },
   {
@@ -9040,9 +9040,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quel exemple affaiblit votre thèse, et pourquoi ?",
-      "Comment rendre votre conclusion plus prudente sans la diluer ?"
+      "Quelle méthode répondrait à vos questions sur l’immigration ?",
+      "Quel angle mort votre recherche sur l’immigration laisse-t-elle ?",
+      "Quelles valeurs sous-tendent vos questions sur l’immigration ?"
     ]
   },
   {
@@ -9057,9 +9057,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Que faudrait-il démontrer pour vous faire changer d'avis ?",
-      "Quels effets non prévus faudrait-il surveiller ?"
+      "Quel compromis sur la diversité serait inévitable ?",
+      "Quelles valeurs sous-tendent votre stratégie pour la diversité ?",
+      "Comment votre plan sur la diversité changerait-il ailleurs ?"
     ]
   },
   {
@@ -9074,9 +9074,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Que faudrait-il démontrer pour vous faire changer d'avis ?",
-      "Comment rendre votre conclusion plus prudente sans la diluer ?"
+      "Quelle conclusion sur les traditions est solide ?",
+      "Quelle conclusion sur les traditions reste spéculative ?",
+      "Quelle objection à votre analyse de les traditions est la plus difficile à réfuter ?"
     ]
   },
   {
@@ -9091,9 +9091,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel angle mort votre raisonnement laisse-t-il de côté ?",
-      "Quels effets non prévus faudrait-il surveiller ?",
-      "Comment rendre votre conclusion plus prudente sans la diluer ?"
+      "Quel paradoxe de les fêtes est le plus difficile à expliquer ?",
+      "Quel angle mort votre analyse de les fêtes laisse-t-il ?",
+      "Quel exemple affaiblit votre thèse sur les fêtes ?"
     ]
   },
   {
@@ -9108,9 +9108,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Quel compromis serait à la fois juste et réaliste ?"
+      "Quelle hypothèse sur la gastronomie vous semble la plus solide ?",
+      "Quel angle mort votre raisonnement sur la gastronomie laisse-t-il ?",
+      "Quelles valeurs sous-tendent votre position sur la gastronomie ?"
     ]
   },
   {
@@ -9125,9 +9125,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?"
+      "Quel présupposé sur le climat résiste le mieux à l’examen ?",
+      "Comment distingueriez-vous une cause d’une corrélation dans le climat ?",
+      "Quel compromis sur le climat serait juste et réaliste ?"
     ]
   },
   {
@@ -9142,9 +9142,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Quelle objection vous paraît la plus difficile à réfuter ?"
+      "Quelle continuité de l’énergie vous semble la plus réelle ?",
+      "Quelle rupture de l’énergie relève surtout du discours ?",
+      "Comment votre analyse de l’énergie changerait-elle ailleurs ?"
     ]
   },
   {
@@ -9159,9 +9159,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Quel exemple affaiblit votre thèse, et pourquoi ?"
+      "Quelle valeur oppose les deux conceptions de la pollution ?",
+      "Quelle objection à votre comparaison de la pollution est la plus difficile à réfuter ?",
+      "Quel exemple affaiblit votre thèse sur la pollution ?"
     ]
   },
   {
@@ -9176,9 +9176,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Que faudrait-il démontrer pour vous faire changer d'avis ?"
+      "Comment dépassez-vous l’opposition sur la mobilité ?",
+      "Quel angle mort votre réponse sur la mobilité laisse-t-il ?",
+      "Que faudrait-il démontrer pour vous faire changer d’avis sur la mobilité ?"
     ]
   },
   {
@@ -9193,9 +9193,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Quels effets non prévus faudrait-il surveiller ?"
+      "Quelle distinction avez-vous découverte dans cet épisode de le numérique ?",
+      "Quel angle mort votre récit sur le numérique laisse-t-il ?",
+      "Quels effets non prévus de le numérique faudrait-il surveiller ?"
     ]
   },
   {
@@ -9210,9 +9210,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quelles valeurs sous-tendent votre position ?",
-      "Comment rendre votre conclusion plus prudente sans la diluer ?"
+      "Quelle concession sur la publicité serait acceptable, et à quel prix ?",
+      "Quelles valeurs sous-tendent votre position sur la publicité ?",
+      "Quels effets non prévus de la publicité faudrait-il surveiller ?"
     ]
   },
   {
@@ -9227,9 +9227,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quel compromis serait à la fois juste et réaliste ?",
-      "Comment votre analyse changerait-elle dans un autre pays ?"
+      "Quel effet pervers de votre politique sur la consommation faut-il prévenir ?",
+      "Quel compromis sur la consommation serait juste et réaliste ?",
+      "Comment rendre votre conclusion sur la consommation plus prudente ?"
     ]
   },
   {
@@ -9244,9 +9244,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment distingueriez-vous une cause d'une corrélation ?",
-      "Quel compromis serait à la fois juste et réaliste ?",
-      "Quelle objection vous paraît la plus difficile à réfuter ?"
+      "Quelle méthode répondrait à vos questions sur le temps libre ?",
+      "Quel angle mort votre recherche sur le temps libre laisse-t-elle ?",
+      "Quelles valeurs sous-tendent vos questions sur le temps libre ?"
     ]
   },
   {
