@@ -1507,7 +1507,7 @@
     "follow_ups": [
       "Quanto tempo hai impiegato a imparare?",
       "Quale consiglio daresti per primo?",
-      "Come è cambiato nel tempo?"
+      "Come è cambiata la tua abilità nel tempo?"
     ]
   },
   {
@@ -5083,9 +5083,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Qual è l'argomento contrario?",
-      "Chi è più coinvolto, e perché?"
+      "Quale idea su questo tema sceglieresti per prima: la vita professionale?",
+      "Perché questa idea è la più forte parlando della vita professionale?",
+      "Quale idea è più difficile da realizzare parlando della vita professionale?"
     ]
   },
   {
@@ -5100,9 +5100,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Qual è l'argomento contrario?",
-      "Che cosa andrebbe migliorato per primo?"
+      "Qual è la causa più importante parlando degli studi universitari?",
+      "Quale altra causa conta parlando degli studi universitari?",
+      "Quale causa è più debole parlando degli studi universitari?"
     ]
   },
   {
@@ -5117,9 +5117,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Qual è l'argomento contrario?",
-      "Hai osservato questo intorno a te?"
+      "Che cosa è cambiato nel tuo rapporto con la salute quotidiana?",
+      "Quale aspetto conta di più per te parlando della salute quotidiana?",
+      "Quale esempio personale aggiungi parlando della salute quotidiana?"
     ]
   },
   {
@@ -5134,9 +5134,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Qual è l'argomento contrario?",
-      "Come reagiresti a un'opinione diversa?"
+      "Quale punto di vista preferisci parlando dell’alimentazione?",
+      "Perché ti convince di più parlando dell’alimentazione?",
+      "Qual è il limite dell’altro punto di vista parlando dell’alimentazione?"
     ]
   },
   {
@@ -5151,9 +5151,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Qual è l'argomento contrario?",
-      "Quali conseguenze può avere?"
+      "Cosa pensi parlando dello sport e la salute?",
+      "Quale argomento sostiene la tua idea parlando dello sport e la salute?",
+      "Quale obiezione è più forte parlando dello sport e la salute?"
     ]
   },
   {
@@ -5168,9 +5168,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Qual è l'argomento contrario?",
-      "Che cosa diresti a chi non è d'accordo?"
+      "Cosa è successo nella tua esperienza con i viaggi?",
+      "Che cosa hai imparato parlando dei viaggi?",
+      "Cosa diresti a chi vive un’esperienza simile con i viaggi?"
     ]
   },
   {
@@ -5185,9 +5185,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Qual è l'argomento contrario?",
-      "Puoi precisare la tua idea?"
+      "Cosa diresti per primo parlando del turismo?",
+      "Come risponderesti a un’obiezione parlando del turismo?",
+      "Quale esempio useresti parlando del turismo?"
     ]
   },
   {
@@ -5202,9 +5202,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Qual è l'argomento contrario?",
-      "Qual è il punto più difficile da risolvere?"
+      "Cosa faresti per primo per migliorare l’ambiente?",
+      "Come misureresti il risultato parlando dell’ambiente?",
+      "Quale ostacolo prevedi parlando dell’ambiente?"
     ]
   },
   {
@@ -5219,9 +5219,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Chi è più coinvolto, e perché?",
-      "Che cosa andrebbe migliorato per primo?"
+      "Quale domanda faresti parlando della raccolta differenziata?",
+      "Quale risposta ti sorprende parlando della raccolta differenziata?",
+      "Quale altra domanda è importante parlando della raccolta differenziata?"
     ]
   },
   {
@@ -5236,9 +5236,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Chi è più coinvolto, e perché?",
-      "Hai osservato questo intorno a te?"
+      "Cosa farai per primo per i trasporti?",
+      "Di cosa avrai bisogno per i trasporti?",
+      "Chi coinvolgerai parlando dei trasporti?"
     ]
   },
   {
@@ -5253,9 +5253,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Chi è più coinvolto, e perché?",
-      "Come reagiresti a un'opinione diversa?"
+      "Qual è il tuo primo argomento parlando della tecnologia?",
+      "Qual è il secondo argomento parlando della tecnologia?",
+      "Qual è il terzo argomento parlando della tecnologia?"
     ]
   },
   {
@@ -5270,9 +5270,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Chi è più coinvolto, e perché?",
-      "Quali conseguenze può avere?"
+      "Quale problema scegli per primo parlando dei social network?",
+      "Perché è il più importante parlando dei social network?",
+      "Quale soluzione proponi parlando dei social network?"
     ]
   },
   {
@@ -5287,9 +5287,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Chi è più coinvolto, e perché?",
-      "Che cosa diresti a chi non è d'accordo?"
+      "Quale idea su questo tema sceglieresti per prima: la vita online?",
+      "Perché questa idea è la più forte parlando della vita online?",
+      "Quale idea è più difficile da realizzare parlando della vita online?"
     ]
   },
   {
@@ -5304,9 +5304,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Chi è più coinvolto, e perché?",
-      "Puoi precisare la tua idea?"
+      "Qual è la causa più importante parlando dei media?",
+      "Quale altra causa conta parlando dei media?",
+      "Quale causa è più debole parlando dei media?"
     ]
   },
   {
@@ -5321,9 +5321,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Chi è più coinvolto, e perché?",
-      "Qual è il punto più difficile da risolvere?"
+      "Che cosa è cambiato nel tuo rapporto con la cultura?",
+      "Quale aspetto conta di più per te parlando della cultura?",
+      "Quale esempio personale aggiungi parlando della cultura?"
     ]
   },
   {
@@ -5338,9 +5338,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Hai osservato questo intorno a te?"
+      "Quale punto di vista preferisci parlando della musica?",
+      "Perché ti convince di più parlando della musica?",
+      "Qual è il limite dell’altro punto di vista parlando della musica?"
     ]
   },
   {
@@ -5355,9 +5355,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Come reagiresti a un'opinione diversa?"
+      "Cosa pensi parlando del cinema?",
+      "Quale argomento sostiene la tua idea parlando del cinema?",
+      "Quale obiezione è più forte parlando del cinema?"
     ]
   },
   {
@@ -5372,9 +5372,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Quali conseguenze può avere?"
+      "Cosa è successo nella tua esperienza con la lettura?",
+      "Che cosa hai imparato parlando della lettura?",
+      "Cosa diresti a chi vive un’esperienza simile con la lettura?"
     ]
   },
   {
@@ -5389,9 +5389,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Che cosa diresti a chi non è d'accordo?"
+      "Cosa diresti per primo parlando delle attività del tempo libero?",
+      "Come risponderesti a un’obiezione parlando delle attività del tempo libero?",
+      "Quale esempio useresti parlando delle attività del tempo libero?"
     ]
   },
   {
@@ -5406,9 +5406,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Puoi precisare la tua idea?"
+      "Cosa faresti per primo per migliorare il volontariato?",
+      "Come misureresti il risultato parlando del volontariato?",
+      "Quale ostacolo prevedi parlando del volontariato?"
     ]
   },
   {
@@ -5423,9 +5423,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Qual è il punto più difficile da risolvere?"
+      "Quale domanda faresti parlando della vita associativa?",
+      "Quale risposta ti sorprende parlando della vita associativa?",
+      "Quale altra domanda è importante parlando della vita associativa?"
     ]
   },
   {
@@ -5440,9 +5440,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Hai osservato questo intorno a te?",
-      "Come reagiresti a un'opinione diversa?"
+      "Cosa farai per primo per la famiglia?",
+      "Di cosa avrai bisogno per la famiglia?",
+      "Chi coinvolgerai parlando della famiglia?"
     ]
   },
   {
@@ -5457,9 +5457,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Hai osservato questo intorno a te?",
-      "Quali conseguenze può avere?"
+      "Qual è il tuo primo argomento parlando degli amici?",
+      "Qual è il secondo argomento parlando degli amici?",
+      "Qual è il terzo argomento parlando degli amici?"
     ]
   },
   {
@@ -5474,9 +5474,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Hai osservato questo intorno a te?",
-      "Che cosa diresti a chi non è d'accordo?"
+      "Quale problema scegli per primo parlando della casa?",
+      "Perché è il più importante parlando della casa?",
+      "Quale soluzione proponi parlando della casa?"
     ]
   },
   {
@@ -5491,9 +5491,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Hai osservato questo intorno a te?",
-      "Puoi precisare la tua idea?"
+      "Quale idea su questo tema sceglieresti per prima: la città?",
+      "Perché questa idea è la più forte parlando della città?",
+      "Quale idea è più difficile da realizzare parlando della città?"
     ]
   },
   {
@@ -5508,9 +5508,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Hai osservato questo intorno a te?",
-      "Qual è il punto più difficile da risolvere?"
+      "Qual è la causa più importante parlando della campagna?",
+      "Quale altra causa conta parlando della campagna?",
+      "Quale causa è più debole parlando della campagna?"
     ]
   },
   {
@@ -5525,9 +5525,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Come reagiresti a un'opinione diversa?",
-      "Quali conseguenze può avere?"
+      "Che cosa è cambiato nel tuo rapporto con i soldi?",
+      "Quale aspetto conta di più per te parlando dei soldi?",
+      "Quale esempio personale aggiungi parlando dei soldi?"
     ]
   },
   {
@@ -5542,9 +5542,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Come reagiresti a un'opinione diversa?",
-      "Che cosa diresti a chi non è d'accordo?"
+      "Quale punto di vista preferisci parlando del lavoro?",
+      "Perché ti convince di più parlando del lavoro?",
+      "Qual è il limite dell’altro punto di vista parlando del lavoro?"
     ]
   },
   {
@@ -5559,9 +5559,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Come reagiresti a un'opinione diversa?",
-      "Puoi precisare la tua idea?"
+      "Cosa pensi parlando della disoccupazione?",
+      "Quale argomento sostiene la tua idea parlando della disoccupazione?",
+      "Quale obiezione è più forte parlando della disoccupazione?"
     ]
   },
   {
@@ -5576,9 +5576,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Come reagiresti a un'opinione diversa?",
-      "Qual è il punto più difficile da risolvere?"
+      "Cosa è successo nella tua esperienza con la formazione?",
+      "Che cosa hai imparato parlando della formazione?",
+      "Cosa diresti a chi vive un’esperienza simile con la formazione?"
     ]
   },
   {
@@ -5593,9 +5593,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Quali conseguenze può avere?",
-      "Che cosa diresti a chi non è d'accordo?"
+      "Cosa diresti per primo parlando della scuola?",
+      "Come risponderesti a un’obiezione parlando della scuola?",
+      "Quale esempio useresti parlando della scuola?"
     ]
   },
   {
@@ -5610,9 +5610,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Quali conseguenze può avere?",
-      "Puoi precisare la tua idea?"
+      "Cosa faresti per primo per migliorare le lingue?",
+      "Come misureresti il risultato parlando delle lingue?",
+      "Quale ostacolo prevedi parlando delle lingue?"
     ]
   },
   {
@@ -5627,9 +5627,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Quali conseguenze può avere?",
-      "Qual è il punto più difficile da risolvere?"
+      "Quale domanda faresti parlando dell’immigrazione?",
+      "Quale risposta ti sorprende parlando dell’immigrazione?",
+      "Quale altra domanda è importante parlando dell’immigrazione?"
     ]
   },
   {
@@ -5644,9 +5644,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Che cosa diresti a chi non è d'accordo?",
-      "Puoi precisare la tua idea?"
+      "Cosa farai per primo per la diversità?",
+      "Di cosa avrai bisogno per la diversità?",
+      "Chi coinvolgerai parlando della diversità?"
     ]
   },
   {
@@ -5661,9 +5661,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Che cosa diresti a chi non è d'accordo?",
-      "Qual è il punto più difficile da risolvere?"
+      "Qual è il tuo primo argomento parlando delle tradizioni?",
+      "Qual è il secondo argomento parlando delle tradizioni?",
+      "Qual è il terzo argomento parlando delle tradizioni?"
     ]
   },
   {
@@ -5678,9 +5678,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come è cambiato negli ultimi anni?",
-      "Puoi precisare la tua idea?",
-      "Qual è il punto più difficile da risolvere?"
+      "Quale problema scegli per primo parlando delle feste?",
+      "Perché è il più importante parlando delle feste?",
+      "Quale soluzione proponi parlando delle feste?"
     ]
   },
   {
@@ -5695,9 +5695,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual è l'argomento contrario?",
-      "Chi è più coinvolto, e perché?",
-      "Che cosa andrebbe migliorato per primo?"
+      "Quale idea su questo tema sceglieresti per prima: la gastronomia?",
+      "Perché questa idea è la più forte parlando della gastronomia?",
+      "Quale idea è più difficile da realizzare parlando della gastronomia?"
     ]
   },
   {
@@ -5712,9 +5712,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual è l'argomento contrario?",
-      "Chi è più coinvolto, e perché?",
-      "Hai osservato questo intorno a te?"
+      "Qual è la causa più importante parlando del clima?",
+      "Quale altra causa conta parlando del clima?",
+      "Quale causa è più debole parlando del clima?"
     ]
   },
   {
@@ -5729,9 +5729,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual è l'argomento contrario?",
-      "Chi è più coinvolto, e perché?",
-      "Come reagiresti a un'opinione diversa?"
+      "Che cosa è cambiato nel tuo rapporto con l’energia?",
+      "Quale aspetto conta di più per te parlando dell’energia?",
+      "Quale esempio personale aggiungi parlando dell’energia?"
     ]
   },
   {
@@ -5746,9 +5746,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual è l'argomento contrario?",
-      "Chi è più coinvolto, e perché?",
-      "Quali conseguenze può avere?"
+      "Quale punto di vista preferisci parlando dell’inquinamento?",
+      "Perché ti convince di più parlando dell’inquinamento?",
+      "Qual è il limite dell’altro punto di vista parlando dell’inquinamento?"
     ]
   },
   {
@@ -5763,9 +5763,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual è l'argomento contrario?",
-      "Chi è più coinvolto, e perché?",
-      "Che cosa diresti a chi non è d'accordo?"
+      "Cosa pensi parlando della mobilità?",
+      "Quale argomento sostiene la tua idea parlando della mobilità?",
+      "Quale obiezione è più forte parlando della mobilità?"
     ]
   },
   {
@@ -5780,9 +5780,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual è l'argomento contrario?",
-      "Chi è più coinvolto, e perché?",
-      "Puoi precisare la tua idea?"
+      "Cosa è successo nella tua esperienza con il digitale?",
+      "Che cosa hai imparato parlando del digitale?",
+      "Cosa diresti a chi vive un’esperienza simile con il digitale?"
     ]
   },
   {
@@ -5797,9 +5797,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual è l'argomento contrario?",
-      "Chi è più coinvolto, e perché?",
-      "Qual è il punto più difficile da risolvere?"
+      "Cosa diresti per primo parlando della pubblicità?",
+      "Come risponderesti a un’obiezione parlando della pubblicità?",
+      "Quale esempio useresti parlando della pubblicità?"
     ]
   },
   {
@@ -5814,9 +5814,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual è l'argomento contrario?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Hai osservato questo intorno a te?"
+      "Cosa faresti per primo per migliorare il consumo?",
+      "Come misureresti il risultato parlando del consumo?",
+      "Quale ostacolo prevedi parlando del consumo?"
     ]
   },
   {
@@ -5831,9 +5831,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual è l'argomento contrario?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Come reagiresti a un'opinione diversa?"
+      "Quale domanda faresti parlando del tempo libero?",
+      "Quale risposta ti sorprende parlando del tempo libero?",
+      "Quale altra domanda è importante parlando del tempo libero?"
     ]
   },
   {
