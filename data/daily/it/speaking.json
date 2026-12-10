@@ -843,7 +843,7 @@
     "follow_ups": [
       "Cosa potrebbe andare storto, e come lo risolveresti?",
       "Chi farà cosa?",
-      "Quanto costerà?"
+      "Quanto costerà la festa?"
     ]
   },
   {
@@ -1187,7 +1187,7 @@
     "follow_ups": [
       "E se piove?",
       "Quale momento aspetta di più?",
-      "Quanto costerà?"
+      "Quanto costerà il sabato?"
     ]
   },
   {
@@ -1456,7 +1456,7 @@
     "follow_ups": [
       "Cucini a casa?",
       "Qual è la tua bevanda preferita?",
-      "Perché è importante per te?"
+      "Chi ha cucinato ieri?"
     ]
   },
   {
@@ -1471,9 +1471,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Cosa cambieresti?",
+      "Cosa cambieresti nella tua città?",
       "Ti piacerebbe vivere altrove?",
-      "Cosa direbbe un'altra persona?"
+      "Cosa direbbe un’altra persona della città?"
     ]
   },
   {
@@ -1490,7 +1490,7 @@
     "follow_ups": [
       "Come organizzi il tuo tempo?",
       "Cosa fai quando sei in ritardo?",
-      "Cosa dici per prima cosa?"
+      "Cosa dici all’amico quando arrivi?"
     ]
   },
   {
@@ -3718,9 +3718,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Dove succede?",
-      "Quando succede?"
+      "Quale idea su la routine del mattino sceglieresti per prima?",
+      "Perché questa idea su la routine del mattino è la migliore?",
+      "Quale idea su la routine del mattino è più difficile da realizzare?"
     ]
   },
   {
@@ -3735,9 +3735,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Dove succede?",
-      "Come ti senti?"
+      "Qual è la ragione più importante di le vacanze?",
+      "Quale altra ragione di le vacanze conta?",
+      "Quale ragione di le vacanze è più debole?"
     ]
   },
   {
@@ -3752,9 +3752,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Dove succede?",
-      "Che cosa è più importante per te?"
+      "Che cosa è importante per te in la città?",
+      "Che cosa cambia di più in la città?",
+      "Quale dettaglio di la città vuoi raccontare?"
     ]
   },
   {
@@ -3769,9 +3769,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Dove succede?",
-      "Che cosa cambieresti?"
+      "Quale modo di affrontare il piatto preferito preferisci?",
+      "Perché preferisci questo modo per il piatto preferito?",
+      "Qual è lo svantaggio dell’altro modo per il piatto preferito?"
     ]
   },
   {
@@ -3786,9 +3786,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Dove succede?",
-      "Puoi aggiungere un altro dettaglio?"
+      "Cosa pensi di il film?",
+      "Quale argomento sostiene la tua idea su il film?",
+      "Quale argomento contrario a il film è più forte?"
     ]
   },
   {
@@ -3803,9 +3803,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Dove succede?",
-      "Che cosa diresti a un amico?"
+      "Cosa è successo nella tua storia su un posto da visitare?",
+      "Come ti sei sentito durante questa storia su un posto da visitare?",
+      "Cosa diresti a un amico di questa storia su un posto da visitare?"
     ]
   },
   {
@@ -3820,9 +3820,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Dove succede?",
-      "Hai un esempio preciso?"
+      "Cosa diresti per primo su il quartiere?",
+      "Come risponderesti a una domanda su il quartiere?",
+      "Quale domanda faresti tu su il quartiere?"
     ]
   },
   {
@@ -3837,9 +3837,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Dove succede?",
-      "Che cosa è difficile?"
+      "Cosa faresti per primo con la giornata tipica?",
+      "Perché questa soluzione per la giornata tipica funzionerebbe?",
+      "Quale difficoltà di la giornata tipica resta?"
     ]
   },
   {
@@ -3854,9 +3854,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Quando succede?",
-      "Come ti senti?"
+      "Quale domanda faresti su gli amici?",
+      "Quale risposta su gli amici ti sorprende?",
+      "Quale altra domanda su gli amici è importante?"
     ]
   },
   {
@@ -3871,9 +3871,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Quando succede?",
-      "Che cosa è più importante per te?"
+      "Cosa farai per primo per la festa di famiglia?",
+      "Di cosa avrai bisogno per la festa di famiglia?",
+      "Chi aiuterà con la festa di famiglia?"
     ]
   },
   {
@@ -3888,9 +3888,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Quando succede?",
-      "Che cosa cambieresti?"
+      "Qual è il primo punto della tua presentazione su la spesa?",
+      "Qual è il secondo punto su la spesa?",
+      "Qual è il terzo punto su la spesa?"
     ]
   },
   {
@@ -3905,9 +3905,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Quando succede?",
-      "Puoi aggiungere un altro dettaglio?"
+      "Quale cosa importante di il tempo scegli?",
+      "Perché questa cosa di il tempo conta di più?",
+      "Quale altra cosa di il tempo è importante?"
     ]
   },
   {
@@ -3922,9 +3922,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Quando succede?",
-      "Che cosa diresti a un amico?"
+      "Quale idea su lo sport sceglieresti per prima?",
+      "Perché questa idea su lo sport è la migliore?",
+      "Quale idea su lo sport è più difficile da realizzare?"
     ]
   },
   {
@@ -3939,9 +3939,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Quando succede?",
-      "Hai un esempio preciso?"
+      "Qual è la ragione più importante di la musica?",
+      "Quale altra ragione di la musica conta?",
+      "Quale ragione di la musica è più debole?"
     ]
   },
   {
@@ -3956,9 +3956,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Quando succede?",
-      "Che cosa è difficile?"
+      "Che cosa è importante per te in la lettura?",
+      "Che cosa cambia di più in la lettura?",
+      "Quale dettaglio di la lettura vuoi raccontare?"
     ]
   },
   {
@@ -3973,9 +3973,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Come ti senti?",
-      "Che cosa è più importante per te?"
+      "Quale modo di affrontare il volontariato preferisci?",
+      "Perché preferisci questo modo per il volontariato?",
+      "Qual è lo svantaggio dell’altro modo per il volontariato?"
     ]
   },
   {
@@ -3990,9 +3990,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Come ti senti?",
-      "Che cosa cambieresti?"
+      "Cosa pensi di i mezzi pubblici?",
+      "Quale argomento sostiene la tua idea su i mezzi pubblici?",
+      "Quale argomento contrario a i mezzi pubblici è più forte?"
     ]
   },
   {
@@ -4007,9 +4007,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Come ti senti?",
-      "Puoi aggiungere un altro dettaglio?"
+      "Cosa è successo nella tua storia su le abitudini sane?",
+      "Come ti sei sentito durante questa storia su le abitudini sane?",
+      "Cosa diresti a un amico di questa storia su le abitudini sane?"
     ]
   },
   {
@@ -4024,9 +4024,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Come ti senti?",
-      "Che cosa diresti a un amico?"
+      "Cosa diresti per primo su la raccolta differenziata?",
+      "Come risponderesti a una domanda su la raccolta differenziata?",
+      "Quale domanda faresti tu su la raccolta differenziata?"
     ]
   },
   {
@@ -4041,9 +4041,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Come ti senti?",
-      "Hai un esempio preciso?"
+      "Cosa faresti per primo con internet?",
+      "Perché questa soluzione per internet funzionerebbe?",
+      "Quale difficoltà di internet resta?"
     ]
   },
   {
@@ -4058,9 +4058,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Come ti senti?",
-      "Che cosa è difficile?"
+      "Quale domanda faresti su i soldi per le piccole spese?",
+      "Quale risposta su i soldi per le piccole spese ti sorprende?",
+      "Quale altra domanda su i soldi per le piccole spese è importante?"
     ]
   },
   {
@@ -4075,9 +4075,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Che cosa è più importante per te?",
-      "Che cosa cambieresti?"
+      "Cosa farai per primo per la casa?",
+      "Di cosa avrai bisogno per la casa?",
+      "Chi aiuterà con la casa?"
     ]
   },
   {
@@ -4092,9 +4092,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Che cosa è più importante per te?",
-      "Puoi aggiungere un altro dettaglio?"
+      "Qual è il primo punto della tua presentazione su i vicini?",
+      "Qual è il secondo punto su i vicini?",
+      "Qual è il terzo punto su i vicini?"
     ]
   },
   {
@@ -4109,9 +4109,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Che cosa è più importante per te?",
-      "Che cosa diresti a un amico?"
+      "Quale cosa importante di un ricordo d’infanzia scegli?",
+      "Perché questa cosa di un ricordo d’infanzia conta di più?",
+      "Quale altra cosa di un ricordo d’infanzia è importante?"
     ]
   },
   {
@@ -4126,9 +4126,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Che cosa è più importante per te?",
-      "Hai un esempio preciso?"
+      "Quale idea su i progetti futuri sceglieresti per prima?",
+      "Perché questa idea su i progetti futuri è la migliore?",
+      "Quale idea su i progetti futuri è più difficile da realizzare?"
     ]
   },
   {
@@ -4143,9 +4143,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Che cosa è più importante per te?",
-      "Che cosa è difficile?"
+      "Qual è la ragione più importante di le regole a scuola?",
+      "Quale altra ragione di le regole a scuola conta?",
+      "Quale ragione di le regole a scuola è più debole?"
     ]
   },
   {
@@ -4160,9 +4160,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Che cosa cambieresti?",
-      "Puoi aggiungere un altro dettaglio?"
+      "Che cosa è importante per te in la celebrazione?",
+      "Che cosa cambia di più in la celebrazione?",
+      "Quale dettaglio di la celebrazione vuoi raccontare?"
     ]
   },
   {
@@ -4177,9 +4177,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Che cosa cambieresti?",
-      "Che cosa diresti a un amico?"
+      "Quale modo di affrontare la cucina preferisci?",
+      "Perché preferisci questo modo per la cucina?",
+      "Qual è lo svantaggio dell’altro modo per la cucina?"
     ]
   },
   {
@@ -4194,9 +4194,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Che cosa cambieresti?",
-      "Hai un esempio preciso?"
+      "Cosa pensi di l’esercizio fisico?",
+      "Quale argomento sostiene la tua idea su l’esercizio fisico?",
+      "Quale argomento contrario a l’esercizio fisico è più forte?"
     ]
   },
   {
@@ -4211,9 +4211,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Che cosa cambieresti?",
-      "Che cosa è difficile?"
+      "Cosa è successo nella tua storia su il passatempo?",
+      "Come ti sei sentito durante questa storia su il passatempo?",
+      "Cosa diresti a un amico di questa storia su il passatempo?"
     ]
   },
   {
@@ -4228,9 +4228,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Puoi aggiungere un altro dettaglio?",
-      "Che cosa diresti a un amico?"
+      "Cosa diresti per primo su aiutare gli altri?",
+      "Come risponderesti a una domanda su aiutare gli altri?",
+      "Quale domanda faresti tu su aiutare gli altri?"
     ]
   },
   {
@@ -4245,9 +4245,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Puoi aggiungere un altro dettaglio?",
-      "Hai un esempio preciso?"
+      "Cosa faresti per primo con la scelta difficile?",
+      "Perché questa soluzione per la scelta difficile funzionerebbe?",
+      "Quale difficoltà di la scelta difficile resta?"
     ]
   },
   {
@@ -4262,9 +4262,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Puoi aggiungere un altro dettaglio?",
-      "Che cosa è difficile?"
+      "Quale domanda faresti su la tecnologia?",
+      "Quale risposta su la tecnologia ti sorprende?",
+      "Quale altra domanda su la tecnologia è importante?"
     ]
   },
   {
@@ -4279,9 +4279,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Che cosa diresti a un amico?",
-      "Hai un esempio preciso?"
+      "Cosa farai per primo per la festa locale?",
+      "Di cosa avrai bisogno per la festa locale?",
+      "Chi aiuterà con la festa locale?"
     ]
   },
   {
@@ -4296,9 +4296,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Che cosa diresti a un amico?",
-      "Che cosa è difficile?"
+      "Qual è il primo punto della tua presentazione su i viaggi?",
+      "Qual è il secondo punto su i viaggi?",
+      "Qual è il terzo punto su i viaggi?"
     ]
   },
   {
@@ -4313,9 +4313,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Con chi?",
-      "Hai un esempio preciso?",
-      "Che cosa è difficile?"
+      "Quale cosa importante di il cibo di strada scegli?",
+      "Perché questa cosa di il cibo di strada conta di più?",
+      "Quale altra cosa di il cibo di strada è importante?"
     ]
   },
   {
@@ -4330,9 +4330,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Dove succede?",
-      "Quando succede?",
-      "Come ti senti?"
+      "Quale idea su gli animali sceglieresti per prima?",
+      "Perché questa idea su gli animali è la migliore?",
+      "Quale idea su gli animali è più difficile da realizzare?"
     ]
   },
   {
@@ -4347,9 +4347,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Dove succede?",
-      "Quando succede?",
-      "Che cosa è più importante per te?"
+      "Qual è la ragione più importante di le stagioni?",
+      "Quale altra ragione di le stagioni conta?",
+      "Quale ragione di le stagioni è più debole?"
     ]
   },
   {
@@ -4364,9 +4364,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Dove succede?",
-      "Quando succede?",
-      "Che cosa cambieresti?"
+      "Che cosa è importante per te in gli studi?",
+      "Che cosa cambia di più in gli studi?",
+      "Quale dettaglio di gli studi vuoi raccontare?"
     ]
   },
   {
