@@ -105,7 +105,7 @@
     "follow_ups": [
       "Y allez-vous en famille ou entre amis ?",
       "Quelle saison préférez-vous pour y aller ?",
-      "Que dirait une autre personne ?"
+      "Qu’est-ce que vous y faites en famille ?"
     ]
   },
   {
@@ -122,7 +122,7 @@
     "follow_ups": [
       "Que faites-vous d'habitude le dimanche ?",
       "Préférez-vous rester chez vous ou sortir ?",
-      "Pouvez-vous ajouter un détail ?"
+      "Qu’est-ce que vous faites pour vous détendre ?"
     ]
   },
   {
@@ -348,7 +348,7 @@
     "follow_ups": [
       "Qu'est-ce que vous changeriez dans votre quartier ?",
       "Est-il facile d'y rencontrer des gens ?",
-      "Pourquoi est-ce important pour vous ?"
+      "Quel commerce est le plus proche ?"
     ]
   },
   {
@@ -366,7 +366,7 @@
     "follow_ups": [
       "Était-ce un week-end habituel ?",
       "Que ferez-vous le week-end prochain ?",
-      "Que feriez-vous si cela se passait mal ?"
+      "Qu’est-ce que vous avez préféré ?"
     ]
   },
   {
@@ -383,8 +383,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Pourquoi avez-vous choisi cet endroit ?",
-      "Y retourneriez-vous ?",
-      "Pouvez-vous ajouter un détail ?"
+      "Quel moment était le plus agréable ?",
+      "Qui aimeriez-vous inviter la prochaine fois ?"
     ]
   },
   {
@@ -401,8 +401,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Le vendeur propose une taille plus grande. Que répondez-vous ?",
-      "Comment rester poli quand on n'est pas content ?",
-      "Que se passe-t-il ensuite ?"
+      "Quel justificatif devez-vous montrer ?",
+      "Que ferez-vous si le remboursement est refusé ?"
     ]
   },
   {
@@ -420,7 +420,7 @@
     "follow_ups": [
       "À quelle fréquence allez-vous au restaurant ?",
       "Quel plat savez-vous bien préparer ?",
-      "Que diriez-vous ensuite ?"
+      "Quel plat commandez-vous au restaurant ?"
     ]
   },
   {
@@ -438,7 +438,7 @@
     "follow_ups": [
       "Avec qui passerez-vous l'été ?",
       "Avez-vous prévu le budget ?",
-      "Pourquoi pensez-vous cela ?"
+      "Qui partira avec vous ?"
     ]
   },
   {
@@ -456,7 +456,7 @@
     "follow_ups": [
       "Les transports en commun sont-ils bons chez vous ?",
       "Qu'est-ce qui faciliterait votre trajet ?",
-      "Pourquoi est-ce important pour vous ?"
+      "Quel transport préférez-vous ?"
     ]
   },
   {
@@ -474,7 +474,7 @@
     "follow_ups": [
       "Préférez-vous sortir le soir ou le jour ?",
       "Combien avez-vous dépensé ?",
-      "Que diriez-vous ensuite ?"
+      "Qu’est-ce que vous avez mangé ?"
     ]
   },
   {
@@ -1036,7 +1036,7 @@
     "follow_ups": [
       "Depuis quand habitez-vous ici ?",
       "Quelle langue parlez-vous à la maison ?",
-      "Pourquoi est-ce important pour vous ?"
+      "Qu’est-ce que vous faites le week-end ?"
     ]
   },
   {
@@ -1310,7 +1310,7 @@
     "follow_ups": [
       "Qu'est-ce que vous n'avez pas aimé ?",
       "Où voulez-vous aller l'année prochaine ?",
-      "Pourquoi est-ce important pour vous ?"
+      "Quel souvenir gardez-vous de ces vacances ?"
     ]
   },
   {
@@ -1325,9 +1325,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "À quelle heure vous retrouvez-vous ?",
+      "Quelle activité choisissez-vous pour samedi ?",
       "Qui paie les billets ?",
-      "Que feriez-vous si cela se passait mal ?"
+      "Que ferez-vous s’il pleut ?"
     ]
   },
   {
@@ -1344,7 +1344,7 @@
     "follow_ups": [
       "Qu'est-ce que vous dites d'abord ?",
       "Que faites-vous si le serveur refuse ?",
-      "Que dites-vous d'abord ?"
+      "Que proposez-vous au serveur ?"
     ]
   },
   {
@@ -1670,7 +1670,7 @@
     "follow_ups": [
       "Avec qui l'avez-vous regardé ?",
       "Le regarderiez-vous encore ?",
-      "Pourquoi est-ce important pour vous ?"
+      "Quel acteur avez-vous préféré ?"
     ],
     "theme": "b2-loisirs-culture"
   },
@@ -1688,7 +1688,7 @@
     "follow_ups": [
       "Comment allez-vous y aller ?",
       "Qu'est-ce que vous emportez ?",
-      "Que feriez-vous si cela se passait mal ?"
+      "Quel endroit choisissez-vous finalement ?"
     ]
   },
   {
@@ -1705,7 +1705,7 @@
     "follow_ups": [
       "Vous y allez souvent ?",
       "Quelle est la meilleure période pour visiter ?",
-      "Pourquoi pensez-vous cela ?"
+      "Quand faut-il y aller ?"
     ],
     "theme": "b1-voyages"
   },
@@ -4288,9 +4288,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Que faites-vous d'habitude ?",
-      "Avec qui ?"
+      "À quelle heure sonne votre réveil ?",
+      "Que faites-vous en premier ?",
+      "Qu’est-ce qui rend votre matin agréable ?"
     ]
   },
   {
@@ -4306,9 +4306,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Que faites-vous d'habitude ?",
-      "Où cela se passe-t-il ?"
+      "Où aimez-vous passer vos vacances ?",
+      "Qu’est-ce que vous y faites ?",
+      "Qu’est-ce que vous changeriez dans vos vacances ?"
     ]
   },
   {
@@ -4324,9 +4324,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Que faites-vous d'habitude ?",
-      "Quand cela arrive-t-il ?"
+      "Qu’est-ce que vous aimez dans votre ville ?",
+      "Quel endroit évitez-vous, et pourquoi ?",
+      "Comment votre ville pourrait-elle être meilleure ?"
     ]
   },
   {
@@ -4342,9 +4342,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Que faites-vous d'habitude ?",
-      "Comment vous sentez-vous ?"
+      "Quel est votre plat préféré ?",
+      "Quand en mangez-vous ?",
+      "Qui le prépare le mieux ?"
     ]
   },
   {
@@ -4360,9 +4360,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Que faites-vous d'habitude ?",
-      "Qu'est-ce qui est le plus important pour vous ?"
+      "Quel film conseillez-vous ?",
+      "Pourquoi ce film plaît-il ?",
+      "À quel âge faut-il le voir ?"
     ]
   },
   {
@@ -4378,9 +4378,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Que faites-vous d'habitude ?",
-      "Que changeriez-vous ?"
+      "Quel lieu conseillez-vous ?",
+      "Qu’est-ce qu’on peut y faire ?",
+      "Quelle saison est la meilleure pour y aller ?"
     ]
   },
   {
@@ -4396,9 +4396,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Que faites-vous d'habitude ?",
-      "Pouvez-vous donner un autre détail ?"
+      "Quel endroit de votre quartier préférez-vous ?",
+      "Quel commerce aimeriez-vous avoir dans votre quartier ?",
+      "Comment votre quartier a-t-il changé ?"
     ]
   },
   {
@@ -4414,9 +4414,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Que faites-vous d'habitude ?",
-      "Que diriez-vous à un ami ?"
+      "À quoi ressemble votre journée typique ?",
+      "Quel moment préférez-vous ?",
+      "Qu’est-ce que vous changeriez dans cette journée ?"
     ]
   },
   {
@@ -4432,9 +4432,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Que faites-vous d'habitude ?",
-      "Avez-vous un exemple précis ?"
+      "Comment avez-vous rencontré vos amis ?",
+      "Que faites-vous ensemble ?",
+      "Qu’est-ce qui est important dans une amitié ?"
     ]
   },
   {
@@ -4450,9 +4450,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Que faites-vous d'habitude ?",
-      "Qu'est-ce qui est difficile ?"
+      "Quelle fête de famille célébrez-vous chaque année ?",
+      "Qui vient à cette fête ?",
+      "Qu’est-ce que vous apportez ?"
     ]
   },
   {
@@ -4468,9 +4468,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Avec qui ?",
-      "Où cela se passe-t-il ?"
+      "Où faites-vous vos courses ?",
+      "Qu’est-ce que vous achetez toujours ?",
+      "Comment dépensez-vous moins ?"
     ]
   },
   {
@@ -4486,9 +4486,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Avec qui ?",
-      "Quand cela arrive-t-il ?"
+      "Quel temps vous met de bonne humeur ?",
+      "Que faites-vous quand il pleut ?",
+      "Comment le temps change-t-il votre humeur ?"
     ]
   },
   {
@@ -4504,9 +4504,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Avec qui ?",
-      "Comment vous sentez-vous ?"
+      "Quel sport regardez-vous à la télévision ?",
+      "Quand en faites-vous ?",
+      "Quel sport conseillez-vous aux enfants ?"
     ]
   },
   {
@@ -4522,9 +4522,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Avec qui ?",
-      "Qu'est-ce qui est le plus important pour vous ?"
+      "Quelle musique écoutez-vous ?",
+      "Quand l’écoutez-vous ?",
+      "Quel concert avez-vous aimé ?"
     ]
   },
   {
@@ -4540,9 +4540,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Avec qui ?",
-      "Que changeriez-vous ?"
+      "Quel livre conseillez-vous ?",
+      "Dans quelle pièce lisez-vous le plus souvent ?",
+      "Quand trouvez-vous le temps de lire ?"
     ]
   },
   {
@@ -4558,9 +4558,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Avec qui ?",
-      "Pouvez-vous donner un autre détail ?"
+      "Quel bénévolat avez-vous fait ?",
+      "Pourquoi est-ce utile ?",
+      "Qui peut participer ?"
     ]
   },
   {
@@ -4576,9 +4576,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Avec qui ?",
-      "Que diriez-vous à un ami ?"
+      "Quel transport prenez-vous ?",
+      "Qu’est-ce qui est pratique ?",
+      "Qu’est-ce que vous changeriez ?"
     ]
   },
   {
@@ -4594,9 +4594,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Avec qui ?",
-      "Avez-vous un exemple précis ?"
+      "Quelle habitude saine pratiquez-vous chaque jour ?",
+      "Comment l’avez-vous commencée ?",
+      "Quel conseil donneriez-vous ?"
     ]
   },
   {
@@ -4612,9 +4612,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Avec qui ?",
-      "Qu'est-ce qui est difficile ?"
+      "Que recyclez-vous ?",
+      "Que faites-vous des vieux papiers ?",
+      "Pourquoi le recyclage compte-t-il pour vous ?"
     ]
   },
   {
@@ -4630,9 +4630,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Où cela se passe-t-il ?",
-      "Quand cela arrive-t-il ?"
+      "Quel site utilisez-vous le plus ?",
+      "Qu’est-ce qui est utile sur internet ?",
+      "Comment rester prudent en ligne ?"
     ]
   },
   {
@@ -4648,9 +4648,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Où cela se passe-t-il ?",
-      "Comment vous sentez-vous ?"
+      "Receviez-vous de l’argent de poche ?",
+      "À quoi servait-il ?",
+      "Que feriez-vous avec cet argent aujourd’hui ?"
     ]
   },
   {
@@ -4666,9 +4666,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Où cela se passe-t-il ?",
-      "Qu'est-ce qui est le plus important pour vous ?"
+      "Dans quel type de logement habitez-vous ?",
+      "Qu’est-ce que vous aimez dans votre logement ?",
+      "Qu’est-ce que vous changeriez dans votre logement ?"
     ]
   },
   {
@@ -4684,9 +4684,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Où cela se passe-t-il ?",
-      "Que changeriez-vous ?"
+      "Qui sont vos voisins ?",
+      "Quelle aide échangez-vous avec vos voisins ?",
+      "Comment être un bon voisin ?"
     ]
   },
   {
@@ -4702,9 +4702,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Où cela se passe-t-il ?",
-      "Pouvez-vous donner un autre détail ?"
+      "Quel souvenir d’enfance aimez-vous ?",
+      "Qui était avec vous ?",
+      "Qu’est-ce que ce souvenir vous a appris ?"
     ]
   },
   {
@@ -4720,9 +4720,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Où cela se passe-t-il ?",
-      "Que diriez-vous à un ami ?"
+      "Quel projet avez-vous ?",
+      "Quand voulez-vous le réaliser ?",
+      "Qui vous soutient dans ce projet ?"
     ]
   },
   {
@@ -4738,9 +4738,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Où cela se passe-t-il ?",
-      "Avez-vous un exemple précis ?"
+      "Quelle règle trouviez-vous utile ?",
+      "Quelle règle de l’école vous semblait inutile ?",
+      "Quelle règle ajouteriez-vous ?"
     ]
   },
   {
@@ -4756,9 +4756,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Où cela se passe-t-il ?",
-      "Qu'est-ce qui est difficile ?"
+      "Quelle célébration préférez-vous ?",
+      "Qui participe ?",
+      "Qu’est-ce que vous préparez ?"
     ]
   },
   {
@@ -4774,9 +4774,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Quand cela arrive-t-il ?",
-      "Comment vous sentez-vous ?"
+      "Quel est votre plat du quotidien ?",
+      "Quel plat préparez-vous ?",
+      "Qu’est-ce que vous aimeriez apprendre ?"
     ]
   },
   {
@@ -4792,9 +4792,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Quand cela arrive-t-il ?",
-      "Qu'est-ce qui est le plus important pour vous ?"
+      "Quel exercice faites-vous ?",
+      "Où le pratiquez-vous ?",
+      "Qu’est-ce que cela vous apporte ?"
     ]
   },
   {
@@ -4810,9 +4810,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Quand cela arrive-t-il ?",
-      "Que changeriez-vous ?"
+      "Quel passe-temps vous détend ?",
+      "Quand l’avez-vous commencé ?",
+      "Depuis quand pratiquez-vous ce passe-temps ?"
     ]
   },
   {
@@ -4828,9 +4828,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Quand cela arrive-t-il ?",
-      "Pouvez-vous donner un autre détail ?"
+      "Quelle aide apportez-vous à vos proches ?",
+      "Quelle personne avez-vous aidée cette semaine ?",
+      "Pourquoi aider les autres vous semble-t-il utile ?"
     ]
   },
   {
@@ -4846,9 +4846,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Quand cela arrive-t-il ?",
-      "Que diriez-vous à un ami ?"
+      "Quel choix difficile vous a marqué ?",
+      "Qui vous a aidé à choisir ?",
+      "Comment avez-vous décidé ?"
     ]
   },
   {
@@ -4864,9 +4864,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet exemple ?",
-      "Quand cela arrive-t-il ?",
-      "Avez-vous un exemple précis ?"
+      "Quelle technologie utilisez-vous ?",
+      "Qu’est-ce qui est difficile avec elle ?",
+      "Comment a-t-elle changé votre vie ?"
     ]
   },
   {
