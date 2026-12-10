@@ -144,11 +144,11 @@ window.COSY_LEVELS = [
 //   it/el:    A1-B2
 //   others:   A1 and A2 until lessons start
 window.COSY_LANGUAGE_LEVELS = {
-    en: ['a1', 'a2', 'b1-b2', 'c1-c2'],
-    fr: ['a1', 'a2', 'b1-b2', 'c1-c2'],
-    ru: ['a1', 'a2', 'b1-b2', 'c1-c2'],
-    it: ['a1', 'a2', 'b1-b2'],
-    el: ['a1', 'a2', 'b1-b2'],
+    en: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    fr: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    ru: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    it: ['a1', 'a2', 'b1', 'b2'],
+    el: ['a1', 'a2', 'b1', 'b2'],
     de: ['a1', 'a2'],
     es: ['a1', 'a2'],
     pt: ['a1', 'a2'],

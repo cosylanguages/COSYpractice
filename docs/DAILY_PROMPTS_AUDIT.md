@@ -83,7 +83,7 @@ control, no `cosy_audience_preference` key and no audience field on a card. The 
 ranks by level alone, so every card serves the same audience.
 
 A1 and A2 are deliberately concrete: rooms, family, morning routines, food and clothes.
-The B1-B2 cards widen the range without assuming a particular life outside work. Cards
+The B1 and B2 cards widen the range without assuming a particular life outside work. Cards
 carry no audience tag, because the site is adults-only.
 
 ### 5. Per-language totals
@@ -111,12 +111,133 @@ The roadmap is now encoded in `COSYlanguages/js/data/languages.js`
 (`window.COSY_LANGUAGE_LEVELS`): English, French and Russian offer A1-C2,
 Italian and Greek offer A1-B2, and the other nine languages offer A1 and A2. The daily strip renders only the available buttons,
 clamps a level chosen in a richer language to the nearest available band, and prints a
-short note when the ceiling is lower than four bands. A host with more content can
+short note when the ceiling is lower than six levels. A host with more content can
 override one mount with `data-levels="a1,a2,b1-b2"`.
 
 The prompt files still contain the higher bands for every language. They are kept for
 the day each course opens; the strip simply does not offer them yet. Do not delete
 them.
+
+## Six-level CEFR fit (2026-12-10)
+
+The daily strip offers six separate levels. Every curated card now carries one
+exact level; there are no `B1-B2` or `C1-C2` tags left in the prompt files. A
+count of every curated card (16,801 cards, each filling one level-slot):
+
+| Level | Speaking | Writing | Total |
+|---|---:|---:|---:|
+| A1 | 1401 | 1400 | 2801 |
+| A2 | 1400 | 1400 | 2800 |
+| B1 | 1400 | 1400 | 2800 |
+| B2 | 1400 | 1400 | 2800 |
+| C1 | 1400 | 1400 | 2800 |
+| C2 | 1400 | 1400 | 2800 |
+
+The 1,109 paired curated cards were split rather than duplicated; 204 legacy
+non-curated range cards were split the same way. Exam cards follow the
+exam name: Cambridge B1 Preliminary, Trinity ISE I, DELF B1, Goethe B1, ТРКИ-1
+and the equivalent state exams are B1; Cambridge B2 First, Trinity ISE II,
+IELTS, TOEFL iBT, DELF B2, Goethe B2 and ТРКИ-2 are B2. The advanced exams follow
+the same rule for C1 and C2. General-track cards had no exam label, so they
+alternate within each old pair to keep both levels supplied. `levelInBand()` in
+COSYlanguages now compares exact values, so a B1 card is never shown at B2 and a
+C1 card is never shown at C2. Legacy non-curated cards that still carried a range
+were split the same way, so every entry in the files has one exact level.
+
+English is complete at 1,201 cards: A1 201 and A2-C2 200 each. Every exact level
+now has 50 exam + 50 general speaking and 50 exam + 50 general writing; A1 is
+general-only.
+
+### What the levels actually contain
+
+- **A1** is concrete and personal: introductions, home, family, food, routine,
+  prices, simple transactions. The few A1 cards that used comparatives, future
+  `will` or "why" reasoning were rewritten in the present, and the child-coded
+  contexts (classroom, school, toy) were replaced with adult ones (kitchen, work
+  or studies, game or hobby).
+- **A2** narrates the past, makes plans, compares and handles simple problems.
+  The town-ten-years-ago card moved from present perfect to simple past, and
+  "work or school" became "work or study".
+- **B1** asks for a description, a short opinion with reasons, a familiar
+  transaction, a simple report or a short story. The language stays clear and
+  concrete, with one main idea per paragraph.
+- **B2** asks for an argued position, advantages and disadvantages, a
+  counterargument, a formal email or an abstract workplace/civic topic.
+- **C1** asks for concession, framing, evaluation and a clear line of argument
+  across a longer text.
+- **C2** asks for synthesis, critical evaluation of several positions and a
+  register chosen for the reader.
+
+### What was repaired
+
+143 prompts and 16 writing scaffolds were changed.
+
+- **Adult-only personal context.** Personal school settings were removed:
+  `wgx2` ("meet me after school") in all 14 languages, `y1` ("describe a school
+  day") in 10 languages, `x5` ("your class has a free afternoon") in 6, the
+  school-website and school-newspaper cards in 12 and 9 languages, and the
+  English A1 writing cards that used "your school", "your classroom" and
+  "favourite toy". Personal university contexts ("your professor", "your
+  university newspaper") became manager and local-paper tasks. Education-policy
+  topics (school exams, phone bans, tuition fees) stay: an adult can discuss
+  them as a citizen or parent.
+- **Self-contained tasks.** A prompt must be answerable with only the strip.
+  `wgx14` asked every language to summarise a two-page report that was never
+  supplied; it now summarises the arguments for and against remote work.
+  `wgx10` asked Chuvash and Armenian learners to read an article that was not
+  there; it now matches the other languages. French C1/C2 lost its
+  "choose an article", "from the same documents" and "synthesise two documents"
+  tasks, and Russian, Italian and Greek lost their "analyse the proposed text"
+  and "synthesise two texts" tasks.
+- **C1/C2 length.** `wgx14` was a 150-word B2 summary inside C1/C2; it is now
+  200-250 words. English `wx35` (a 150-word IELTS Task 1 description) and
+  `wx38` (a 150-word post) were raised to 220-260 words with an evaluation or
+  counterargument demand.
+- **A1/A2 grammar.** The bus-versus-bicycle card used comparatives in A1; it now
+  asks which one you use and like. The odd-one-out cards no longer require
+  "different, and why". The shopping list no longer asks "and why".
+- **Checklists follow the genre.** `wgx14` and the rewritten French, Russian,
+  Italian and Greek synthesis cards no longer tell a summary to "state your
+  position" or "address a counterargument"; their self-check now matches the
+  task.
+
+Run the checks with the usual commands; `node scripts/validate-daily-prompts.js`
+passes, and both coverage scripts still pass.
+
+### Library expansion
+
+The 200-per-level target is tracked by `scripts/audit-daily-library.js`. **A1 is
+general-only** (100 general speaking + 100 general writing); **A2–C2** are 50 exam
+speaking + 50 exam writing + 50 general speaking + 50 general writing. Six levels
+are complete: **English A1 (101 general speaking + 100 general writing = 201
+cards)**, **English A2 (50 exam + 50 general speaking, 50 exam + 50 general
+writing = 200 cards)**, **French A1 (100 general speaking + 100 general writing = 200
+cards)**, **Russian A1 (100 general speaking + 100 general writing = 200
+cards)**, **Italian A1 (100 general speaking + 100 general writing = 200
+cards)** and **Greek A1 (100 general speaking + 100 general writing = 200
+cards)**. French A1 keeps the DELF A1 task shapes as unlabelled general practice:
+speaking Parts 1–3 and writing Exercise 1 (form) or Exercise 2 (message, 40 words
+minimum, 20 minutes).
+
+The current library fills 16,801 level-slots from 16,801 exact-level cards. English
+fills 1,201 slots (1,201 cards); the other thirteen languages each fill 1,200
+slots. All fourteen languages are complete across A1-C2.
+
+### What is still open
+
+1. **Fill the exact upper levels.** The shared pools are gone, so B1, B2, C1 and
+   C2 now report their real coverage. Each targets 50 exam + 50 general speaking
+   and 50 exam + 50 general writing. English is complete at 1,201 cards; French, Russian, Italian, Greek, German,
+   Spanish, Portuguese, Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton
+   are complete at 1,200 cards each. This is still a long
+   authoring job, but the counts now mean one level rather than a shared pair.
+2. **French speaking timers are exam-length.** 51 French cards ask for 6-15
+   minutes of speech (7 B1, 14 B2, 17 C1, 13 C2), with preparation times up to
+   60 minutes. The strip shows the speaking timer, so a daily practice can read
+   "Speak 9 min". Shorten these to 2-3 minutes or label them as exam simulations.
+3. **Some English C2 writing is short.** Six C2 cards exist, but `en:writing:wx40`
+   and `en:writing:wgx14` are 200-250 words while the others are 240-280. Raise
+   those two so every C2 task asks for C2-length synthesis or evaluation.
 
 ## Still open
 
@@ -136,5 +257,5 @@ them.
    files. They are only used when no curated card matches, which no longer happens, but
    they duplicate a few curated prompts and inflate the files. Removing them is safe once
    nothing else reads them by id.
-5. **C1-C2 depth.** The advanced cards ask for concession, framing and evaluation, and
+5. **C1/C2 depth.** The advanced cards ask for concession, framing and evaluation, and
    assume an adult who can argue a position.

@@ -6,11 +6,11 @@ const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..', 'data', 'daily');
-const BANDS = {
-  'A1': /A1|A1/,
-  A2: /A2/,
-  'B1-B2': /B1|B2/,
-  'C1-C2': /C1|C2/,
+const LEVEL_GROUPS = {
+  A1: /^A1$/,
+  A2: /^A2$/,
+  'B1-B2': /^(B1|B2)$/,
+  'C1-C2': /^(C1|C2)$/,
 };
 const ACTIVITIES = ['describe', 'narrate', 'inform', 'persuade', 'explain', 'instruct',
   'summarise', 'review', 'personal-message', 'formal-message', 'creative-writing', 'journal'];
@@ -28,9 +28,11 @@ for (const lang of langs) {
   const exam = curated.filter((e) => (e.track === 'general' ? 'general' : 'exam') === 'exam');
   const general = curated.filter((e) => e.track === 'general');
 
-  for (const [band, re] of Object.entries(BANDS)) {
+  for (const [band, re] of Object.entries(LEVEL_GROUPS)) {
     const n = exam.filter((e) => re.test(String(e.level).toUpperCase())).length;
-    if (n < MIN_EXAM) errors.push(`${lang}: ${n} curated exam cards in ${band}, need ${MIN_EXAM}`);
+    // Exams start at A2. A1 is general practice only.
+    if (band !== 'A1' && n < MIN_EXAM) errors.push(`${lang}: ${n} curated exam cards in ${band}, need ${MIN_EXAM}`);
+    if (band === 'A1' && n > 0) errors.push(`${lang}: ${n} A1 exam cards; exams start at A2`);
     const g = general.filter((e) => re.test(String(e.level).toUpperCase())).length;
     if (g < MIN_GENERAL) errors.push(`${lang}: ${g} general cards in ${band}, need ${MIN_GENERAL}`);
   }
@@ -56,4 +58,4 @@ if (errors.length) {
   console.error(`\n${errors.length} problem(s).`);
   process.exit(1);
 }
-console.log(`writing coverage OK (${langs.length} languages: >=${MIN_EXAM} exam and >=${MIN_GENERAL} general cards per band, scaffolding complete, all activities used)`);
+console.log(`writing coverage OK (${langs.length} languages: A1 general only, exams from A2, >=${MIN_GENERAL} general cards per level group, scaffolding complete, all activities used)`);

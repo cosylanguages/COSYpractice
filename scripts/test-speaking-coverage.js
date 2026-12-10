@@ -1,15 +1,17 @@
 #!/usr/bin/env node
 // Guards the speaking-content contract that the daily strip relies on: every language has
-// enough curated cards per CEFR band, and the general-course track uses every activity.
+// enough curated cards per CEFR level group, and the general-course track uses every activity.
+// Prompt cards are tagged with exact levels; the floor groups adjacent levels because A1/A2
+// and B1/B2/C1/C2 are introduced in stages, not because the cards share a level.
 const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..', 'data', 'daily');
-const BANDS = {
-  'A1': /A1|A1/,
-  A2: /A2/,
-  'B1-B2': /B1|B2/,
-  'C1-C2': /C1|C2/,
+const LEVEL_GROUPS = {
+  A1: /^A1$/,
+  A2: /^A2$/,
+  'B1-B2': /^(B1|B2)$/,
+  'C1-C2': /^(C1|C2)$/,
 };
 const ACTIVITIES = ['brainstorm', 'analyse', 'describe', 'compare', 'discuss', 'narrate', 'role-play',
   'problem-solving', 'interview', 'plan', 'present', 'identify'];
@@ -27,9 +29,11 @@ for (const lang of langs) {
   const exam = curated.filter((e) => (e.track === 'general' ? 'general' : 'exam') === 'exam');
   const general = curated.filter((e) => e.track === 'general');
 
-  for (const [band, re] of Object.entries(BANDS)) {
+  for (const [band, re] of Object.entries(LEVEL_GROUPS)) {
     const n = exam.filter((e) => re.test(String(e.level).toUpperCase())).length;
-    if (n < MIN_EXAM) errors.push(`${lang}: ${n} curated exam cards in ${band}, need ${MIN_EXAM}`);
+    // Exams start at A2. A1 is general practice only.
+    if (band !== 'A1' && n < MIN_EXAM) errors.push(`${lang}: ${n} curated exam cards in ${band}, need ${MIN_EXAM}`);
+    if (band === 'A1' && n > 0) errors.push(`${lang}: ${n} A1 exam cards; exams start at A2`);
     const g = general.filter((e) => re.test(String(e.level).toUpperCase())).length;
     if (g < MIN_GENERAL) errors.push(`${lang}: ${g} general cards in ${band}, need ${MIN_GENERAL}`);
   }
@@ -44,4 +48,4 @@ if (errors.length) {
   console.error(`\n${errors.length} problem(s).`);
   process.exit(1);
 }
-console.log(`speaking coverage OK (${langs.length} languages: >=${MIN_EXAM} exam and >=${MIN_GENERAL} general cards per band, all activities used)`);
+console.log(`speaking coverage OK (${langs.length} languages: A1 general only, exams from A2, >=${MIN_GENERAL} general cards per level group, all activities used)`);

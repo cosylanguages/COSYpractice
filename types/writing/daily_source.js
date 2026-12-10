@@ -1,7 +1,7 @@
 /**
  * types/writing/daily_source.js
  * Chooses what today's Daily Challenge shows, from data the COSY sites already publish:
- *   speaking / writing days   prompts from data/daily/<lang>/{speaking,writing}.json (curated prompts win per level band)
+ *   speaking / writing days   prompts from data/daily/<lang>/{speaking,writing}.json (curated prompts win per exact level)
  *   vocabulary day            the word of the day from the COSYdata calendar
  *   grammar day               the verb + preposition of the day (else the verb of the day) from the COSYdata calendar
  * Anything missing falls back to the English DAILY_BANK in daily_data.js, so the page always shows a challenge.
@@ -15,39 +15,39 @@
     var CALENDAR_ROOT = 'https://cosylanguages.github.io/COSYdata/daily/';
     var CAL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
-    // Prompt bands, most wanted first. Beginners alternate between the two low bands day by day.
+    // Prompt levels, most wanted first. The Practice page has three learner choices, but
+    // the cards beneath them are exact CEFR levels: b alternates B1/B2, c alternates C1/C2.
+    var ORDER = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
     function promptBands(level, dayIdx) {
-        if (level === 'a') return dayIdx % 2 === 0 ? ['a1', 'a2'] : ['a2', 'a1'];
-        if (level === 'c') return ['c1-c2'];
-        return ['b1-b2'];
+        var odd = dayIdx % 2 === 1;
+        if (level === 'a') return odd ? ['a2', 'a1'] : ['a1', 'a2'];
+        if (level === 'c') return odd ? ['c2', 'c1'] : ['c1', 'c2'];
+        return odd ? ['b2', 'b1'] : ['b1', 'b2'];
     }
 
-    // Same rule as the COSYlanguages daily strip: curated prompts for the band win, then loosely tagged ones,
-    // then the nearest adjacent level, then anything.
+    // Curated prompts for the exact level win, then loosely tagged ones, then the
+    // nearest level, then anything.
     function pickItemForBand(items, band, dayIdx) {
         if (!items || items.length === 0) return null;
-        function isMatch(itemLevel) {
-            if (!itemLevel) return false;
-            var lvl = itemLevel.toLowerCase();
-            if (band === 'a1') return lvl.indexOf('a1') > -1;
-            if (band === 'a2') return lvl.indexOf('a2') > -1 && lvl.indexOf('b2') < 0;
-            if (band === 'b1-b2') return lvl.indexOf('b1') > -1 || lvl.indexOf('b2') > -1;
-            if (band === 'c1-c2') return lvl.indexOf('c1') > -1 || lvl.indexOf('c2') > -1;
-            return false;
+        band = String(band || '').toLowerCase().trim();
+        function exact(itemLevel) {
+            return String(itemLevel || '').toLowerCase().trim() === band;
         }
-        var matching = items.filter(function (it) { return isMatch(it && it.level); });
+        var matching = items.filter(function (it) { return exact(it && it.level); });
         if (matching.length > 0) {
             var curated = matching.filter(function (it) { return it.curated; });
             var pool = curated.length > 0 ? curated : matching;
             return pool[dayIdx % pool.length];
         }
-        function levelHas(it, tags) { var u = (it.level || '').toUpperCase(); return tags.some(function (t) { return u.indexOf(t) > -1; }); }
-        if (band === 'c1-c2') {
-            var high = items.filter(function (it) { return levelHas(it, ['B1', 'B2']); });
-            if (high.length > 0) return high[dayIdx % high.length];
-        } else if (band === 'a1') {
-            var low = items.filter(function (it) { return levelHas(it, ['A1', 'A2']); });
-            if (low.length > 0) return low[dayIdx % low.length];
+        var target = ORDER.indexOf(band);
+        if (target > -1) {
+            var nearest = items.filter(function (it) {
+                return ORDER.indexOf(String((it && it.level) || '').toLowerCase().trim()) > -1;
+            }).sort(function (a, b) {
+                return Math.abs(ORDER.indexOf(a.level.toLowerCase()) - target)
+                    - Math.abs(ORDER.indexOf(b.level.toLowerCase()) - target);
+            });
+            if (nearest.length > 0) return nearest[dayIdx % nearest.length];
         }
         return items[dayIdx % items.length];
     }
