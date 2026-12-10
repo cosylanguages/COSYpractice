@@ -6079,7 +6079,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What made you choose that example?",
+      "How would you explain it to someone who has never seen it?",
       "What could be done to improve that?",
       "What would you say to someone who has not tried it?"
     ]
@@ -6095,7 +6095,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that compare with your own experience?",
+      "What evidence supports your opinion?",
       "How might that change in the future?",
       "How does that affect people around you?"
     ]
@@ -6143,7 +6143,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What could be done to improve that?",
+      "What could go wrong, and how would you prepare?",
       "What would you say to someone who has not tried it?",
       "What made you choose that example?"
     ]
@@ -6159,7 +6159,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How might that change in the future?",
+      "What could go wrong, and how would you prepare?",
       "How does that affect people around you?",
       "How does that compare with your own experience?"
     ]
@@ -6175,7 +6175,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the most important point you have made?",
+      "What is the strongest argument against your view?",
       "What is a common misunderstanding about that?",
       "What would you say to someone who disagrees?"
     ]
@@ -6191,7 +6191,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Can you give a specific example?",
+      "How might this affect different groups?",
       "Which part matters most to you, and why?",
       "Why do you think that is the case?"
     ]
@@ -6303,7 +6303,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
+      "What is the strongest argument against your view?",
       "What is the most important point you have made?",
       "What is a common misunderstanding about that?"
     ]
@@ -6319,7 +6319,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "What is the strongest argument against your view?",
       "Can you give a specific example?",
       "Which part matters most to you, and why?"
     ]
@@ -6399,7 +6399,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which part matters most to you, and why?",
+      "What evidence supports your opinion?",
       "What is the most important point you have made?",
       "How does that compare with your own experience?"
     ]
@@ -6415,7 +6415,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What made you choose that example?",
+      "How would you explain it to someone who has never seen it?",
       "Can you give a specific example?",
       "What would you say to someone who disagrees?"
     ]
@@ -6463,7 +6463,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "How might this affect different groups?",
       "What is a common misunderstanding about that?",
       "How might that change in the future?"
     ]
@@ -6479,7 +6479,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What could be done to improve that?",
+      "How might this affect different groups?",
       "Which part matters most to you, and why?",
       "What is the most important point you have made?"
     ]
@@ -6495,7 +6495,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "What is the strongest argument against your view?",
       "What would you say to someone who has not tried it?",
       "How does that compare with your own experience?"
     ]
@@ -6511,7 +6511,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What could be done to improve that?",
+      "What is the strongest argument against your view?",
       "How does that affect people around you?",
       "What would you say to someone who disagrees?"
     ]
@@ -6527,7 +6527,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Can you give a specific example?",
+      "Who else needs to agree?",
       "What would you say to someone who disagrees?",
       "How does that affect people around you?"
     ]
@@ -6543,7 +6543,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
+      "What evidence supports your opinion?",
       "Why do you think that is the case?",
       "What is a common misunderstanding about that?"
     ]
@@ -6559,7 +6559,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that affect people around you?",
+      "What is the strongest argument against your view?",
       "What could be done to improve that?",
       "Which part matters most to you, and why?"
     ]
@@ -6576,7 +6576,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that affect people around you?",
+      "How has this changed over time?",
       "What is a common misunderstanding about that?",
       "Which part matters most to you, and why?"
     ]
@@ -6593,7 +6593,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
+      "What evidence supports your opinion?",
       "Which part matters most to you, and why?",
       "What made you choose that example?"
     ]
@@ -6610,7 +6610,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part matters most to you, and why?",
+      "What is the first step?",
       "What made you choose that example?",
       "How does that compare with your own experience?"
     ]
@@ -6627,7 +6627,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What made you choose that example?",
+      "What could go wrong, and how would you prepare?",
       "How does that compare with your own experience?",
       "What would you say to someone who disagrees?"
     ]
@@ -6644,7 +6644,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that compare with your own experience?",
+      "How has this changed over time?",
       "What would you say to someone who disagrees?",
       "Why do you think that is the case?"
     ]
@@ -6661,7 +6661,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
+      "What is the strongest argument against your view?",
       "Why do you think that is the case?",
       "What could be done to improve that?"
     ]
@@ -6678,7 +6678,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "What is the strongest argument against your view?",
       "What could be done to improve that?",
       "How might that change in the future?"
     ]
@@ -6695,7 +6695,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What could be done to improve that?",
+      "How has this changed over time?",
       "How might that change in the future?",
       "What is the most important point you have made?"
     ]
@@ -6712,7 +6712,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might that change in the future?",
+      "What is the strongest argument against your view?",
       "What is the most important point you have made?",
       "Can you give a specific example?"
     ]
@@ -6729,7 +6729,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the most important point you have made?",
+      "How would you explain it to someone who has never seen it?",
       "Can you give a specific example?",
       "What would you say to someone who has not tried it?"
     ]
@@ -6746,7 +6746,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
+      "What is the first step?",
       "What would you say to someone who has not tried it?",
       "How does that affect people around you?"
     ]
@@ -6763,7 +6763,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
+      "What is the strongest argument against your view?",
       "How does that affect people around you?",
       "What is a common misunderstanding about that?"
     ]
@@ -6780,7 +6780,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
+      "What evidence supports your opinion?",
       "What made you choose that example?",
       "What would you say to someone who disagrees?"
     ]
@@ -6797,7 +6797,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part matters most to you, and why?",
+      "How would you explain it to someone who has never seen it?",
       "How does that compare with your own experience?",
       "Why do you think that is the case?"
     ]
@@ -6814,7 +6814,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What made you choose that example?",
+      "What evidence supports your opinion?",
       "What would you say to someone who disagrees?",
       "What could be done to improve that?"
     ]
@@ -6831,7 +6831,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that compare with your own experience?",
+      "How might this affect different groups?",
       "Why do you think that is the case?",
       "How might that change in the future?"
     ]
@@ -6848,7 +6848,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
+      "How has this changed over time?",
       "What could be done to improve that?",
       "What is the most important point you have made?"
     ]
@@ -6865,7 +6865,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "What is the strongest argument against your view?",
       "How might that change in the future?",
       "Can you give a specific example?"
     ]
@@ -6882,7 +6882,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What could be done to improve that?",
+      "What is the first step?",
       "What is the most important point you have made?",
       "What would you say to someone who has not tried it?"
     ]
@@ -6899,7 +6899,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might that change in the future?",
+      "How would you explain it to someone who has never seen it?",
       "Can you give a specific example?",
       "How does that affect people around you?"
     ]
@@ -6916,7 +6916,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the most important point you have made?",
+      "What is the first step?",
       "What would you say to someone who has not tried it?",
       "What is a common misunderstanding about that?"
     ]
@@ -6933,7 +6933,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
+      "How has this changed over time?",
       "How does that affect people around you?",
       "Which part matters most to you, and why?"
     ]
@@ -6950,7 +6950,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
+      "How would you explain it to someone who has never seen it?",
       "What is a common misunderstanding about that?",
       "What made you choose that example?"
     ]
@@ -6967,7 +6967,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that affect people around you?",
+      "What could go wrong, and how would you prepare?",
       "Which part matters most to you, and why?",
       "How does that compare with your own experience?"
     ]
@@ -6983,7 +6983,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "How would you explain it to someone who has never seen it?",
       "What is the most important point you have made?",
       "How does that affect people around you?"
     ]
@@ -6999,7 +6999,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What could be done to improve that?",
+      "Which detail matters most, and why?",
       "Can you give a specific example?",
       "What is a common misunderstanding about that?"
     ]
@@ -7015,7 +7015,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might that change in the future?",
+      "How would you explain it to someone who has never seen it?",
       "What would you say to someone who has not tried it?",
       "Which part matters most to you, and why?"
     ]
@@ -7031,7 +7031,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the most important point you have made?",
+      "Which detail matters most, and why?",
       "How does that affect people around you?",
       "What made you choose that example?"
     ]
@@ -7047,7 +7047,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
+      "Which detail matters most, and why?",
       "What is a common misunderstanding about that?",
       "How does that compare with your own experience?"
     ]
@@ -7063,7 +7063,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
+      "How would you explain it to someone who has never seen it?",
       "Which part matters most to you, and why?",
       "What would you say to someone who disagrees?"
     ]
@@ -7079,7 +7079,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that affect people around you?",
+      "Who else needs to agree?",
       "What made you choose that example?",
       "Why do you think that is the case?"
     ]
@@ -7095,7 +7095,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
+      "What is the strongest argument against your view?",
       "How does that compare with your own experience?",
       "What could be done to improve that?"
     ]
@@ -7111,7 +7111,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part matters most to you, and why?",
+      "Who else needs to agree?",
       "What would you say to someone who disagrees?",
       "How might that change in the future?"
     ]
@@ -7127,7 +7127,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What made you choose that example?",
+      "How might this affect different groups?",
       "Why do you think that is the case?",
       "What is the most important point you have made?"
     ]
@@ -7143,7 +7143,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that compare with your own experience?",
+      "Which detail matters most, and why?",
       "What could be done to improve that?",
       "Can you give a specific example?"
     ]
@@ -7159,7 +7159,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
+      "What is the strongest argument against your view?",
       "How might that change in the future?",
       "What would you say to someone who has not tried it?"
     ]
@@ -7175,7 +7175,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What could be done to improve that?",
+      "Which detail matters most, and why?",
       "What would you say to someone who has not tried it?",
       "What made you choose that example?"
     ]
@@ -7191,7 +7191,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might that change in the future?",
+      "How would you explain it to someone who has never seen it?",
       "How does that affect people around you?",
       "How does that compare with your own experience?"
     ]
@@ -7207,7 +7207,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the most important point you have made?",
+      "How has this changed over time?",
       "What is a common misunderstanding about that?",
       "What would you say to someone who disagrees?"
     ]
@@ -7223,7 +7223,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
+      "What evidence supports your opinion?",
       "Which part matters most to you, and why?",
       "Why do you think that is the case?"
     ]
@@ -7239,7 +7239,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
+      "How would you explain it to someone who has never seen it?",
       "What made you choose that example?",
       "What could be done to improve that?"
     ]
@@ -7255,7 +7255,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that affect people around you?",
+      "How might this affect different groups?",
       "How does that compare with your own experience?",
       "How might that change in the future?"
     ]
@@ -7271,7 +7271,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
+      "What is the strongest argument against your view?",
       "What would you say to someone who disagrees?",
       "What is the most important point you have made?"
     ]
@@ -7287,7 +7287,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part matters most to you, and why?",
+      "What is the first step?",
       "Why do you think that is the case?",
       "Can you give a specific example?"
     ]
@@ -7303,7 +7303,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What made you choose that example?",
+      "What is the first step?",
       "What could be done to improve that?",
       "What would you say to someone who has not tried it?"
     ]
@@ -7319,7 +7319,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that compare with your own experience?",
+      "What could go wrong, and how would you prepare?",
       "How might that change in the future?",
       "How does that affect people around you?"
     ]
@@ -7335,7 +7335,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
+      "What evidence supports your opinion?",
       "What is the most important point you have made?",
       "What is a common misunderstanding about that?"
     ]
@@ -7351,7 +7351,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "How might this affect different groups?",
       "Can you give a specific example?",
       "Which part matters most to you, and why?"
     ]
@@ -7367,7 +7367,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might that change in the future?",
+      "Which detail matters most, and why?",
       "What is a common misunderstanding about that?",
       "Why do you think that is the case?"
     ]
@@ -7383,7 +7383,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the most important point you have made?",
+      "How has this changed over time?",
       "Which part matters most to you, and why?",
       "What could be done to improve that?"
     ]
@@ -7399,7 +7399,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
+      "How has this changed over time?",
       "What made you choose that example?",
       "How might that change in the future?"
     ]
@@ -7415,7 +7415,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
+      "How would you explain it to someone who has never seen it?",
       "How does that compare with your own experience?",
       "What is the most important point you have made?"
     ]
@@ -7431,7 +7431,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that affect people around you?",
+      "How might this affect different groups?",
       "What would you say to someone who disagrees?",
       "Can you give a specific example?"
     ]
@@ -7447,7 +7447,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
+      "How might this affect different groups?",
       "Why do you think that is the case?",
       "What would you say to someone who has not tried it?"
     ]
@@ -7463,7 +7463,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part matters most to you, and why?",
+      "What evidence supports your opinion?",
       "What could be done to improve that?",
       "How does that affect people around you?"
     ]
@@ -7479,7 +7479,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What made you choose that example?",
+      "What is the first step?",
       "How might that change in the future?",
       "What is a common misunderstanding about that?"
     ]
@@ -7495,7 +7495,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that compare with your own experience?",
+      "Who else needs to agree?",
       "What is the most important point you have made?",
       "Which part matters most to you, and why?"
     ]
@@ -7511,7 +7511,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
+      "What could go wrong, and how would you prepare?",
       "Can you give a specific example?",
       "What made you choose that example?"
     ]
@@ -7527,7 +7527,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "How would you explain it to someone who has never seen it?",
       "What would you say to someone who has not tried it?",
       "How does that compare with your own experience?"
     ]
@@ -8842,7 +8842,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
+      "What are the wider implications?",
       "What would a critic from another tradition say?",
       "How would you distinguish your position from a weaker version of it?"
     ]
@@ -8859,7 +8859,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a critic from another tradition say?",
+      "What are the wider implications?",
       "How would you distinguish your position from a weaker version of it?",
       "Which part of your answer is most vulnerable to criticism?"
     ]
@@ -8876,7 +8876,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
+      "Which assumption shapes the way you describe it?",
       "Which part of your answer is most vulnerable to criticism?",
       "What does your view imply for institutions, not just individuals?"
     ]
@@ -8893,7 +8893,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
+      "What are the wider implications?",
       "What does your view imply for institutions, not just individuals?",
       "How would you test that claim in practice?"
     ]
@@ -8910,7 +8910,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What does your view imply for institutions, not just individuals?",
+      "What are the wider implications?",
       "How would you test that claim in practice?",
       "What is left out of your account, and why?"
     ]
@@ -8927,7 +8927,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you test that claim in practice?",
+      "Who bears the cost, and who benefits?",
       "What is left out of your account, and why?",
       "Which tension in the question have you not resolved?"
     ]
@@ -8944,7 +8944,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out of your account, and why?",
+      "Which assumption shapes the way you describe it?",
       "Which tension in the question have you not resolved?",
       "What would it mean to take the opposing view seriously?"
     ]
@@ -8961,7 +8961,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
+      "Which assumption shapes the way you describe it?",
       "What would it mean to take the opposing view seriously?",
       "What is the strongest counterargument to your position?"
     ]
@@ -8978,7 +8978,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
+      "Which assumption shapes the way you describe it?",
       "What is the strongest counterargument to your position?",
       "Which assumption in your answer deserves closer scrutiny?"
     ]
@@ -8995,7 +8995,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
+      "What trade-offs does your proposal involve?",
       "Which assumption in your answer deserves closer scrutiny?",
       "How would you respond to someone who rejects that premise?"
     ]
@@ -9012,7 +9012,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
+      "Who bears the cost, and who benefits?",
       "How would you respond to someone who rejects that premise?",
       "What evidence would change your mind?"
     ]
@@ -9029,7 +9029,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
+      "Which assumption shapes the way you describe it?",
       "What evidence would change your mind?",
       "Which consequence of that view matters most, and why?"
     ]
@@ -9046,7 +9046,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What evidence would change your mind?",
+      "What trade-offs does your proposal involve?",
       "Which consequence of that view matters most, and why?",
       "Where does your argument rely on a value judgement?"
     ]
@@ -9063,7 +9063,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
+      "What trade-offs does your proposal involve?",
       "Where does your argument rely on a value judgement?",
       "What would a critic from another tradition say?"
     ]
@@ -9080,7 +9080,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would a critic from another tradition say?",
+      "What are the wider implications?",
       "Which part of your answer is most vulnerable to criticism?",
       "How would you test that claim in practice?"
     ]
@@ -9097,7 +9097,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
+      "How would you measure success?",
       "What does your view imply for institutions, not just individuals?",
       "What is left out of your account, and why?"
     ]
@@ -9114,7 +9114,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
+      "What is left out, and why?",
       "How would you test that claim in practice?",
       "Which tension in the question have you not resolved?"
     ]
@@ -9131,7 +9131,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What does your view imply for institutions, not just individuals?",
+      "What is the strongest counterargument to your position?",
       "What is left out of your account, and why?",
       "What would it mean to take the opposing view seriously?"
     ]
@@ -9148,7 +9148,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you test that claim in practice?",
+      "What evidence would change your mind?",
       "Which tension in the question have you not resolved?",
       "What is the strongest counterargument to your position?"
     ]
@@ -9165,7 +9165,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is left out of your account, and why?",
+      "What trade-offs does your proposal involve?",
       "What would it mean to take the opposing view seriously?",
       "Which assumption in your answer deserves closer scrutiny?"
     ]
@@ -9182,7 +9182,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
+      "What are the wider implications?",
       "What is the strongest counterargument to your position?",
       "How would you respond to someone who rejects that premise?"
     ]
@@ -9199,7 +9199,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
+      "Which assumption shapes the way you describe it?",
       "Which assumption in your answer deserves closer scrutiny?",
       "What evidence would change your mind?"
     ]
@@ -9216,7 +9216,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
+      "What would a different perspective notice?",
       "How would you respond to someone who rejects that premise?",
       "Which consequence of that view matters most, and why?"
     ]
@@ -9233,7 +9233,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
+      "Which assumption shapes the way you describe it?",
       "What evidence would change your mind?",
       "Where does your argument rely on a value judgement?"
     ]
@@ -9250,7 +9250,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
+      "What would a different perspective notice?",
       "Which consequence of that view matters most, and why?",
       "What would a critic from another tradition say?"
     ]
@@ -9267,7 +9267,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What evidence would change your mind?",
+      "What trade-offs does your proposal involve?",
       "Where does your argument rely on a value judgement?",
       "How would you distinguish your position from a weaker version of it?"
     ]
@@ -9284,7 +9284,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
+      "Who bears the cost, and who benefits?",
       "What would a critic from another tradition say?",
       "Which part of your answer is most vulnerable to criticism?"
     ]
@@ -9301,7 +9301,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
+      "What trade-offs does your proposal involve?",
       "How would you distinguish your position from a weaker version of it?",
       "What does your view imply for institutions, not just individuals?"
     ]
@@ -9318,7 +9318,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
+      "What is left out, and why?",
       "How would you test that claim in practice?",
       "What would it mean to take the opposing view seriously?"
     ]
@@ -9335,7 +9335,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
+      "What trade-offs does your proposal involve?",
       "What is left out of your account, and why?",
       "What is the strongest counterargument to your position?"
     ]
@@ -9352,7 +9352,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What does your view imply for institutions, not just individuals?",
+      "What are the wider implications?",
       "Which tension in the question have you not resolved?",
       "Which assumption in your answer deserves closer scrutiny?"
     ]
@@ -9369,7 +9369,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you test that claim in practice?",
+      "What is left out, and why?",
       "What would it mean to take the opposing view seriously?",
       "How would you respond to someone who rejects that premise?"
     ]
@@ -9386,7 +9386,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What is left out of your account, and why?",
+      "How would you measure success?",
       "What is the strongest counterargument to your position?",
       "What evidence would change your mind?"
     ]
@@ -9403,7 +9403,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
+      "What is left out, and why?",
       "Which assumption in your answer deserves closer scrutiny?",
       "Which consequence of that view matters most, and why?"
     ]
@@ -9420,7 +9420,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
+      "What trade-offs does your proposal involve?",
       "How would you respond to someone who rejects that premise?",
       "Where does your argument rely on a value judgement?"
     ]
@@ -9437,7 +9437,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
+      "What is left out, and why?",
       "What evidence would change your mind?",
       "What would a critic from another tradition say?"
     ]
@@ -9454,7 +9454,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
+      "Which assumption shapes the way you describe it?",
       "Which consequence of that view matters most, and why?",
       "How would you distinguish your position from a weaker version of it?"
     ]
@@ -9471,7 +9471,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
+      "What evidence would change your mind?",
       "Where does your argument rely on a value judgement?",
       "Which part of your answer is most vulnerable to criticism?"
     ]
@@ -9488,7 +9488,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
+      "What are the wider implications?",
       "What would a critic from another tradition say?",
       "What does your view imply for institutions, not just individuals?"
     ]
@@ -9505,7 +9505,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
+      "What are the wider implications?",
       "How would you distinguish your position from a weaker version of it?",
       "How would you test that claim in practice?"
     ]
@@ -9522,7 +9522,7 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
+      "What trade-offs does your proposal involve?",
       "Which part of your answer is most vulnerable to criticism?",
       "What is left out of your account, and why?"
     ]
@@ -9538,7 +9538,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you test that claim in practice?",
+      "What would a different perspective notice?",
       "What is the strongest counterargument to your position?",
       "Which consequence of that view matters most, and why?"
     ]
@@ -9554,7 +9554,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out of your account, and why?",
+      "What is left out, and why?",
       "Which assumption in your answer deserves closer scrutiny?",
       "Where does your argument rely on a value judgement?"
     ]
@@ -9570,7 +9570,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
+      "What are the wider implications?",
       "How would you respond to someone who rejects that premise?",
       "What would a critic from another tradition say?"
     ]
@@ -9586,7 +9586,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
+      "What are the wider implications?",
       "What evidence would change your mind?",
       "How would you distinguish your position from a weaker version of it?"
     ]
@@ -9602,7 +9602,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
+      "What would a different perspective notice?",
       "Which consequence of that view matters most, and why?",
       "Which part of your answer is most vulnerable to criticism?"
     ]
@@ -9618,7 +9618,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
+      "Which assumption shapes the way you describe it?",
       "Where does your argument rely on a value judgement?",
       "What does your view imply for institutions, not just individuals?"
     ]
@@ -9634,7 +9634,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
+      "Who bears the cost, and who benefits?",
       "What would a critic from another tradition say?",
       "How would you test that claim in practice?"
     ]
@@ -9650,7 +9650,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
+      "What trade-offs does your proposal involve?",
       "How would you distinguish your position from a weaker version of it?",
       "What is left out of your account, and why?"
     ]
@@ -9666,7 +9666,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
+      "Who bears the cost, and who benefits?",
       "Which part of your answer is most vulnerable to criticism?",
       "Which tension in the question have you not resolved?"
     ]
@@ -9682,7 +9682,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
+      "What is the strongest counterargument to your position?",
       "What does your view imply for institutions, not just individuals?",
       "What would it mean to take the opposing view seriously?"
     ]
@@ -9698,7 +9698,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a critic from another tradition say?",
+      "What would a different perspective notice?",
       "How would you test that claim in practice?",
       "What is the strongest counterargument to your position?"
     ]
@@ -9714,7 +9714,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a critic from another tradition say?",
+      "What would a different perspective notice?",
       "What does your view imply for institutions, not just individuals?",
       "Which tension in the question have you not resolved?"
     ]
@@ -9730,7 +9730,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
+      "What evidence would change your mind?",
       "Which tension in the question have you not resolved?",
       "How would you respond to someone who rejects that premise?"
     ]
@@ -9746,7 +9746,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What does your view imply for institutions, not just individuals?",
+      "What is left out, and why?",
       "What would it mean to take the opposing view seriously?",
       "What evidence would change your mind?"
     ]
@@ -9762,7 +9762,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out of your account, and why?",
+      "What evidence would change your mind?",
       "How would you respond to someone who rejects that premise?",
       "How would you distinguish your position from a weaker version of it?"
     ]
@@ -9778,7 +9778,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
+      "What would a different perspective notice?",
       "What evidence would change your mind?",
       "Which part of your answer is most vulnerable to criticism?"
     ]
@@ -9794,7 +9794,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
+      "Which assumption shapes the way you describe it?",
       "Which consequence of that view matters most, and why?",
       "What does your view imply for institutions, not just individuals?"
     ]
@@ -9810,7 +9810,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
+      "Which assumption shapes the way you describe it?",
       "Where does your argument rely on a value judgement?",
       "How would you test that claim in practice?"
     ]
@@ -9826,7 +9826,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
+      "Who bears the cost, and who benefits?",
       "What would a critic from another tradition say?",
       "What is left out of your account, and why?"
     ]
@@ -9842,7 +9842,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
+      "What are the wider implications?",
       "How would you distinguish your position from a weaker version of it?",
       "Which tension in the question have you not resolved?"
     ]
@@ -9858,7 +9858,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
+      "Who bears the cost, and who benefits?",
       "Which part of your answer is most vulnerable to criticism?",
       "What would it mean to take the opposing view seriously?"
     ]
@@ -9874,7 +9874,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
+      "What trade-offs does your proposal involve?",
       "What does your view imply for institutions, not just individuals?",
       "What is the strongest counterargument to your position?"
     ]
@@ -9890,7 +9890,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
+      "What is left out, and why?",
       "How would you test that claim in practice?",
       "Which assumption in your answer deserves closer scrutiny?"
     ]
@@ -9906,7 +9906,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a critic from another tradition say?",
+      "What is left out, and why?",
       "What is left out of your account, and why?",
       "How would you respond to someone who rejects that premise?"
     ]
@@ -9922,7 +9922,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
+      "Which assumption shapes the way you describe it?",
       "Which tension in the question have you not resolved?",
       "What evidence would change your mind?"
     ]
@@ -9938,7 +9938,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
+      "What are the wider implications?",
       "What is left out of your account, and why?",
       "Which assumption in your answer deserves closer scrutiny?"
     ]
@@ -9954,7 +9954,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What does your view imply for institutions, not just individuals?",
+      "Which assumption shapes the way you describe it?",
       "What is the strongest counterargument to your position?",
       "Where does your argument rely on a value judgement?"
     ]
@@ -9970,7 +9970,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you test that claim in practice?",
+      "What is the strongest counterargument to your position?",
       "Which assumption in your answer deserves closer scrutiny?",
       "What would a critic from another tradition say?"
     ]
@@ -9986,7 +9986,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
+      "What is left out, and why?",
       "Which consequence of that view matters most, and why?",
       "How would you test that claim in practice?"
     ]
@@ -10002,7 +10002,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
+      "What would a different perspective notice?",
       "Where does your argument rely on a value judgement?",
       "What is left out of your account, and why?"
     ]
@@ -10018,7 +10018,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
+      "Who bears the cost, and who benefits?",
       "What would a critic from another tradition say?",
       "Which tension in the question have you not resolved?"
     ]
@@ -10114,7 +10114,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a critic from another tradition say?",
+      "What evidence would change your mind?",
       "Which tension in the question have you not resolved?",
       "Which consequence of that view matters most, and why?"
     ]
@@ -10130,7 +10130,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
+      "Which assumption shapes the way you describe it?",
       "What would it mean to take the opposing view seriously?",
       "Where does your argument rely on a value judgement?"
     ]
@@ -10146,7 +10146,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
+      "What are the wider implications?",
       "What is the strongest counterargument to your position?",
       "What would a critic from another tradition say?"
     ]
@@ -10162,7 +10162,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
+      "What evidence would change your mind?",
       "What would it mean to take the opposing view seriously?",
       "Which consequence of that view matters most, and why?"
     ]
@@ -10178,7 +10178,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you test that claim in practice?",
+      "Which assumption shapes the way you describe it?",
       "How would you respond to someone who rejects that premise?",
       "Which part of your answer is most vulnerable to criticism?"
     ]
@@ -10194,7 +10194,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out of your account, and why?",
+      "What are the wider implications?",
       "What evidence would change your mind?",
       "What does your view imply for institutions, not just individuals?"
     ]
@@ -10210,7 +10210,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
+      "What are the wider implications?",
       "Which part of your answer is most vulnerable to criticism?",
       "How would you respond to someone who rejects that premise?"
     ]
@@ -10226,7 +10226,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
+      "What is the strongest counterargument to your position?",
       "What does your view imply for institutions, not just individuals?",
       "What evidence would change your mind?"
     ]
@@ -10242,7 +10242,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
+      "How would you measure success?",
       "How would you test that claim in practice?",
       "Which consequence of that view matters most, and why?"
     ]

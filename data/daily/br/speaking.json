@@ -1433,7 +1433,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Peseurt munud a bouez ar muiañ, ha perak?",
+      "Peseurt prouenn a harp ho soñj?",
       "Penaos eo cheñchet gant an amzer?",
       "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?"
     ]
@@ -2746,7 +2746,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Perak eo pouezus evidoc'h?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?"
     ]
@@ -2763,7 +2763,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a lavarfe un den all?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -2780,7 +2780,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a rafec'h ma'z afe fall?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -2797,7 +2797,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a rafec'h ma'z afe fall?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -2814,7 +2814,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha reiñ a c'hallit ur skouer?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -2831,7 +2831,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a livirit da gentañ?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -2848,7 +2848,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha reiñ a c'hallit ur skouer?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt skouer a vank?"
     ]
@@ -2865,7 +2865,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha reiñ a c'hallit ur skouer?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -2882,7 +2882,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha gallout a rit ouzhpennañ ur munud all?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -2899,7 +2899,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a livirit goude?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -2916,7 +2916,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha reiñ a c'hallit ur skouer?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -2933,7 +2933,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha gallout a rit ouzhpennañ ur munud all?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -2950,7 +2950,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Perak e soñjit-se?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -2967,7 +2967,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha gallout a rit ouzhpennañ ur munud all?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -2984,7 +2984,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hoarvez goude?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -3001,7 +3001,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a livirit goude?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt skouer a vank?"
     ]
@@ -3018,7 +3018,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a livirit goude?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -3035,7 +3035,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha reiñ a c'hallit ur skouer?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -3052,7 +3052,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a livirit goude?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -3069,7 +3069,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Perak e soñjit-se?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -3086,7 +3086,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Perak e soñjit-se?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -3103,7 +3103,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Perak e soñjit-se?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -3120,7 +3120,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha reiñ a c'hallit ur skouer?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -3137,7 +3137,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a lavarfe un den all?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt skouer a vank?"
     ]
@@ -3154,7 +3154,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hoarvez goude?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -3171,7 +3171,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha gallout a rit ouzhpennañ ur munud all?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -3188,7 +3188,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a lavarfe un den all?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -3205,7 +3205,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a lavarfe un den all?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -3222,7 +3222,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hoarvez goude?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -3239,7 +3239,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha reiñ a c'hallit ur skouer?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -3256,7 +3256,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha reiñ a c'hallit ur skouer?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt skouer a vank?"
     ]
@@ -3273,7 +3273,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a livirit goude?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -3290,7 +3290,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha reiñ a c'hallit ur skouer?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -3307,7 +3307,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Perak e soñjit-se?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -3324,7 +3324,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a livirit da gentañ?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -3341,7 +3341,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Ha reiñ a c'hallit ur skouer?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -3358,7 +3358,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a lavarfe un den all?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt skouer a vank?"
     ]
@@ -4079,7 +4079,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?"
     ]
@@ -4096,7 +4096,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -4113,7 +4113,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -4130,7 +4130,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt eo ar c'hentañ pazenn?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -4147,7 +4147,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt eo ar c'hentañ pazenn?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -4164,7 +4164,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -4181,7 +4181,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt skouer a vank?"
     ]
@@ -4198,7 +4198,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -4215,7 +4215,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -4232,7 +4232,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv all a rankfe bezañ a-du?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -4249,7 +4249,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -4266,7 +4266,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv all a rankfe bezañ a-du?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -4283,7 +4283,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt eo ar c'hentañ pazenn?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -4300,7 +4300,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -4317,7 +4317,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -4334,7 +4334,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt skouer a vank?"
     ]
@@ -4351,7 +4351,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -4368,7 +4368,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -4385,7 +4385,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -4402,7 +4402,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -4419,7 +4419,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -4436,7 +4436,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a harp ho soñj?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -4453,7 +4453,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -4470,7 +4470,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt skouer a vank?"
     ]
@@ -4487,7 +4487,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a harp ho soñj?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -4504,7 +4504,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -4521,7 +4521,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -4538,7 +4538,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -4555,7 +4555,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -4572,7 +4572,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -4589,7 +4589,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt skouer a vank?"
     ]
@@ -4606,7 +4606,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -4623,7 +4623,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv all a rankfe bezañ a-du?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -4640,7 +4640,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -4657,7 +4657,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -4674,7 +4674,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -4691,7 +4691,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt skouer a vank?"
     ]
@@ -5027,7 +5027,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv all a rankfe bezañ a-du?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?"
     ]
@@ -5043,7 +5043,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -5059,7 +5059,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -5075,7 +5075,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -5091,7 +5091,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -5107,7 +5107,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -5123,7 +5123,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt skouer a vank?"
     ]
@@ -5139,7 +5139,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -5155,7 +5155,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -5171,7 +5171,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -5187,7 +5187,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -5203,7 +5203,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -5219,7 +5219,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -5235,7 +5235,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -5251,7 +5251,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a harp ho soñj?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -5267,7 +5267,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt skouer a vank?"
     ]
@@ -5283,7 +5283,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -5299,7 +5299,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a harp ho soñj?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -5315,7 +5315,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -5331,7 +5331,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a harp ho soñj?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -5347,7 +5347,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -5363,7 +5363,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -5379,7 +5379,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a harp ho soñj?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -5395,7 +5395,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt skouer a vank?"
     ]
@@ -5411,7 +5411,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -5428,7 +5428,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?"
     ]
@@ -5445,7 +5445,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -5462,7 +5462,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a harp ho soñj?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -5479,7 +5479,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -5496,7 +5496,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -5513,7 +5513,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a harp ho soñj?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -5530,7 +5530,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt skouer a vank?"
     ]
@@ -5547,7 +5547,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -5564,7 +5564,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -5581,7 +5581,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -5598,7 +5598,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv all a rankfe bezañ a-du?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -5615,7 +5615,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -5632,7 +5632,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -5649,7 +5649,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv all a rankfe bezañ a-du?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -5666,7 +5666,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -5683,7 +5683,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt skouer a vank?"
     ]
@@ -5700,7 +5700,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -5717,7 +5717,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -5734,7 +5734,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv all a rankfe bezañ a-du?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -5751,7 +5751,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -5768,7 +5768,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -5785,7 +5785,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -5802,7 +5802,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv all a rankfe bezañ a-du?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -5819,7 +5819,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt skouer a vank?"
     ]
@@ -5836,7 +5836,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -5853,7 +5853,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt eo ar c'hentañ pazenn?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -5870,7 +5870,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -5887,7 +5887,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -5904,7 +5904,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -5921,7 +5921,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -5938,7 +5938,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv all a rankfe bezañ a-du?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt skouer a vank?"
     ]
@@ -5955,7 +5955,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -5972,7 +5972,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -5989,7 +5989,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -6006,7 +6006,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -6023,7 +6023,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -6040,7 +6040,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt skouer a vank?"
     ]
@@ -6057,7 +6057,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -6074,7 +6074,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra a zo disheñvel e broioù all?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -6091,7 +6091,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -6108,7 +6108,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a harp ho soñj?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -6125,7 +6125,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Peseurt skouer a vank?"
     ]
@@ -6142,7 +6142,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt eo ar c'hentañ pazenn?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -6159,7 +6159,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -6176,7 +6176,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv all a rankfe bezañ a-du?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -6193,7 +6193,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Petra a cheñchfec'h da gentañ?",
       "Peseurt skouer a vank?"
     ]
@@ -6210,7 +6210,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra a cheñchfec'h da gentañ?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -6227,7 +6227,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra a cheñchfec'h da gentañ?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -6244,7 +6244,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a harp ho soñj?",
       "Petra a cheñchfec'h da gentañ?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -6261,7 +6261,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a harp ho soñj?",
       "Peseurt skouer a vank?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -6277,7 +6277,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -6597,7 +6597,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Piv all a rankfe bezañ a-du?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -6613,7 +6613,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -6629,7 +6629,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -6645,7 +6645,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -6661,7 +6661,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt skouer a vank?"
     ]
@@ -6677,7 +6677,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -6693,7 +6693,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -6709,7 +6709,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt munud a bouez ar muiañ, ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -6725,7 +6725,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -6741,7 +6741,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -6757,7 +6757,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt prouenn a harp ho soñj?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -6773,7 +6773,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt skouer a vank?"
     ]
@@ -6789,7 +6789,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Piv all a rankfe bezañ a-du?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -6805,7 +6805,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Penaos e c'hallfe-se levezoniñ strolladoù disheñvel?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -6821,7 +6821,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Penaos eo cheñchet gant an amzer?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -6837,7 +6837,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -6853,7 +6853,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -6869,7 +6869,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt prouenn a harp ho soñj?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt skouer a vank?"
     ]
@@ -6885,7 +6885,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -6901,7 +6901,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt prouenn a harp ho soñj?",
       "Petra a zo disheñvel e broioù all?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -6917,7 +6917,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Penaos eo cheñchet gant an amzer?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -6933,7 +6933,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Penaos e tisplegfec'h-se d'un den n'en deus biskoazh gwelet anezhañ?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -6949,7 +6949,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Piv all a rankfe bezañ a-du?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Peseurt skouer a vank?"
     ]
@@ -6965,7 +6965,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt arguzenn greñvañ a zo a-enep ho soñj?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -6981,7 +6981,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt prouenn a harp ho soñj?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -6997,7 +6997,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Petra a c'hallfe mont fall, ha penaos en em aozfec'h?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -7014,7 +7014,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?"
     ]
@@ -7031,7 +7031,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -7048,7 +7048,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -7065,7 +7065,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -7082,7 +7082,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a chom er-maez, ha perak?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -7099,7 +7099,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -7116,7 +7116,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt skouer a vank?"
     ]
@@ -7133,7 +7133,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -7150,7 +7150,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -7167,7 +7167,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt kemmoù a zo en ho kinnig?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -7184,7 +7184,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -7201,7 +7201,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a chom er-maez, ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -7218,7 +7218,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -7235,7 +7235,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -7252,7 +7252,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a verzfe ur savboent all?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -7269,7 +7269,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt skouer a vank?"
     ]
@@ -7286,7 +7286,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a chom er-maez, ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -7303,7 +7303,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a chom er-maez, ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -7320,7 +7320,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a chom er-maez, ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -7337,7 +7337,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a chom er-maez, ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -7354,7 +7354,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a chom er-maez, ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -7371,7 +7371,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -7388,7 +7388,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e vefec'h ar berzh?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -7405,7 +7405,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a verzfe ur savboent all?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt skouer a vank?"
     ]
@@ -7422,7 +7422,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -7439,7 +7439,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -7456,7 +7456,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e vefec'h ar berzh?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -7473,7 +7473,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -7490,7 +7490,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -7507,7 +7507,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e vefec'h ar berzh?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -7524,7 +7524,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt skouer a vank?"
     ]
@@ -7541,7 +7541,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a verzfe ur savboent all?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -7558,7 +7558,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a chom er-maez, ha perak?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -7575,7 +7575,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -7592,7 +7592,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e vefec'h ar berzh?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -7609,7 +7609,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -7626,7 +7626,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt skouer a vank?"
     ]
@@ -7643,7 +7643,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a verzfe ur savboent all?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -7660,7 +7660,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Petra a zo disheñvel e broioù all?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -7677,7 +7677,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -7694,7 +7694,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -7711,7 +7711,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e vefec'h ar berzh?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Peseurt skouer a vank?"
     ]
@@ -7728,7 +7728,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e vefec'h ar berzh?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -7745,7 +7745,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a verzfe ur savboent all?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -7762,7 +7762,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e vefec'h ar berzh?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -7779,7 +7779,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Petra a cheñchfec'h da gentañ?",
       "Peseurt skouer a vank?"
     ]
@@ -7796,7 +7796,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt kemmoù a zo en ho kinnig?",
       "Petra a cheñchfec'h da gentañ?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -7813,7 +7813,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Petra a cheñchfec'h da gentañ?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -8149,7 +8149,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt diskoulm a vefe pleustrek?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Petra a cheñchfec'h da gentañ?",
       "Peseurt skouer a vank?"
     ]
@@ -8165,7 +8165,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt diskoulm a vefe pleustrek?",
+      "Penaos e vefec'h ar berzh?",
       "Petra a cheñchfec'h da gentañ?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -8181,7 +8181,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt diskoulm a vefe pleustrek?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Petra a cheñchfec'h da gentañ?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -8197,7 +8197,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt diskoulm a vefe pleustrek?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Petra a cheñchfec'h da gentañ?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -8213,7 +8213,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt diskoulm a vefe pleustrek?",
+      "Petra a chom er-maez, ha perak?",
       "Peseurt skouer a vank?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -8229,7 +8229,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt diskoulm a vefe pleustrek?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Peseurt skouer a vank?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -8245,7 +8245,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt diskoulm a vefe pleustrek?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Peseurt skouer a vank?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -8261,7 +8261,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt diskoulm a vefe pleustrek?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Petra a zo etre an teorienn hag ar pemdez?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -8277,7 +8277,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt diskoulm a vefe pleustrek?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Petra a zo etre an teorienn hag ar pemdez?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -8293,7 +8293,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt diskoulm a vefe pleustrek?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Penaos e wiriefec'h ur soñj all?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -8309,7 +8309,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a cheñchfec'h da gentañ?",
+      "Peseurt kemmoù a zo en ho kinnig?",
       "Peseurt skouer a vank?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -8325,7 +8325,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a cheñchfec'h da gentañ?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Peseurt skouer a vank?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -8341,7 +8341,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a cheñchfec'h da gentañ?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Peseurt skouer a vank?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -8357,7 +8357,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a cheñchfec'h da gentañ?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Petra a zo etre an teorienn hag ar pemdez?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -8373,7 +8373,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a cheñchfec'h da gentañ?",
+      "Petra a verzfe ur savboent all?",
       "Petra a zo etre an teorienn hag ar pemdez?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -8389,7 +8389,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a cheñchfec'h da gentañ?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Penaos e wiriefec'h ur soñj all?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -8405,7 +8405,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt skouer a vank?",
+      "Petra a verzfe ur savboent all?",
       "Petra a zo etre an teorienn hag ar pemdez?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -8421,7 +8421,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt skouer a vank?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Petra a zo etre an teorienn hag ar pemdez?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -8437,7 +8437,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt skouer a vank?",
+      "Petra a verzfe ur savboent all?",
       "Penaos e wiriefec'h ur soñj all?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -8453,7 +8453,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a zo etre an teorienn hag ar pemdez?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Penaos e wiriefec'h ur soñj all?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -8469,7 +8469,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a chom er-maez, ha perak?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?"
     ]
@@ -8485,7 +8485,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a chom er-maez, ha perak?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -8501,7 +8501,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -8517,7 +8517,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -8533,7 +8533,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -8549,7 +8549,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt kemmoù a zo en ho kinnig?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -8566,7 +8566,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt kemmoù a zo en ho kinnig?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a c'hallfe nac'hañ ho savpoent?"
     ]
@@ -8583,7 +8583,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a verzfe ur savboent all?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -8600,7 +8600,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -8617,7 +8617,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a verzfe ur savboent all?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -8634,7 +8634,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e vefec'h ar berzh?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -8651,7 +8651,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -8668,7 +8668,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Peseurt skouer a vank?"
     ]
@@ -8685,7 +8685,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a chom er-maez, ha perak?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -8702,7 +8702,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt kemmoù a zo en ho kinnig?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -8719,7 +8719,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Petra eo an arguzenn greñvañ ha perak?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -8736,7 +8736,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a verzfe ur savboent all?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?"
     ]
@@ -8753,7 +8753,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -8770,7 +8770,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -8787,7 +8787,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -8804,7 +8804,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e vefec'h ar berzh?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -8821,7 +8821,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt skouer a vank?"
     ]
@@ -8838,7 +8838,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e vefec'h ar berzh?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -8855,7 +8855,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Penaos e vefec'h ar berzh?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -8872,7 +8872,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -8889,7 +8889,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -8906,7 +8906,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -8923,7 +8923,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -8940,7 +8940,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -8957,7 +8957,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt skouer a vank?"
     ]
@@ -8974,7 +8974,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -8991,7 +8991,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -9008,7 +9008,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -9025,7 +9025,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt kemmoù a zo en ho kinnig?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -9042,7 +9042,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -9059,7 +9059,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -9076,7 +9076,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt skouer a vank?"
     ]
@@ -9093,7 +9093,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -9110,7 +9110,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt kemmoù a zo en ho kinnig?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -9127,7 +9127,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -9144,7 +9144,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -9161,7 +9161,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -9178,7 +9178,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt skouer a vank?"
     ]
@@ -9195,7 +9195,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -9212,7 +9212,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Peseurt pezh a-bezh en deus savet ho soñj?",
+      "Petra a chom er-maez, ha perak?",
       "Petra a zo disheñvel e broioù all?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -9228,7 +9228,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Petra a verzfe ur savboent all?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Peseurt skouer a vank?"
     ]
@@ -9244,7 +9244,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -9260,7 +9260,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -9276,7 +9276,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Petra a c'hallfe nac'hañ ho savpoent?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -9292,7 +9292,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Petra a verzfe ur savboent all?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -9308,7 +9308,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -9324,7 +9324,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -9340,7 +9340,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -9356,7 +9356,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt skouer a vank?"
     ]
@@ -9372,7 +9372,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -9388,7 +9388,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Petra a verzfe ur savboent all?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -9404,7 +9404,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Petra a chom er-maez, ha perak?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -9420,7 +9420,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Petra a verzfe ur savboent all?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -9436,7 +9436,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -9452,7 +9452,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -9468,7 +9468,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Peseurt skouer a vank?"
     ]
@@ -9484,7 +9484,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -9500,7 +9500,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -9516,7 +9516,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Peseurt heuliadoù zo pouezus en hirdermen?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -9532,7 +9532,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -9548,7 +9548,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Penaos e vefec'h ar berzh?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -9564,7 +9564,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Petra a zo disheñvel e broioù all?",
       "Peseurt skouer a vank?"
     ]
@@ -9580,7 +9580,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -9596,7 +9596,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Petra a verzfe ur savboent all?",
       "Petra a zo disheñvel e broioù all?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -9612,7 +9612,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Petra a zo disheñvel e broioù all?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -9628,7 +9628,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Petra a verzfe ur savboent all?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -9644,7 +9644,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Petra a verzfe ur savboent all?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Peseurt skouer a vank?"
     ]
@@ -9660,7 +9660,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -9676,7 +9676,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -9692,7 +9692,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Peseurt diskoulm a vefe pleustrek?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -9708,7 +9708,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Petra a cheñchfec'h da gentañ?",
       "Peseurt skouer a vank?"
     ]
@@ -9724,7 +9724,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Petra a cheñchfec'h da gentañ?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -9740,7 +9740,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Piv a bae ar c'houst, ha piv a denn splet?",
       "Petra a cheñchfec'h da gentañ?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -9756,7 +9756,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt kemmoù a zo en ho kinnig?",
       "Petra a cheñchfec'h da gentañ?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -9772,7 +9772,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Peseurt skouer a vank?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -9788,7 +9788,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Peseurt rakger a stumm ho teskrivadur?",
       "Peseurt skouer a vank?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -9804,7 +9804,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Petra a chom er-maez, ha perak?",
       "Peseurt skouer a vank?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -9820,7 +9820,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Petra a chom er-maez, ha perak?",
       "Petra a zo etre an teorienn hag ar pemdez?",
       "Penaos e wiriefec'h ur soñj all?"
     ]
@@ -9836,7 +9836,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Petra a chom er-maez, ha perak?",
       "Petra a zo etre an teorienn hag ar pemdez?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -9852,7 +9852,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra eo an arguzenn greñvañ ha perak?",
+      "Petra a chom er-maez, ha perak?",
       "Penaos e wiriefec'h ur soñj all?",
       "Petra a rafe deoc'h cheñch ho soñj?"
     ]
@@ -9868,7 +9868,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt heuliadoù zo pouezus en hirdermen?"
     ]
@@ -9884,7 +9884,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt prouenn a cheñchfe ho soñj?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo disheñvel e broioù all?"
     ]
@@ -9900,7 +9900,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt heuliadoù ledanoc'h a zo?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt diskoulm a vefe pleustrek?"
     ]
@@ -9916,7 +9916,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt kemmoù a zo en ho kinnig?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a cheñchfec'h da gentañ?"
     ]
@@ -9932,7 +9932,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt kemmoù a zo en ho kinnig?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Peseurt skouer a vank?"
     ]
@@ -9948,7 +9948,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Petra a zo etre an teorienn hag ar pemdez?"
     ]
@@ -9964,7 +9964,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Petra a c'hallfe nac'hañ ho savpoent?",
+      "Peseurt enep-arguzenn greñvañ a zo d'ho savpoent?",
       "Penaos e tisplegfec'h an dra-se d'un deraouiad?",
       "Penaos e wiriefec'h ur soñj all?"
     ]

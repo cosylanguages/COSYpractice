@@ -1471,7 +1471,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Como o explicaria a alguém que nunca o viu?",
+      "Que prova apoia a sua opinião?",
       "Que detalhe importa mais, e porquê?",
       "Como mudou ao longo do tempo?"
     ]
@@ -2784,7 +2784,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Porque é importante para si?",
       "Qual é o argumento mais forte e porquê?",
       "O que poderia refutar a sua posição?"
     ]
@@ -2801,7 +2801,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Pode dar um exemplo?",
       "Qual é o argumento mais forte e porquê?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -2818,7 +2818,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Pode dar um exemplo?",
       "Qual é o argumento mais forte e porquê?",
       "Que consequências importam a longo prazo?"
     ]
@@ -2835,7 +2835,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Porque é importante para si?",
       "Qual é o argumento mais forte e porquê?",
       "O que é diferente noutros países?"
     ]
@@ -2852,7 +2852,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Pode acrescentar mais um detalhe?",
       "Qual é o argumento mais forte e porquê?",
       "Que solução seria praticável?"
     ]
@@ -2869,7 +2869,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que acontece a seguir?",
       "Qual é o argumento mais forte e porquê?",
       "O que mudaria primeiro?"
     ]
@@ -2886,7 +2886,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que diz primeiro?",
       "Qual é o argumento mais forte e porquê?",
       "Que exemplo falta?"
     ]
@@ -2903,7 +2903,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Porque é importante para si?",
       "Qual é o argumento mais forte e porquê?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -2920,7 +2920,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que acontece a seguir?",
       "Qual é o argumento mais forte e porquê?",
       "Como verificaria outra opinião?"
     ]
@@ -2937,7 +2937,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Pode dar um exemplo?",
       "Qual é o argumento mais forte e porquê?",
       "O que o faria mudar de ideias?"
     ]
@@ -2954,7 +2954,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Porque é importante para si?",
       "O que poderia refutar a sua posição?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -2971,7 +2971,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Porque pensa isso?",
       "O que poderia refutar a sua posição?",
       "Que consequências importam a longo prazo?"
     ]
@@ -2988,7 +2988,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Pode acrescentar mais um detalhe?",
       "O que poderia refutar a sua posição?",
       "O que é diferente noutros países?"
     ]
@@ -3005,7 +3005,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que diz primeiro?",
       "O que poderia refutar a sua posição?",
       "Que solução seria praticável?"
     ]
@@ -3022,7 +3022,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Porque pensa isso?",
       "O que poderia refutar a sua posição?",
       "O que mudaria primeiro?"
     ]
@@ -3039,7 +3039,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que faria se corresse mal?",
       "O que poderia refutar a sua posição?",
       "Que exemplo falta?"
     ]
@@ -3056,7 +3056,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que diz primeiro?",
       "O que poderia refutar a sua posição?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -3073,7 +3073,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Pode dar um exemplo?",
       "O que poderia refutar a sua posição?",
       "Como verificaria outra opinião?"
     ]
@@ -3090,7 +3090,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Porque é importante para si?",
       "O que poderia refutar a sua posição?",
       "O que o faria mudar de ideias?"
     ]
@@ -3107,7 +3107,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Pode acrescentar mais um detalhe?",
       "Como o explicaria a quem está a começar?",
       "Que consequências importam a longo prazo?"
     ]
@@ -3124,7 +3124,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que diria outra pessoa?",
       "Como o explicaria a quem está a começar?",
       "O que é diferente noutros países?"
     ]
@@ -3141,7 +3141,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Pode dar um exemplo?",
       "Como o explicaria a quem está a começar?",
       "Que solução seria praticável?"
     ]
@@ -3158,7 +3158,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que diria a seguir?",
       "Como o explicaria a quem está a começar?",
       "O que mudaria primeiro?"
     ]
@@ -3175,7 +3175,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que diz primeiro?",
       "Como o explicaria a quem está a começar?",
       "Que exemplo falta?"
     ]
@@ -3192,7 +3192,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que diz primeiro?",
       "Como o explicaria a quem está a começar?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -3209,7 +3209,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Pode dar um exemplo?",
       "Como o explicaria a quem está a começar?",
       "Como verificaria outra opinião?"
     ]
@@ -3226,7 +3226,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que diria outra pessoa?",
       "Como o explicaria a quem está a começar?",
       "O que o faria mudar de ideias?"
     ]
@@ -3243,7 +3243,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que diria outra pessoa?",
       "Que consequências importam a longo prazo?",
       "O que é diferente noutros países?"
     ]
@@ -3260,7 +3260,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Porque é importante para si?",
       "Que consequências importam a longo prazo?",
       "Que solução seria praticável?"
     ]
@@ -3277,7 +3277,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que diria outra pessoa?",
       "Que consequências importam a longo prazo?",
       "O que mudaria primeiro?"
     ]
@@ -3294,7 +3294,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Porque é importante para si?",
       "Que consequências importam a longo prazo?",
       "Que exemplo falta?"
     ]
@@ -3311,7 +3311,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que diria a seguir?",
       "Que consequências importam a longo prazo?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -3328,7 +3328,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Porque é importante para si?",
       "Que consequências importam a longo prazo?",
       "Como verificaria outra opinião?"
     ]
@@ -3345,7 +3345,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Pode dar um exemplo?",
       "Que consequências importam a longo prazo?",
       "O que o faria mudar de ideias?"
     ]
@@ -3362,7 +3362,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que faria se corresse mal?",
       "O que é diferente noutros países?",
       "Que solução seria praticável?"
     ]
@@ -3379,7 +3379,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Pode dar um exemplo?",
       "O que é diferente noutros países?",
       "O que mudaria primeiro?"
     ]
@@ -3396,7 +3396,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que faria se corresse mal?",
       "O que é diferente noutros países?",
       "Que exemplo falta?"
     ]
@@ -4101,7 +4101,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mudou ao longo do tempo?",
       "Qual é o argumento mais forte e porquê?",
       "O que poderia refutar a sua posição?"
     ]
@@ -4118,7 +4118,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Qual é o argumento mais forte e porquê?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -4135,7 +4135,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Qual é o argumento mais forte e porquê?",
       "Que consequências importam a longo prazo?"
     ]
@@ -4152,7 +4152,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que poderia correr mal, e como se prepararia?",
       "Qual é o argumento mais forte e porquê?",
       "O que é diferente noutros países?"
     ]
@@ -4169,7 +4169,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o primeiro passo?",
       "Qual é o argumento mais forte e porquê?",
       "Que solução seria praticável?"
     ]
@@ -4186,7 +4186,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "Qual é o argumento mais forte e porquê?",
       "O que mudaria primeiro?"
     ]
@@ -4203,7 +4203,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Qual é o argumento mais forte e porquê?",
       "Que exemplo falta?"
     ]
@@ -4220,7 +4220,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que poderia correr mal, e como se prepararia?",
       "Qual é o argumento mais forte e porquê?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -4237,7 +4237,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem mais tem de concordar?",
       "Qual é o argumento mais forte e porquê?",
       "Como verificaria outra opinião?"
     ]
@@ -4254,7 +4254,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Qual é o argumento mais forte e porquê?",
       "O que o faria mudar de ideias?"
     ]
@@ -4271,7 +4271,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "O que poderia refutar a sua posição?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -4288,7 +4288,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mudou ao longo do tempo?",
       "O que poderia refutar a sua posição?",
       "Que consequências importam a longo prazo?"
     ]
@@ -4305,7 +4305,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "O que poderia refutar a sua posição?",
       "O que é diferente noutros países?"
     ]
@@ -4322,7 +4322,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "O que poderia refutar a sua posição?",
       "Que solução seria praticável?"
     ]
@@ -4339,7 +4339,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que detalhe importa mais, e porquê?",
       "O que poderia refutar a sua posição?",
       "O que mudaria primeiro?"
     ]
@@ -4356,7 +4356,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem mais tem de concordar?",
       "O que poderia refutar a sua posição?",
       "Que exemplo falta?"
     ]
@@ -4373,7 +4373,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "O que poderia refutar a sua posição?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -4390,7 +4390,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o primeiro passo?",
       "O que poderia refutar a sua posição?",
       "Como verificaria outra opinião?"
     ]
@@ -4407,7 +4407,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "O que poderia refutar a sua posição?",
       "O que o faria mudar de ideias?"
     ]
@@ -4424,7 +4424,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que detalhe importa mais, e porquê?",
       "Como o explicaria a quem está a começar?",
       "Que consequências importam a longo prazo?"
     ]
@@ -4441,7 +4441,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "Como o explicaria a quem está a começar?",
       "O que é diferente noutros países?"
     ]
@@ -4458,7 +4458,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que poderia correr mal, e como se prepararia?",
       "Como o explicaria a quem está a começar?",
       "Que solução seria praticável?"
     ]
@@ -4475,7 +4475,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que detalhe importa mais, e porquê?",
       "Como o explicaria a quem está a começar?",
       "O que mudaria primeiro?"
     ]
@@ -4492,7 +4492,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "Como o explicaria a quem está a começar?",
       "Que exemplo falta?"
     ]
@@ -4509,7 +4509,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mudou ao longo do tempo?",
       "Como o explicaria a quem está a começar?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -4526,7 +4526,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem mais tem de concordar?",
       "Como o explicaria a quem está a começar?",
       "Como verificaria outra opinião?"
     ]
@@ -4543,7 +4543,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que poderia correr mal, e como se prepararia?",
       "Como o explicaria a quem está a começar?",
       "O que o faria mudar de ideias?"
     ]
@@ -4560,7 +4560,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem mais tem de concordar?",
       "Que consequências importam a longo prazo?",
       "O que é diferente noutros países?"
     ]
@@ -4577,7 +4577,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "Que consequências importam a longo prazo?",
       "Que solução seria praticável?"
     ]
@@ -4594,7 +4594,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Que consequências importam a longo prazo?",
       "O que mudaria primeiro?"
     ]
@@ -4611,7 +4611,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "Que consequências importam a longo prazo?",
       "Que exemplo falta?"
     ]
@@ -4628,7 +4628,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que detalhe importa mais, e porquê?",
       "Que consequências importam a longo prazo?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -4645,7 +4645,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "Que consequências importam a longo prazo?",
       "Como verificaria outra opinião?"
     ]
@@ -4662,7 +4662,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "Que consequências importam a longo prazo?",
       "O que o faria mudar de ideias?"
     ]
@@ -4679,7 +4679,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "O que é diferente noutros países?",
       "Que solução seria praticável?"
     ]
@@ -4696,7 +4696,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mudou ao longo do tempo?",
       "O que é diferente noutros países?",
       "O que mudaria primeiro?"
     ]
@@ -4713,7 +4713,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "O que é diferente noutros países?",
       "Que exemplo falta?"
     ]
@@ -4730,7 +4730,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "O que é diferente noutros países?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -4747,7 +4747,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que poderia correr mal, e como se prepararia?",
       "O que é diferente noutros países?",
       "Como verificaria outra opinião?"
     ]
@@ -4764,7 +4764,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "O que é diferente noutros países?",
       "O que o faria mudar de ideias?"
     ]
@@ -4781,7 +4781,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "Que solução seria praticável?",
       "O que mudaria primeiro?"
     ]
@@ -4798,7 +4798,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem mais tem de concordar?",
       "Que solução seria praticável?",
       "Que exemplo falta?"
     ]
@@ -4815,7 +4815,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "Que solução seria praticável?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -4832,7 +4832,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mudou ao longo do tempo?",
       "Que solução seria praticável?",
       "Como verificaria outra opinião?"
     ]
@@ -4849,7 +4849,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que poderia correr mal, e como se prepararia?",
       "Que solução seria praticável?",
       "O que o faria mudar de ideias?"
     ]
@@ -4866,7 +4866,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "O que mudaria primeiro?",
       "Que exemplo falta?"
     ]
@@ -4883,7 +4883,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o primeiro passo?",
       "O que mudaria primeiro?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -5219,7 +5219,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "Qual é o argumento mais forte e porquê?",
       "O que poderia refutar a sua posição?"
     ]
@@ -5235,7 +5235,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que poderia correr mal, e como se prepararia?",
       "Qual é o argumento mais forte e porquê?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -5251,7 +5251,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "Qual é o argumento mais forte e porquê?",
       "Que consequências importam a longo prazo?"
     ]
@@ -5267,7 +5267,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "Qual é o argumento mais forte e porquê?",
       "O que é diferente noutros países?"
     ]
@@ -5283,7 +5283,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que detalhe importa mais, e porquê?",
       "Qual é o argumento mais forte e porquê?",
       "Que solução seria praticável?"
     ]
@@ -5299,7 +5299,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "Qual é o argumento mais forte e porquê?",
       "O que mudaria primeiro?"
     ]
@@ -5315,7 +5315,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "Qual é o argumento mais forte e porquê?",
       "Que exemplo falta?"
     ]
@@ -5331,7 +5331,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "Qual é o argumento mais forte e porquê?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -5347,7 +5347,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "Qual é o argumento mais forte e porquê?",
       "Como verificaria outra opinião?"
     ]
@@ -5363,7 +5363,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "Qual é o argumento mais forte e porquê?",
       "O que o faria mudar de ideias?"
     ]
@@ -5379,7 +5379,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "O que poderia refutar a sua posição?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -5395,7 +5395,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "O que poderia refutar a sua posição?",
       "Que consequências importam a longo prazo?"
     ]
@@ -5411,7 +5411,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "O que poderia refutar a sua posição?",
       "O que é diferente noutros países?"
     ]
@@ -5427,7 +5427,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "O que poderia refutar a sua posição?",
       "Que solução seria praticável?"
     ]
@@ -5443,7 +5443,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "O que poderia refutar a sua posição?",
       "O que mudaria primeiro?"
     ]
@@ -5459,7 +5459,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "O que poderia refutar a sua posição?",
       "Que exemplo falta?"
     ]
@@ -5475,7 +5475,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "O que poderia refutar a sua posição?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -5491,7 +5491,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "O que poderia refutar a sua posição?",
       "Como verificaria outra opinião?"
     ]
@@ -5507,7 +5507,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "O que poderia refutar a sua posição?",
       "O que o faria mudar de ideias?"
     ]
@@ -5523,7 +5523,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mudou ao longo do tempo?",
       "Como o explicaria a quem está a começar?",
       "Que consequências importam a longo prazo?"
     ]
@@ -5539,7 +5539,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Como o explicaria a quem está a começar?",
       "O que é diferente noutros países?"
     ]
@@ -5555,7 +5555,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mudou ao longo do tempo?",
       "Como o explicaria a quem está a começar?",
       "Que solução seria praticável?"
     ]
@@ -5571,7 +5571,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem mais tem de concordar?",
       "Como o explicaria a quem está a começar?",
       "O que mudaria primeiro?"
     ]
@@ -5587,7 +5587,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que poderia correr mal, e como se prepararia?",
       "Como o explicaria a quem está a começar?",
       "Que exemplo falta?"
     ]
@@ -5603,7 +5603,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Como o explicaria a quem está a começar?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -5620,7 +5620,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que detalhe importa mais, e porquê?",
       "Qual é o argumento mais forte e porquê?",
       "O que poderia refutar a sua posição?"
     ]
@@ -5637,7 +5637,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem mais tem de concordar?",
       "Qual é o argumento mais forte e porquê?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -5654,7 +5654,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que detalhe importa mais, e porquê?",
       "Qual é o argumento mais forte e porquê?",
       "Que consequências importam a longo prazo?"
     ]
@@ -5671,7 +5671,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o primeiro passo?",
       "Qual é o argumento mais forte e porquê?",
       "O que é diferente noutros países?"
     ]
@@ -5688,7 +5688,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Qual é o argumento mais forte e porquê?",
       "Que solução seria praticável?"
     ]
@@ -5705,7 +5705,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que poderia correr mal, e como se prepararia?",
       "Qual é o argumento mais forte e porquê?",
       "O que mudaria primeiro?"
     ]
@@ -5722,7 +5722,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mudou ao longo do tempo?",
       "Qual é o argumento mais forte e porquê?",
       "Que exemplo falta?"
     ]
@@ -5739,7 +5739,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem mais tem de concordar?",
       "Qual é o argumento mais forte e porquê?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -5756,7 +5756,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Qual é o argumento mais forte e porquê?",
       "Como verificaria outra opinião?"
     ]
@@ -5773,7 +5773,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "Qual é o argumento mais forte e porquê?",
       "O que o faria mudar de ideias?"
     ]
@@ -5790,7 +5790,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o primeiro passo?",
       "O que poderia refutar a sua posição?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -5807,7 +5807,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que detalhe importa mais, e porquê?",
       "O que poderia refutar a sua posição?",
       "Que consequências importam a longo prazo?"
     ]
@@ -5824,7 +5824,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mudou ao longo do tempo?",
       "O que poderia refutar a sua posição?",
       "O que é diferente noutros países?"
     ]
@@ -5841,7 +5841,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "O que poderia refutar a sua posição?",
       "Que solução seria praticável?"
     ]
@@ -5858,7 +5858,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem mais tem de concordar?",
       "O que poderia refutar a sua posição?",
       "O que mudaria primeiro?"
     ]
@@ -5875,7 +5875,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que poderia correr mal, e como se prepararia?",
       "O que poderia refutar a sua posição?",
       "Que exemplo falta?"
     ]
@@ -5892,7 +5892,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que detalhe importa mais, e porquê?",
       "O que poderia refutar a sua posição?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -5909,7 +5909,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mudou ao longo do tempo?",
       "O que poderia refutar a sua posição?",
       "Como verificaria outra opinião?"
     ]
@@ -5926,7 +5926,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "O que poderia refutar a sua posição?",
       "O que o faria mudar de ideias?"
     ]
@@ -5943,7 +5943,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem mais tem de concordar?",
       "Como o explicaria a quem está a começar?",
       "Que consequências importam a longo prazo?"
     ]
@@ -5960,7 +5960,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem mais tem de concordar?",
       "Como o explicaria a quem está a começar?",
       "O que é diferente noutros países?"
     ]
@@ -5977,7 +5977,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que detalhe importa mais, e porquê?",
       "Como o explicaria a quem está a começar?",
       "Que solução seria praticável?"
     ]
@@ -5994,7 +5994,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "Como o explicaria a quem está a começar?",
       "O que mudaria primeiro?"
     ]
@@ -6011,7 +6011,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova apoia a sua opinião?",
       "Como o explicaria a quem está a começar?",
       "Que exemplo falta?"
     ]
@@ -6028,7 +6028,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "Como o explicaria a quem está a começar?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -6045,7 +6045,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "Como o explicaria a quem está a começar?",
       "Como verificaria outra opinião?"
     ]
@@ -6062,7 +6062,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "Como o explicaria a quem está a começar?",
       "O que o faria mudar de ideias?"
     ]
@@ -6079,7 +6079,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Que consequências importam a longo prazo?",
       "O que é diferente noutros países?"
     ]
@@ -6096,7 +6096,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mudou ao longo do tempo?",
       "Que consequências importam a longo prazo?",
       "Que solução seria praticável?"
     ]
@@ -6113,7 +6113,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "Que consequências importam a longo prazo?",
       "O que mudaria primeiro?"
     ]
@@ -6130,7 +6130,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "Que consequências importam a longo prazo?",
       "Que exemplo falta?"
     ]
@@ -6147,7 +6147,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o primeiro passo?",
       "Que consequências importam a longo prazo?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -6164,7 +6164,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Que consequências importam a longo prazo?",
       "Como verificaria outra opinião?"
     ]
@@ -6181,7 +6181,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que poderia correr mal, e como se prepararia?",
       "Que consequências importam a longo prazo?",
       "O que o faria mudar de ideias?"
     ]
@@ -6198,7 +6198,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como poderia afetar grupos diferentes?",
       "O que é diferente noutros países?",
       "Que solução seria praticável?"
     ]
@@ -6215,7 +6215,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o primeiro passo?",
       "O que é diferente noutros países?",
       "O que mudaria primeiro?"
     ]
@@ -6232,7 +6232,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que poderia correr mal, e como se prepararia?",
       "O que é diferente noutros países?",
       "Que exemplo falta?"
     ]
@@ -6249,7 +6249,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como o explicaria a alguém que nunca o viu?",
       "O que é diferente noutros países?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -6266,7 +6266,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mudou ao longo do tempo?",
       "O que é diferente noutros países?",
       "Como verificaria outra opinião?"
     ]
@@ -6283,7 +6283,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem mais tem de concordar?",
       "O que é diferente noutros países?",
       "O que o faria mudar de ideias?"
     ]
@@ -6299,7 +6299,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Que prova apoia a sua opinião?",
       "O que é diferente noutros países?",
       "O que mudaria primeiro?"
     ]
@@ -6619,7 +6619,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "O que poderia correr mal, e como se prepararia?",
       "Como o explicaria a quem está a começar?",
       "Que consequências importam a longo prazo?"
     ]
@@ -6635,7 +6635,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Qual é o primeiro passo?",
       "Como o explicaria a quem está a começar?",
       "O que é diferente noutros países?"
     ]
@@ -6651,7 +6651,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Como o explicaria a quem está a começar?",
       "Que solução seria praticável?"
     ]
@@ -6667,7 +6667,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Como o explicaria a alguém que nunca o viu?",
       "Como o explicaria a quem está a começar?",
       "O que mudaria primeiro?"
     ]
@@ -6683,7 +6683,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Como o explicaria a quem está a começar?",
       "Que exemplo falta?"
     ]
@@ -6699,7 +6699,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Que detalhe importa mais, e porquê?",
       "Como o explicaria a quem está a começar?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -6715,7 +6715,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Que prova apoia a sua opinião?",
       "Como o explicaria a quem está a começar?",
       "Como verificaria outra opinião?"
     ]
@@ -6731,7 +6731,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Como o explicaria a quem está a começar?",
       "O que o faria mudar de ideias?"
     ]
@@ -6747,7 +6747,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Que detalhe importa mais, e porquê?",
       "Que consequências importam a longo prazo?",
       "O que é diferente noutros países?"
     ]
@@ -6763,7 +6763,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Que consequências importam a longo prazo?",
       "Que solução seria praticável?"
     ]
@@ -6779,7 +6779,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "O que poderia correr mal, e como se prepararia?",
       "Que consequências importam a longo prazo?",
       "O que mudaria primeiro?"
     ]
@@ -6795,7 +6795,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "Que consequências importam a longo prazo?",
       "Que exemplo falta?"
     ]
@@ -6811,7 +6811,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "O que poderia correr mal, e como se prepararia?",
       "Que consequências importam a longo prazo?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -6827,7 +6827,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Que prova apoia a sua opinião?",
       "Que consequências importam a longo prazo?",
       "Como verificaria outra opinião?"
     ]
@@ -6843,7 +6843,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Como mudou ao longo do tempo?",
       "Que consequências importam a longo prazo?",
       "O que o faria mudar de ideias?"
     ]
@@ -6859,7 +6859,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Como o explicaria a alguém que nunca o viu?",
       "O que é diferente noutros países?",
       "Que solução seria praticável?"
     ]
@@ -6875,7 +6875,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "O que é diferente noutros países?",
       "O que mudaria primeiro?"
     ]
@@ -6891,7 +6891,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Que prova apoia a sua opinião?",
       "O que é diferente noutros países?",
       "Que exemplo falta?"
     ]
@@ -6907,7 +6907,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Que prova apoia a sua opinião?",
       "O que é diferente noutros países?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -6923,7 +6923,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "O que é diferente noutros países?",
       "Como verificaria outra opinião?"
     ]
@@ -6939,7 +6939,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Qual é o argumento mais forte contra a sua opinião?",
       "O que é diferente noutros países?",
       "O que o faria mudar de ideias?"
     ]
@@ -6955,7 +6955,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Como mudou ao longo do tempo?",
       "Que solução seria praticável?",
       "O que mudaria primeiro?"
     ]
@@ -6971,7 +6971,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Como poderia afetar grupos diferentes?",
       "Que solução seria praticável?",
       "Que exemplo falta?"
     ]
@@ -6987,7 +6987,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Qual é o primeiro passo?",
       "Que solução seria praticável?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -7003,7 +7003,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Como poderia afetar grupos diferentes?",
       "Que solução seria praticável?",
       "Como verificaria outra opinião?"
     ]
@@ -7019,7 +7019,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Quem mais tem de concordar?",
       "Que solução seria praticável?",
       "O que o faria mudar de ideias?"
     ]
@@ -7036,7 +7036,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem suporta o custo, e quem beneficia?",
       "Qual é o argumento mais forte e porquê?",
       "O que poderia refutar a sua posição?"
     ]
@@ -7053,7 +7053,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "Qual é o argumento mais forte e porquê?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -7070,7 +7070,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Qual é o argumento mais forte e porquê?",
       "Que consequências importam a longo prazo?"
     ]
@@ -7087,7 +7087,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que compromissos implica a sua proposta?",
       "Qual é o argumento mais forte e porquê?",
       "O que é diferente noutros países?"
     ]
@@ -7104,7 +7104,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que pressuposto orienta a sua descrição?",
       "Qual é o argumento mais forte e porquê?",
       "Que solução seria praticável?"
     ]
@@ -7121,7 +7121,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Qual é o argumento mais forte e porquê?",
       "O que mudaria primeiro?"
     ]
@@ -7138,7 +7138,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "Qual é o argumento mais forte e porquê?",
       "Que exemplo falta?"
     ]
@@ -7155,7 +7155,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que fica de fora, e porquê?",
       "Qual é o argumento mais forte e porquê?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -7172,7 +7172,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quais são as implicações mais amplas?",
       "Qual é o argumento mais forte e porquê?",
       "Como verificaria outra opinião?"
     ]
@@ -7189,7 +7189,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que pressuposto orienta a sua descrição?",
       "Qual é o argumento mais forte e porquê?",
       "O que o faria mudar de ideias?"
     ]
@@ -7206,7 +7206,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "O que poderia refutar a sua posição?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -7223,7 +7223,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que pressuposto orienta a sua descrição?",
       "O que poderia refutar a sua posição?",
       "Que consequências importam a longo prazo?"
     ]
@@ -7240,7 +7240,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que compromissos implica a sua proposta?",
       "O que poderia refutar a sua posição?",
       "O que é diferente noutros países?"
     ]
@@ -7257,7 +7257,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "O que poderia refutar a sua posição?",
       "Que solução seria praticável?"
     ]
@@ -7274,7 +7274,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que notaria uma perspetiva diferente?",
       "O que poderia refutar a sua posição?",
       "O que mudaria primeiro?"
     ]
@@ -7291,7 +7291,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que fica de fora, e porquê?",
       "O que poderia refutar a sua posição?",
       "Que exemplo falta?"
     ]
@@ -7308,7 +7308,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "O que poderia refutar a sua posição?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -7325,7 +7325,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "O que poderia refutar a sua posição?",
       "Como verificaria outra opinião?"
     ]
@@ -7342,7 +7342,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "O que poderia refutar a sua posição?",
       "O que o faria mudar de ideias?"
     ]
@@ -7359,7 +7359,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que fica de fora, e porquê?",
       "Como o explicaria a quem está a começar?",
       "Que consequências importam a longo prazo?"
     ]
@@ -7376,7 +7376,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que notaria uma perspetiva diferente?",
       "Como o explicaria a quem está a começar?",
       "O que é diferente noutros países?"
     ]
@@ -7393,7 +7393,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quais são as implicações mais amplas?",
       "Como o explicaria a quem está a começar?",
       "Que solução seria praticável?"
     ]
@@ -7410,7 +7410,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem suporta o custo, e quem beneficia?",
       "Como o explicaria a quem está a começar?",
       "O que mudaria primeiro?"
     ]
@@ -7427,7 +7427,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que compromissos implica a sua proposta?",
       "Como o explicaria a quem está a começar?",
       "Que exemplo falta?"
     ]
@@ -7444,7 +7444,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que notaria uma perspetiva diferente?",
       "Como o explicaria a quem está a começar?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -7461,7 +7461,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que notaria uma perspetiva diferente?",
       "Como o explicaria a quem está a começar?",
       "Como verificaria outra opinião?"
     ]
@@ -7478,7 +7478,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "Como o explicaria a quem está a começar?",
       "O que o faria mudar de ideias?"
     ]
@@ -7495,7 +7495,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem suporta o custo, e quem beneficia?",
       "Que consequências importam a longo prazo?",
       "O que é diferente noutros países?"
     ]
@@ -7512,7 +7512,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quais são as implicações mais amplas?",
       "Que consequências importam a longo prazo?",
       "Que solução seria praticável?"
     ]
@@ -7529,7 +7529,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que notaria uma perspetiva diferente?",
       "Que consequências importam a longo prazo?",
       "O que mudaria primeiro?"
     ]
@@ -7546,7 +7546,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Que consequências importam a longo prazo?",
       "Que exemplo falta?"
     ]
@@ -7563,7 +7563,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que notaria uma perspetiva diferente?",
       "Que consequências importam a longo prazo?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -7580,7 +7580,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "Que consequências importam a longo prazo?",
       "Como verificaria outra opinião?"
     ]
@@ -7597,7 +7597,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "Que consequências importam a longo prazo?",
       "O que o faria mudar de ideias?"
     ]
@@ -7614,7 +7614,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "O que é diferente noutros países?",
       "Que solução seria praticável?"
     ]
@@ -7631,7 +7631,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "O que é diferente noutros países?",
       "O que mudaria primeiro?"
     ]
@@ -7648,7 +7648,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "O que é diferente noutros países?",
       "Que exemplo falta?"
     ]
@@ -7665,7 +7665,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quais são as implicações mais amplas?",
       "O que é diferente noutros países?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -7682,7 +7682,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem suporta o custo, e quem beneficia?",
       "O que é diferente noutros países?",
       "Como verificaria outra opinião?"
     ]
@@ -7699,7 +7699,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "O que é diferente noutros países?",
       "O que o faria mudar de ideias?"
     ]
@@ -7716,7 +7716,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quais são as implicações mais amplas?",
       "Que solução seria praticável?",
       "O que mudaria primeiro?"
     ]
@@ -8052,7 +8052,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que solução seria praticável?",
+      "Que prova o faria mudar de opinião?",
       "O que mudaria primeiro?",
       "Que exemplo falta?"
     ]
@@ -8068,7 +8068,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que solução seria praticável?",
+      "Como mediria o sucesso?",
       "O que mudaria primeiro?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -8084,7 +8084,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que solução seria praticável?",
+      "O que notaria uma perspetiva diferente?",
       "O que mudaria primeiro?",
       "Como verificaria outra opinião?"
     ]
@@ -8100,7 +8100,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que solução seria praticável?",
+      "Que pressuposto orienta a sua descrição?",
       "O que mudaria primeiro?",
       "O que o faria mudar de ideias?"
     ]
@@ -8116,7 +8116,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que solução seria praticável?",
+      "Que pressuposto orienta a sua descrição?",
       "Que exemplo falta?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -8132,7 +8132,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que solução seria praticável?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Que exemplo falta?",
       "Como verificaria outra opinião?"
     ]
@@ -8148,7 +8148,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que solução seria praticável?",
+      "Quais são as implicações mais amplas?",
       "Que exemplo falta?",
       "O que o faria mudar de ideias?"
     ]
@@ -8164,7 +8164,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que solução seria praticável?",
+      "Que prova o faria mudar de opinião?",
       "Qual é a diferença entre a teoria e o dia a dia?",
       "Como verificaria outra opinião?"
     ]
@@ -8180,7 +8180,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que solução seria praticável?",
+      "Quais são as implicações mais amplas?",
       "Qual é a diferença entre a teoria e o dia a dia?",
       "O que o faria mudar de ideias?"
     ]
@@ -8196,7 +8196,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que solução seria praticável?",
+      "O que fica de fora, e porquê?",
       "Como verificaria outra opinião?",
       "O que o faria mudar de ideias?"
     ]
@@ -8212,7 +8212,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que mudaria primeiro?",
+      "Que compromissos implica a sua proposta?",
       "Que exemplo falta?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -8228,7 +8228,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que mudaria primeiro?",
+      "Como mediria o sucesso?",
       "Que exemplo falta?",
       "Como verificaria outra opinião?"
     ]
@@ -8244,7 +8244,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que mudaria primeiro?",
+      "Quem suporta o custo, e quem beneficia?",
       "Que exemplo falta?",
       "O que o faria mudar de ideias?"
     ]
@@ -8260,7 +8260,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que mudaria primeiro?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Qual é a diferença entre a teoria e o dia a dia?",
       "Como verificaria outra opinião?"
     ]
@@ -8276,7 +8276,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que mudaria primeiro?",
+      "Que prova o faria mudar de opinião?",
       "Qual é a diferença entre a teoria e o dia a dia?",
       "O que o faria mudar de ideias?"
     ]
@@ -8292,7 +8292,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que mudaria primeiro?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Como verificaria outra opinião?",
       "O que o faria mudar de ideias?"
     ]
@@ -8308,7 +8308,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que exemplo falta?",
+      "O que fica de fora, e porquê?",
       "Qual é a diferença entre a teoria e o dia a dia?",
       "Como verificaria outra opinião?"
     ]
@@ -8324,7 +8324,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que exemplo falta?",
+      "O que fica de fora, e porquê?",
       "Qual é a diferença entre a teoria e o dia a dia?",
       "O que o faria mudar de ideias?"
     ]
@@ -8340,7 +8340,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que exemplo falta?",
+      "Que prova o faria mudar de opinião?",
       "Como verificaria outra opinião?",
       "O que o faria mudar de ideias?"
     ]
@@ -8356,7 +8356,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é a diferença entre a teoria e o dia a dia?",
+      "Quais são as implicações mais amplas?",
       "Como verificaria outra opinião?",
       "O que o faria mudar de ideias?"
     ]
@@ -8372,7 +8372,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Qual é o argumento mais forte e porquê?",
       "O que poderia refutar a sua posição?"
     ]
@@ -8388,7 +8388,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que pressuposto orienta a sua descrição?",
       "Qual é o argumento mais forte e porquê?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -8404,7 +8404,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "Qual é o argumento mais forte e porquê?",
       "Que consequências importam a longo prazo?"
     ]
@@ -8420,7 +8420,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Qual é o argumento mais forte e porquê?",
       "O que é diferente noutros países?"
     ]
@@ -8436,7 +8436,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que compromissos implica a sua proposta?",
       "Qual é o argumento mais forte e porquê?",
       "Que solução seria praticável?"
     ]
@@ -8452,7 +8452,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "Qual é o argumento mais forte e porquê?",
       "O que mudaria primeiro?"
     ]
@@ -8469,7 +8469,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que pressuposto orienta a sua descrição?",
       "Qual é o argumento mais forte e porquê?",
       "O que poderia refutar a sua posição?"
     ]
@@ -8486,7 +8486,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "Qual é o argumento mais forte e porquê?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -8503,7 +8503,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "Qual é o argumento mais forte e porquê?",
       "Que consequências importam a longo prazo?"
     ]
@@ -8520,7 +8520,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que pressuposto orienta a sua descrição?",
       "Qual é o argumento mais forte e porquê?",
       "O que é diferente noutros países?"
     ]
@@ -8537,7 +8537,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem suporta o custo, e quem beneficia?",
       "Qual é o argumento mais forte e porquê?",
       "Que solução seria praticável?"
     ]
@@ -8554,7 +8554,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quais são as implicações mais amplas?",
       "Qual é o argumento mais forte e porquê?",
       "O que mudaria primeiro?"
     ]
@@ -8571,7 +8571,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem suporta o custo, e quem beneficia?",
       "Qual é o argumento mais forte e porquê?",
       "Que exemplo falta?"
     ]
@@ -8588,7 +8588,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que notaria uma perspetiva diferente?",
       "Qual é o argumento mais forte e porquê?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -8605,7 +8605,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que pressuposto orienta a sua descrição?",
       "Qual é o argumento mais forte e porquê?",
       "Como verificaria outra opinião?"
     ]
@@ -8622,7 +8622,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que compromissos implica a sua proposta?",
       "Qual é o argumento mais forte e porquê?",
       "O que o faria mudar de ideias?"
     ]
@@ -8639,7 +8639,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que fica de fora, e porquê?",
       "O que poderia refutar a sua posição?",
       "Como o explicaria a quem está a começar?"
     ]
@@ -8656,7 +8656,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "O que poderia refutar a sua posição?",
       "Que consequências importam a longo prazo?"
     ]
@@ -8673,7 +8673,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "O que poderia refutar a sua posição?",
       "O que é diferente noutros países?"
     ]
@@ -8690,7 +8690,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que fica de fora, e porquê?",
       "O que poderia refutar a sua posição?",
       "Que solução seria praticável?"
     ]
@@ -8707,7 +8707,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "O que poderia refutar a sua posição?",
       "O que mudaria primeiro?"
     ]
@@ -8724,7 +8724,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "O que poderia refutar a sua posição?",
       "Que exemplo falta?"
     ]
@@ -8741,7 +8741,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "O que poderia refutar a sua posição?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -8758,7 +8758,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem suporta o custo, e quem beneficia?",
       "O que poderia refutar a sua posição?",
       "Como verificaria outra opinião?"
     ]
@@ -8775,7 +8775,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quem suporta o custo, e quem beneficia?",
       "O que poderia refutar a sua posição?",
       "O que o faria mudar de ideias?"
     ]
@@ -8792,7 +8792,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Como o explicaria a quem está a começar?",
       "Que consequências importam a longo prazo?"
     ]
@@ -8809,7 +8809,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Como o explicaria a quem está a começar?",
       "O que é diferente noutros países?"
     ]
@@ -8826,7 +8826,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que notaria uma perspetiva diferente?",
       "Como o explicaria a quem está a começar?",
       "Que solução seria praticável?"
     ]
@@ -8843,7 +8843,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quais são as implicações mais amplas?",
       "Como o explicaria a quem está a começar?",
       "O que mudaria primeiro?"
     ]
@@ -8860,7 +8860,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "Como o explicaria a quem está a começar?",
       "Que exemplo falta?"
     ]
@@ -8877,7 +8877,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quais são as implicações mais amplas?",
       "Como o explicaria a quem está a começar?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -8894,7 +8894,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que pressuposto orienta a sua descrição?",
       "Como o explicaria a quem está a começar?",
       "Como verificaria outra opinião?"
     ]
@@ -8911,7 +8911,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que notaria uma perspetiva diferente?",
       "Como o explicaria a quem está a começar?",
       "O que o faria mudar de ideias?"
     ]
@@ -8928,7 +8928,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que fica de fora, e porquê?",
       "Que consequências importam a longo prazo?",
       "O que é diferente noutros países?"
     ]
@@ -8945,7 +8945,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "Que consequências importam a longo prazo?",
       "Que solução seria praticável?"
     ]
@@ -8962,7 +8962,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que fica de fora, e porquê?",
       "Que consequências importam a longo prazo?",
       "O que mudaria primeiro?"
     ]
@@ -8979,7 +8979,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Quais são as implicações mais amplas?",
       "Que consequências importam a longo prazo?",
       "Que exemplo falta?"
     ]
@@ -8996,7 +8996,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "Que consequências importam a longo prazo?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -9013,7 +9013,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que compromissos implica a sua proposta?",
       "Que consequências importam a longo prazo?",
       "Como verificaria outra opinião?"
     ]
@@ -9030,7 +9030,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "Que consequências importam a longo prazo?",
       "O que o faria mudar de ideias?"
     ]
@@ -9047,7 +9047,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "O que é diferente noutros países?",
       "Que solução seria praticável?"
     ]
@@ -9064,7 +9064,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "O que é diferente noutros países?",
       "O que mudaria primeiro?"
     ]
@@ -9081,7 +9081,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que prova o faria mudar de opinião?",
       "O que é diferente noutros países?",
       "Que exemplo falta?"
     ]
@@ -9098,7 +9098,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "O que é diferente noutros países?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -9115,7 +9115,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "O que fica de fora, e porquê?",
       "O que é diferente noutros países?",
       "Como verificaria outra opinião?"
     ]
@@ -9132,7 +9132,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "O que é diferente noutros países?",
       "O que o faria mudar de ideias?"
     ]
@@ -9149,7 +9149,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Que solução seria praticável?",
       "O que mudaria primeiro?"
     ]
@@ -9166,7 +9166,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "Que solução seria praticável?",
       "Que exemplo falta?"
     ]
@@ -9183,7 +9183,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Que compromissos implica a sua proposta?",
       "Que solução seria praticável?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -9200,7 +9200,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "Que solução seria praticável?",
       "Como verificaria outra opinião?"
     ]
@@ -9217,7 +9217,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que experiência marcou a sua opinião?",
+      "Como mediria o sucesso?",
       "Que solução seria praticável?",
       "O que o faria mudar de ideias?"
     ]
@@ -9233,7 +9233,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Que prova o faria mudar de opinião?",
       "O que poderia refutar a sua posição?",
       "Que exemplo falta?"
     ]
@@ -9249,7 +9249,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Quais são as implicações mais amplas?",
       "O que poderia refutar a sua posição?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -9265,7 +9265,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "O que notaria uma perspetiva diferente?",
       "O que poderia refutar a sua posição?",
       "Como verificaria outra opinião?"
     ]
@@ -9281,7 +9281,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Quais são as implicações mais amplas?",
       "O que poderia refutar a sua posição?",
       "O que o faria mudar de ideias?"
     ]
@@ -9297,7 +9297,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "O que notaria uma perspetiva diferente?",
       "Como o explicaria a quem está a começar?",
       "Que consequências importam a longo prazo?"
     ]
@@ -9313,7 +9313,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "O que fica de fora, e porquê?",
       "Como o explicaria a quem está a começar?",
       "O que é diferente noutros países?"
     ]
@@ -9329,7 +9329,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Quem suporta o custo, e quem beneficia?",
       "Como o explicaria a quem está a começar?",
       "Que solução seria praticável?"
     ]
@@ -9345,7 +9345,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Que prova o faria mudar de opinião?",
       "Como o explicaria a quem está a começar?",
       "O que mudaria primeiro?"
     ]
@@ -9361,7 +9361,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Como o explicaria a quem está a começar?",
       "Que exemplo falta?"
     ]
@@ -9377,7 +9377,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Como o explicaria a quem está a começar?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -9393,7 +9393,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Como o explicaria a quem está a começar?",
       "Como verificaria outra opinião?"
     ]
@@ -9409,7 +9409,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "O que fica de fora, e porquê?",
       "Como o explicaria a quem está a começar?",
       "O que o faria mudar de ideias?"
     ]
@@ -9425,7 +9425,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Que prova o faria mudar de opinião?",
       "Que consequências importam a longo prazo?",
       "O que é diferente noutros países?"
     ]
@@ -9441,7 +9441,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Que prova o faria mudar de opinião?",
       "Que consequências importam a longo prazo?",
       "Que solução seria praticável?"
     ]
@@ -9457,7 +9457,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Que pressuposto orienta a sua descrição?",
       "Que consequências importam a longo prazo?",
       "O que mudaria primeiro?"
     ]
@@ -9473,7 +9473,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Que pressuposto orienta a sua descrição?",
       "Que consequências importam a longo prazo?",
       "Que exemplo falta?"
     ]
@@ -9489,7 +9489,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Que consequências importam a longo prazo?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -9505,7 +9505,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "O que notaria uma perspetiva diferente?",
       "Que consequências importam a longo prazo?",
       "Como verificaria outra opinião?"
     ]
@@ -9521,7 +9521,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Quem suporta o custo, e quem beneficia?",
       "Que consequências importam a longo prazo?",
       "O que o faria mudar de ideias?"
     ]
@@ -9537,7 +9537,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Que compromissos implica a sua proposta?",
       "O que é diferente noutros países?",
       "Que solução seria praticável?"
     ]
@@ -9553,7 +9553,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Que compromissos implica a sua proposta?",
       "O que é diferente noutros países?",
       "O que mudaria primeiro?"
     ]
@@ -9569,7 +9569,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Quem suporta o custo, e quem beneficia?",
       "O que é diferente noutros países?",
       "Que exemplo falta?"
     ]
@@ -9585,7 +9585,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "O que notaria uma perspetiva diferente?",
       "O que é diferente noutros países?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -9601,7 +9601,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "O que notaria uma perspetiva diferente?",
       "O que é diferente noutros países?",
       "Como verificaria outra opinião?"
     ]
@@ -9617,7 +9617,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Quais são as implicações mais amplas?",
       "O que é diferente noutros países?",
       "O que o faria mudar de ideias?"
     ]
@@ -9633,7 +9633,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Que pressuposto orienta a sua descrição?",
       "Que solução seria praticável?",
       "O que mudaria primeiro?"
     ]
@@ -9649,7 +9649,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Quais são as implicações mais amplas?",
       "Que solução seria praticável?",
       "Que exemplo falta?"
     ]
@@ -9665,7 +9665,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "O que notaria uma perspetiva diferente?",
       "Que solução seria praticável?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -9681,7 +9681,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Quais são as implicações mais amplas?",
       "Que solução seria praticável?",
       "Como verificaria outra opinião?"
     ]
@@ -9697,7 +9697,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "O que fica de fora, e porquê?",
       "Que solução seria praticável?",
       "O que o faria mudar de ideias?"
     ]
@@ -9713,7 +9713,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Como mediria o sucesso?",
       "O que mudaria primeiro?",
       "Que exemplo falta?"
     ]
@@ -9729,7 +9729,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Quais são as implicações mais amplas?",
       "O que mudaria primeiro?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -9745,7 +9745,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Quais são as implicações mais amplas?",
       "O que mudaria primeiro?",
       "Como verificaria outra opinião?"
     ]
@@ -9761,7 +9761,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Como mediria o sucesso?",
       "O que mudaria primeiro?",
       "O que o faria mudar de ideias?"
     ]
@@ -9777,7 +9777,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Quais são as implicações mais amplas?",
       "Que exemplo falta?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -9793,7 +9793,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Que prova o faria mudar de opinião?",
       "Que exemplo falta?",
       "Como verificaria outra opinião?"
     ]
@@ -9809,7 +9809,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Que exemplo falta?",
       "O que o faria mudar de ideias?"
     ]
@@ -9825,7 +9825,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Quais são as implicações mais amplas?",
       "Qual é a diferença entre a teoria e o dia a dia?",
       "Como verificaria outra opinião?"
     ]
@@ -9841,7 +9841,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Qual é a diferença entre a teoria e o dia a dia?",
       "O que o faria mudar de ideias?"
     ]
@@ -9857,7 +9857,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qual é o argumento mais forte e porquê?",
+      "Que pressuposto orienta a sua descrição?",
       "Como verificaria outra opinião?",
       "O que o faria mudar de ideias?"
     ]
@@ -9873,7 +9873,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Que pressuposto orienta a sua descrição?",
       "Como o explicaria a quem está a começar?",
       "Que consequências importam a longo prazo?"
     ]
@@ -9889,7 +9889,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Que pressuposto orienta a sua descrição?",
       "Como o explicaria a quem está a começar?",
       "O que é diferente noutros países?"
     ]
@@ -9905,7 +9905,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Que compromissos implica a sua proposta?",
       "Como o explicaria a quem está a começar?",
       "Que solução seria praticável?"
     ]
@@ -9921,7 +9921,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Qual é o contra-argumento mais forte à sua posição?",
       "Como o explicaria a quem está a começar?",
       "O que mudaria primeiro?"
     ]
@@ -9937,7 +9937,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Como mediria o sucesso?",
       "Como o explicaria a quem está a começar?",
       "Que exemplo falta?"
     ]
@@ -9953,7 +9953,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Que compromissos implica a sua proposta?",
       "Como o explicaria a quem está a começar?",
       "Qual é a diferença entre a teoria e o dia a dia?"
     ]
@@ -9969,7 +9969,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que poderia refutar a sua posição?",
+      "Que prova o faria mudar de opinião?",
       "Como o explicaria a quem está a começar?",
       "Como verificaria outra opinião?"
     ]

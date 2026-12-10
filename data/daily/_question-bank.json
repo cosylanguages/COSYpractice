@@ -57,17 +57,35 @@
       "beginner": [
         "Which sentence is the most important?",
         "What else could you add?",
-        "What would you change?"
+        "What would you change?",
+        "Who will read your text?",
+        "Which detail could you leave out?",
+        "Which word was hardest to spell?",
+        "How would you read your text aloud?",
+        "What did you check before finishing?",
+        "Which sentence starts your text?"
       ],
       "intermediate": [
         "Is your main idea clear in the first paragraph?",
         "Have you given enough detail or evidence?",
-        "What would a reader ask you?"
+        "What would a reader ask you?",
+        "Which paragraph needs one more example?",
+        "Which linking word shows your main contrast?",
+        "What would someone who disagrees say?",
+        "How did you organise your ideas?",
+        "Which sentence is too long, and how would you split it?",
+        "How did you keep the tone right for your reader?"
       ],
       "advanced": [
         "What is the strongest objection to your main point?",
         "What evidence or example would strengthen it?",
-        "What have you left unexplored?"
+        "What have you left unexplored?",
+        "Which assumption holds your argument together?",
+        "What evidence would a sceptical reader demand?",
+        "What are the wider implications of your point?",
+        "How would you adapt this for a different audience?",
+        "Which concession would make your case stronger?",
+        "How does your conclusion answer the question?"
       ]
     }
   },
@@ -129,17 +147,35 @@
       "beginner": [
         "Quelle phrase est la plus importante ?",
         "Que pourriez-vous ajouter d'autre ?",
-        "Que changeriez-vous ?"
+        "Que changeriez-vous ?",
+        "Qui va lire votre texte ?",
+        "Quel détail pourriez-vous supprimer ?",
+        "Quel mot a été le plus difficile à orthographier ?",
+        "Comment liriez-vous votre texte à voix haute ?",
+        "Qu'avez-vous vérifié avant de terminer ?",
+        "Quelle phrase commence votre texte ?"
       ],
       "intermediate": [
         "Votre idée principale est-elle claire dès le premier paragraphe ?",
         "Avez-vous donné assez de détails ou de preuves ?",
-        "Que vous demanderait un lecteur ?"
+        "Que vous demanderait un lecteur ?",
+        "Quel paragraphe a besoin d'un exemple de plus ?",
+        "Quel mot de liaison montre votre principal contraste ?",
+        "Que dirait une personne qui n'est pas d'accord ?",
+        "Comment avez-vous organisé vos idées ?",
+        "Quelle phrase est trop longue, et comment la diviseriez-vous ?",
+        "Comment avez-vous gardé le bon ton pour votre lecteur ?"
       ],
       "advanced": [
         "Quelle est l'objection la plus forte à votre idée principale ?",
         "Quelle preuve ou quel exemple la renforcerait ?",
-        "Qu'avez-vous laissé inexploré ?"
+        "Qu'avez-vous laissé inexploré ?",
+        "Quelle hypothèse tient votre argumentation ?",
+        "Quelle preuve un lecteur sceptique exigerait-il ?",
+        "Quelles sont les implications plus larges de votre point de vue ?",
+        "Comment l'adapteriez-vous à un autre public ?",
+        "Quelle concession renforcerait votre argument ?",
+        "Comment votre conclusion répond-elle à la question ?"
       ]
     }
   },
@@ -201,17 +237,35 @@
       "beginner": [
         "Quale frase è la più importante?",
         "Cos'altro potresti aggiungere?",
-        "Cosa cambieresti?"
+        "Cosa cambieresti?",
+        "Chi leggerà il tuo testo?",
+        "Quale dettaglio potresti togliere?",
+        "Quale parola è stata più difficile da scrivere?",
+        "Come leggeresti il tuo testo ad alta voce?",
+        "Cosa hai controllato prima di finire?",
+        "Quale frase apre il tuo testo?"
       ],
       "intermediate": [
         "L'idea principale è chiara già nel primo paragrafo?",
         "Hai dato abbastanza dettagli o prove?",
-        "Cosa ti chiederebbe un lettore?"
+        "Cosa ti chiederebbe un lettore?",
+        "Quale paragrafo ha bisogno di un altro esempio?",
+        "Quale connettivo mostra il tuo contrasto principale?",
+        "Cosa direbbe qualcuno che non è d'accordo?",
+        "Come hai organizzato le tue idee?",
+        "Quale frase è troppo lunga, e come la divideresti?",
+        "Come hai mantenuto il tono giusto per il tuo lettore?"
       ],
       "advanced": [
         "Qual è l'obiezione più forte alla tua idea principale?",
         "Quale prova o esempio la rafforzerebbe?",
-        "Cosa hai lasciato inesplorato?"
+        "Cosa hai lasciato inesplorato?",
+        "Quale presupposto tiene insieme il tuo ragionamento?",
+        "Quale prova chiederebbe un lettore scettico?",
+        "Quali sono le implicazioni più ampie del tuo punto?",
+        "Come lo adatteresti a un pubblico diverso?",
+        "Quale concessione renderebbe più forte la tua tesi?",
+        "Come risponde la tua conclusione alla domanda?"
       ]
     }
   },
@@ -273,17 +327,35 @@
       "beginner": [
         "¿Qué frase es la más importante?",
         "¿Qué más podrías añadir?",
-        "¿Qué cambiarías?"
+        "¿Qué cambiarías?",
+        "¿Quién va a leer tu texto?",
+        "¿Qué detalle podrías quitar?",
+        "¿Qué palabra te costó más escribir?",
+        "¿Cómo leerías tu texto en voz alta?",
+        "¿Qué revisaste antes de terminar?",
+        "¿Qué frase abre tu texto?"
       ],
       "intermediate": [
         "¿Está clara tu idea principal en el primer párrafo?",
         "¿Has dado suficientes detalles o pruebas?",
-        "¿Qué te preguntaría un lector?"
+        "¿Qué te preguntaría un lector?",
+        "¿Qué párrafo necesita otro ejemplo?",
+        "¿Qué conector muestra tu contraste principal?",
+        "¿Qué diría alguien que no está de acuerdo?",
+        "¿Cómo organizaste tus ideas?",
+        "¿Qué frase es demasiado larga y cómo la dividirías?",
+        "¿Cómo mantuviste el tono adecuado para tu lector?"
       ],
       "advanced": [
         "¿Cuál es la objeción más fuerte a tu idea principal?",
         "¿Qué prueba o ejemplo la reforzaría?",
-        "¿Qué has dejado sin explorar?"
+        "¿Qué has dejado sin explorar?",
+        "¿Qué supuesto sostiene tu argumento?",
+        "¿Qué prueba exigiría un lector escéptico?",
+        "¿Cuáles son las implicaciones más amplias de tu punto?",
+        "¿Cómo lo adaptarías a otro público?",
+        "¿Qué concesión haría más fuerte tu argumento?",
+        "¿Cómo responde tu conclusión a la pregunta?"
       ]
     }
   },
@@ -345,17 +417,35 @@
       "beginner": [
         "Qual é a frase mais importante?",
         "O que mais poderia acrescentar?",
-        "O que mudaria?"
+        "O que mudaria?",
+        "Quem vai ler o seu texto?",
+        "Que detalhe poderia retirar?",
+        "Que palavra foi mais difícil de escrever?",
+        "Como leria o seu texto em voz alta?",
+        "O que verificou antes de terminar?",
+        "Que frase abre o seu texto?"
       ],
       "intermediate": [
         "A sua ideia principal está clara no primeiro parágrafo?",
         "Deu detalhes ou provas suficientes?",
-        "O que lhe perguntaria um leitor?"
+        "O que lhe perguntaria um leitor?",
+        "Que parágrafo precisa de mais um exemplo?",
+        "Que conector mostra o seu contraste principal?",
+        "O que diria alguém que não concorda?",
+        "Como organizou as suas ideias?",
+        "Que frase é demasiado longa e como a dividiria?",
+        "Como manteve o tom certo para o seu leitor?"
       ],
       "advanced": [
         "Qual é a objeção mais forte à sua ideia principal?",
         "Que prova ou exemplo a reforçaria?",
-        "O que deixou por explorar?"
+        "O que deixou por explorar?",
+        "Que pressuposto sustenta o seu argumento?",
+        "Que prova exigiria um leitor cético?",
+        "Quais são as implicações mais amplas do seu ponto?",
+        "Como o adaptaria a um público diferente?",
+        "Que concessão tornaria o seu argumento mais forte?",
+        "Como responde a sua conclusão à pergunta?"
       ]
     }
   },
@@ -417,17 +507,35 @@
       "beginner": [
         "Welcher Satz ist am wichtigsten?",
         "Was könntest du noch hinzufügen?",
-        "Was würdest du ändern?"
+        "Was würdest du ändern?",
+        "Wer wird Ihren Text lesen?",
+        "Welches Detail könnten Sie weglassen?",
+        "Welches Wort war am schwersten zu schreiben?",
+        "Wie würden Sie Ihren Text laut lesen?",
+        "Was haben Sie vor dem Abschluss geprüft?",
+        "Welcher Satz beginnt Ihren Text?"
       ],
       "intermediate": [
         "Ist deine Hauptidee schon im ersten Absatz klar?",
         "Hast du genug Details oder Belege gegeben?",
-        "Was würde ein Leser dich fragen?"
+        "Was würde ein Leser dich fragen?",
+        "Welcher Absatz braucht noch ein Beispiel?",
+        "Welches Bindewort zeigt Ihren wichtigsten Gegensatz?",
+        "Was würde jemand sagen, der nicht einverstanden ist?",
+        "Wie haben Sie Ihre Ideen geordnet?",
+        "Welcher Satz ist zu lang, und wie würden Sie ihn teilen?",
+        "Wie haben Sie den richtigen Ton für Ihren Leser getroffen?"
       ],
       "advanced": [
         "Was ist der stärkste Einwand gegen deine Hauptaussage?",
         "Welcher Beleg oder welches Beispiel würde sie stützen?",
-        "Was hast du nicht untersucht?"
+        "Was hast du nicht untersucht?",
+        "Welche Annahme hält Ihr Argument zusammen?",
+        "Welchen Beleg würde ein skeptischer Leser verlangen?",
+        "Welche weiterreichenden Folgen hat Ihr Punkt?",
+        "Wie würden Sie ihn für ein anderes Publikum anpassen?",
+        "Welches Zugeständnis würde Ihr Argument stärken?",
+        "Wie beantwortet Ihr Schluss die Frage?"
       ]
     }
   },
@@ -489,17 +597,35 @@
       "beginner": [
         "Какое предложение самое важное?",
         "Что ещё вы могли бы добавить?",
-        "Что бы вы изменили?"
+        "Что бы вы изменили?",
+        "Кто будет читать ваш текст?",
+        "Какую деталь можно убрать?",
+        "Какое слово было труднее всего написать?",
+        "Как бы вы прочитали свой текст вслух?",
+        "Что вы проверили перед завершением?",
+        "Какое предложение начинает ваш текст?"
       ],
       "intermediate": [
         "Ясна ли ваша главная мысль уже в первом абзаце?",
         "Достаточно ли деталей или доказательств?",
-        "О чём спросил бы вас читатель?"
+        "О чём спросил бы вас читатель?",
+        "Какому абзацу нужен ещё один пример?",
+        "Какое связующее слово показывает ваш главный контраст?",
+        "Что сказал бы тот, кто не согласен?",
+        "Как вы организовали свои идеи?",
+        "Какое предложение слишком длинное и как бы вы его разделили?",
+        "Как вы сохранили правильный тон для читателя?"
       ],
       "advanced": [
         "Какое возражение сильнее всего против вашей главной мысли?",
         "Какое доказательство или пример её усилят?",
-        "Что вы оставили нераскрытым?"
+        "Что вы оставили нераскрытым?",
+        "Какое допущение лежит в основе вашего аргумента?",
+        "Какое доказательство потребовал бы скептический читатель?",
+        "Каковы более широкие последствия вашей мысли?",
+        "Как бы вы адаптировали это для другой аудитории?",
+        "Какая уступка усилила бы ваш аргумент?",
+        "Как ваш вывод отвечает на вопрос?"
       ]
     }
   },
@@ -561,17 +687,35 @@
       "beginner": [
         "Ποια πρόταση είναι η πιο σημαντική;",
         "Τι άλλο θα μπορούσατε να προσθέσετε;",
-        "Τι θα αλλάζατε;"
+        "Τι θα αλλάζατε;",
+        "Ποιος θα διαβάσει το κείμενό σας;",
+        "Ποια λεπτομέρεια θα μπορούσατε να αφαιρέσετε;",
+        "Ποια λέξη ήταν πιο δύσκολη στην ορθογραφία;",
+        "Πώς θα διαβάζατε το κείμενό σας δυνατά;",
+        "Τι ελέγξατε πριν τελειώσετε;",
+        "Ποια πρόταση ξεκινά το κείμενό σας;"
       ],
       "intermediate": [
         "Είναι ξεκάθαρη η κύρια ιδέα στην πρώτη παράγραφο;",
         "Έχετε δώσει αρκετές λεπτομέρειες ή στοιχεία;",
-        "Τι θα σας ρωτούσε ένας αναγνώστης;"
+        "Τι θα σας ρωτούσε ένας αναγνώστης;",
+        "Ποια παράγραφος χρειάζεται ένα ακόμη παράδειγμα;",
+        "Ποιος σύνδεσμος δείχνει την κύρια αντίθεσή σας;",
+        "Τι θα έλεγε κάποιος που διαφωνεί;",
+        "Πώς οργανώσατε τις ιδέες σας;",
+        "Ποια πρόταση είναι πολύ μεγάλη και πώς θα τη χωρίζατε;",
+        "Πώς κρατήσατε τον σωστό τόνο για τον αναγνώστη σας;"
       ],
       "advanced": [
         "Ποια είναι η ισχυρότερη αντίρρηση στο κύριο σημείο σας;",
         "Ποιο στοιχείο ή παράδειγμα θα το ενίσχυε;",
-        "Τι έχετε αφήσει ανεξερεύνητο;"
+        "Τι έχετε αφήσει ανεξερεύνητο;",
+        "Ποια παραδοχή κρατά ενωμένο το επιχείρημά σας;",
+        "Ποια απόδειξη θα ζητούσε ένας δύσπιστος αναγνώστης;",
+        "Ποιες είναι οι ευρύτερες συνέπειες της θέσης σας;",
+        "Πώς θα το προσαρμόζατε σε ένα διαφορετικό κοινό;",
+        "Ποια παραχώρηση θα ενίσχυε το επιχείρημά σας;",
+        "Πώς απαντά το συμπέρασμά σας στο ερώτημα;"
       ]
     }
   },
@@ -633,17 +777,35 @@
       "beginner": [
         "Ո՞ր նախադասությունն է ամենակարևորը։",
         "Էլ ի՞նչ կարող եք ավելացնել։",
-        "Ի՞նչ կփոխեիք։"
+        "Ի՞նչ կփոխեիք։",
+        "Ո՞վ է կարդալու ձեր տեքստը։",
+        "Ո՞ր մանրամասնը կարող եք հեռացնել։",
+        "Ո՞ր բառն էր ամենադժվարը գրել։",
+        "Ինչպե՞ս կկարդաք ձեր տեքստը բարձրաձայն։",
+        "Ի՞նչ ստուգեցիք ավարտելուց առաջ։",
+        "Ո՞ր նախադասությունն է սկսում ձեր տեքստը։"
       ],
       "intermediate": [
         "Ձեր հիմնական միտքը պարզ է առաջին պարբերությունում։",
         "Բավարա՞ր մանրամասներ կամ ապացույցներ եք տվել։",
-        "Ի՞նչ կհարցներ ձեզ ընթերցողը։"
+        "Ի՞նչ կհարցներ ձեզ ընթերցողը։",
+        "Ո՞ր պարբերությանն է պետք ևս մեկ օրինակ։",
+        "Ո՞ր կապակցող բառն է ցույց տալիս ձեր հիմնական հակադրությունը։",
+        "Ի՞նչ կասեր մեկը, ով համաձայն չէ։",
+        "Ինչպե՞ս կազմակերպեցիք ձեր մտքերը։",
+        "Ո՞ր նախադասությունն է չափազանց երկար, և ինչպե՞ս կբաժանեիք այն։",
+        "Ինչպե՞ս պահպանեցիք ճիշտ երանգը ձեր ընթերցողի համար։"
       ],
       "advanced": [
         "Ո՞րն է ամենաուժեղ առարկությունը ձեր հիմնական մտքի դեմ։",
         "Ո՞ր ապացույցը կամ օրինակը կուժեղացնի այն։",
-        "Ի՞նչ եք թողել չուսումնասիրված։"
+        "Ի՞նչ եք թողել չուսումնասիրված։",
+        "Ո՞ր ենթադրությունն է միավորում ձեր փաստարկը։",
+        "Ի՞նչ ապացույց կպահանջեր կասկածամիտ ընթերցողը։",
+        "Որո՞նք են ձեր դիրքի ավելի լայն հետևանքները։",
+        "Ինչպե՞ս կհարմարեցնեիք այն այլ լսարանի։",
+        "Ո՞ր զիջումը կուժեղացներ ձեր փաստարկը։",
+        "Ինչպե՞ս է ձեր եզրակացությունը պատասխանում հարցին։"
       ]
     }
   },
@@ -705,17 +867,35 @@
       "beginner": [
         "რომელი წინადადებაა ყველაზე მნიშვნელოვანი?",
         "კიდევ რა შეგიძლიათ დაამატოთ?",
-        "რას შეცვლიდით?"
+        "რას შეცვლიდით?",
+        "ვინ წაიკითხავს თქვენს ტექსტს?",
+        "რომელი დეტალი შეგიძლიათ ამოიღოთ?",
+        "რომელი სიტყვის დაწერა იყო ყველაზე რთული?",
+        "როგორ წაიკითხავდით თქვენს ტექსტს ხმამაღლა?",
+        "რა შეამოწმეთ დასრულებამდე?",
+        "რომელი წინადადება იწყებს თქვენს ტექსტს?"
       ],
       "intermediate": [
         "თქვენი მთავარი იდეა ნათელია პირველ აბზაცში?",
         "საკმარისი დეტალები ან მტკიცებულებები მოგიციათ?",
-        "რას გკითხავდათ მკითხველი?"
+        "რას გკითხავდათ მკითხველი?",
+        "რომელ აბზაცს სჭირდება კიდევ ერთი მაგალითი?",
+        "რომელი დამაკავშირებელი სიტყვა გიჩვენებთ მთავარ დაპირისპირებას?",
+        "რას იტყოდა ის, ვინც არ ეთანხმება?",
+        "როგორ მოაწყვეთ თქვენი იდეები?",
+        "რომელი წინადადება ძალიან გრძელია და როგორ დაყოფდით მას?",
+        "როგორ შეინარჩუნეთ სწორი ტონი თქვენი მკითხველისთვის?"
       ],
       "advanced": [
         "რომელია ყველაზე ძლიერი წინააღმდეგობა თქვენი მთავარი აზრის მიმართ?",
         "რომელი მტკიცებულება ან მაგალითი გააძლიერებდა მას?",
-        "რა დატოვეთ შეუსწავლელი?"
+        "რა დატოვეთ შეუსწავლელი?",
+        "რომელი ვარაუდი აერთიანებს თქვენს არგუმენტს?",
+        "რომელ მტკიცებულებას მოითხოვდა სკეპტიკური მკითხველი?",
+        "რა არის თქვენი პოზიციის უფრო ფართო შედეგები?",
+        "როგორ მოარგებდით მას სხვა აუდიტორიას?",
+        "რომელი დათმობა გააძლიერებდა თქვენს არგუმენტს?",
+        "როგორ პასუხობს თქვენი დასკვნა კითხვას?"
       ]
     }
   },
@@ -777,17 +957,35 @@
       "beginner": [
         "Кайсы җөмлә иң мөһим?",
         "Тагын нәрсә өстәя аласыз?",
-        "Нәрсәне үзгәртер идегез?"
+        "Нәрсәне үзгәртер идегез?",
+        "Сезнең текстны кем укыр?",
+        "Кайсы детальне төшереп калдыра аласыз?",
+        "Кайсы сүзне язу иң кыен булды?",
+        "Текстыгызны кычкырып ничек укыр идегез?",
+        "Тәмамлар алдыннан нәрсәне тикшердегез?",
+        "Текстыгызны кайсы җөмлә башлый?"
       ],
       "intermediate": [
         "Төп фикерегез беренче абзацта ачыкмы?",
         "Җитәрлек деталь яки дәлил бирдегезме?",
-        "Укучы сездән нәрсә сорар иде?"
+        "Укучы сездән нәрсә сорар иде?",
+        "Кайсы абзацка тагын бер мисал кирәк?",
+        "Кайсы бәйләүче сүз төп каршылыкны күрсәтә?",
+        "Килешмәгән кеше нәрсә әйтер иде?",
+        "Фикерләрегезне ничек оештырдыгыз?",
+        "Кайсы җөмлә артык озын, һәм аны ничек бүлер идегез?",
+        "Укучыгыз өчен дөрес тонны ничек сакладыгыз?"
       ],
       "advanced": [
         "Төп фикерегезгә каршы иң көчле каршылык нинди?",
         "Нинди дәлил яки мисал аны көчәйтер иде?",
-        "Нәрсәне өйрәнмичә калдырдыгыз?"
+        "Нәрсәне өйрәнмичә калдырдыгыз?",
+        "Фикерегезне нинди фараз берләштерә?",
+        "Шикләнүче укучы нинди дәлил таләп итәр иде?",
+        "Позициягезнең киңрәк нәтиҗәләре нинди?",
+        "Аны башка аудиториягә ничек җайлаштырыр идегез?",
+        "Нинди ташлама фикерегезне көчәйтер иде?",
+        "Нәтиҗәгез сорауга ничек җавап бирә?"
       ]
     }
   },
@@ -849,17 +1047,35 @@
       "beginner": [
         "Ҡайһы һөйләм иң мөһим?",
         "Тағы нимә өҫтәй алаһығыҙ?",
-        "Нимәне үҙгәртер инегеҙ?"
+        "Нимәне үҙгәртер инегеҙ?",
+        "Һеҙҙең тексты кем уҡыр?",
+        "Ҡайһы деталде төшөрөп ҡалдыра алаһығыҙ?",
+        "Ҡайһы һүҙҙе яҙыу иң ауыр булды?",
+        "Текстығыҙҙы ҡысҡырып нисек уҡыр инегеҙ?",
+        "Тамамлар алдынан нимәне тикшерҙегеҙ?",
+        "Текстығыҙҙы ҡайһы һөйләм башлай?"
       ],
       "intermediate": [
         "Төп фекерегеҙ беренсе абзацта асыҡмы?",
         "Етерлек деталь йәки дәлил бирҙегеҙме?",
-        "Уҡыусы һеҙҙән нимә һорар ине?"
+        "Уҡыусы һеҙҙән нимә һорар ине?",
+        "Ҡайһы абзацҡа тағы бер миҫал кәрәк?",
+        "Ҡайһы бәйләүсе һүҙ төп ҡаршылыҡты күрһәтә?",
+        "Килешмәгән кеше нимә әйтер ине?",
+        "Фекерҙәрегеҙҙе нисек ойошторҙоғоҙ?",
+        "Ҡайһы һөйләм артыҡ оҙон, һәм уны нисек бүлер инегеҙ?",
+        "Уҡыусығыҙ өсөн дөрөҫ тонды нисек һаҡланығыҙ?"
       ],
       "advanced": [
         "Төп фекерегеҙгә ҡаршы иң көслө ҡаршылыҡ ниндәй?",
         "Ниндәй дәлил йәки миҫал уны көсәйтер ине?",
-        "Нимәне өйрәнмәйенсә ҡалдырҙығыҙ?"
+        "Нимәне өйрәнмәйенсә ҡалдырҙығыҙ?",
+        "Фекерегеҙҙе ниндәй фараз берләштерә?",
+        "Шикләнгән уҡыусы ниндәй дәлил талап итер ине?",
+        "Позицияғыҙҙың киңерәк эҙемтәләре ниндәй?",
+        "Уны башҡа аудиторияға нисек яраҡлаштырыр инегеҙ?",
+        "Ниндәй ташлама фекерегеҙҙе көсәйтер ине?",
+        "Нәтижәгеҙ һорауға нисек яуап бирә?"
       ]
     }
   },
@@ -921,17 +1137,35 @@
       "beginner": [
         "Хӑш предложени чи пӗлтерӗшлӗ?",
         "Тата мӗн хушма пултаратӑр?",
-        "Мӗне улӑштарнӑ пулӑттӑр?"
+        "Мӗне улӑштарнӑ пулӑттӑр?",
+        "Сирӗн текста кам вулать?",
+        "Хӑш детальне кӑларса пӑрахма пултаратӑр?",
+        "Хӑш сӑмаха ҫырма чи йывӑр пулчӗ?",
+        "Текста вӑйлӑ вуласа мӗнле вуланӑ пулӑттӑр?",
+        "Пӗтермелле умӗн мӗне тӗрӗслерӗр?",
+        "Текста хӑш предложени пуҫлать?"
       ],
       "intermediate": [
         "Сирӗн тӗп шухӑш пӗрремӗш абзацра уҫӑмлӑ-и?",
         "Ҫителӗклӗ деталь е ӗнентерӳ панӑ-и?",
-        "Вулакан сирӗнтен мӗн ыйтӗччӗ?"
+        "Вулакан сирӗнтен мӗн ыйтӗччӗ?",
+        "Хӑш абзаца тата пӗр тӗслӗх кирлӗ?",
+        "Хӑш ҫыхӑнтаракан сӑмах тӗп хирӗҫлӗхе кӑтартать?",
+        "Килӗшмен ҫын мӗн каланӑ пулӗччӗ?",
+        "Шухӑшсене мӗнле йӗркелерӗр?",
+        "Хӑш предложени ытла вӑрӑм, ӑна мӗнле пайланӑ пулӑттӑр?",
+        "Вулакан валли тӗрӗс тона мӗнле упрарӑр?"
       ],
       "advanced": [
         "Сирӗн тӗп шухӑша хирӗҫ чи вӑйлӑ хирӗҫлӗх мӗнле?",
         "Мӗнле ӗнентерӳ е тӗслӗх ӑна ҫирӗплетӗччӗ?",
-        "Мӗне вӗренмен юлтартӑр?"
+        "Мӗне вӗренмен юлтартӑр?",
+        "Сирӗн шухӑша хӑш шухӑш пӗрлештерет?",
+        "Иккӗленекен вулакан мӗнле ӗнентерӳ ыйтӗччӗ?",
+        "Сирӗн позицин сарӑмрах ҫутатӑвӗсем мӗнле?",
+        "Ӑна урӑх аудитори валли мӗнле ҫивӗчлетӗр?",
+        "Хӑш ҫемҫелӗх сирӗн шухӑша ҫирӗплетӗччӗ?",
+        "Сирӗн пӗтӗмлетӳ ыйтуҫа мӗнле хуравлать?"
       ]
     }
   },
@@ -993,17 +1227,35 @@
       "beginner": [
         "Peseurt frazenn a bouez ar muiañ?",
         "Petra all a c'hallit ouzhpennañ?",
-        "Petra a cheñchfec'h?"
+        "Petra a cheñchfec'h?",
+        "Piv a lenno ho testenn?",
+        "Peseurt munud a c'hallit lemel?",
+        "Peseurt ger a oa diaesañ da skrivañ?",
+        "Penaos e lennfec'h ho testenn a vouezh uhel?",
+        "Petra hoc'h eus gwiriet a-raok echuiñ?",
+        "Peseurt frazenn a grog gant ho testenn?"
       ],
       "intermediate": [
         "Ha sklaer eo ho mennozh pennañ er rann gentañ?",
         "Ha roet hoc'h eus trawalc'h a vunudoù pe a brouennoù?",
-        "Petra a c'houlennfe ul lenner diganeoc'h?"
+        "Petra a c'houlennfe ul lenner diganeoc'h?",
+        "Peseurt rann he deus ezhomm ur skouer all?",
+        "Peseurt ger liammañ a ziskouez ho enebadenn bennañ?",
+        "Petra a lavarfe unan ha n'eo ket a-du?",
+        "Penaos hoc'h eus aozet ho mennozhioù?",
+        "Peseurt frazenn a zo re hir, ha penaos he rannfec'h?",
+        "Penaos hoc'h eus miret an ton mat evit ho lenner?"
       ],
       "advanced": [
         "Peseurt enebadenn greñvañ a zo d'ho mennozh pennañ?",
         "Peseurt prouenn pe skouer a grenvfe anezhañ?",
-        "Petra hoc'h eus lezet hep e studiañ?"
+        "Petra hoc'h eus lezet hep e studiañ?",
+        "Peseurt rakward a zalc'h ho arguzenn?",
+        "Peseurt prouenn a c'houlennfe ul lenner amzent?",
+        "Petra eo heuliadoù ledanoc'h ho mennozh?",
+        "Penaos e tazgwelfec'h anezhañ evit ur publik all?",
+        "Peseurt sinadur a greñvfe ho arguzenn?",
+        "Penaos e respont ho konkluzion d'ar goulenn?"
       ]
     }
   }

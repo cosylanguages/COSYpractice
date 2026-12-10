@@ -35,25 +35,13 @@ const path = require('path');
 const root = path.resolve(__dirname, '..', 'data', 'daily');
 const CORE = ['en', 'fr', 'it', 'ru', 'el'];
 const BANDS = { 'A1': /^A1$/, 'A2': /^A2$/, 'B1': /^B1$/, 'B2': /^B2$/, 'C1': /^C1$/, 'C2': /^C2$/ };
-// Levels learners can actually reach, mirroring window.COSY_LANGUAGE_LEVELS in
-// COSYlanguages/js/data/languages.js. Levels outside a ceiling are still checked for
-// coverage, but their follow-up variety is not user-facing yet.
-const CEILINGS = {
-  en: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
-  fr: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
-  ru: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
-  it: ['A1', 'A2', 'B1', 'B2'],
-  el: ['A1', 'A2', 'B1', 'B2'],
-  de: ['A1', 'A2'],
-  es: ['A1', 'A2'],
-  pt: ['A1', 'A2'],
-  hy: ['A1', 'A2'],
-  ka: ['A1', 'A2'],
-  tt: ['A1', 'A2'],
-  ba: ['A1', 'A2'],
-  cv: ['A1', 'A2'],
-  br: ['A1', 'A2'],
-};
+// The daily strip exposes all six levels for every language, mirroring
+// window.COSY_DAILY_LEVELS in COSYlanguages/js/data/languages.js. The lesson
+// roadmap (window.COSY_LANGUAGE_LEVELS) is a separate, slower promise.
+const CEILINGS = Object.fromEntries(
+  ['en', 'fr', 'it', 'ru', 'el', 'de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br']
+    .map((lang) => [lang, ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']])
+);
 const LEVEL = /^(A1|A2|B1|B2|C1|C2)$/;
 // Exam names that belong to one language only. A card must never name another language's exam, so an
 // English card may say IELTS/TOEFL/Cambridge but never DELF/DELE/Goethe, and so on.
@@ -226,7 +214,9 @@ for (const lang of fs.readdirSync(root).filter((d) => fs.statSync(path.join(root
       const curated = data.filter((e) => e.curated && re.test(String(e.level).toUpperCase()));
       const seen = new Map();
       for (const e of curated) {
-        const key = Array.isArray(e.follow_ups) ? e.follow_ups.join('\u0001') : '';
+        const key = Array.isArray(e.follow_ups)
+          ? e.follow_ups.map((q) => String(q).trim().toLowerCase()).sort().join('\u0001')
+          : '';
         if (!key) continue;
         if (seen.has(key)) errors.push(`${rel}: ${e.id} repeats the follow-up trio of ${seen.get(key)} in band ${band}`);
         else seen.set(key, e.id);
