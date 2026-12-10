@@ -105,7 +105,7 @@
     "follow_ups": [
       "Ci vai da solo o in compagnia?",
       "Qual è il periodo migliore per visitarla?",
-      "Perché pensi questo?"
+      "Perché preferisci questa città?"
     ]
   },
   {
@@ -122,7 +122,7 @@
     "follow_ups": [
       "Cosa fai di solito la domenica?",
       "Preferisci restare a casa o uscire?",
-      "Cosa diresti dopo?"
+      "Cosa fai dopo un fine settimana così?"
     ]
   },
   {
@@ -344,7 +344,7 @@
     "follow_ups": [
       "Cosa cambieresti del tuo quartiere?",
       "È facile conoscere persone lì?",
-      "Cosa diresti dopo?"
+      "Cosa diresti a un amico del tuo quartiere?"
     ]
   },
   {
@@ -362,7 +362,7 @@
     "follow_ups": [
       "È stato un weekend normale per te?",
       "Cosa farai il prossimo weekend?",
-      "Cosa dici per prima cosa?"
+      "Cosa hai fatto per prima cosa sabato?"
     ]
   },
   {
@@ -380,7 +380,7 @@
     "follow_ups": [
       "Perché hai scelto quel posto?",
       "Ci torneresti?",
-      "Perché è importante per te?"
+      "Perché quella giornata è importante per te?"
     ]
   },
   {
@@ -398,7 +398,7 @@
     "follow_ups": [
       "Il commesso ti propone una taglia più grande. Cosa rispondi?",
       "Come resti gentile quando non sei contento?",
-      "Cosa faresti se andasse male?"
+      "Cosa fai se il negozio non accetta il reso?"
     ]
   },
   {
@@ -416,7 +416,7 @@
     "follow_ups": [
       "Quante volte al mese mangi fuori?",
       "Che piatto sai cucinare bene?",
-      "Puoi aggiungere un altro dettaglio?"
+      "Quale dettaglio aggiungi sulla tua scelta?"
     ]
   },
   {
@@ -434,7 +434,7 @@
     "follow_ups": [
       "Con chi passerai l'estate?",
       "Hai già pensato a quanto costerà?",
-      "Puoi fare un esempio?"
+      "Quale esempio di progetto estivo puoi fare?"
     ]
   },
   {
@@ -452,7 +452,7 @@
     "follow_ups": [
       "I mezzi pubblici nella tua zona sono buoni?",
       "Cosa renderebbe il tuo tragitto più facile?",
-      "Cosa diresti dopo?"
+      "Cosa diresti a un amico del tuo tragitto?"
     ]
   },
   {
@@ -470,7 +470,7 @@
     "follow_ups": [
       "Preferisci uscire di sera o di giorno?",
       "Quanto hai speso?",
-      "Puoi aggiungere un altro dettaglio?"
+      "Quale dettaglio aggiungi su quella serata?"
     ]
   },
   {
@@ -1014,7 +1014,7 @@
     "follow_ups": [
       "Da quanto tempo sei in Italia?",
       "Cosa ti piace di questa città?",
-      "Cosa succede dopo?"
+      "Cosa succede quando chiedi informazioni sui trasporti?"
     ]
   },
   {
@@ -1286,7 +1286,7 @@
     "follow_ups": [
       "Cosa non ti è piaciuto?",
       "Dove vuoi andare l'anno prossimo?",
-      "Cosa faresti se andasse male?"
+      "Cosa fai se il viaggio non va come previsto?"
     ]
   },
   {
@@ -1301,9 +1301,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "A che ora vi incontrate?",
+      "A che ora vi incontrate sabato?",
       "Chi paga i biglietti?",
-      "Cosa dici per prima cosa?"
+      "Cosa dici per prima cosa all’amico?"
     ]
   },
   {
@@ -1319,8 +1319,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Cosa fai se il cameriere rifiuta?",
-      "Cosa succede dopo?",
-      "Cosa faresti se andasse male?"
+      "Cosa succede quando parli con il cameriere?",
+      "Cosa fai se il ristorante non risolve il problema?"
     ]
   },
   {
@@ -1640,7 +1640,7 @@
     "follow_ups": [
       "Con chi l'hai visto?",
       "Lo guarderesti di nuovo?",
-      "Cosa diresti dopo?"
+      "Cosa diresti a un amico di questo film?"
     ]
   },
   {
@@ -1657,7 +1657,7 @@
     "follow_ups": [
       "Come ci andate?",
       "Cosa portate con voi?",
-      "Cosa dici per prima cosa?"
+      "Cosa dici per prima cosa all’amico sulla gita?"
     ]
   },
   {
@@ -1674,7 +1674,7 @@
     "follow_ups": [
       "Ci vai spesso?",
       "Qual è il periodo migliore per visitarlo?",
-      "Puoi fare un esempio?"
+      "Quale esempio rende speciale questo posto?"
     ]
   },
   {
@@ -3125,9 +3125,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Che cosa fai di solito?",
-      "Con chi?"
+      "Che cosa fai per primo con routine del mattino?",
+      "Perché routine del mattino è importante per te?",
+      "Che cosa cambieresti in routine del mattino?"
     ]
   },
   {
@@ -3143,9 +3143,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Che cosa fai di solito?",
-      "Dove succede?"
+      "Che cosa ti piace di vacanze?",
+      "Che cosa cambieresti di vacanze?",
+      "Quale ricordo hai di vacanze?"
     ]
   },
   {
@@ -3161,9 +3161,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Che cosa fai di solito?",
-      "Quando succede?"
+      "Che cosa pensi di città?",
+      "Quale esempio di città fai?",
+      "Che cosa cambieresti in città?"
     ]
   },
   {
@@ -3179,9 +3179,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Che cosa fai di solito?",
-      "Come ti senti?"
+      "Cosa è successo con piatto preferito?",
+      "Come ti sei sentito con piatto preferito?",
+      "Perché piatto preferito è importante per te?"
     ]
   },
   {
@@ -3197,9 +3197,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Che cosa fai di solito?",
-      "Che cosa è più importante per te?"
+      "Quale consiglio daresti su film?",
+      "Perché questo consiglio su film è utile?",
+      "Quale esempio di film consiglieresti?"
     ]
   },
   {
@@ -3215,9 +3215,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Che cosa fai di solito?",
-      "Che cosa cambieresti?"
+      "Che cosa fai per primo con posto da visitare?",
+      "Perché posto da visitare è importante per te?",
+      "Che cosa cambieresti in posto da visitare?"
     ]
   },
   {
@@ -3233,9 +3233,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Che cosa fai di solito?",
-      "Puoi aggiungere un altro dettaglio?"
+      "Che cosa ti piace di quartiere?",
+      "Che cosa cambieresti di quartiere?",
+      "Quale ricordo hai di quartiere?"
     ]
   },
   {
@@ -3251,9 +3251,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Che cosa fai di solito?",
-      "Che cosa diresti a un amico?"
+      "Che cosa pensi di giornata tipica?",
+      "Quale esempio di giornata tipica fai?",
+      "Che cosa cambieresti in giornata tipica?"
     ]
   },
   {
@@ -3269,9 +3269,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Che cosa fai di solito?",
-      "Hai un esempio preciso?"
+      "Cosa è successo con amici?",
+      "Come ti sei sentito con amici?",
+      "Perché amici è importante per te?"
     ]
   },
   {
@@ -3287,9 +3287,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Che cosa fai di solito?",
-      "Che cosa è difficile?"
+      "Quale consiglio daresti su festa di famiglia?",
+      "Perché questo consiglio su festa di famiglia è utile?",
+      "Quale esempio di festa di famiglia consiglieresti?"
     ]
   },
   {
@@ -3305,9 +3305,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Con chi?",
-      "Dove succede?"
+      "Che cosa fai per primo con spesa?",
+      "Perché spesa è importante per te?",
+      "Che cosa cambieresti in spesa?"
     ]
   },
   {
@@ -3323,9 +3323,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Con chi?",
-      "Quando succede?"
+      "Che cosa ti piace di tempo?",
+      "Che cosa cambieresti di tempo?",
+      "Quale ricordo hai di tempo?"
     ]
   },
   {
@@ -3341,9 +3341,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Con chi?",
-      "Come ti senti?"
+      "Che cosa pensi di sport?",
+      "Quale esempio di sport fai?",
+      "Che cosa cambieresti in sport?"
     ]
   },
   {
@@ -3359,9 +3359,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Con chi?",
-      "Che cosa è più importante per te?"
+      "Cosa è successo con musica?",
+      "Come ti sei sentito con musica?",
+      "Perché musica è importante per te?"
     ]
   },
   {
@@ -3377,9 +3377,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Con chi?",
-      "Che cosa cambieresti?"
+      "Quale consiglio daresti su lettura?",
+      "Perché questo consiglio su lettura è utile?",
+      "Quale esempio di lettura consiglieresti?"
     ]
   },
   {
@@ -3395,9 +3395,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Con chi?",
-      "Puoi aggiungere un altro dettaglio?"
+      "Che cosa fai per primo con volontariato?",
+      "Perché volontariato è importante per te?",
+      "Che cosa cambieresti in volontariato?"
     ]
   },
   {
@@ -3413,9 +3413,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Con chi?",
-      "Che cosa diresti a un amico?"
+      "Che cosa ti piace di mezzi pubblici?",
+      "Che cosa cambieresti di mezzi pubblici?",
+      "Quale ricordo hai di mezzi pubblici?"
     ]
   },
   {
@@ -3431,9 +3431,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Con chi?",
-      "Hai un esempio preciso?"
+      "Che cosa pensi di abitudini sane?",
+      "Quale esempio di abitudini sane fai?",
+      "Che cosa cambieresti in abitudini sane?"
     ]
   },
   {
@@ -3449,9 +3449,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Con chi?",
-      "Che cosa è difficile?"
+      "Cosa è successo con raccolta differenziata?",
+      "Come ti sei sentito con raccolta differenziata?",
+      "Perché raccolta differenziata è importante per te?"
     ]
   },
   {
@@ -3467,9 +3467,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Dove succede?",
-      "Quando succede?"
+      "Quale consiglio daresti su internet?",
+      "Perché questo consiglio su internet è utile?",
+      "Quale esempio di internet consiglieresti?"
     ]
   },
   {
@@ -3485,9 +3485,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Dove succede?",
-      "Come ti senti?"
+      "Che cosa fai per primo con soldi per le piccole spese?",
+      "Perché soldi per le piccole spese è importante per te?",
+      "Che cosa cambieresti in soldi per le piccole spese?"
     ]
   },
   {
@@ -3503,9 +3503,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Dove succede?",
-      "Che cosa è più importante per te?"
+      "Che cosa ti piace di casa?",
+      "Che cosa cambieresti di casa?",
+      "Quale ricordo hai di casa?"
     ]
   },
   {
@@ -3521,9 +3521,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Dove succede?",
-      "Che cosa cambieresti?"
+      "Che cosa pensi di vicini?",
+      "Quale esempio di vicini fai?",
+      "Che cosa cambieresti in vicini?"
     ]
   },
   {
@@ -3539,9 +3539,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Dove succede?",
-      "Puoi aggiungere un altro dettaglio?"
+      "Cosa è successo con ricordo d’infanzia?",
+      "Come ti sei sentito con ricordo d’infanzia?",
+      "Perché ricordo d’infanzia è importante per te?"
     ]
   },
   {
@@ -3557,9 +3557,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Dove succede?",
-      "Che cosa diresti a un amico?"
+      "Quale consiglio daresti su progetti futuri?",
+      "Perché questo consiglio su progetti futuri è utile?",
+      "Quale esempio di progetti futuri consiglieresti?"
     ]
   },
   {
@@ -3575,9 +3575,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Dove succede?",
-      "Hai un esempio preciso?"
+      "Che cosa fai per primo con regole a scuola?",
+      "Perché regole a scuola è importante per te?",
+      "Che cosa cambieresti in regole a scuola?"
     ]
   },
   {
@@ -3593,9 +3593,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Dove succede?",
-      "Che cosa è difficile?"
+      "Che cosa ti piace di celebrazione?",
+      "Che cosa cambieresti di celebrazione?",
+      "Quale ricordo hai di celebrazione?"
     ]
   },
   {
@@ -3611,9 +3611,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Quando succede?",
-      "Come ti senti?"
+      "Che cosa pensi di cucina?",
+      "Quale esempio di cucina fai?",
+      "Che cosa cambieresti in cucina?"
     ]
   },
   {
@@ -3629,9 +3629,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Quando succede?",
-      "Che cosa è più importante per te?"
+      "Cosa è successo con esercizio fisico?",
+      "Come ti sei sentito con esercizio fisico?",
+      "Perché esercizio fisico è importante per te?"
     ]
   },
   {
@@ -3647,9 +3647,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Quando succede?",
-      "Che cosa cambieresti?"
+      "Quale consiglio daresti su passatempo?",
+      "Perché questo consiglio su passatempo è utile?",
+      "Quale esempio di passatempo consiglieresti?"
     ]
   },
   {
@@ -3665,9 +3665,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Quando succede?",
-      "Puoi aggiungere un altro dettaglio?"
+      "Che cosa fai per primo con aiutare gli altri?",
+      "Perché aiutare gli altri è importante per te?",
+      "Che cosa cambieresti in aiutare gli altri?"
     ]
   },
   {
@@ -3683,9 +3683,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Quando succede?",
-      "Che cosa diresti a un amico?"
+      "Che cosa ti piace di scelta difficile?",
+      "Che cosa cambieresti di scelta difficile?",
+      "Quale ricordo hai di scelta difficile?"
     ]
   },
   {
@@ -3701,9 +3701,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Perché hai scelto questo esempio?",
-      "Quando succede?",
-      "Hai un esempio preciso?"
+      "Che cosa pensi di tecnologia?",
+      "Quale esempio di tecnologia fai?",
+      "Che cosa cambieresti in tecnologia?"
     ]
   },
   {
