@@ -663,7 +663,7 @@
     "follow_ups": [
       "Où s'arrête la persuasion et où commence la manipulation ?",
       "L'autorégulation serait-elle plus efficace ?",
-      "Quel est le contre-argument le plus fort à votre position ?"
+      "Quel contre-argument à l’encadrement de la publicité est le plus fort ?"
     ],
     "theme": "c2-langues-francophonie"
   },
@@ -701,7 +701,7 @@
     "follow_ups": [
       "Que perd-on quand on ne lit une langue qu'à travers un logiciel ?",
       "Quels métiers seraient touchés en premier ?",
-      "Qu'est-ce qui est laissé de côté, et pourquoi ?"
+      "Qu’est-ce qui est laissé de côté dans l’idée que la traduction automatique suffira ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -739,7 +739,7 @@
     "follow_ups": [
       "La protection peut-elle devenir exclusion ?",
       "Que nous apprend l'histoire des lois linguistiques ?",
-      "Quelle preuve vous ferait changer d'avis ?"
+      "Quelle preuve sur la protection légale des langues vous ferait changer d’avis ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -777,7 +777,7 @@
     "follow_ups": [
       "Faut-il étiqueter les textes produits par une machine ?",
       "Qu'est-ce qu'une voix authentique ?",
-      "Quelle hypothèse façonne votre description ?"
+      "Quelle hypothèse sur l’IA générative façonne votre analyse ?"
     ],
     "theme": "c1-science"
   },
@@ -1431,9 +1431,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Quelles langues sont les plus menacées ?",
+      "Quelles langues la protection légale menace-t-elle le plus ?",
       "Que peut faire un État sans contraindre ?",
-      "Quelles sont les implications plus larges ?"
+      "Quelles implications la protection des langues a-t-elle pour les minorités ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -1846,7 +1846,7 @@
     "follow_ups": [
       "Qui profite le plus de ce changement ?",
       "Les pouvoirs publics doivent-ils intervenir, et comment ?",
-      "Qu'est-ce qui est laissé de côté, et pourquoi ?"
+      "Qu’est-ce qui est laissé de côté dans l’analyse de l’IA au travail ?"
     ],
     "theme": "c1-travail"
   },
@@ -2718,7 +2718,7 @@
     "follow_ups": [
       "L'article surestime-t-il le rôle de la technologie ?",
       "Quelle expérience personnelle pourriez-vous opposer ?",
-      "Quelle hypothèse façonne votre description ?"
+      "Quelle hypothèse sur l’école numérique façonne votre exposé ?"
     ]
   },
   {
@@ -2737,7 +2737,7 @@
     "follow_ups": [
       "L'éducation bienveillante a-t-elle des limites ?",
       "Comment transmettre des règles sans autoritarisme ?",
-      "Quelle preuve vous ferait changer d'avis ?"
+      "Quelle preuve sur l’éducation positive vous ferait changer d’avis ?"
     ]
   },
   {
@@ -2756,7 +2756,7 @@
     "follow_ups": [
       "Faut-il un statut protecteur pour les travailleurs des plateformes ?",
       "Quel avenir pour le salariat ?",
-      "Quelles sont les implications plus larges ?"
+      "Quelles implications l’ubérisation a-t-elle pour la protection sociale ?"
     ]
   },
   {
@@ -2775,7 +2775,7 @@
     "follow_ups": [
       "La sobriété numérique est-elle une contrainte réaliste ?",
       "Qui doit payer la transition ?",
-      "Quelle hypothèse façonne votre description ?"
+      "Quelle hypothèse sur la pollution numérique façonne votre compte rendu ?"
     ]
   },
   {
@@ -2794,7 +2794,7 @@
     "follow_ups": [
       "Faut-il indemniser les agriculteurs qui protègent la faune ?",
       "Quel rôle pour les associations ?",
-      "Quelle preuve vous ferait changer d'avis ?"
+      "Quelle preuve sur la protection des espèces vous ferait changer d’avis ?"
     ]
   },
   {
@@ -2813,7 +2813,7 @@
     "follow_ups": [
       "Faut-il interdire les implants non médicaux ?",
       "Quelles inégalités ces technologies créent-elles ?",
-      "Quelles sont les implications plus larges ?"
+      "Quelles implications les implants ont-ils pour l’égalité ?"
     ]
   },
   {
@@ -2832,7 +2832,7 @@
     "follow_ups": [
       "Faut-il réformer les institutions culturelles ?",
       "Le marché de l'art fausse-t-il notre regard ?",
-      "Quel est le contre-argument le plus fort à votre position ?"
+      "Quel contre-argument à la critique de l’art contemporain est le plus fort ?"
     ]
   },
   {
@@ -2851,7 +2851,7 @@
     "follow_ups": [
       "Les plateformes peuvent-elles renoncer à capter notre temps ?",
       "Faut-il réguler la publicité en ligne ?",
-      "Quelle preuve vous ferait changer d'avis ?"
+      "Quelle preuve sur la sobriété numérique vous ferait changer d’avis ?"
     ]
   },
   {
@@ -2870,7 +2870,7 @@
     "follow_ups": [
       "Que faire des habitants qui refusent ces technologies ?",
       "La ville doit-elle rester un espace imprévisible ?",
-      "Quelles sont les implications plus larges ?"
+      "Quelles implications la domotique a-t-elle pour la vie privée ?"
     ]
   },
   {
@@ -2889,7 +2889,7 @@
     "follow_ups": [
       "Faut-il réguler les contenus scientifiques en ligne ?",
       "Quel rôle pour les scientifiques dans le débat public ?",
-      "Quel est le contre-argument le plus fort à votre position ?"
+      "Quel contre-argument à la régulation des contenus scientifiques est le plus fort ?"
     ]
   },
   {
@@ -2908,7 +2908,7 @@
     "follow_ups": [
       "Faut-il encadrer les monnaies virtuelles ?",
       "Quels risques pour les épargnants ?",
-      "Quelle preuve vous ferait changer d'avis ?"
+      "Quelle preuve sur les cryptomonnaies vous ferait changer d’avis ?"
     ]
   },
   {
@@ -2927,7 +2927,7 @@
     "follow_ups": [
       "Quelles conditions rendraient le volontourisme utile ?",
       "Faut-il le réglementer ?",
-      "Quelles sont les implications plus larges ?"
+      "Quelles implications le volontourisme a-t-il pour les communautés ?"
     ]
   },
   {
@@ -2946,7 +2946,7 @@
     "follow_ups": [
       "Que faire de la place de l'anglais ?",
       "Les institutions francophones sont-elles représentatives ?",
-      "Quel est le contre-argument le plus fort à votre position ?"
+      "Quel contre-argument à la francophonie comme espace de diversité est le plus fort ?"
     ]
   },
   {
@@ -9262,9 +9262,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Comment votre thèse résiste-t-elle à une lecture adverse ?",
-      "Quelle distinction conceptuelle permettrait de clarifier le débat ?"
+      "Quel présupposé sur la vie professionnelle mérite d’être remis en question ?",
+      "Pourquoi ce présupposé sur la vie professionnelle semble-t-il évident ?",
+      "Quelle conséquence découle de sa remise en question pour la vie professionnelle ?"
     ]
   },
   {
@@ -9280,9 +9280,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Comment votre thèse résiste-t-elle à une lecture adverse ?",
-      "Où votre raisonnement dépend-il d'une contingence historique ?"
+      "Quelle problématique sur les études supérieures construisez-vous ?",
+      "Pourquoi cette problématique sur les études supérieures résiste-t-elle à une réponse simple ?",
+      "Quelle tension interne à les études supérieures révèle-t-elle ?"
     ]
   },
   {
@@ -9298,9 +9298,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Comment votre thèse résiste-t-elle à une lecture adverse ?",
-      "Quel prix serait payé par ceux qui ne partagent pas votre priorité ?"
+      "Quelle tension entre liberté et égalité la santé au quotidien révèle-t-il ?",
+      "Quelle tension entre égalité et efficacité la santé au quotidien révèle-t-il ?",
+      "Comment arbitrer ces tensions dans la santé au quotidien ?"
     ]
   },
   {
@@ -9316,9 +9316,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Comment votre thèse résiste-t-elle à une lecture adverse ?",
-      "Quelle forme de preuve serait réellement décisive ?"
+      "Quelle catégorie morale l’alimentation remet-il en cause ?",
+      "Quelle catégorie politique l’alimentation remet-il en cause ?",
+      "Comment reformuler ces catégories pour penser l’alimentation ?"
     ]
   },
   {
@@ -9334,9 +9334,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Comment votre thèse résiste-t-elle à une lecture adverse ?",
-      "Comment éviter le double écueil de la naïveté et du cynisme ?"
+      "Quelle interprétation originale de le sport et la santé proposez-vous ?",
+      "Quelle première objection à votre interprétation de le sport et la santé testez-vous ?",
+      "Quelle seconde objection à votre interprétation de le sport et la santé testez-vous ?"
     ]
   },
   {
@@ -9352,9 +9352,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Comment votre thèse résiste-t-elle à une lecture adverse ?",
-      "Quelle conséquence inattendue de votre position assumez-vous ?"
+      "Quel présupposé sur les voyages mérite d’être remis en question ?",
+      "Pourquoi ce présupposé sur les voyages semble-t-il évident ?",
+      "Quelle conséquence découle de sa remise en question pour les voyages ?"
     ]
   },
   {
@@ -9370,9 +9370,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Comment votre thèse résiste-t-elle à une lecture adverse ?",
-      "Que reste-t-il de votre thèse si l'on retire son exemple principal ?"
+      "Quelle problématique sur le tourisme construisez-vous ?",
+      "Pourquoi cette problématique sur le tourisme résiste-t-elle à une réponse simple ?",
+      "Quelle tension interne à le tourisme révèle-t-elle ?"
     ]
   },
   {
@@ -9388,9 +9388,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Comment votre thèse résiste-t-elle à une lecture adverse ?",
-      "Quelle objection morale est la plus embarrassante pour vous ?"
+      "Quelle tension entre liberté et égalité l’environnement révèle-t-il ?",
+      "Quelle tension entre égalité et efficacité l’environnement révèle-t-il ?",
+      "Comment arbitrer ces tensions dans l’environnement ?"
     ]
   },
   {
@@ -9406,9 +9406,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Comment votre thèse résiste-t-elle à une lecture adverse ?",
-      "Comment pensez-vous ensemble l'universel et le particulier ?"
+      "Quelle catégorie morale le recyclage remet-il en cause ?",
+      "Quelle catégorie politique le recyclage remet-il en cause ?",
+      "Comment reformuler ces catégories pour penser le recyclage ?"
     ]
   },
   {
@@ -9424,9 +9424,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Comment votre thèse résiste-t-elle à une lecture adverse ?",
-      "Qu'est-ce qui vous empêcherait de conclure définitivement ?"
+      "Quelle interprétation originale de les transports proposez-vous ?",
+      "Quelle première objection à votre interprétation de les transports testez-vous ?",
+      "Quelle seconde objection à votre interprétation de les transports testez-vous ?"
     ]
   },
   {
@@ -9442,9 +9442,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quelle distinction conceptuelle permettrait de clarifier le débat ?",
-      "Où votre raisonnement dépend-il d'une contingence historique ?"
+      "Quel présupposé sur la technologie mérite d’être remis en question ?",
+      "Pourquoi ce présupposé sur la technologie semble-t-il évident ?",
+      "Quelle conséquence découle de sa remise en question pour la technologie ?"
     ]
   },
   {
@@ -9460,9 +9460,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quelle distinction conceptuelle permettrait de clarifier le débat ?",
-      "Quel prix serait payé par ceux qui ne partagent pas votre priorité ?"
+      "Quelle problématique sur les réseaux sociaux construisez-vous ?",
+      "Pourquoi cette problématique sur les réseaux sociaux résiste-t-elle à une réponse simple ?",
+      "Quelle tension interne à les réseaux sociaux révèle-t-elle ?"
     ]
   },
   {
@@ -9478,9 +9478,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quelle distinction conceptuelle permettrait de clarifier le débat ?",
-      "Quelle forme de preuve serait réellement décisive ?"
+      "Quelle tension entre liberté et égalité la vie en ligne révèle-t-il ?",
+      "Quelle tension entre égalité et efficacité la vie en ligne révèle-t-il ?",
+      "Comment arbitrer ces tensions dans la vie en ligne ?"
     ]
   },
   {
@@ -9496,9 +9496,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quelle distinction conceptuelle permettrait de clarifier le débat ?",
-      "Comment éviter le double écueil de la naïveté et du cynisme ?"
+      "Quelle catégorie morale les médias remet-il en cause ?",
+      "Quelle catégorie politique les médias remet-il en cause ?",
+      "Comment reformuler ces catégories pour penser les médias ?"
     ]
   },
   {
@@ -9514,9 +9514,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quelle distinction conceptuelle permettrait de clarifier le débat ?",
-      "Quelle conséquence inattendue de votre position assumez-vous ?"
+      "Quelle interprétation originale de la culture proposez-vous ?",
+      "Quelle première objection à votre interprétation de la culture testez-vous ?",
+      "Quelle seconde objection à votre interprétation de la culture testez-vous ?"
     ]
   },
   {
@@ -9532,9 +9532,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quelle distinction conceptuelle permettrait de clarifier le débat ?",
-      "Que reste-t-il de votre thèse si l'on retire son exemple principal ?"
+      "Quel présupposé sur la musique mérite d’être remis en question ?",
+      "Pourquoi ce présupposé sur la musique semble-t-il évident ?",
+      "Quelle conséquence découle de sa remise en question pour la musique ?"
     ]
   },
   {
@@ -9550,9 +9550,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quelle distinction conceptuelle permettrait de clarifier le débat ?",
-      "Quelle objection morale est la plus embarrassante pour vous ?"
+      "Quelle problématique sur le cinéma construisez-vous ?",
+      "Pourquoi cette problématique sur le cinéma résiste-t-elle à une réponse simple ?",
+      "Quelle tension interne à le cinéma révèle-t-elle ?"
     ]
   },
   {
@@ -9568,9 +9568,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quelle distinction conceptuelle permettrait de clarifier le débat ?",
-      "Comment pensez-vous ensemble l'universel et le particulier ?"
+      "Quelle tension entre liberté et égalité la lecture révèle-t-il ?",
+      "Quelle tension entre égalité et efficacité la lecture révèle-t-il ?",
+      "Comment arbitrer ces tensions dans la lecture ?"
     ]
   },
   {
@@ -9586,9 +9586,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quelle distinction conceptuelle permettrait de clarifier le débat ?",
-      "Qu'est-ce qui vous empêcherait de conclure définitivement ?"
+      "Quelle catégorie morale les loisirs remet-il en cause ?",
+      "Quelle catégorie politique les loisirs remet-il en cause ?",
+      "Comment reformuler ces catégories pour penser les loisirs ?"
     ]
   },
   {
@@ -9604,9 +9604,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Où votre raisonnement dépend-il d'une contingence historique ?",
-      "Quel prix serait payé par ceux qui ne partagent pas votre priorité ?"
+      "Quelle interprétation originale de le bénévolat proposez-vous ?",
+      "Quelle première objection à votre interprétation de le bénévolat testez-vous ?",
+      "Quelle seconde objection à votre interprétation de le bénévolat testez-vous ?"
     ]
   },
   {
@@ -9622,9 +9622,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Où votre raisonnement dépend-il d'une contingence historique ?",
-      "Quelle forme de preuve serait réellement décisive ?"
+      "Quel présupposé sur la vie associative mérite d’être remis en question ?",
+      "Pourquoi ce présupposé sur la vie associative semble-t-il évident ?",
+      "Quelle conséquence découle de sa remise en question pour la vie associative ?"
     ]
   },
   {
@@ -9640,9 +9640,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Où votre raisonnement dépend-il d'une contingence historique ?",
-      "Comment éviter le double écueil de la naïveté et du cynisme ?"
+      "Quelle problématique sur la famille construisez-vous ?",
+      "Pourquoi cette problématique sur la famille résiste-t-elle à une réponse simple ?",
+      "Quelle tension interne à la famille révèle-t-elle ?"
     ]
   },
   {
@@ -9658,9 +9658,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Où votre raisonnement dépend-il d'une contingence historique ?",
-      "Quelle conséquence inattendue de votre position assumez-vous ?"
+      "Quelle tension entre liberté et égalité les amis révèle-t-il ?",
+      "Quelle tension entre égalité et efficacité les amis révèle-t-il ?",
+      "Comment arbitrer ces tensions dans les amis ?"
     ]
   },
   {
@@ -9676,9 +9676,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Où votre raisonnement dépend-il d'une contingence historique ?",
-      "Que reste-t-il de votre thèse si l'on retire son exemple principal ?"
+      "Quelle catégorie morale le logement remet-il en cause ?",
+      "Quelle catégorie politique le logement remet-il en cause ?",
+      "Comment reformuler ces catégories pour penser le logement ?"
     ]
   },
   {
@@ -9694,9 +9694,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Où votre raisonnement dépend-il d'une contingence historique ?",
-      "Quelle objection morale est la plus embarrassante pour vous ?"
+      "Quelle interprétation originale de la ville proposez-vous ?",
+      "Quelle première objection à votre interprétation de la ville testez-vous ?",
+      "Quelle seconde objection à votre interprétation de la ville testez-vous ?"
     ]
   },
   {
@@ -9712,9 +9712,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Où votre raisonnement dépend-il d'une contingence historique ?",
-      "Comment pensez-vous ensemble l'universel et le particulier ?"
+      "Quel présupposé sur la campagne mérite d’être remis en question ?",
+      "Pourquoi ce présupposé sur la campagne semble-t-il évident ?",
+      "Quelle conséquence découle de sa remise en question pour la campagne ?"
     ]
   },
   {
@@ -9730,9 +9730,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Où votre raisonnement dépend-il d'une contingence historique ?",
-      "Qu'est-ce qui vous empêcherait de conclure définitivement ?"
+      "Quelle problématique sur l’argent construisez-vous ?",
+      "Pourquoi cette problématique sur l’argent résiste-t-elle à une réponse simple ?",
+      "Quelle tension interne à l’argent révèle-t-elle ?"
     ]
   },
   {
@@ -9748,9 +9748,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quel prix serait payé par ceux qui ne partagent pas votre priorité ?",
-      "Quelle forme de preuve serait réellement décisive ?"
+      "Quelle tension entre liberté et égalité le travail révèle-t-il ?",
+      "Quelle tension entre égalité et efficacité le travail révèle-t-il ?",
+      "Comment arbitrer ces tensions dans le travail ?"
     ]
   },
   {
@@ -9766,9 +9766,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quel prix serait payé par ceux qui ne partagent pas votre priorité ?",
-      "Comment éviter le double écueil de la naïveté et du cynisme ?"
+      "Quelle catégorie morale le chômage remet-il en cause ?",
+      "Quelle catégorie politique le chômage remet-il en cause ?",
+      "Comment reformuler ces catégories pour penser le chômage ?"
     ]
   },
   {
@@ -9784,9 +9784,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quel prix serait payé par ceux qui ne partagent pas votre priorité ?",
-      "Quelle conséquence inattendue de votre position assumez-vous ?"
+      "Quelle interprétation originale de la formation proposez-vous ?",
+      "Quelle première objection à votre interprétation de la formation testez-vous ?",
+      "Quelle seconde objection à votre interprétation de la formation testez-vous ?"
     ]
   },
   {
@@ -9802,9 +9802,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel présupposé de votre argument demanderait lui-même à être justifié ?",
-      "Quel prix serait payé par ceux qui ne partagent pas votre priorité ?",
-      "Que reste-t-il de votre thèse si l'on retire son exemple principal ?"
+      "Quel présupposé sur l’école mérite d’être remis en question ?",
+      "Pourquoi ce présupposé sur l’école semble-t-il évident ?",
+      "Quelle conséquence découle de sa remise en question pour l’école ?"
     ]
   },
   {
