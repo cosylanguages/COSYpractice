@@ -76,9 +76,9 @@
       "Controlla l'ortografia delle parole quotidiane."
     ],
     "follow_ups": [
-      "A che ora ti alzi?",
-      "Cosa mangi a colazione?",
-      "Cosa cambieresti?"
+      "A che ora ti alzi in un giorno di lavoro?",
+      "Cosa mangi a colazione in un giorno di lavoro?",
+      "Cosa cambieresti nella tua routine?"
     ],
     "activity": "describe"
   },
@@ -101,7 +101,7 @@
     "follow_ups": [
       "Quale attività preferisci?",
       "Con chi la condividi?",
-      "Cos'altro potresti aggiungere?"
+      "Quale altra attività preferita aggiungi?"
     ],
     "activity": "inform"
   },
@@ -268,7 +268,7 @@
     "follow_ups": [
       "Qual è la tua lingua madre?",
       "Da quanto tempo studi?",
-      "Cos'altro potresti aggiungere?"
+      "Quale altro dato devi scrivere nel modulo?"
     ],
     "activity": "inform"
   },
@@ -289,9 +289,9 @@
       "Controlla l'ortografia delle parole quotidiane."
     ],
     "follow_ups": [
-      "Con chi sei in vacanza?",
-      "Che tempo fa?",
-      "Quale frase è la più importante?"
+      "Con chi parti per il fine settimana?",
+      "Che tempo è previsto per il fine settimana?",
+      "Quale frase del messaggio è più importante?"
     ],
     "activity": "personal-message"
   },
@@ -338,7 +338,7 @@
     "follow_ups": [
       "Chi è nella foto?",
       "Dove sono?",
-      "Cos'altro potresti aggiungere?"
+      "Quale altro dettaglio aggiungi alla presentazione?"
     ],
     "activity": "describe"
   },
@@ -361,7 +361,7 @@
     "follow_ups": [
       "Quanti anni hai?",
       "Cosa fai nella vita?",
-      "Quale frase è la più importante?"
+      "Quale frase del messaggio al vicino è più importante?"
     ],
     "activity": "personal-message"
   },
@@ -384,7 +384,7 @@
     "follow_ups": [
       "A che ora comincia la festa?",
       "Cosa portano i tuoi amici?",
-      "Cosa cambieresti?"
+      "Cosa cambieresti nell’invito?"
     ],
     "activity": "personal-message"
   },
@@ -840,7 +840,7 @@
     "follow_ups": [
       "Quale oggetto preferisci?",
       "Di che colore sono i muri?",
-      "Quale frase è la più importante?"
+      "Quale frase descrive meglio la tua camera?"
     ]
   },
   {
@@ -861,9 +861,9 @@
       "Controlla l'ortografia delle parole quotidiane."
     ],
     "follow_ups": [
-      "Dove vi incontrate?",
-      "Cosa farete insieme?",
-      "Cosa cambieresti?"
+      "Dove vi incontrate stasera?",
+      "Cosa farete insieme stasera?",
+      "Cosa cambieresti nel messaggio?"
     ]
   },
   {
@@ -884,9 +884,9 @@
       "Controlla l'ortografia delle parole quotidiane."
     ],
     "follow_ups": [
-      "Cosa hai mangiato?",
-      "Come ti senti?",
-      "Cos'altro potresti aggiungere?"
+      "Cosa hai mangiato oggi?",
+      "Come ti senti stasera?",
+      "Quale altro dettaglio aggiungi alla giornata?"
     ]
   },
   {
@@ -909,7 +909,7 @@
     "follow_ups": [
       "Di cosa hai bisogno prima?",
       "Quanto tempo ci vuole?",
-      "Quale frase è la più importante?"
+      "Quale istruzione per il tè è più importante?"
     ]
   },
   {
@@ -1274,7 +1274,7 @@
     "follow_ups": [
       "Dove volete andare?",
       "Cosa fate se piove?",
-      "Chi altro inviti?"
+      "Chi altro inviti alla passeggiata?"
     ]
   },
   {
@@ -1296,7 +1296,7 @@
     "follow_ups": [
       "Che lavoro fai?",
       "Cosa ti piace del lavoro?",
-      "Cosa vuoi cambiare?"
+      "Cosa vuoi cambiare nel tuo lavoro?"
     ]
   },
   {
@@ -1450,7 +1450,7 @@
     "follow_ups": [
       "Cosa hai fatto oggi?",
       "Cosa hai mangiato stasera?",
-      "Come ti senti?"
+      "Come ti senti questa sera?"
     ]
   },
   {
@@ -1470,8 +1470,8 @@
       "Hai scritto la nuova ora."
     ],
     "follow_ups": [
-      "Perché sei in ritardo?",
-      "A che ora arrivi?",
+      "Perché sei in ritardo per cena?",
+      "A che ora arrivi a cena?",
       "Cosa deve fare l'amico prima?"
     ]
   },
@@ -1515,7 +1515,7 @@
     ],
     "follow_ups": [
       "Dov'è il pacco?",
-      "Quando torni a casa?",
+      "Quando torni a casa oggi?",
       "Come può ringraziarti il vicino?"
     ]
   },
@@ -1559,7 +1559,7 @@
     ],
     "follow_ups": [
       "Cosa cucini?",
-      "Chi altro inviti?",
+      "Chi altro inviti alla cena?",
       "Cosa deve portare l'amico?"
     ]
   },
@@ -1602,9 +1602,9 @@
       "Hai scritto cosa hai visto."
     ],
     "follow_ups": [
-      "Con chi sei?",
+      "Con chi sei in campagna?",
       "Cosa mangi in campagna?",
-      "Quando torni?"
+      "Quando torni dalla campagna?"
     ]
   },
   {
@@ -1624,7 +1624,7 @@
       "Hai usato frasi semplici."
     ],
     "follow_ups": [
-      "A che ora ti alzi?",
+      "A che ora ti alzi prima del lavoro?",
       "Come arrivi al lavoro?",
       "Cosa fai dopo il lavoro?"
     ]
@@ -1668,8 +1668,8 @@
       "Hai scritto quando torni."
     ],
     "follow_ups": [
-      "Cosa ti fa male?",
-      "Quando torni?",
+      "Cosa ti fa male abbastanza da restare a casa?",
+      "Quando torni al lavoro?",
       "A chi altro scrivi?"
     ]
   },
@@ -1712,7 +1712,7 @@
       "Hai scritto il programma di domani."
     ],
     "follow_ups": [
-      "Con chi sei in vacanza?",
+      "Con chi sei al mare?",
       "Cosa mangi al mare?",
       "Com'è l'acqua?"
     ]
@@ -1735,7 +1735,7 @@
     ],
     "follow_ups": [
       "Cosa compri?",
-      "Quando torni?",
+      "Quando torni dalla spesa?",
       "Cosa manca in casa?"
     ]
   },
@@ -1868,7 +1868,7 @@
     "follow_ups": [
       "Quante stanze ci sono?",
       "Qual è la stanza più grande?",
-      "Cosa vuoi cambiare?"
+      "Cosa vuoi cambiare in casa tua?"
     ]
   },
   {
@@ -1910,7 +1910,7 @@
       "Hai scritto dei tre pasti."
     ],
     "follow_ups": [
-      "Cosa mangi a colazione?",
+      "Cosa mangi a colazione di solito?",
       "Che piatto cucini?",
       "Cosa non ti piace mangiare?"
     ]
@@ -1932,7 +1932,7 @@
       "Hai descritto il problema in breve."
     ],
     "follow_ups": [
-      "Cosa ti fa male?",
+      "Cosa ti fa male in questo momento?",
       "Da quanto tempo?",
       "Quando ti è comodo venire?"
     ]
@@ -1954,8 +1954,8 @@
       "Hai scritto la nuova ora."
     ],
     "follow_ups": [
-      "Perché sei in ritardo?",
-      "A che ora arrivi?",
+      "Perché sei in ritardo alla riunione?",
+      "A che ora arrivi alla riunione?",
       "Cosa deve fare il collega prima?"
     ]
   },
@@ -1999,8 +1999,8 @@
     ],
     "follow_ups": [
       "Che film guardate?",
-      "Cosa prepari?",
-      "Chi altro inviti?"
+      "Cosa prepari per la serata cinema?",
+      "Chi altro inviti alla serata cinema?"
     ]
   },
   {
@@ -2064,7 +2064,7 @@
       "Hai scritto il programma."
     ],
     "follow_ups": [
-      "Con chi sei?",
+      "Con chi sei in montagna?",
       "Cosa vedi intorno?",
       "Cosa mangi in montagna?"
     ]
@@ -2242,7 +2242,7 @@
     "follow_ups": [
       "Cosa hai fatto la mattina?",
       "Dove sei andato?",
-      "Come ti sei sentito?"
+      "Come ti sei sentito ieri sera?"
     ]
   },
   {
@@ -2264,7 +2264,7 @@
     "follow_ups": [
       "Chi fa il viaggio?",
       "Cosa va storto?",
-      "Come finisce la storia?"
+      "Come finisce il viaggio?"
     ]
   },
   {
@@ -2285,7 +2285,7 @@
     ],
     "follow_ups": [
       "Dov'era?",
-      "Cosa hai bevuto?",
+      "Cosa hai bevuto durante quel pranzo?",
       "Vuoi ripetere quel pranzo?"
     ]
   },
@@ -2306,9 +2306,9 @@
       "Hai detto cosa ti è piaciuto di più."
     ],
     "follow_ups": [
-      "Con chi eri?",
-      "Cosa hai mangiato?",
-      "Cosa farai il prossimo weekend?"
+      "Con chi eri quel fine settimana?",
+      "Cosa hai mangiato quel fine settimana?",
+      "Cosa farai il prossimo fine settimana?"
     ]
   },
   {
@@ -2328,7 +2328,7 @@
       "Hai scritto come l'hai risolto."
     ],
     "follow_ups": [
-      "Cosa è successo?",
+      "Cosa è successo questa settimana?",
       "Chi ti ha aiutato?",
       "Cosa farai la prossima volta?"
     ]
@@ -2352,7 +2352,7 @@
     "follow_ups": [
       "Quando manca l'acqua?",
       "Perché?",
-      "Cosa devono fare gli abitanti?"
+      "Cosa devono fare gli abitanti sabato mattina?"
     ]
   },
   {
@@ -2460,7 +2460,7 @@
       "Hai spiegato cosa ordinare."
     ],
     "follow_ups": [
-      "Cosa hai ordinato?",
+      "Cosa hai ordinato al bar?",
       "Perché il bar è buono?",
       "A chi piacerà?"
     ]
@@ -2548,7 +2548,7 @@
       "Hai usato «a sinistra» e «a destra»."
     ],
     "follow_ups": [
-      "Quanto tempo serve?",
+      "Quanto tempo serve per arrivare alla stazione?",
       "Qual è il punto di riferimento più visibile?",
       "Dove devi girare?"
     ]
@@ -2570,8 +2570,8 @@
       "Hai scritto l'ora di arrivo."
     ],
     "follow_ups": [
-      "Cosa è successo?",
-      "A che ora arrivi?",
+      "Cosa è successo per il ritardo?",
+      "A che ora arrivi dall’amico?",
       "Cosa deve fare l'amico?"
     ]
   },
@@ -2614,9 +2614,9 @@
       "Ogni passo inizia con un verbo."
     ],
     "follow_ups": [
-      "Cosa prepari?",
+      "Cosa prepari per una colazione semplice?",
       "Quali prodotti servono?",
-      "Quanto tempo serve?"
+      "Quanto tempo serve per la colazione?"
     ]
   },
   {
@@ -2637,7 +2637,7 @@
     ],
     "follow_ups": [
       "Qual è il negozio più vicino?",
-      "Quanto tempo serve?",
+      "Quanto tempo serve per andare al negozio?",
       "Dove attraversi la strada?"
     ]
   },
@@ -2748,7 +2748,7 @@
     "follow_ups": [
       "Qual è stata la cosa più importante?",
       "Cosa farai la prossima settimana?",
-      "Come ti senti?"
+      "Come ti senti alla fine della settimana?"
     ]
   },
   {
@@ -2834,8 +2834,8 @@
       "Hai parlato di prezzo e qualità."
     ],
     "follow_ups": [
-      "Cosa hai bevuto?",
-      "Con chi eri?",
+      "Cosa hai bevuto al ristorante?",
+      "Con chi eri al ristorante?",
       "Ci tornerai?"
     ]
   },
@@ -2857,7 +2857,7 @@
     ],
     "follow_ups": [
       "Che film volete vedere?",
-      "Dove vi incontrate?",
+      "Dove vi incontrate venerdì?",
       "Cosa fate dopo il cinema?"
     ]
   },
@@ -2880,7 +2880,7 @@
     "follow_ups": [
       "Perché torni tardi?",
       "Cosa devono fare con la cena?",
-      "Quando torni a casa?"
+      "Quando torni a casa stasera?"
     ]
   },
   {
@@ -3056,7 +3056,7 @@
     "follow_ups": [
       "Dove trova la chiave?",
       "Cosa apre?",
-      "Come finisce la storia?"
+      "Come finisce la storia della chiave?"
     ]
   },
   {
@@ -3076,7 +3076,7 @@
       "Hai scritto cosa fai."
     ],
     "follow_ups": [
-      "Che tempo fa?",
+      "Che tempo fa sull’isola?",
       "Con chi sei sull'isola?",
       "Cosa farai domani?"
     ]
@@ -3099,8 +3099,8 @@
     ],
     "follow_ups": [
       "A che ora ti sei alzato?",
-      "Cosa hai mangiato?",
-      "Come ti sei sentito?"
+      "Cosa hai mangiato questa mattina?",
+      "Come ti sei sentito questa mattina?"
     ]
   },
   {
