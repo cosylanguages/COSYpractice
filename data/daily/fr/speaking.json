@@ -157,7 +157,7 @@
     "follow_ups": [
       "Qu'est-ce qui est plus difficile à l'âge adulte ?",
       "Que conseilleriez-vous à un débutant ?",
-      "Comment cela pourrait-il affecter différents groupes ?"
+      "Quels adultes bénéficient le plus de cet apprentissage ?"
     ],
     "theme": "b1-apprentissage-francais"
   },
@@ -511,7 +511,7 @@
     "follow_ups": [
       "Par quoi remplaceriez-vous les examens ?",
       "Quel effet ont-ils sur la façon d'apprendre ?",
-      "Quelle preuve soutient votre opinion ?"
+      "Quel exemple d’évaluation alternative citez-vous ?"
     ],
     "theme": "b2-etudes"
   },
@@ -530,7 +530,7 @@
     "follow_ups": [
       "Qu'est-ce qui fait échouer une équipe ?",
       "Avez-vous déjà dirigé un groupe ?",
-      "Comment cela pourrait-il affecter différents groupes ?"
+      "Quels groupes travaillent mieux en équipe ?"
     ],
     "theme": "b2-travail"
   },
@@ -568,7 +568,7 @@
     "follow_ups": [
       "Qu'en avez-vous appris ?",
       "Apprend-on plus de ses erreurs que de ses réussites ?",
-      "Comment cela a-t-il changé avec le temps ?"
+      "Quelle décision prendriez-vous aujourd’hui ?"
     ],
     "theme": "c1-vie-societe"
   },
@@ -606,7 +606,7 @@
     "follow_ups": [
       "Convient-il à tous les métiers ?",
       "Que perdent les employeurs ?",
-      "Quel détail compte le plus, et pourquoi ?"
+      "Quelle attente des salariés a le plus changé ?"
     ],
     "theme": "b2-travail"
   },
@@ -625,7 +625,7 @@
     "follow_ups": [
       "Comment convaincre ceux qui ne sont pas d'accord ?",
       "Que gagne la commune dans chaque cas ?",
-      "Quelle preuve soutient votre opinion ?"
+      "Quel argument pèse le plus dans votre choix ?"
     ],
     "theme": "b2-loisirs-culture"
   },
@@ -1073,7 +1073,7 @@
     "follow_ups": [
       "Quel niveau faut-il pour commencer ?",
       "Que se passe-t-il si je manque un cours ?",
-      "Quel détail compte le plus, et pourquoi ?"
+      "Quelle question est la plus importante pour vous ?"
     ]
   },
   {
@@ -1379,7 +1379,7 @@
     "follow_ups": [
       "Qui s'occupe de l'entretien ?",
       "Comment partagez-vous les récoltes ?",
-      "Comment cela pourrait-il affecter différents groupes ?"
+      "Quels voisins participeraient le plus ?"
     ],
     "theme": "b2-environnement"
   },
@@ -1397,7 +1397,7 @@
     "follow_ups": [
       "Quels métiers ne peuvent pas le faire ?",
       "Comment garder le lien avec l'équipe ?",
-      "Quel détail compte le plus, et pourquoi ?"
+      "Quels salariés profitent le plus du télétravail ?"
     ],
     "theme": "b2-travail"
   },
@@ -1740,7 +1740,7 @@
     "follow_ups": [
       "Aimeriez-vous être dans cette situation ?",
       "Que s'est-il passé juste avant la photo ?",
-      "Comment cela a-t-il changé avec le temps ?"
+      "Quel détail du lieu remarquez-vous d’abord ?"
     ],
     "theme": "b2-loisirs-culture"
   },
@@ -1776,7 +1776,7 @@
     "follow_ups": [
       "Les villes devraient-elles protéger leurs commerces ?",
       "Achetez-vous en ligne plus qu'avant ?",
-      "Quel est l'argument le plus fort contre votre point de vue ?"
+      "Quel effet cela a-t-il sur les centres-villes ?"
     ],
     "theme": "b2-consommation"
   },
@@ -2129,7 +2129,7 @@
     "follow_ups": [
       "Un diplôme en ligne a-t-il la même valeur qu'un diplôme en présentiel ?",
       "Comment rester motivé sans professeur ?",
-      "Comment cela pourrait-il affecter différents groupes ?"
+      "Quels étudiants profitent le plus des MOOC ?"
     ]
   },
   {
@@ -2148,7 +2148,7 @@
     "follow_ups": [
       "Tous les métiers peuvent-ils l'appliquer ?",
       "Quels sont les risques pour les petites entreprises ?",
-      "Quel est l'argument le plus fort contre votre point de vue ?"
+      "Quel effet sur la productivité vous semble le plus probable ?"
     ]
   },
   {
@@ -2167,7 +2167,7 @@
     "follow_ups": [
       "Faut-il traiter le vapotage comme le tabac ?",
       "Quelle mesure protégerait le mieux les jeunes ?",
-      "Quelle preuve soutient votre opinion ?"
+      "Quel exemple de lieu public illustre votre position ?"
     ]
   },
   {
@@ -2186,7 +2186,7 @@
     "follow_ups": [
       "Achetez-vous un livre parce qu'il a reçu un prix ?",
       "Quel rôle jouent les librairies indépendantes ?",
-      "Comment cela pourrait-il affecter différents groupes ?"
+      "Quel prix littéraire vous a fait lire un livre ?"
     ]
   },
   {
@@ -2205,7 +2205,7 @@
     "follow_ups": [
       "Est-ce une mode ou un vrai changement de mentalité ?",
       "Quels risques pour les acheteurs ?",
-      "Quel détail compte le plus, et pourquoi ?"
+      "Quel objet d’occasion achetez-vous le plus ?"
     ]
   },
   {
@@ -2224,7 +2224,7 @@
     "follow_ups": [
       "Faut-il imposer ces repas ou laisser le choix ?",
       "Comment éviter le gaspillage à la cantine ?",
-      "Quelle preuve soutient votre opinion ?"
+      "Quel repas végétarien convaincrait les élèves ?"
     ]
   },
   {
@@ -2243,7 +2243,7 @@
     "follow_ups": [
       "Quelles règles faudrait-il fixer ?",
       "Le feriez-vous vous-même ?",
-      "Comment cela pourrait-il affecter différents groupes ?"
+      "Quels jeunes bénéficient le plus de la colocation ?"
     ]
   },
   {
@@ -2262,7 +2262,7 @@
     "follow_ups": [
       "Faut-il rendre les salaires publics ?",
       "Quel rôle pour les entreprises ?",
-      "Quel est l'argument le plus fort contre votre point de vue ?"
+      "Quelle solution salariale vous semble la plus efficace ?"
     ]
   },
   {
@@ -2281,7 +2281,7 @@
     "follow_ups": [
       "Où se situe la frontière entre protection et contrôle ?",
       "Que pensent les adolescents eux-mêmes ?",
-      "Comment cela a-t-il changé avec le temps ?"
+      "Quelle règle parentale vous semble raisonnable ?"
     ]
   },
   {
@@ -2300,7 +2300,7 @@
     "follow_ups": [
       "Faut-il aussi changer les menus des restaurants ?",
       "Comment convaincre les familles ?",
-      "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
+      "Quel effet le lundi sans viande a-t-il sur les élèves ?"
     ]
   },
   {
@@ -2318,8 +2318,8 @@
     "speak_seconds": 420,
     "follow_ups": [
       "Comment vérifier une information ?",
-      "Quel rôle pour l'école ?",
-      "Quel détail compte le plus, et pourquoi ?"
+      "Quel rôle l’école peut-elle jouer face aux réseaux ?",
+      "Quel risque pour la compréhension du monde vous inquiète ?"
     ]
   },
   {
@@ -2338,7 +2338,7 @@
     "follow_ups": [
       "Quelles alternatives proposer aux habitants ?",
       "Qui serait le plus pénalisé ?",
-      "Quelle preuve soutient votre opinion ?"
+      "Quelle preuve d’efficacité attendez-vous ?"
     ]
   },
   {
@@ -2357,7 +2357,7 @@
     "follow_ups": [
       "Quels mots posent problème ?",
       "Faut-il imposer une forme unique ?",
-      "Comment cela pourrait-il affecter différents groupes ?"
+      "Quel métier pose le plus de difficulté ?"
     ]
   },
   {
@@ -2376,7 +2376,7 @@
     "follow_ups": [
       "Faut-il limiter le nombre de visiteurs ?",
       "Quel tourisme voudriez-vous pour votre région ?",
-      "Quel détail compte le plus, et pourquoi ?"
+      "Quelle solution pour un tourisme plus durable ?"
     ]
   },
   {
@@ -6886,9 +6886,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quel serait l'argument le plus solide contre votre position ?",
-      "Quels groupes seraient les plus affectés, et pourquoi ?"
+      "Quel enjeu de la vie professionnelle est le plus important aujourd’hui ?",
+      "Pourquoi cet enjeu professionnel est-il urgent ?",
+      "Quels salariés sont les plus concernés par cet enjeu ?"
     ]
   },
   {
@@ -6904,9 +6904,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quel serait l'argument le plus solide contre votre position ?",
-      "Comment concilier les intérêts en présence ?"
+      "Quelle est votre position sur les études supérieures ?",
+      "Quel argument soutient votre position sur les études ?",
+      "Quelle objection aux études supérieures devez-vous réfuter ?"
     ]
   },
   {
@@ -6922,9 +6922,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quel serait l'argument le plus solide contre votre position ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?"
+      "Quel impact de la santé quotidienne est le plus visible ?",
+      "Quels patients ressentent cet impact le plus fortement ?",
+      "Quelle politique de santé proposeriez-vous ?"
     ]
   },
   {
@@ -6940,9 +6940,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quel serait l'argument le plus solide contre votre position ?",
-      "Quels effets à long terme faut-il anticiper ?"
+      "Quelle approche de l’alimentation préférez-vous ?",
+      "Pourquoi cette approche alimentaire est-elle plus efficace ?",
+      "Quelle limite de cette approche alimentaire faut-il reconnaître ?"
     ]
   },
   {
@@ -6958,9 +6958,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quel serait l'argument le plus solide contre votre position ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?"
+      "À quelle condition le sport deviendrait-il une priorité publique ?",
+      "Qui devrait financer cette priorité sportive ?",
+      "Quel résultat mesurerait le succès du sport à l’école ?"
     ]
   },
   {
@@ -6976,9 +6976,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quel serait l'argument le plus solide contre votre position ?",
-      "Quelle nuance importante faudrait-il ajouter ?"
+      "Quel enjeu des voyages est le plus important aujourd’hui ?",
+      "Pourquoi cet enjeu des voyages est-il urgent ?",
+      "Quels voyageurs sont les plus concernés par cet enjeu ?"
     ]
   },
   {
@@ -6994,9 +6994,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quel serait l'argument le plus solide contre votre position ?",
-      "Comment répondriez-vous à une objection légitime ?"
+      "Quelle est votre position sur le tourisme ?",
+      "Quel argument soutient votre position sur le tourisme ?",
+      "Quelle objection au tourisme devez-vous réfuter ?"
     ]
   },
   {
@@ -7012,9 +7012,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quel serait l'argument le plus solide contre votre position ?",
-      "Quel exemple contredit votre thèse, et comment l'expliquez-vous ?"
+      "Quel impact de l’environnement est le plus visible ?",
+      "Quels habitants ressentent cet impact le plus fortement ?",
+      "Quelle politique environnementale proposeriez-vous ?"
     ]
   },
   {
@@ -7030,9 +7030,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quel serait l'argument le plus solide contre votre position ?",
-      "Quelle priorité choisiriez-vous si les moyens étaient limités ?"
+      "Quelle approche du recyclage préférez-vous ?",
+      "Pourquoi cette approche du recyclage est-elle plus efficace ?",
+      "Quelle limite du recyclage faut-il reconnaître ?"
     ]
   },
   {
@@ -7048,9 +7048,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quel serait l'argument le plus solide contre votre position ?",
-      "Qu'est-ce qui rendrait votre argument plus convaincant ?"
+      "À quelle condition les transports deviendraient-ils une priorité publique ?",
+      "Qui devrait financer cette priorité de transport ?",
+      "Quel résultat mesurerait le succès des transports ?"
     ]
   },
   {
@@ -7066,9 +7066,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment concilier les intérêts en présence ?"
+      "Quel enjeu de la technologie est le plus important aujourd’hui ?",
+      "Pourquoi cet enjeu technologique est-il urgent ?",
+      "Quels utilisateurs sont les plus concernés par cet enjeu ?"
     ]
   },
   {
@@ -7084,9 +7084,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?"
+      "Quelle est votre position sur les réseaux sociaux ?",
+      "Quel argument soutient votre position sur les réseaux ?",
+      "Quelle objection aux réseaux sociaux devez-vous réfuter ?"
     ]
   },
   {
@@ -7102,9 +7102,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quels effets à long terme faut-il anticiper ?"
+      "Quel impact de la vie en ligne est le plus visible ?",
+      "Quels internautes ressentent cet impact le plus fortement ?",
+      "Quelle politique du numérique proposeriez-vous ?"
     ]
   },
   {
@@ -7120,9 +7120,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?"
+      "Quelle approche des médias préférez-vous ?",
+      "Pourquoi cette approche médiatique est-elle plus efficace ?",
+      "Quelle limite des médias faut-il reconnaître ?"
     ]
   },
   {
@@ -7138,9 +7138,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle nuance importante faudrait-il ajouter ?"
+      "À quelle condition la culture deviendrait-elle une priorité publique ?",
+      "Qui devrait financer cette priorité culturelle ?",
+      "Quel résultat mesurerait le succès de la culture à l’école ?"
     ]
   },
   {
@@ -7156,9 +7156,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Comment répondriez-vous à une objection légitime ?"
+      "Quel enjeu de la musique est le plus important aujourd’hui ?",
+      "Pourquoi cet enjeu musical est-il urgent ?",
+      "Quels musiciens sont les plus concernés par cet enjeu ?"
     ]
   },
   {
@@ -7174,9 +7174,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quel exemple contredit votre thèse, et comment l'expliquez-vous ?"
+      "Quelle est votre position sur le cinéma ?",
+      "Quel argument soutient votre position sur le cinéma ?",
+      "Quelle objection au cinéma devez-vous réfuter ?"
     ]
   },
   {
@@ -7192,9 +7192,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Quelle priorité choisiriez-vous si les moyens étaient limités ?"
+      "Quel impact de la lecture est le plus visible ?",
+      "Quels lecteurs ressentent cet impact le plus fortement ?",
+      "Quelle politique de lecture proposeriez-vous ?"
     ]
   },
   {
@@ -7210,9 +7210,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Quels groupes seraient les plus affectés, et pourquoi ?",
-      "Qu'est-ce qui rendrait votre argument plus convaincant ?"
+      "Quelle approche des loisirs préférez-vous ?",
+      "Pourquoi cette approche des loisirs est-elle plus efficace ?",
+      "Quelle limite des loisirs faut-il reconnaître ?"
     ]
   },
   {
@@ -7228,9 +7228,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Comment concilier les intérêts en présence ?",
-      "Quelle mesure aurait le meilleur rapport coût-efficacité ?"
+      "À quelle condition le bénévolat deviendrait-il une priorité publique ?",
+      "Qui devrait financer cette priorité du bénévolat ?",
+      "Quel résultat mesurerait le succès du bénévolat ?"
     ]
   },
   {
@@ -7246,9 +7246,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Comment concilier les intérêts en présence ?",
-      "Quels effets à long terme faut-il anticiper ?"
+      "Quel enjeu de la vie associative est le plus important aujourd’hui ?",
+      "Pourquoi cet enjeu associatif est-il urgent ?",
+      "Quelles associations sont les plus concernées par cet enjeu ?"
     ]
   },
   {
@@ -7264,9 +7264,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Comment concilier les intérêts en présence ?",
-      "Votre position reste-t-elle valable dans un autre contexte ?"
+      "Quelle est votre position sur la famille ?",
+      "Quel argument soutient votre position sur la famille ?",
+      "Quelle objection à la famille devez-vous réfuter ?"
     ]
   },
   {
@@ -7282,9 +7282,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Comment concilier les intérêts en présence ?",
-      "Quelle nuance importante faudrait-il ajouter ?"
+      "Quel impact des amis est le plus visible ?",
+      "Quels jeunes ressentent cet impact le plus fortement ?",
+      "Comment l’école peut-elle encourager les amitiés ?"
     ]
   },
   {
@@ -7300,9 +7300,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Comment concilier les intérêts en présence ?",
-      "Comment répondriez-vous à une objection légitime ?"
+      "Quelle approche du logement préférez-vous ?",
+      "Pourquoi cette approche du logement est-elle plus efficace ?",
+      "Quelle limite du logement faut-il reconnaître ?"
     ]
   },
   {
@@ -7318,9 +7318,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle preuve concrète soutient votre analyse ?",
-      "Comment concilier les intérêts en présence ?",
-      "Quel exemple contredit votre thèse, et comment l'expliquez-vous ?"
+      "À quelle condition la ville deviendrait-elle une priorité publique ?",
+      "Qui devrait financer cette priorité urbaine ?",
+      "Quel résultat mesurerait le succès de la ville ?"
     ]
   },
   {
