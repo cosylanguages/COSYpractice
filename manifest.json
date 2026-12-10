@@ -1,7 +1,7 @@
 {
   "name": "COSYpractice - Free Language Practice",
   "short_name": "COSYpractice",
-  "description": "Free vocabulary, grammar, and speaking practice in 5 languages. No account, no tracking.",
+  "description": "Free vocabulary, speaking and grammar practice across 14 languages. No account, no tracking.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#FAF7F2",

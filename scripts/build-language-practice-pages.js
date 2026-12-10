@@ -14,20 +14,20 @@ const ROOT = path.resolve(__dirname, '..');
 const OUT = path.join(ROOT, 'practice');
 
 const LANGUAGES = [
-  { code: 'en', name: 'English', native: 'English', badge: 'EN' },
-  { code: 'fr', name: 'French', native: 'Français', badge: 'FR' },
-  { code: 'it', name: 'Italian', native: 'Italiano', badge: 'IT' },
-  { code: 'ru', name: 'Russian', native: 'Русский', badge: 'RU' },
-  { code: 'el', name: 'Greek', native: 'Ελληνικά', badge: 'EL' },
-  { code: 'de', name: 'German', native: 'Deutsch', badge: 'DE' },
-  { code: 'es', name: 'Spanish', native: 'Español', badge: 'ES' },
-  { code: 'pt', name: 'Portuguese', native: 'Português', badge: 'PT' },
-  { code: 'hy', name: 'Armenian', native: 'Հայերեն', badge: 'HY' },
-  { code: 'ka', name: 'Georgian', native: 'ქართული', badge: 'KA' },
-  { code: 'tt', name: 'Tatar', native: 'Татарча', badge: 'TT' },
-  { code: 'ba', name: 'Bashkir', native: 'Башҡортса', badge: 'BA' },
-  { code: 'cv', name: 'Chuvash', native: 'Чӑвашла', badge: 'CV' },
-  { code: 'br', name: 'Breton', native: 'Brezhoneg', badge: 'BR' }
+  { code: 'en', name: 'English', native: 'English', badge: 'EN', grammar: true },
+  { code: 'fr', name: 'French', native: 'Français', badge: 'FR', grammar: true },
+  { code: 'it', name: 'Italian', native: 'Italiano', badge: 'IT', grammar: true },
+  { code: 'ru', name: 'Russian', native: 'Русский', badge: 'RU', grammar: true },
+  { code: 'el', name: 'Greek', native: 'Ελληνικά', badge: 'EL', grammar: true },
+  { code: 'de', name: 'German', native: 'Deutsch', badge: 'DE', grammar: false },
+  { code: 'es', name: 'Spanish', native: 'Español', badge: 'ES', grammar: false },
+  { code: 'pt', name: 'Portuguese', native: 'Português', badge: 'PT', grammar: false },
+  { code: 'hy', name: 'Armenian', native: 'Հայերեն', badge: 'HY', grammar: false },
+  { code: 'ka', name: 'Georgian', native: 'ქართული', badge: 'KA', grammar: false },
+  { code: 'tt', name: 'Tatar', native: 'Татарча', badge: 'TT', grammar: false },
+  { code: 'ba', name: 'Bashkir', native: 'Башҡортса', badge: 'BA', grammar: false },
+  { code: 'cv', name: 'Chuvash', native: 'Чӑвашла', badge: 'CV', grammar: false },
+  { code: 'br', name: 'Breton', native: 'Brezhoneg', badge: 'BR', grammar: false }
 ];
 
 function esc(value) {
@@ -35,7 +35,7 @@ function esc(value) {
 }
 
 function page(language) {
-  const { code, name, native, badge } = language;
+  const { code, name, native, badge, grammar } = language;
   const base = `https://cosylanguages.github.io/COSYpractice/practice/${code}/`;
   const hub = `../../index.html?lang=${code}`;
   const dictionary = `https://cosylanguages.github.io/COSYdata/vocabulary/${code}/`;
@@ -76,9 +76,11 @@ function page(language) {
       </a>
       <a class="lp-card" href="${hub}&cat=grammar">
         <span class="lp-badge" aria-hidden="true">${badge}</span>
-        <h2>Grammar</h2>
-        <p>Practise forms, patterns and common confusions in short sets.</p>
-        <span class="lp-go">Start grammar →</span>
+        <h2>Grammar${grammar ? '' : ' <small>· coming soon</small>'}</h2>
+        <p>${grammar
+          ? 'Practise forms, patterns and common confusions in short sets.'
+          : `Grammar practice for ${esc(name)} is not ready yet. Try vocabulary or today’s challenge in the meantime.`}</p>
+        <span class="lp-go">${grammar ? 'Start grammar →' : 'See what is available →'}</span>
       </a>
       <a class="lp-card" href="${hub}&cat=speaking">
         <span class="lp-badge" aria-hidden="true">${badge}</span>

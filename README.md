@@ -1,6 +1,6 @@
 # COSYpractice
 
-Free vocabulary, grammar and speaking practice in 5 languages (English, French, Italian, Russian, Greek). Static site, no build step, no backend, no account.
+Free vocabulary and speaking practice in 14 languages, with grammar sets in English, French, Italian, Russian and Greek. Static site, no build step, no backend, no account.
 Live at https://cosylanguages.github.io/COSYpractice/
 
 ## What is here

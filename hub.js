@@ -751,9 +751,17 @@
         showHint: () => window.showHint && window.showHint()
     };
 
+    function setStartAvailability(available) {
+        document.querySelectorAll('.btn-start').forEach(function(button) {
+            button.disabled = !available;
+            button.setAttribute('aria-disabled', String(!available));
+        });
+    }
+
     function renderThemeProgressTrackers() {
         const listEl = document.getElementById('progress-trackers-list');
         if (!listEl) return;
+        setStartAvailability(true);
 
         // Pull stored mastery map or initialize empty
         let mastery = {};
@@ -786,6 +794,13 @@
                 }
             } else {
                 const themes = window.cosyGetGrammarThemes ? window.cosyGetGrammarThemes(selectedLang) : [];
+                if (!themes.length) {
+                    const message = (window.t && window.t('grammar_unavailable'))
+                        || 'Grammar practice is not available for this language yet. Try Vocabulary, Speaking or today’s challenge.';
+                    listEl.innerHTML = `<p class="empty-state" role="status">${message}</p>`;
+                    setStartAvailability(false);
+                    return;
+                }
                 listEl.innerHTML = themes.map(theme => {
                     const progress = mastery[theme] || 0;
                     const progressColor = progress < 30 ? 'var(--coral)' : progress < 70 ? 'var(--gold)' : 'var(--teal)';

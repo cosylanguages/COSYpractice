@@ -70,6 +70,9 @@ checkCategory('objects/containers', 'objects', 'general');
 checkCategory('technology/digital_devices', 'technology', 'devices_hardware');
 checkCategory('general/legal_english', 'general', 'legal_english');
 checkCategory('positive_feelings/positive_feelings', 'emotions', 'positive_feelings');
+checkCategory('Actions & Verbes/Actions physiques', 'actions', '');
+checkCategory('Nourriture & Boissons', 'food', '');
+checkCategory('Logement & Maison/Meubles', 'housing', '');
 
 function checkEntry(raw, file, theme, subTheme) {
   const entry = helpers.normalizeEntry(Object.assign({}, raw), file);
@@ -118,6 +121,16 @@ assert.strictEqual(elementary.themes.food, 1);
 const intermediate = helpers.computeCounts(indexData, themesIndex, 'intermediate');
 assert.strictEqual(intermediate.total, 1);
 assert.strictEqual(intermediate.uncategorized, 1);
+
+const frenchCounts = helpers.computeCounts(
+  { 'fr:a': 'a2/actions.json', 'fr:b': 'a2/food.json' },
+  { 'Actions & Verbes/Actions physiques': ['fr:a'], 'Nourriture & Boissons/Général': ['fr:b'] },
+  'all'
+);
+assert.strictEqual(frenchCounts.total, 2);
+assert.strictEqual(frenchCounts.uncategorized, 0);
+assert.strictEqual(frenchCounts.themes.actions, 1);
+assert.strictEqual(frenchCounts.themes.food, 1);
 
 assert.deepStrictEqual(
   helpers.rawKeysForCategory('work/professions_jobs', themesIndex),

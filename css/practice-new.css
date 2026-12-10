@@ -1244,6 +1244,15 @@
   background: var(--border-hover);
   border-radius: 4px;
 }
+.progress-trackers-list .empty-state {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px dashed var(--border-hover);
+  border-radius: var(--r-sm);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
 .progress-tracker-row {
   display: flex;
   flex-direction: column;
