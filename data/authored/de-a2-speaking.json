@@ -1,0 +1,502 @@
+{
+  "de:speaking:c9": [
+    "Erzähl mir mehr über „Beschreiben Sie Ihr Viertel: Was ist in der Nähe Ihrer Wohnung und was gefällt Ihnen dort in der Prüfung“.",
+    "Was gefällt dir an „Beschreiben Sie Ihr Viertel: Was ist in der Nähe Ihrer Wohnung und was gefällt Ihnen dort in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie Ihr Viertel: Was ist in der Nähe Ihrer Wohnung und was gefällt Ihnen dort in der Prüfung“?"
+  ],
+  "de:speaking:c10": [
+    "Erzähl mir mehr über „Was haben Sie letztes Wochenende gemacht in der Prüfung“.",
+    "Was gefällt dir an „Was haben Sie letztes Wochenende gemacht in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Was haben Sie letztes Wochenende gemacht in der Prüfung“?"
+  ],
+  "de:speaking:c11": [
+    "Erzähl mir mehr über „Beschreiben Sie einen unvergesslichen Tag aus Ihrem letzten Urlaub: Wer war dabei, wo waren Sie und was ist passiert in der Prüfung“.",
+    "Was gefällt dir an „Beschreiben Sie einen unvergesslichen Tag aus Ihrem letzten Urlaub: Wer war dabei, wo waren Sie und was ist passiert in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie einen unvergesslichen Tag aus Ihrem letzten Urlaub: Wer war dabei, wo waren Sie und was ist passiert in der Prüfung“?"
+  ],
+  "de:speaking:c12": [
+    "Erzähl mir mehr über „Sie möchten ein zu kleines Hemd zurückgeben in der Prüfung“.",
+    "Was gefällt dir an „Sie möchten ein zu kleines Hemd zurückgeben in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Sie möchten ein zu kleines Hemd zurückgeben in der Prüfung“?"
+  ],
+  "de:speaking:c13": [
+    "Erzähl mir mehr über „Kochen Sie lieber zu Hause oder gehen Sie lieber essen in der Prüfung“.",
+    "Was gefällt dir an „Kochen Sie lieber zu Hause oder gehen Sie lieber essen in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Kochen Sie lieber zu Hause oder gehen Sie lieber essen in der Prüfung“?"
+  ],
+  "de:speaking:c14": [
+    "Erzähl mir mehr über „Was planen Sie für den nächsten Sommer in der Prüfung“.",
+    "Was gefällt dir an „Was planen Sie für den nächsten Sommer in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Was planen Sie für den nächsten Sommer in der Prüfung“?"
+  ],
+  "de:speaking:c15": [
+    "Erzähl mir mehr über „Wie kommen Sie zur Arbeit oder zu Ihrem Studium in der Prüfung“.",
+    "Was gefällt dir an „Wie kommen Sie zur Arbeit oder zu Ihrem Studium in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Wie kommen Sie zur Arbeit oder zu Ihrem Studium in der Prüfung“?"
+  ],
+  "de:speaking:c16": [
+    "Erzähl mir mehr über „Erzählen Sie vom letzten Abend mit Freunden: Wohin sind Sie gegangen und was haben Sie gemacht in der Prüfung“.",
+    "Was gefällt dir an „Erzählen Sie vom letzten Abend mit Freunden: Wohin sind Sie gegangen und was haben Sie gemacht in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Erzählen Sie vom letzten Abend mit Freunden: Wohin sind Sie gegangen und was haben Sie gemacht in der Prüfung“?"
+  ],
+  "de:speaking:g4": [
+    "Erzähl mir mehr über „Wählen Sie ein Foto auf Ihrem Handy und erzählen Sie seine Geschichte“.",
+    "Was gefällt dir an „Wählen Sie ein Foto auf Ihrem Handy und erzählen Sie seine Geschichte“ und was nicht?",
+    "Welche Erfahrung hast du mit „Wählen Sie ein Foto auf Ihrem Handy und erzählen Sie seine Geschichte“?"
+  ],
+  "de:speaking:g5": [
+    "Erzähl mir mehr über „Planen Sie ein kleines Fest mit einem Freund“.",
+    "Was gefällt dir an „Planen Sie ein kleines Fest mit einem Freund“ und was nicht?",
+    "Welche Erfahrung hast du mit „Planen Sie ein kleines Fest mit einem Freund“?"
+  ],
+  "de:speaking:g6": [
+    "Erzähl mir mehr über „Sie haben Ihre Tasche im Bus verloren“.",
+    "Was gefällt dir an „Sie haben Ihre Tasche im Bus verloren“ und was nicht?",
+    "Welche Erfahrung hast du mit „Sie haben Ihre Tasche im Bus verloren“?"
+  ],
+  "de:speaking:p1": [
+    "Erzähl mir mehr über „Stellen Sie sich vor: Name, Alter, Wohnort, Beruf oder Studium, Sprachen und Hobbys in der Prüfung“.",
+    "Was gefällt dir an „Stellen Sie sich vor: Name, Alter, Wohnort, Beruf oder Studium, Sprachen und Hobbys in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Stellen Sie sich vor: Name, Alter, Wohnort, Beruf oder Studium, Sprachen und Hobbys in der Prüfung“?"
+  ],
+  "de:speaking:p3": [
+    "Erzähl mir mehr über „Sie brauchen im Kurs einen Stift und ein Blatt Papier in der Prüfung“.",
+    "Was gefällt dir an „Sie brauchen im Kurs einen Stift und ein Blatt Papier in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Sie brauchen im Kurs einen Stift und ein Blatt Papier in der Prüfung“?"
+  ],
+  "de:speaking:gx2": [
+    "Erzähl mir mehr über „Denken Sie an eine Person, die Sie gut kennen“.",
+    "Was gefällt dir an „Denken Sie an eine Person, die Sie gut kennen“ und was nicht?",
+    "Welche Erfahrung hast du mit „Denken Sie an eine Person, die Sie gut kennen“?"
+  ],
+  "de:speaking:g16": [
+    "Erzähl mir mehr über „Denken Sie an zwei Geschäfte in Ihrer Nähe“.",
+    "Was gefällt dir an „Denken Sie an zwei Geschäfte in Ihrer Nähe“ und was nicht?",
+    "Welche Erfahrung hast du mit „Denken Sie an zwei Geschäfte in Ihrer Nähe“?"
+  ],
+  "de:speaking:g17": [
+    "Erzähl mir mehr über „Planen Sie einen freien Samstag mit einem Freund“.",
+    "Was gefällt dir an „Planen Sie einen freien Samstag mit einem Freund“ und was nicht?",
+    "Welche Erfahrung hast du mit „Planen Sie einen freien Samstag mit einem Freund“?"
+  ],
+  "de:speaking:g18": [
+    "Erzähl mir mehr über „Erzähl von deinem letzten Geburtstag“.",
+    "Was gefällt dir an „Erzähl von deinem letzten Geburtstag“ und was nicht?",
+    "Welche Erfahrung hast du mit „Erzähl von deinem letzten Geburtstag“?"
+  ],
+  "de:speaking:c40": [
+    "Erzähl mir mehr über „Erzähl mir von dem letzten Film, den du gesehen hast in der Prüfung“.",
+    "Was gefällt dir an „Erzähl mir von dem letzten Film, den du gesehen hast in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Erzähl mir von dem letzten Film, den du gesehen hast in der Prüfung“?"
+  ],
+  "de:speaking:c41": [
+    "Erzähl mir mehr über „Du planst einen Ausflug mit einem Freund in der Prüfung“.",
+    "Was gefällt dir an „Du planst einen Ausflug mit einem Freund in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Du planst einen Ausflug mit einem Freund in der Prüfung“?"
+  ],
+  "de:speaking:c42": [
+    "Erzähl mir mehr über „Beschreib einen Ort in deiner Stadt, den Touristen sehen sollten in der Prüfung“.",
+    "Was gefällt dir an „Beschreib einen Ort in deiner Stadt, den Touristen sehen sollten in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreib einen Ort in deiner Stadt, den Touristen sehen sollten in der Prüfung“?"
+  ],
+  "de:speaking:g19": [
+    "Erzähl mir mehr über „Beschreib dein Lieblingsgeschäft“.",
+    "Was gefällt dir an „Beschreib dein Lieblingsgeschäft“ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreib dein Lieblingsgeschäft“?"
+  ],
+  "de:speaking:a2e1": [
+    "Erzähl mir mehr über „Stellen Sie sich vor und sprechen Sie zum Thema „die Gesundheit“ in der Prüfung“.",
+    "Was gefällt dir an „Stellen Sie sich vor und sprechen Sie zum Thema „die Gesundheit“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Stellen Sie sich vor und sprechen Sie zum Thema „die Gesundheit“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e2": [
+    "Erzähl mir mehr über „Beschreiben Sie zum Thema „die Ernährung“ Ihre Erfahrung in der Prüfung“.",
+    "Was gefällt dir an „Beschreiben Sie zum Thema „die Ernährung“ Ihre Erfahrung in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie zum Thema „die Ernährung“ Ihre Erfahrung in der Prüfung“?"
+  ],
+  "de:speaking:a2e3": [
+    "Erzähl mir mehr über „Was denken Sie zum Thema „der Sport“ in der Prüfung“.",
+    "Was gefällt dir an „Was denken Sie zum Thema „der Sport“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Was denken Sie zum Thema „der Sport“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e4": [
+    "Erzähl mir mehr über „Machen Sie einen Vorschlag zum Thema „die Familie“ in der Prüfung“.",
+    "Was gefällt dir an „Machen Sie einen Vorschlag zum Thema „die Familie“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Machen Sie einen Vorschlag zum Thema „die Familie“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e5": [
+    "Erzähl mir mehr über „Planen Sie etwas zum Thema „die Freunde“ in der Prüfung“.",
+    "Was gefällt dir an „Planen Sie etwas zum Thema „die Freunde“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Planen Sie etwas zum Thema „die Freunde“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e6": [
+    "Erzähl mir mehr über „Stellen Sie sich vor und sprechen Sie zum Thema „die Arbeit“ in der Prüfung“.",
+    "Was gefällt dir an „Stellen Sie sich vor und sprechen Sie zum Thema „die Arbeit“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Stellen Sie sich vor und sprechen Sie zum Thema „die Arbeit“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e7": [
+    "Erzähl mir mehr über „Beschreiben Sie zum Thema „die Schule“ Ihre Erfahrung in der Prüfung“.",
+    "Was gefällt dir an „Beschreiben Sie zum Thema „die Schule“ Ihre Erfahrung in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie zum Thema „die Schule“ Ihre Erfahrung in der Prüfung“?"
+  ],
+  "de:speaking:a2e8": [
+    "Erzähl mir mehr über „Was denken Sie zum Thema „die Ausbildung“ in der Prüfung“.",
+    "Was gefällt dir an „Was denken Sie zum Thema „die Ausbildung“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Was denken Sie zum Thema „die Ausbildung“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e9": [
+    "Erzähl mir mehr über „Machen Sie einen Vorschlag zum Thema „das Studium“ in der Prüfung“.",
+    "Was gefällt dir an „Machen Sie einen Vorschlag zum Thema „das Studium“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Machen Sie einen Vorschlag zum Thema „das Studium“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e10": [
+    "Erzähl mir mehr über „Planen Sie etwas zum Thema „das Geld“ in der Prüfung“.",
+    "Was gefällt dir an „Planen Sie etwas zum Thema „das Geld“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Planen Sie etwas zum Thema „das Geld“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e11": [
+    "Erzähl mir mehr über „Stellen Sie sich vor und sprechen Sie zum Thema „die Wohnung“ in der Prüfung“.",
+    "Was gefällt dir an „Stellen Sie sich vor und sprechen Sie zum Thema „die Wohnung“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Stellen Sie sich vor und sprechen Sie zum Thema „die Wohnung“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e12": [
+    "Erzähl mir mehr über „Beschreiben Sie zum Thema „die Stadt“ Ihre Erfahrung in der Prüfung“.",
+    "Was gefällt dir an „Beschreiben Sie zum Thema „die Stadt“ Ihre Erfahrung in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie zum Thema „die Stadt“ Ihre Erfahrung in der Prüfung“?"
+  ],
+  "de:speaking:a2e13": [
+    "Erzähl mir mehr über „Was denken Sie zum Thema „das Dorf“ in der Prüfung“.",
+    "Was gefällt dir an „Was denken Sie zum Thema „das Dorf“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Was denken Sie zum Thema „das Dorf“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e14": [
+    "Erzähl mir mehr über „Machen Sie einen Vorschlag zum Thema „die Umwelt“ in der Prüfung“.",
+    "Was gefällt dir an „Machen Sie einen Vorschlag zum Thema „die Umwelt“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Machen Sie einen Vorschlag zum Thema „die Umwelt“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e15": [
+    "Erzähl mir mehr über „Planen Sie etwas zum Thema „das Wetter“ in der Prüfung“.",
+    "Was gefällt dir an „Planen Sie etwas zum Thema „das Wetter“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Planen Sie etwas zum Thema „das Wetter“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e16": [
+    "Erzähl mir mehr über „Stellen Sie sich vor und sprechen Sie zum Thema „das Klima“ in der Prüfung“.",
+    "Was gefällt dir an „Stellen Sie sich vor und sprechen Sie zum Thema „das Klima“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Stellen Sie sich vor und sprechen Sie zum Thema „das Klima“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e17": [
+    "Erzähl mir mehr über „Beschreiben Sie zum Thema „die Reise“ Ihre Erfahrung in der Prüfung“.",
+    "Was gefällt dir an „Beschreiben Sie zum Thema „die Reise“ Ihre Erfahrung in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie zum Thema „die Reise“ Ihre Erfahrung in der Prüfung“?"
+  ],
+  "de:speaking:a2e18": [
+    "Erzähl mir mehr über „Was denken Sie zum Thema „der Urlaub“ in der Prüfung“.",
+    "Was gefällt dir an „Was denken Sie zum Thema „der Urlaub“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Was denken Sie zum Thema „der Urlaub“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e19": [
+    "Erzähl mir mehr über „Machen Sie einen Vorschlag zum Thema „das Hotel“ in der Prüfung“.",
+    "Was gefällt dir an „Machen Sie einen Vorschlag zum Thema „das Hotel“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Machen Sie einen Vorschlag zum Thema „das Hotel“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e20": [
+    "Erzähl mir mehr über „Planen Sie etwas zum Thema „der Verkehr“ in der Prüfung“.",
+    "Was gefällt dir an „Planen Sie etwas zum Thema „der Verkehr“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Planen Sie etwas zum Thema „der Verkehr“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e21": [
+    "Erzähl mir mehr über „Stellen Sie sich vor und sprechen Sie zum Thema „die Technik“ in der Prüfung“.",
+    "Was gefällt dir an „Stellen Sie sich vor und sprechen Sie zum Thema „die Technik“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Stellen Sie sich vor und sprechen Sie zum Thema „die Technik“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e22": [
+    "Erzähl mir mehr über „Beschreiben Sie zum Thema „das Internet“ Ihre Erfahrung in der Prüfung“.",
+    "Was gefällt dir an „Beschreiben Sie zum Thema „das Internet“ Ihre Erfahrung in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie zum Thema „das Internet“ Ihre Erfahrung in der Prüfung“?"
+  ],
+  "de:speaking:a2e23": [
+    "Erzähl mir mehr über „Was denken Sie zum Thema „die sozialen Medien“ in der Prüfung“.",
+    "Was gefällt dir an „Was denken Sie zum Thema „die sozialen Medien“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Was denken Sie zum Thema „die sozialen Medien“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e24": [
+    "Erzähl mir mehr über „Machen Sie einen Vorschlag zum Thema „das Handy“ in der Prüfung“.",
+    "Was gefällt dir an „Machen Sie einen Vorschlag zum Thema „das Handy“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Machen Sie einen Vorschlag zum Thema „das Handy“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e25": [
+    "Erzähl mir mehr über „Planen Sie etwas zum Thema „die Musik“ in der Prüfung“.",
+    "Was gefällt dir an „Planen Sie etwas zum Thema „die Musik“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Planen Sie etwas zum Thema „die Musik“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e26": [
+    "Erzähl mir mehr über „Stellen Sie sich vor und sprechen Sie zum Thema „das Kino“ in der Prüfung“.",
+    "Was gefällt dir an „Stellen Sie sich vor und sprechen Sie zum Thema „das Kino“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Stellen Sie sich vor und sprechen Sie zum Thema „das Kino“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e27": [
+    "Erzähl mir mehr über „Beschreiben Sie zum Thema „das Fernsehen“ Ihre Erfahrung in der Prüfung“.",
+    "Was gefällt dir an „Beschreiben Sie zum Thema „das Fernsehen“ Ihre Erfahrung in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie zum Thema „das Fernsehen“ Ihre Erfahrung in der Prüfung“?"
+  ],
+  "de:speaking:a2e28": [
+    "Erzähl mir mehr über „Was denken Sie zum Thema „das Lesen“ in der Prüfung“.",
+    "Was gefällt dir an „Was denken Sie zum Thema „das Lesen“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Was denken Sie zum Thema „das Lesen“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e29": [
+    "Erzähl mir mehr über „Machen Sie einen Vorschlag zum Thema „die Kultur“ in der Prüfung“.",
+    "Was gefällt dir an „Machen Sie einen Vorschlag zum Thema „die Kultur“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Machen Sie einen Vorschlag zum Thema „die Kultur“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e30": [
+    "Erzähl mir mehr über „Planen Sie etwas zum Thema „die Feste“ in der Prüfung“.",
+    "Was gefällt dir an „Planen Sie etwas zum Thema „die Feste“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Planen Sie etwas zum Thema „die Feste“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e31": [
+    "Erzähl mir mehr über „Stellen Sie sich vor und sprechen Sie zum Thema „das Essen“ in der Prüfung“.",
+    "Was gefällt dir an „Stellen Sie sich vor und sprechen Sie zum Thema „das Essen“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Stellen Sie sich vor und sprechen Sie zum Thema „das Essen“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e32": [
+    "Erzähl mir mehr über „Beschreiben Sie zum Thema „das Kochen“ Ihre Erfahrung in der Prüfung“.",
+    "Was gefällt dir an „Beschreiben Sie zum Thema „das Kochen“ Ihre Erfahrung in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie zum Thema „das Kochen“ Ihre Erfahrung in der Prüfung“?"
+  ],
+  "de:speaking:a2e33": [
+    "Erzähl mir mehr über „Was denken Sie zum Thema „die Kleidung“ in der Prüfung“.",
+    "Was gefällt dir an „Was denken Sie zum Thema „die Kleidung“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Was denken Sie zum Thema „die Kleidung“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e34": [
+    "Erzähl mir mehr über „Machen Sie einen Vorschlag zum Thema „das Einkaufen“ in der Prüfung“.",
+    "Was gefällt dir an „Machen Sie einen Vorschlag zum Thema „das Einkaufen“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Machen Sie einen Vorschlag zum Thema „das Einkaufen“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e35": [
+    "Erzähl mir mehr über „Planen Sie etwas zum Thema „die Freizeit“ in der Prüfung“.",
+    "Was gefällt dir an „Planen Sie etwas zum Thema „die Freizeit“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Planen Sie etwas zum Thema „die Freizeit“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e36": [
+    "Erzähl mir mehr über „Stellen Sie sich vor und sprechen Sie zum Thema „die Bewegung“ in der Prüfung“.",
+    "Was gefällt dir an „Stellen Sie sich vor und sprechen Sie zum Thema „die Bewegung“ in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Stellen Sie sich vor und sprechen Sie zum Thema „die Bewegung“ in der Prüfung“?"
+  ],
+  "de:speaking:a2e37": [
+    "Erzähl mir mehr über „Beschreiben Sie zum Thema „der Schlaf“ Ihre Erfahrung in der Prüfung“.",
+    "Was gefällt dir an „Beschreiben Sie zum Thema „der Schlaf“ Ihre Erfahrung in der Prüfung“ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie zum Thema „der Schlaf“ Ihre Erfahrung in der Prüfung“?"
+  ],
+  "de:speaking:a2g1": [
+    "Erzähl mir mehr über „Nennen Sie fünf Ideen zum Thema „die Gesundheit““.",
+    "Was gefällt dir an „Nennen Sie fünf Ideen zum Thema „die Gesundheit““ und was nicht?",
+    "Welche Erfahrung hast du mit „Nennen Sie fünf Ideen zum Thema „die Gesundheit““?"
+  ],
+  "de:speaking:a2g2": [
+    "Erzähl mir mehr über „Was sind die wichtigsten Gründe zum Thema „die Ernährung““.",
+    "Was gefällt dir an „Was sind die wichtigsten Gründe zum Thema „die Ernährung““ und was nicht?",
+    "Welche Erfahrung hast du mit „Was sind die wichtigsten Gründe zum Thema „die Ernährung““?"
+  ],
+  "de:speaking:a2g3": [
+    "Erzähl mir mehr über „Beschreiben Sie Ihre Erfahrung zum Thema „der Sport““.",
+    "Was gefällt dir an „Beschreiben Sie Ihre Erfahrung zum Thema „der Sport““ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie Ihre Erfahrung zum Thema „der Sport““?"
+  ],
+  "de:speaking:a2g4": [
+    "Erzähl mir mehr über „Vergleichen Sie zwei Meinungen zum Thema „die Familie““.",
+    "Was gefällt dir an „Vergleichen Sie zwei Meinungen zum Thema „die Familie““ und was nicht?",
+    "Welche Erfahrung hast du mit „Vergleichen Sie zwei Meinungen zum Thema „die Familie““?"
+  ],
+  "de:speaking:a2g5": [
+    "Erzähl mir mehr über „Manche sagen, das Thema „die Freunde“ ist sehr wichtig“.",
+    "Was gefällt dir an „Manche sagen, das Thema „die Freunde“ ist sehr wichtig“ und was nicht?",
+    "Welche Erfahrung hast du mit „Manche sagen, das Thema „die Freunde“ ist sehr wichtig“?"
+  ],
+  "de:speaking:a2g6": [
+    "Erzähl mir mehr über „Erzählen Sie eine Geschichte zum Thema „die Arbeit““.",
+    "Was gefällt dir an „Erzählen Sie eine Geschichte zum Thema „die Arbeit““ und was nicht?",
+    "Welche Erfahrung hast du mit „Erzählen Sie eine Geschichte zum Thema „die Arbeit““?"
+  ],
+  "de:speaking:a2g7": [
+    "Erzähl mir mehr über „Sie möchten jemanden zum Thema „die Schule“ überzeugen“.",
+    "Was gefällt dir an „Sie möchten jemanden zum Thema „die Schule“ überzeugen“ und was nicht?",
+    "Welche Erfahrung hast du mit „Sie möchten jemanden zum Thema „die Schule“ überzeugen“?"
+  ],
+  "de:speaking:a2g8": [
+    "Erzähl mir mehr über „Sie haben ein Problem zum Thema „die Ausbildung““.",
+    "Was gefällt dir an „Sie haben ein Problem zum Thema „die Ausbildung““ und was nicht?",
+    "Welche Erfahrung hast du mit „Sie haben ein Problem zum Thema „die Ausbildung““?"
+  ],
+  "de:speaking:a2g9": [
+    "Erzähl mir mehr über „Stellen Sie drei Fragen zum Thema „das Studium““.",
+    "Was gefällt dir an „Stellen Sie drei Fragen zum Thema „das Studium““ und was nicht?",
+    "Welche Erfahrung hast du mit „Stellen Sie drei Fragen zum Thema „das Studium““?"
+  ],
+  "de:speaking:a2g10": [
+    "Erzähl mir mehr über „Planen Sie etwas zum Thema „das Geld““.",
+    "Was gefällt dir an „Planen Sie etwas zum Thema „das Geld““ und was nicht?",
+    "Welche Erfahrung hast du mit „Planen Sie etwas zum Thema „das Geld““?"
+  ],
+  "de:speaking:a2g11": [
+    "Erzähl mir mehr über „Präsentieren Sie Ihre Meinung zum Thema „die Wohnung““.",
+    "Was gefällt dir an „Präsentieren Sie Ihre Meinung zum Thema „die Wohnung““ und was nicht?",
+    "Welche Erfahrung hast du mit „Präsentieren Sie Ihre Meinung zum Thema „die Wohnung““?"
+  ],
+  "de:speaking:a2g12": [
+    "Erzähl mir mehr über „Nennen Sie drei Probleme zum Thema „die Stadt““.",
+    "Was gefällt dir an „Nennen Sie drei Probleme zum Thema „die Stadt““ und was nicht?",
+    "Welche Erfahrung hast du mit „Nennen Sie drei Probleme zum Thema „die Stadt““?"
+  ],
+  "de:speaking:a2g13": [
+    "Erzähl mir mehr über „Nennen Sie fünf Ideen zum Thema „das Dorf““.",
+    "Was gefällt dir an „Nennen Sie fünf Ideen zum Thema „das Dorf““ und was nicht?",
+    "Welche Erfahrung hast du mit „Nennen Sie fünf Ideen zum Thema „das Dorf““?"
+  ],
+  "de:speaking:a2g14": [
+    "Erzähl mir mehr über „Was sind die wichtigsten Gründe zum Thema „die Umwelt““.",
+    "Was gefällt dir an „Was sind die wichtigsten Gründe zum Thema „die Umwelt““ und was nicht?",
+    "Welche Erfahrung hast du mit „Was sind die wichtigsten Gründe zum Thema „die Umwelt““?"
+  ],
+  "de:speaking:a2g15": [
+    "Erzähl mir mehr über „Beschreiben Sie Ihre Erfahrung zum Thema „das Wetter““.",
+    "Was gefällt dir an „Beschreiben Sie Ihre Erfahrung zum Thema „das Wetter““ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie Ihre Erfahrung zum Thema „das Wetter““?"
+  ],
+  "de:speaking:a2g16": [
+    "Erzähl mir mehr über „Vergleichen Sie zwei Meinungen zum Thema „das Klima““.",
+    "Was gefällt dir an „Vergleichen Sie zwei Meinungen zum Thema „das Klima““ und was nicht?",
+    "Welche Erfahrung hast du mit „Vergleichen Sie zwei Meinungen zum Thema „das Klima““?"
+  ],
+  "de:speaking:a2g17": [
+    "Erzähl mir mehr über „Manche sagen, das Thema „die Reise“ ist sehr wichtig“.",
+    "Was gefällt dir an „Manche sagen, das Thema „die Reise“ ist sehr wichtig“ und was nicht?",
+    "Welche Erfahrung hast du mit „Manche sagen, das Thema „die Reise“ ist sehr wichtig“?"
+  ],
+  "de:speaking:a2g18": [
+    "Erzähl mir mehr über „Erzählen Sie eine Geschichte zum Thema „der Urlaub““.",
+    "Was gefällt dir an „Erzählen Sie eine Geschichte zum Thema „der Urlaub““ und was nicht?",
+    "Welche Erfahrung hast du mit „Erzählen Sie eine Geschichte zum Thema „der Urlaub““?"
+  ],
+  "de:speaking:a2g19": [
+    "Erzähl mir mehr über „Sie möchten jemanden zum Thema „das Hotel“ überzeugen“.",
+    "Was gefällt dir an „Sie möchten jemanden zum Thema „das Hotel“ überzeugen“ und was nicht?",
+    "Welche Erfahrung hast du mit „Sie möchten jemanden zum Thema „das Hotel“ überzeugen“?"
+  ],
+  "de:speaking:a2g20": [
+    "Erzähl mir mehr über „Sie haben ein Problem zum Thema „der Verkehr““.",
+    "Was gefällt dir an „Sie haben ein Problem zum Thema „der Verkehr““ und was nicht?",
+    "Welche Erfahrung hast du mit „Sie haben ein Problem zum Thema „der Verkehr““?"
+  ],
+  "de:speaking:a2g21": [
+    "Erzähl mir mehr über „Stellen Sie drei Fragen zum Thema „die Technik““.",
+    "Was gefällt dir an „Stellen Sie drei Fragen zum Thema „die Technik““ und was nicht?",
+    "Welche Erfahrung hast du mit „Stellen Sie drei Fragen zum Thema „die Technik““?"
+  ],
+  "de:speaking:a2g22": [
+    "Erzähl mir mehr über „Planen Sie etwas zum Thema „das Internet““.",
+    "Was gefällt dir an „Planen Sie etwas zum Thema „das Internet““ und was nicht?",
+    "Welche Erfahrung hast du mit „Planen Sie etwas zum Thema „das Internet““?"
+  ],
+  "de:speaking:a2g23": [
+    "Erzähl mir mehr über „Präsentieren Sie Ihre Meinung zum Thema „die sozialen Medien““.",
+    "Was gefällt dir an „Präsentieren Sie Ihre Meinung zum Thema „die sozialen Medien““ und was nicht?",
+    "Welche Erfahrung hast du mit „Präsentieren Sie Ihre Meinung zum Thema „die sozialen Medien““?"
+  ],
+  "de:speaking:a2g24": [
+    "Erzähl mir mehr über „Nennen Sie drei Probleme zum Thema „das Handy““.",
+    "Was gefällt dir an „Nennen Sie drei Probleme zum Thema „das Handy““ und was nicht?",
+    "Welche Erfahrung hast du mit „Nennen Sie drei Probleme zum Thema „das Handy““?"
+  ],
+  "de:speaking:a2g25": [
+    "Erzähl mir mehr über „Nennen Sie fünf Ideen zum Thema „die Musik““.",
+    "Was gefällt dir an „Nennen Sie fünf Ideen zum Thema „die Musik““ und was nicht?",
+    "Welche Erfahrung hast du mit „Nennen Sie fünf Ideen zum Thema „die Musik““?"
+  ],
+  "de:speaking:a2g26": [
+    "Erzähl mir mehr über „Was sind die wichtigsten Gründe zum Thema „das Kino““.",
+    "Was gefällt dir an „Was sind die wichtigsten Gründe zum Thema „das Kino““ und was nicht?",
+    "Welche Erfahrung hast du mit „Was sind die wichtigsten Gründe zum Thema „das Kino““?"
+  ],
+  "de:speaking:a2g27": [
+    "Erzähl mir mehr über „Beschreiben Sie Ihre Erfahrung zum Thema „das Fernsehen““.",
+    "Was gefällt dir an „Beschreiben Sie Ihre Erfahrung zum Thema „das Fernsehen““ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie Ihre Erfahrung zum Thema „das Fernsehen““?"
+  ],
+  "de:speaking:a2g28": [
+    "Erzähl mir mehr über „Vergleichen Sie zwei Meinungen zum Thema „das Lesen““.",
+    "Was gefällt dir an „Vergleichen Sie zwei Meinungen zum Thema „das Lesen““ und was nicht?",
+    "Welche Erfahrung hast du mit „Vergleichen Sie zwei Meinungen zum Thema „das Lesen““?"
+  ],
+  "de:speaking:a2g29": [
+    "Erzähl mir mehr über „Manche sagen, das Thema „die Kultur“ ist sehr wichtig“.",
+    "Was gefällt dir an „Manche sagen, das Thema „die Kultur“ ist sehr wichtig“ und was nicht?",
+    "Welche Erfahrung hast du mit „Manche sagen, das Thema „die Kultur“ ist sehr wichtig“?"
+  ],
+  "de:speaking:a2g30": [
+    "Erzähl mir mehr über „Erzählen Sie eine Geschichte zum Thema „die Feste““.",
+    "Was gefällt dir an „Erzählen Sie eine Geschichte zum Thema „die Feste““ und was nicht?",
+    "Welche Erfahrung hast du mit „Erzählen Sie eine Geschichte zum Thema „die Feste““?"
+  ],
+  "de:speaking:a2g31": [
+    "Erzähl mir mehr über „Sie möchten jemanden zum Thema „das Essen“ überzeugen“.",
+    "Was gefällt dir an „Sie möchten jemanden zum Thema „das Essen“ überzeugen“ und was nicht?",
+    "Welche Erfahrung hast du mit „Sie möchten jemanden zum Thema „das Essen“ überzeugen“?"
+  ],
+  "de:speaking:a2g32": [
+    "Erzähl mir mehr über „Sie haben ein Problem zum Thema „das Kochen““.",
+    "Was gefällt dir an „Sie haben ein Problem zum Thema „das Kochen““ und was nicht?",
+    "Welche Erfahrung hast du mit „Sie haben ein Problem zum Thema „das Kochen““?"
+  ],
+  "de:speaking:a2g33": [
+    "Erzähl mir mehr über „Stellen Sie drei Fragen zum Thema „die Kleidung““.",
+    "Was gefällt dir an „Stellen Sie drei Fragen zum Thema „die Kleidung““ und was nicht?",
+    "Welche Erfahrung hast du mit „Stellen Sie drei Fragen zum Thema „die Kleidung““?"
+  ],
+  "de:speaking:a2g34": [
+    "Erzähl mir mehr über „Planen Sie etwas zum Thema „das Einkaufen““.",
+    "Was gefällt dir an „Planen Sie etwas zum Thema „das Einkaufen““ und was nicht?",
+    "Welche Erfahrung hast du mit „Planen Sie etwas zum Thema „das Einkaufen““?"
+  ],
+  "de:speaking:a2g35": [
+    "Erzähl mir mehr über „Präsentieren Sie Ihre Meinung zum Thema „die Freizeit““.",
+    "Was gefällt dir an „Präsentieren Sie Ihre Meinung zum Thema „die Freizeit““ und was nicht?",
+    "Welche Erfahrung hast du mit „Präsentieren Sie Ihre Meinung zum Thema „die Freizeit““?"
+  ],
+  "de:speaking:a2g36": [
+    "Erzähl mir mehr über „Nennen Sie drei Probleme zum Thema „die Bewegung““.",
+    "Was gefällt dir an „Nennen Sie drei Probleme zum Thema „die Bewegung““ und was nicht?",
+    "Welche Erfahrung hast du mit „Nennen Sie drei Probleme zum Thema „die Bewegung““?"
+  ],
+  "de:speaking:a2g37": [
+    "Erzähl mir mehr über „Nennen Sie fünf Ideen zum Thema „der Schlaf““.",
+    "Was gefällt dir an „Nennen Sie fünf Ideen zum Thema „der Schlaf““ und was nicht?",
+    "Welche Erfahrung hast du mit „Nennen Sie fünf Ideen zum Thema „der Schlaf““?"
+  ],
+  "de:speaking:a2g38": [
+    "Erzähl mir mehr über „Was sind die wichtigsten Gründe zum Thema „der Stress““.",
+    "Was gefällt dir an „Was sind die wichtigsten Gründe zum Thema „der Stress““ und was nicht?",
+    "Welche Erfahrung hast du mit „Was sind die wichtigsten Gründe zum Thema „der Stress““?"
+  ],
+  "de:speaking:a2g39": [
+    "Erzähl mir mehr über „Beschreiben Sie Ihre Erfahrung zum Thema „die Freundschaft““.",
+    "Was gefällt dir an „Beschreiben Sie Ihre Erfahrung zum Thema „die Freundschaft““ und was nicht?",
+    "Welche Erfahrung hast du mit „Beschreiben Sie Ihre Erfahrung zum Thema „die Freundschaft““?"
+  ],
+  "de:speaking:a2g40": [
+    "Erzähl mir mehr über „Vergleichen Sie zwei Meinungen zum Thema „die Nachbarschaft““.",
+    "Was gefällt dir an „Vergleichen Sie zwei Meinungen zum Thema „die Nachbarschaft““ und was nicht?",
+    "Welche Erfahrung hast du mit „Vergleichen Sie zwei Meinungen zum Thema „die Nachbarschaft““?"
+  ],
+  "de:speaking:a2g41": [
+    "Erzähl mir mehr über „Manche sagen, das Thema „das Ehrenamt“ ist sehr wichtig“.",
+    "Was gefällt dir an „Manche sagen, das Thema „das Ehrenamt“ ist sehr wichtig“ und was nicht?",
+    "Welche Erfahrung hast du mit „Manche sagen, das Thema „das Ehrenamt“ ist sehr wichtig“?"
+  ],
+  "de:speaking:a2g42": [
+    "Erzähl mir mehr über „Erzählen Sie eine Geschichte zum Thema „die Politik““.",
+    "Was gefällt dir an „Erzählen Sie eine Geschichte zum Thema „die Politik““ und was nicht?",
+    "Welche Erfahrung hast du mit „Erzählen Sie eine Geschichte zum Thema „die Politik““?"
+  ]
+}

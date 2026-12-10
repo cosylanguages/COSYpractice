@@ -1,0 +1,502 @@
+{
+  "es:writing:wx15": [
+    "¿Cuál es tu tesis principal sobre «Escribe al ayuntamiento para proponer un huerto comunitario en tu barrio en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escribe al ayuntamiento para proponer un huerto comunitario en tu barrio en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escribe al ayuntamiento para proponer un huerto comunitario en tu barrio en la prueba escrita»?"
+  ],
+  "es:writing:wx16": [
+    "¿Cuál es tu tesis principal sobre «Escribe un artículo sobre el teletrabajo para la revista de tu empresa en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escribe un artículo sobre el teletrabajo para la revista de tu empresa en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escribe un artículo sobre el teletrabajo para la revista de tu empresa en la prueba escrita»?"
+  ],
+  "es:writing:wx17": [
+    "¿Cuál es tu tesis principal sobre «Expón tu punto de vista sobre la financiación pública del deporte profesional frente al deporte base en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Expón tu punto de vista sobre la financiación pública del deporte profesional frente al deporte base en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Expón tu punto de vista sobre la financiación pública del deporte profesional frente al deporte base en la prueba escrita»?"
+  ],
+  "es:writing:wx18": [
+    "¿Cuál es tu tesis principal sobre «Escribe una carta formal a una universidad para solicitar información sobre un máster y explicar tu perfil académico en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escribe una carta formal a una universidad para solicitar información sobre un máster y explicar tu perfil académico en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escribe una carta formal a una universidad para solicitar información sobre un máster y explicar tu perfil académico en la prueba escrita»?"
+  ],
+  "es:writing:wgx10": [
+    "¿Cuál es tu tesis principal sobre «Escribe tres ideas principales sobre el sueño y explica por qué importa cada una, en unas cien palabras»?",
+    "¿Qué pruebas usas sobre «Escribe tres ideas principales sobre el sueño y explica por qué importa cada una, en unas cien palabras»?",
+    "¿Qué objeción anticipas sobre «Escribe tres ideas principales sobre el sueño y explica por qué importa cada una, en unas cien palabras»?"
+  ],
+  "es:writing:wgx12": [
+    "¿Cuál es tu tesis principal sobre «Describe un lugar importante para ti con detalles sensoriales (vista, sonido, olor) y explica por qué importa»?",
+    "¿Qué pruebas usas sobre «Describe un lugar importante para ti con detalles sensoriales (vista, sonido, olor) y explica por qué importa»?",
+    "¿Qué objeción anticipas sobre «Describe un lugar importante para ti con detalles sensoriales (vista, sonido, olor) y explica por qué importa»?"
+  ],
+  "es:writing:wy1": [
+    "¿Cuál es tu tesis principal sobre «Escribe una reseña breve de un libro, una película o un juego para una revista local»?",
+    "¿Qué pruebas usas sobre «Escribe una reseña breve de un libro, una película o un juego para una revista local»?",
+    "¿Qué objeción anticipas sobre «Escribe una reseña breve de un libro, una película o un juego para una revista local»?"
+  ],
+  "es:writing:b2e1": [
+    "¿Cuál es tu tesis principal sobre «Escriba un artículo sobre el tema «la salud» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un artículo sobre el tema «la salud» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un artículo sobre el tema «la salud» en la prueba escrita»?"
+  ],
+  "es:writing:b2e2": [
+    "¿Cuál es tu tesis principal sobre «Escriba una carta formal sobre el tema «la alimentación» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba una carta formal sobre el tema «la alimentación» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba una carta formal sobre el tema «la alimentación» en la prueba escrita»?"
+  ],
+  "es:writing:b2e3": [
+    "¿Cuál es tu tesis principal sobre «Escriba un informe sobre el tema «el deporte» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un informe sobre el tema «el deporte» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un informe sobre el tema «el deporte» en la prueba escrita»?"
+  ],
+  "es:writing:b2e4": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto de opinión sobre el tema «la familia» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un texto de opinión sobre el tema «la familia» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto de opinión sobre el tema «la familia» en la prueba escrita»?"
+  ],
+  "es:writing:b2e5": [
+    "¿Cuál es tu tesis principal sobre «Escriba un artículo sobre el tema «los amigos» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un artículo sobre el tema «los amigos» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un artículo sobre el tema «los amigos» en la prueba escrita»?"
+  ],
+  "es:writing:b2e6": [
+    "¿Cuál es tu tesis principal sobre «Escriba una carta formal sobre el tema «el trabajo» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba una carta formal sobre el tema «el trabajo» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba una carta formal sobre el tema «el trabajo» en la prueba escrita»?"
+  ],
+  "es:writing:b2e7": [
+    "¿Cuál es tu tesis principal sobre «Escriba un informe sobre el tema «la escuela» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un informe sobre el tema «la escuela» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un informe sobre el tema «la escuela» en la prueba escrita»?"
+  ],
+  "es:writing:b2e8": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto de opinión sobre el tema «la formación» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un texto de opinión sobre el tema «la formación» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto de opinión sobre el tema «la formación» en la prueba escrita»?"
+  ],
+  "es:writing:b2e9": [
+    "¿Cuál es tu tesis principal sobre «Escriba un artículo sobre el tema «los estudios» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un artículo sobre el tema «los estudios» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un artículo sobre el tema «los estudios» en la prueba escrita»?"
+  ],
+  "es:writing:b2e10": [
+    "¿Cuál es tu tesis principal sobre «Escriba una carta formal sobre el tema «el dinero» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba una carta formal sobre el tema «el dinero» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba una carta formal sobre el tema «el dinero» en la prueba escrita»?"
+  ],
+  "es:writing:b2e11": [
+    "¿Cuál es tu tesis principal sobre «Escriba un informe sobre el tema «la vivienda» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un informe sobre el tema «la vivienda» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un informe sobre el tema «la vivienda» en la prueba escrita»?"
+  ],
+  "es:writing:b2e12": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto de opinión sobre el tema «la ciudad» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un texto de opinión sobre el tema «la ciudad» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto de opinión sobre el tema «la ciudad» en la prueba escrita»?"
+  ],
+  "es:writing:b2e13": [
+    "¿Cuál es tu tesis principal sobre «Escriba un artículo sobre el tema «el pueblo» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un artículo sobre el tema «el pueblo» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un artículo sobre el tema «el pueblo» en la prueba escrita»?"
+  ],
+  "es:writing:b2e14": [
+    "¿Cuál es tu tesis principal sobre «Escriba una carta formal sobre el tema «el medio ambiente» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba una carta formal sobre el tema «el medio ambiente» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba una carta formal sobre el tema «el medio ambiente» en la prueba escrita»?"
+  ],
+  "es:writing:b2e15": [
+    "¿Cuál es tu tesis principal sobre «Escriba un informe sobre el tema «el tiempo» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un informe sobre el tema «el tiempo» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un informe sobre el tema «el tiempo» en la prueba escrita»?"
+  ],
+  "es:writing:b2e16": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto de opinión sobre el tema «el clima» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un texto de opinión sobre el tema «el clima» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto de opinión sobre el tema «el clima» en la prueba escrita»?"
+  ],
+  "es:writing:b2e17": [
+    "¿Cuál es tu tesis principal sobre «Escriba un artículo sobre el tema «los viajes» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un artículo sobre el tema «los viajes» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un artículo sobre el tema «los viajes» en la prueba escrita»?"
+  ],
+  "es:writing:b2e18": [
+    "¿Cuál es tu tesis principal sobre «Escriba una carta formal sobre el tema «las vacaciones» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba una carta formal sobre el tema «las vacaciones» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba una carta formal sobre el tema «las vacaciones» en la prueba escrita»?"
+  ],
+  "es:writing:b2e19": [
+    "¿Cuál es tu tesis principal sobre «Escriba un informe sobre el tema «el hotel» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un informe sobre el tema «el hotel» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un informe sobre el tema «el hotel» en la prueba escrita»?"
+  ],
+  "es:writing:b2e20": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto de opinión sobre el tema «el transporte» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un texto de opinión sobre el tema «el transporte» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto de opinión sobre el tema «el transporte» en la prueba escrita»?"
+  ],
+  "es:writing:b2e21": [
+    "¿Cuál es tu tesis principal sobre «Escriba un artículo sobre el tema «la tecnología» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un artículo sobre el tema «la tecnología» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un artículo sobre el tema «la tecnología» en la prueba escrita»?"
+  ],
+  "es:writing:b2e22": [
+    "¿Cuál es tu tesis principal sobre «Escriba una carta formal sobre el tema «internet» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba una carta formal sobre el tema «internet» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba una carta formal sobre el tema «internet» en la prueba escrita»?"
+  ],
+  "es:writing:b2e23": [
+    "¿Cuál es tu tesis principal sobre «Escriba un informe sobre el tema «las redes sociales» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un informe sobre el tema «las redes sociales» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un informe sobre el tema «las redes sociales» en la prueba escrita»?"
+  ],
+  "es:writing:b2e24": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto de opinión sobre el tema «el móvil» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un texto de opinión sobre el tema «el móvil» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto de opinión sobre el tema «el móvil» en la prueba escrita»?"
+  ],
+  "es:writing:b2e25": [
+    "¿Cuál es tu tesis principal sobre «Escriba un artículo sobre el tema «la música» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un artículo sobre el tema «la música» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un artículo sobre el tema «la música» en la prueba escrita»?"
+  ],
+  "es:writing:b2e26": [
+    "¿Cuál es tu tesis principal sobre «Escriba una carta formal sobre el tema «el cine» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba una carta formal sobre el tema «el cine» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba una carta formal sobre el tema «el cine» en la prueba escrita»?"
+  ],
+  "es:writing:b2e27": [
+    "¿Cuál es tu tesis principal sobre «Escriba un informe sobre el tema «la televisión» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un informe sobre el tema «la televisión» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un informe sobre el tema «la televisión» en la prueba escrita»?"
+  ],
+  "es:writing:b2e28": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto de opinión sobre el tema «la lectura» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un texto de opinión sobre el tema «la lectura» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto de opinión sobre el tema «la lectura» en la prueba escrita»?"
+  ],
+  "es:writing:b2e29": [
+    "¿Cuál es tu tesis principal sobre «Escriba un artículo sobre el tema «la cultura» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un artículo sobre el tema «la cultura» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un artículo sobre el tema «la cultura» en la prueba escrita»?"
+  ],
+  "es:writing:b2e30": [
+    "¿Cuál es tu tesis principal sobre «Escriba una carta formal sobre el tema «las fiestas» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba una carta formal sobre el tema «las fiestas» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba una carta formal sobre el tema «las fiestas» en la prueba escrita»?"
+  ],
+  "es:writing:b2e31": [
+    "¿Cuál es tu tesis principal sobre «Escriba un informe sobre el tema «la comida» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un informe sobre el tema «la comida» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un informe sobre el tema «la comida» en la prueba escrita»?"
+  ],
+  "es:writing:b2e32": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto de opinión sobre el tema «la cocina» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un texto de opinión sobre el tema «la cocina» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto de opinión sobre el tema «la cocina» en la prueba escrita»?"
+  ],
+  "es:writing:b2e33": [
+    "¿Cuál es tu tesis principal sobre «Escriba un artículo sobre el tema «la ropa» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un artículo sobre el tema «la ropa» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un artículo sobre el tema «la ropa» en la prueba escrita»?"
+  ],
+  "es:writing:b2e34": [
+    "¿Cuál es tu tesis principal sobre «Escriba una carta formal sobre el tema «las compras» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba una carta formal sobre el tema «las compras» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba una carta formal sobre el tema «las compras» en la prueba escrita»?"
+  ],
+  "es:writing:b2e35": [
+    "¿Cuál es tu tesis principal sobre «Escriba un informe sobre el tema «el tiempo libre» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un informe sobre el tema «el tiempo libre» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un informe sobre el tema «el tiempo libre» en la prueba escrita»?"
+  ],
+  "es:writing:b2e36": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto de opinión sobre el tema «el ejercicio» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un texto de opinión sobre el tema «el ejercicio» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto de opinión sobre el tema «el ejercicio» en la prueba escrita»?"
+  ],
+  "es:writing:b2e37": [
+    "¿Cuál es tu tesis principal sobre «Escriba un artículo sobre el tema «el sueño» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un artículo sobre el tema «el sueño» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un artículo sobre el tema «el sueño» en la prueba escrita»?"
+  ],
+  "es:writing:b2e38": [
+    "¿Cuál es tu tesis principal sobre «Escriba una carta formal sobre el tema «el estrés» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba una carta formal sobre el tema «el estrés» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba una carta formal sobre el tema «el estrés» en la prueba escrita»?"
+  ],
+  "es:writing:b2e39": [
+    "¿Cuál es tu tesis principal sobre «Escriba un informe sobre el tema «la amistad» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un informe sobre el tema «la amistad» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un informe sobre el tema «la amistad» en la prueba escrita»?"
+  ],
+  "es:writing:b2e40": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto de opinión sobre el tema «el barrio» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un texto de opinión sobre el tema «el barrio» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto de opinión sobre el tema «el barrio» en la prueba escrita»?"
+  ],
+  "es:writing:b2e41": [
+    "¿Cuál es tu tesis principal sobre «Escriba un artículo sobre el tema «el voluntariado» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un artículo sobre el tema «el voluntariado» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un artículo sobre el tema «el voluntariado» en la prueba escrita»?"
+  ],
+  "es:writing:b2e42": [
+    "¿Cuál es tu tesis principal sobre «Escriba una carta formal sobre el tema «la política» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba una carta formal sobre el tema «la política» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba una carta formal sobre el tema «la política» en la prueba escrita»?"
+  ],
+  "es:writing:b2e43": [
+    "¿Cuál es tu tesis principal sobre «Escriba un informe sobre el tema «la educación» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un informe sobre el tema «la educación» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un informe sobre el tema «la educación» en la prueba escrita»?"
+  ],
+  "es:writing:b2e44": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto de opinión sobre el tema «la lengua» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un texto de opinión sobre el tema «la lengua» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto de opinión sobre el tema «la lengua» en la prueba escrita»?"
+  ],
+  "es:writing:b2e45": [
+    "¿Cuál es tu tesis principal sobre «Escriba un artículo sobre el tema «la migración» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba un artículo sobre el tema «la migración» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba un artículo sobre el tema «la migración» en la prueba escrita»?"
+  ],
+  "es:writing:b2e46": [
+    "¿Cuál es tu tesis principal sobre «Escriba una carta formal sobre el tema «la diversidad» en la prueba escrita»?",
+    "¿Qué pruebas usas sobre «Escriba una carta formal sobre el tema «la diversidad» en la prueba escrita»?",
+    "¿Qué objeción anticipas sobre «Escriba una carta formal sobre el tema «la diversidad» en la prueba escrita»?"
+  ],
+  "es:writing:b2g1": [
+    "¿Cuál es tu tesis principal sobre «Describa la evolución del tema «la salud» y explique qué factores la han influido»?",
+    "¿Qué pruebas usas sobre «Describa la evolución del tema «la salud» y explique qué factores la han influido»?",
+    "¿Qué objeción anticipas sobre «Describa la evolución del tema «la salud» y explique qué factores la han influido»?"
+  ],
+  "es:writing:b2g2": [
+    "¿Cuál es tu tesis principal sobre «Cuente una experiencia sobre el tema «la alimentación» que cambió su actitud»?",
+    "¿Qué pruebas usas sobre «Cuente una experiencia sobre el tema «la alimentación» que cambió su actitud»?",
+    "¿Qué objeción anticipas sobre «Cuente una experiencia sobre el tema «la alimentación» que cambió su actitud»?"
+  ],
+  "es:writing:b2g3": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto analítico sobre el tema «el deporte»»?",
+    "¿Qué pruebas usas sobre «Escriba un texto analítico sobre el tema «el deporte»»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto analítico sobre el tema «el deporte»»?"
+  ],
+  "es:writing:b2g4": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto persuasivo sobre el tema «la familia»»?",
+    "¿Qué pruebas usas sobre «Escriba un texto persuasivo sobre el tema «la familia»»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto persuasivo sobre el tema «la familia»»?"
+  ],
+  "es:writing:b2g5": [
+    "¿Cuál es tu tesis principal sobre «Explique los mecanismos del tema «los amigos» y sus consecuencias»?",
+    "¿Qué pruebas usas sobre «Explique los mecanismos del tema «los amigos» y sus consecuencias»?",
+    "¿Qué objeción anticipas sobre «Explique los mecanismos del tema «los amigos» y sus consecuencias»?"
+  ],
+  "es:writing:b2g6": [
+    "¿Cuál es tu tesis principal sobre «Escriba una guía sobre el tema «el trabajo»»?",
+    "¿Qué pruebas usas sobre «Escriba una guía sobre el tema «el trabajo»»?",
+    "¿Qué objeción anticipas sobre «Escriba una guía sobre el tema «el trabajo»»?"
+  ],
+  "es:writing:b2g7": [
+    "¿Cuál es tu tesis principal sobre «Resuma un debate sobre el tema «la escuela» y muestre el núcleo del conflicto»?",
+    "¿Qué pruebas usas sobre «Resuma un debate sobre el tema «la escuela» y muestre el núcleo del conflicto»?",
+    "¿Qué objeción anticipas sobre «Resuma un debate sobre el tema «la escuela» y muestre el núcleo del conflicto»?"
+  ],
+  "es:writing:b2g8": [
+    "¿Cuál es tu tesis principal sobre «Escriba una valoración crítica sobre el tema «la formación»»?",
+    "¿Qué pruebas usas sobre «Escriba una valoración crítica sobre el tema «la formación»»?",
+    "¿Qué objeción anticipas sobre «Escriba una valoración crítica sobre el tema «la formación»»?"
+  ],
+  "es:writing:b2g9": [
+    "¿Cuál es tu tesis principal sobre «Escriba un mensaje a un amigo sobre el tema «los estudios»»?",
+    "¿Qué pruebas usas sobre «Escriba un mensaje a un amigo sobre el tema «los estudios»»?",
+    "¿Qué objeción anticipas sobre «Escriba un mensaje a un amigo sobre el tema «los estudios»»?"
+  ],
+  "es:writing:b2g10": [
+    "¿Cuál es tu tesis principal sobre «Escriba un mensaje formal sobre el tema «el dinero»»?",
+    "¿Qué pruebas usas sobre «Escriba un mensaje formal sobre el tema «el dinero»»?",
+    "¿Qué objeción anticipas sobre «Escriba un mensaje formal sobre el tema «el dinero»»?"
+  ],
+  "es:writing:b2g11": [
+    "¿Cuál es tu tesis principal sobre «Escriba una escena sobre el tema «la vivienda» en la que dos personas descubren que su discusión se basa en un malentendido»?",
+    "¿Qué pruebas usas sobre «Escriba una escena sobre el tema «la vivienda» en la que dos personas descubren que su discusión se basa en un malentendido»?",
+    "¿Qué objeción anticipas sobre «Escriba una escena sobre el tema «la vivienda» en la que dos personas descubren que su discusión se basa en un malentendido»?"
+  ],
+  "es:writing:b2g12": [
+    "¿Cuál es tu tesis principal sobre «Escriba una entrada de diario sobre el tema «la ciudad»»?",
+    "¿Qué pruebas usas sobre «Escriba una entrada de diario sobre el tema «la ciudad»»?",
+    "¿Qué objeción anticipas sobre «Escriba una entrada de diario sobre el tema «la ciudad»»?"
+  ],
+  "es:writing:b2g13": [
+    "¿Cuál es tu tesis principal sobre «Describa la evolución del tema «el pueblo» y explique qué factores la han influido»?",
+    "¿Qué pruebas usas sobre «Describa la evolución del tema «el pueblo» y explique qué factores la han influido»?",
+    "¿Qué objeción anticipas sobre «Describa la evolución del tema «el pueblo» y explique qué factores la han influido»?"
+  ],
+  "es:writing:b2g14": [
+    "¿Cuál es tu tesis principal sobre «Cuente una experiencia sobre el tema «el medio ambiente» que cambió su actitud»?",
+    "¿Qué pruebas usas sobre «Cuente una experiencia sobre el tema «el medio ambiente» que cambió su actitud»?",
+    "¿Qué objeción anticipas sobre «Cuente una experiencia sobre el tema «el medio ambiente» que cambió su actitud»?"
+  ],
+  "es:writing:b2g15": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto analítico sobre el tema «el tiempo»»?",
+    "¿Qué pruebas usas sobre «Escriba un texto analítico sobre el tema «el tiempo»»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto analítico sobre el tema «el tiempo»»?"
+  ],
+  "es:writing:b2g16": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto persuasivo sobre el tema «el clima»»?",
+    "¿Qué pruebas usas sobre «Escriba un texto persuasivo sobre el tema «el clima»»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto persuasivo sobre el tema «el clima»»?"
+  ],
+  "es:writing:b2g17": [
+    "¿Cuál es tu tesis principal sobre «Explique los mecanismos del tema «los viajes» y sus consecuencias»?",
+    "¿Qué pruebas usas sobre «Explique los mecanismos del tema «los viajes» y sus consecuencias»?",
+    "¿Qué objeción anticipas sobre «Explique los mecanismos del tema «los viajes» y sus consecuencias»?"
+  ],
+  "es:writing:b2g18": [
+    "¿Cuál es tu tesis principal sobre «Escriba una guía sobre el tema «las vacaciones»»?",
+    "¿Qué pruebas usas sobre «Escriba una guía sobre el tema «las vacaciones»»?",
+    "¿Qué objeción anticipas sobre «Escriba una guía sobre el tema «las vacaciones»»?"
+  ],
+  "es:writing:b2g19": [
+    "¿Cuál es tu tesis principal sobre «Resuma un debate sobre el tema «el hotel» y muestre el núcleo del conflicto»?",
+    "¿Qué pruebas usas sobre «Resuma un debate sobre el tema «el hotel» y muestre el núcleo del conflicto»?",
+    "¿Qué objeción anticipas sobre «Resuma un debate sobre el tema «el hotel» y muestre el núcleo del conflicto»?"
+  ],
+  "es:writing:b2g20": [
+    "¿Cuál es tu tesis principal sobre «Escriba una valoración crítica sobre el tema «el transporte»»?",
+    "¿Qué pruebas usas sobre «Escriba una valoración crítica sobre el tema «el transporte»»?",
+    "¿Qué objeción anticipas sobre «Escriba una valoración crítica sobre el tema «el transporte»»?"
+  ],
+  "es:writing:b2g21": [
+    "¿Cuál es tu tesis principal sobre «Escriba un mensaje a un amigo sobre el tema «la tecnología»»?",
+    "¿Qué pruebas usas sobre «Escriba un mensaje a un amigo sobre el tema «la tecnología»»?",
+    "¿Qué objeción anticipas sobre «Escriba un mensaje a un amigo sobre el tema «la tecnología»»?"
+  ],
+  "es:writing:b2g22": [
+    "¿Cuál es tu tesis principal sobre «Escriba un mensaje formal sobre el tema «internet»»?",
+    "¿Qué pruebas usas sobre «Escriba un mensaje formal sobre el tema «internet»»?",
+    "¿Qué objeción anticipas sobre «Escriba un mensaje formal sobre el tema «internet»»?"
+  ],
+  "es:writing:b2g23": [
+    "¿Cuál es tu tesis principal sobre «Escriba una escena sobre el tema «las redes sociales» en la que dos personas descubren que su discusión se basa en un malentendido»?",
+    "¿Qué pruebas usas sobre «Escriba una escena sobre el tema «las redes sociales» en la que dos personas descubren que su discusión se basa en un malentendido»?",
+    "¿Qué objeción anticipas sobre «Escriba una escena sobre el tema «las redes sociales» en la que dos personas descubren que su discusión se basa en un malentendido»?"
+  ],
+  "es:writing:b2g24": [
+    "¿Cuál es tu tesis principal sobre «Escriba una entrada de diario sobre el tema «el móvil»»?",
+    "¿Qué pruebas usas sobre «Escriba una entrada de diario sobre el tema «el móvil»»?",
+    "¿Qué objeción anticipas sobre «Escriba una entrada de diario sobre el tema «el móvil»»?"
+  ],
+  "es:writing:b2g25": [
+    "¿Cuál es tu tesis principal sobre «Describa la evolución del tema «la música» y explique qué factores la han influido»?",
+    "¿Qué pruebas usas sobre «Describa la evolución del tema «la música» y explique qué factores la han influido»?",
+    "¿Qué objeción anticipas sobre «Describa la evolución del tema «la música» y explique qué factores la han influido»?"
+  ],
+  "es:writing:b2g26": [
+    "¿Cuál es tu tesis principal sobre «Cuente una experiencia sobre el tema «el cine» que cambió su actitud»?",
+    "¿Qué pruebas usas sobre «Cuente una experiencia sobre el tema «el cine» que cambió su actitud»?",
+    "¿Qué objeción anticipas sobre «Cuente una experiencia sobre el tema «el cine» que cambió su actitud»?"
+  ],
+  "es:writing:b2g27": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto analítico sobre el tema «la televisión»»?",
+    "¿Qué pruebas usas sobre «Escriba un texto analítico sobre el tema «la televisión»»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto analítico sobre el tema «la televisión»»?"
+  ],
+  "es:writing:b2g28": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto persuasivo sobre el tema «la lectura»»?",
+    "¿Qué pruebas usas sobre «Escriba un texto persuasivo sobre el tema «la lectura»»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto persuasivo sobre el tema «la lectura»»?"
+  ],
+  "es:writing:b2g29": [
+    "¿Cuál es tu tesis principal sobre «Explique los mecanismos del tema «la cultura» y sus consecuencias»?",
+    "¿Qué pruebas usas sobre «Explique los mecanismos del tema «la cultura» y sus consecuencias»?",
+    "¿Qué objeción anticipas sobre «Explique los mecanismos del tema «la cultura» y sus consecuencias»?"
+  ],
+  "es:writing:b2g30": [
+    "¿Cuál es tu tesis principal sobre «Escriba una guía sobre el tema «las fiestas»»?",
+    "¿Qué pruebas usas sobre «Escriba una guía sobre el tema «las fiestas»»?",
+    "¿Qué objeción anticipas sobre «Escriba una guía sobre el tema «las fiestas»»?"
+  ],
+  "es:writing:b2g31": [
+    "¿Cuál es tu tesis principal sobre «Resuma un debate sobre el tema «la comida» y muestre el núcleo del conflicto»?",
+    "¿Qué pruebas usas sobre «Resuma un debate sobre el tema «la comida» y muestre el núcleo del conflicto»?",
+    "¿Qué objeción anticipas sobre «Resuma un debate sobre el tema «la comida» y muestre el núcleo del conflicto»?"
+  ],
+  "es:writing:b2g32": [
+    "¿Cuál es tu tesis principal sobre «Escriba una valoración crítica sobre el tema «la cocina»»?",
+    "¿Qué pruebas usas sobre «Escriba una valoración crítica sobre el tema «la cocina»»?",
+    "¿Qué objeción anticipas sobre «Escriba una valoración crítica sobre el tema «la cocina»»?"
+  ],
+  "es:writing:b2g33": [
+    "¿Cuál es tu tesis principal sobre «Escriba un mensaje a un amigo sobre el tema «la ropa»»?",
+    "¿Qué pruebas usas sobre «Escriba un mensaje a un amigo sobre el tema «la ropa»»?",
+    "¿Qué objeción anticipas sobre «Escriba un mensaje a un amigo sobre el tema «la ropa»»?"
+  ],
+  "es:writing:b2g34": [
+    "¿Cuál es tu tesis principal sobre «Escriba un mensaje formal sobre el tema «las compras»»?",
+    "¿Qué pruebas usas sobre «Escriba un mensaje formal sobre el tema «las compras»»?",
+    "¿Qué objeción anticipas sobre «Escriba un mensaje formal sobre el tema «las compras»»?"
+  ],
+  "es:writing:b2g35": [
+    "¿Cuál es tu tesis principal sobre «Escriba una escena sobre el tema «el tiempo libre» en la que dos personas descubren que su discusión se basa en un malentendido»?",
+    "¿Qué pruebas usas sobre «Escriba una escena sobre el tema «el tiempo libre» en la que dos personas descubren que su discusión se basa en un malentendido»?",
+    "¿Qué objeción anticipas sobre «Escriba una escena sobre el tema «el tiempo libre» en la que dos personas descubren que su discusión se basa en un malentendido»?"
+  ],
+  "es:writing:b2g36": [
+    "¿Cuál es tu tesis principal sobre «Escriba una entrada de diario sobre el tema «el ejercicio»»?",
+    "¿Qué pruebas usas sobre «Escriba una entrada de diario sobre el tema «el ejercicio»»?",
+    "¿Qué objeción anticipas sobre «Escriba una entrada de diario sobre el tema «el ejercicio»»?"
+  ],
+  "es:writing:b2g37": [
+    "¿Cuál es tu tesis principal sobre «Describa la evolución del tema «el sueño» y explique qué factores la han influido»?",
+    "¿Qué pruebas usas sobre «Describa la evolución del tema «el sueño» y explique qué factores la han influido»?",
+    "¿Qué objeción anticipas sobre «Describa la evolución del tema «el sueño» y explique qué factores la han influido»?"
+  ],
+  "es:writing:b2g38": [
+    "¿Cuál es tu tesis principal sobre «Cuente una experiencia sobre el tema «el estrés» que cambió su actitud»?",
+    "¿Qué pruebas usas sobre «Cuente una experiencia sobre el tema «el estrés» que cambió su actitud»?",
+    "¿Qué objeción anticipas sobre «Cuente una experiencia sobre el tema «el estrés» que cambió su actitud»?"
+  ],
+  "es:writing:b2g39": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto analítico sobre el tema «la amistad»»?",
+    "¿Qué pruebas usas sobre «Escriba un texto analítico sobre el tema «la amistad»»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto analítico sobre el tema «la amistad»»?"
+  ],
+  "es:writing:b2g40": [
+    "¿Cuál es tu tesis principal sobre «Escriba un texto persuasivo sobre el tema «el barrio»»?",
+    "¿Qué pruebas usas sobre «Escriba un texto persuasivo sobre el tema «el barrio»»?",
+    "¿Qué objeción anticipas sobre «Escriba un texto persuasivo sobre el tema «el barrio»»?"
+  ],
+  "es:writing:b2g41": [
+    "¿Cuál es tu tesis principal sobre «Explique los mecanismos del tema «el voluntariado» y sus consecuencias»?",
+    "¿Qué pruebas usas sobre «Explique los mecanismos del tema «el voluntariado» y sus consecuencias»?",
+    "¿Qué objeción anticipas sobre «Explique los mecanismos del tema «el voluntariado» y sus consecuencias»?"
+  ],
+  "es:writing:b2g42": [
+    "¿Cuál es tu tesis principal sobre «Escriba una guía sobre el tema «la política»»?",
+    "¿Qué pruebas usas sobre «Escriba una guía sobre el tema «la política»»?",
+    "¿Qué objeción anticipas sobre «Escriba una guía sobre el tema «la política»»?"
+  ],
+  "es:writing:b2g43": [
+    "¿Cuál es tu tesis principal sobre «Resuma un debate sobre el tema «la educación» y muestre el núcleo del conflicto»?",
+    "¿Qué pruebas usas sobre «Resuma un debate sobre el tema «la educación» y muestre el núcleo del conflicto»?",
+    "¿Qué objeción anticipas sobre «Resuma un debate sobre el tema «la educación» y muestre el núcleo del conflicto»?"
+  ],
+  "es:writing:b2g44": [
+    "¿Cuál es tu tesis principal sobre «Escriba una valoración crítica sobre el tema «la lengua»»?",
+    "¿Qué pruebas usas sobre «Escriba una valoración crítica sobre el tema «la lengua»»?",
+    "¿Qué objeción anticipas sobre «Escriba una valoración crítica sobre el tema «la lengua»»?"
+  ],
+  "es:writing:b2g45": [
+    "¿Cuál es tu tesis principal sobre «Escriba un mensaje a un amigo sobre el tema «la migración»»?",
+    "¿Qué pruebas usas sobre «Escriba un mensaje a un amigo sobre el tema «la migración»»?",
+    "¿Qué objeción anticipas sobre «Escriba un mensaje a un amigo sobre el tema «la migración»»?"
+  ],
+  "es:writing:b2g46": [
+    "¿Cuál es tu tesis principal sobre «Escriba un mensaje formal sobre el tema «la diversidad»»?",
+    "¿Qué pruebas usas sobre «Escriba un mensaje formal sobre el tema «la diversidad»»?",
+    "¿Qué objeción anticipas sobre «Escriba un mensaje formal sobre el tema «la diversidad»»?"
+  ],
+  "es:writing:b2g47": [
+    "¿Cuál es tu tesis principal sobre «Escriba una escena sobre el tema «la tradición» en la que dos personas descubren que su discusión se basa en un malentendido»?",
+    "¿Qué pruebas usas sobre «Escriba una escena sobre el tema «la tradición» en la que dos personas descubren que su discusión se basa en un malentendido»?",
+    "¿Qué objeción anticipas sobre «Escriba una escena sobre el tema «la tradición» en la que dos personas descubren que su discusión se basa en un malentendido»?"
+  ]
+}

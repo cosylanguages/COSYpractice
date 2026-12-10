@@ -1,0 +1,502 @@
+{
+  "de:writing:wx1": [
+    "Was schreibst du zu „Füllen Sie ein Anmeldeformular für einen Deutschkurs aus: Name, Vorname, Nationalität, Alter, Adresse und Muttersprache“?",
+    "Welches Detail ergänzt du zu „Füllen Sie ein Anmeldeformular für einen Deutschkurs aus: Name, Vorname, Nationalität, Alter, Adresse und Muttersprache“?",
+    "Wie beendest du deinen Text zu „Füllen Sie ein Anmeldeformular für einen Deutschkurs aus: Name, Vorname, Nationalität, Alter, Adresse und Muttersprache“?"
+  ],
+  "de:writing:wx2": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Mitteilung an Ihre Nachbarin: Sie fahren am Wochenende weg, bitten Sie um das Gießen der Blumen und sagen Sie, wo d“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Mitteilung an Ihre Nachbarin: Sie fahren am Wochenende weg, bitten Sie um das Gießen der Blumen und sagen Sie, wo d“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Mitteilung an Ihre Nachbarin: Sie fahren am Wochenende weg, bitten Sie um das Gießen der Blumen und sagen Sie, wo d“?"
+  ],
+  "de:writing:wx3": [
+    "Was schreibst du zu „Sie sind im Urlaub“?",
+    "Welches Detail ergänzt du zu „Sie sind im Urlaub“?",
+    "Wie beendest du deinen Text zu „Sie sind im Urlaub“?"
+  ],
+  "de:writing:wx4": [
+    "Was schreibst du zu „Stellen Sie sich in fünf Sätzen vor: Ihr Name, Ihr Alter, Ihr Beruf oder Ihr Studium, Ihre Stadt und was Sie gern machen“?",
+    "Welches Detail ergänzt du zu „Stellen Sie sich in fünf Sätzen vor: Ihr Name, Ihr Alter, Ihr Beruf oder Ihr Studium, Ihre Stadt und was Sie gern machen“?",
+    "Wie beendest du deinen Text zu „Stellen Sie sich in fünf Sätzen vor: Ihr Name, Ihr Alter, Ihr Beruf oder Ihr Studium, Ihre Stadt und was Sie gern machen“?"
+  ],
+  "de:writing:wx5": [
+    "Was schreibst du zu „Schreiben Sie eine Einladung zu Ihrem Geburtstag: Tag, Uhrzeit, Ort und was Ihre Freunde mitbringen sollen“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine Einladung zu Ihrem Geburtstag: Tag, Uhrzeit, Ort und was Ihre Freunde mitbringen sollen“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine Einladung zu Ihrem Geburtstag: Tag, Uhrzeit, Ort und was Ihre Freunde mitbringen sollen“?"
+  ],
+  "de:writing:wx6": [
+    "Was schreibst du zu „Schreiben Sie eine Nachricht an Ihre Kursleitung: Sie sind krank, können nicht zum Kurs kommen und fragen nach den Aufgaben“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine Nachricht an Ihre Kursleitung: Sie sind krank, können nicht zum Kurs kommen und fragen nach den Aufgaben“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine Nachricht an Ihre Kursleitung: Sie sind krank, können nicht zum Kurs kommen und fragen nach den Aufgaben“?"
+  ],
+  "de:writing:wgx1": [
+    "Was schreibst du zu „Beschreiben Sie Ihr Zimmer in fünf Sätzen: was darin ist, wo die Dinge stehen und was Ihnen am besten gefällt“?",
+    "Welches Detail ergänzt du zu „Beschreiben Sie Ihr Zimmer in fünf Sätzen: was darin ist, wo die Dinge stehen und was Ihnen am besten gefällt“?",
+    "Wie beendest du deinen Text zu „Beschreiben Sie Ihr Zimmer in fünf Sätzen: was darin ist, wo die Dinge stehen und was Ihnen am besten gefällt“?"
+  ],
+  "de:writing:wgx2": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Nachricht an einen Freund und schlagen Sie vor, sich heute Abend zu treffen“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Nachricht an einen Freund und schlagen Sie vor, sich heute Abend zu treffen“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Nachricht an einen Freund und schlagen Sie vor, sich heute Abend zu treffen“?"
+  ],
+  "de:writing:wgx3": [
+    "Was schreibst du zu „Schreiben Sie drei Sätze über heute: was Sie gemacht haben, was Sie gegessen haben und wie Sie sich fühlen“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie drei Sätze über heute: was Sie gemacht haben, was Sie gegessen haben und wie Sie sich fühlen“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie drei Sätze über heute: was Sie gemacht haben, was Sie gegessen haben und wie Sie sich fühlen“?"
+  ],
+  "de:writing:wgx4": [
+    "Was schreibst du zu „Schreiben Sie vier kurze Anweisungen für einen Tee“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie vier kurze Anweisungen für einen Tee“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie vier kurze Anweisungen für einen Tee“?"
+  ],
+  "de:writing:a1g1": [
+    "Was schreibst du zu „Beschreiben Sie zum Thema „die Gesundheit“ Ihre Erfahrung“?",
+    "Welches Detail ergänzt du zu „Beschreiben Sie zum Thema „die Gesundheit“ Ihre Erfahrung“?",
+    "Wie beendest du deinen Text zu „Beschreiben Sie zum Thema „die Gesundheit“ Ihre Erfahrung“?"
+  ],
+  "de:writing:a1g2": [
+    "Was schreibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Ernährung““?",
+    "Welches Detail ergänzt du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Ernährung““?",
+    "Wie beendest du deinen Text zu „Erzählen Sie eine kurze Geschichte zum Thema „die Ernährung““?"
+  ],
+  "de:writing:a1g3": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „der Sport“ für Ihre Klasse“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „der Sport“ für Ihre Klasse“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „der Sport“ für Ihre Klasse“?"
+  ],
+  "de:writing:a1g4": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „die Familie““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „die Familie““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „die Familie““?"
+  ],
+  "de:writing:a1g5": [
+    "Was schreibst du zu „Erklären Sie kurz das Thema „die Freunde““?",
+    "Welches Detail ergänzt du zu „Erklären Sie kurz das Thema „die Freunde““?",
+    "Wie beendest du deinen Text zu „Erklären Sie kurz das Thema „die Freunde““?"
+  ],
+  "de:writing:a1g6": [
+    "Was schreibst du zu „Schreiben Sie drei einfache Schritte zum Thema „die Arbeit““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie drei einfache Schritte zum Thema „die Arbeit““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie drei einfache Schritte zum Thema „die Arbeit““?"
+  ],
+  "de:writing:a1g7": [
+    "Was schreibst du zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Schule“ wissen“?",
+    "Welches Detail ergänzt du zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Schule“ wissen“?",
+    "Wie beendest du deinen Text zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Schule“ wissen“?"
+  ],
+  "de:writing:a1g8": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Meinung zum Thema „die Ausbildung““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Meinung zum Thema „die Ausbildung““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Meinung zum Thema „die Ausbildung““?"
+  ],
+  "de:writing:a1g9": [
+    "Was schreibst du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „das Studium““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „das Studium““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „das Studium““?"
+  ],
+  "de:writing:a1g10": [
+    "Was schreibst du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „das Geld““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „das Geld““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „das Geld““?"
+  ],
+  "de:writing:a1g11": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Szene zum Thema „die Wohnung““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Szene zum Thema „die Wohnung““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Szene zum Thema „die Wohnung““?"
+  ],
+  "de:writing:a1g12": [
+    "Was schreibst du zu „Schreiben Sie einen Tagebucheintrag zum Thema „die Stadt““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen Tagebucheintrag zum Thema „die Stadt““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen Tagebucheintrag zum Thema „die Stadt““?"
+  ],
+  "de:writing:a1g13": [
+    "Was schreibst du zu „Beschreiben Sie zum Thema „das Dorf“ Ihre Erfahrung“?",
+    "Welches Detail ergänzt du zu „Beschreiben Sie zum Thema „das Dorf“ Ihre Erfahrung“?",
+    "Wie beendest du deinen Text zu „Beschreiben Sie zum Thema „das Dorf“ Ihre Erfahrung“?"
+  ],
+  "de:writing:a1g14": [
+    "Was schreibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Umwelt““?",
+    "Welches Detail ergänzt du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Umwelt““?",
+    "Wie beendest du deinen Text zu „Erzählen Sie eine kurze Geschichte zum Thema „die Umwelt““?"
+  ],
+  "de:writing:a1g15": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „das Wetter“ für Ihre Klasse“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „das Wetter“ für Ihre Klasse“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „das Wetter“ für Ihre Klasse“?"
+  ],
+  "de:writing:a1g16": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „das Klima““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „das Klima““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „das Klima““?"
+  ],
+  "de:writing:a1g17": [
+    "Was schreibst du zu „Erklären Sie kurz das Thema „die Reise““?",
+    "Welches Detail ergänzt du zu „Erklären Sie kurz das Thema „die Reise““?",
+    "Wie beendest du deinen Text zu „Erklären Sie kurz das Thema „die Reise““?"
+  ],
+  "de:writing:a1g18": [
+    "Was schreibst du zu „Schreiben Sie drei einfache Schritte zum Thema „der Urlaub““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie drei einfache Schritte zum Thema „der Urlaub““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie drei einfache Schritte zum Thema „der Urlaub““?"
+  ],
+  "de:writing:a1g19": [
+    "Was schreibst du zu „Fassen Sie kurz zusammen, was Sie zum Thema „das Hotel“ wissen“?",
+    "Welches Detail ergänzt du zu „Fassen Sie kurz zusammen, was Sie zum Thema „das Hotel“ wissen“?",
+    "Wie beendest du deinen Text zu „Fassen Sie kurz zusammen, was Sie zum Thema „das Hotel“ wissen“?"
+  ],
+  "de:writing:a1g20": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Meinung zum Thema „der Verkehr““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Meinung zum Thema „der Verkehr““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Meinung zum Thema „der Verkehr““?"
+  ],
+  "de:writing:a1g21": [
+    "Was schreibst du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „die Technik““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „die Technik““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „die Technik““?"
+  ],
+  "de:writing:a1g22": [
+    "Was schreibst du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „das Internet““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „das Internet““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „das Internet““?"
+  ],
+  "de:writing:a1g23": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Szene zum Thema „die sozialen Medien““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Szene zum Thema „die sozialen Medien““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Szene zum Thema „die sozialen Medien““?"
+  ],
+  "de:writing:a1g24": [
+    "Was schreibst du zu „Schreiben Sie einen Tagebucheintrag zum Thema „das Handy““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen Tagebucheintrag zum Thema „das Handy““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen Tagebucheintrag zum Thema „das Handy““?"
+  ],
+  "de:writing:a1g25": [
+    "Was schreibst du zu „Beschreiben Sie zum Thema „die Musik“ Ihre Erfahrung“?",
+    "Welches Detail ergänzt du zu „Beschreiben Sie zum Thema „die Musik“ Ihre Erfahrung“?",
+    "Wie beendest du deinen Text zu „Beschreiben Sie zum Thema „die Musik“ Ihre Erfahrung“?"
+  ],
+  "de:writing:a1g26": [
+    "Was schreibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „das Kino““?",
+    "Welches Detail ergänzt du zu „Erzählen Sie eine kurze Geschichte zum Thema „das Kino““?",
+    "Wie beendest du deinen Text zu „Erzählen Sie eine kurze Geschichte zum Thema „das Kino““?"
+  ],
+  "de:writing:a1g27": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „das Fernsehen“ für Ihre Klasse“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „das Fernsehen“ für Ihre Klasse“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „das Fernsehen“ für Ihre Klasse“?"
+  ],
+  "de:writing:a1g28": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „das Lesen““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „das Lesen““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „das Lesen““?"
+  ],
+  "de:writing:a1g29": [
+    "Was schreibst du zu „Erklären Sie kurz das Thema „die Kultur““?",
+    "Welches Detail ergänzt du zu „Erklären Sie kurz das Thema „die Kultur““?",
+    "Wie beendest du deinen Text zu „Erklären Sie kurz das Thema „die Kultur““?"
+  ],
+  "de:writing:a1g30": [
+    "Was schreibst du zu „Schreiben Sie drei einfache Schritte zum Thema „die Feste““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie drei einfache Schritte zum Thema „die Feste““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie drei einfache Schritte zum Thema „die Feste““?"
+  ],
+  "de:writing:a1g31": [
+    "Was schreibst du zu „Fassen Sie kurz zusammen, was Sie zum Thema „das Essen“ wissen“?",
+    "Welches Detail ergänzt du zu „Fassen Sie kurz zusammen, was Sie zum Thema „das Essen“ wissen“?",
+    "Wie beendest du deinen Text zu „Fassen Sie kurz zusammen, was Sie zum Thema „das Essen“ wissen“?"
+  ],
+  "de:writing:a1g32": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Meinung zum Thema „das Kochen““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Meinung zum Thema „das Kochen““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Meinung zum Thema „das Kochen““?"
+  ],
+  "de:writing:a1g33": [
+    "Was schreibst du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „die Kleidung““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „die Kleidung““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „die Kleidung““?"
+  ],
+  "de:writing:a1g34": [
+    "Was schreibst du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „das Einkaufen““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „das Einkaufen““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „das Einkaufen““?"
+  ],
+  "de:writing:a1g35": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Szene zum Thema „die Freizeit““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Szene zum Thema „die Freizeit““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Szene zum Thema „die Freizeit““?"
+  ],
+  "de:writing:a1g36": [
+    "Was schreibst du zu „Schreiben Sie einen Tagebucheintrag zum Thema „die Bewegung““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen Tagebucheintrag zum Thema „die Bewegung““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen Tagebucheintrag zum Thema „die Bewegung““?"
+  ],
+  "de:writing:a1g37": [
+    "Was schreibst du zu „Beschreiben Sie zum Thema „der Schlaf“ Ihre Erfahrung“?",
+    "Welches Detail ergänzt du zu „Beschreiben Sie zum Thema „der Schlaf“ Ihre Erfahrung“?",
+    "Wie beendest du deinen Text zu „Beschreiben Sie zum Thema „der Schlaf“ Ihre Erfahrung“?"
+  ],
+  "de:writing:a1g38": [
+    "Was schreibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „der Stress““?",
+    "Welches Detail ergänzt du zu „Erzählen Sie eine kurze Geschichte zum Thema „der Stress““?",
+    "Wie beendest du deinen Text zu „Erzählen Sie eine kurze Geschichte zum Thema „der Stress““?"
+  ],
+  "de:writing:a1g39": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „die Freundschaft“ für Ihre Klasse“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „die Freundschaft“ für Ihre Klasse“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „die Freundschaft“ für Ihre Klasse“?"
+  ],
+  "de:writing:a1g40": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „die Nachbarschaft““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „die Nachbarschaft““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „die Nachbarschaft““?"
+  ],
+  "de:writing:a1g41": [
+    "Was schreibst du zu „Erklären Sie kurz das Thema „das Ehrenamt““?",
+    "Welches Detail ergänzt du zu „Erklären Sie kurz das Thema „das Ehrenamt““?",
+    "Wie beendest du deinen Text zu „Erklären Sie kurz das Thema „das Ehrenamt““?"
+  ],
+  "de:writing:a1g42": [
+    "Was schreibst du zu „Schreiben Sie drei einfache Schritte zum Thema „die Politik““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie drei einfache Schritte zum Thema „die Politik““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie drei einfache Schritte zum Thema „die Politik““?"
+  ],
+  "de:writing:a1g43": [
+    "Was schreibst du zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Bildung“ wissen“?",
+    "Welches Detail ergänzt du zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Bildung“ wissen“?",
+    "Wie beendest du deinen Text zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Bildung“ wissen“?"
+  ],
+  "de:writing:a1g44": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Meinung zum Thema „die Sprache““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Meinung zum Thema „die Sprache““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Meinung zum Thema „die Sprache““?"
+  ],
+  "de:writing:a1g45": [
+    "Was schreibst du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „die Migration““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „die Migration““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „die Migration““?"
+  ],
+  "de:writing:a1g46": [
+    "Was schreibst du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „die Vielfalt““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „die Vielfalt““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „die Vielfalt““?"
+  ],
+  "de:writing:a1g47": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Szene zum Thema „die Tradition““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Szene zum Thema „die Tradition““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Szene zum Thema „die Tradition““?"
+  ],
+  "de:writing:a1g48": [
+    "Was schreibst du zu „Schreiben Sie einen Tagebucheintrag zum Thema „die Work-Life-Balance““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen Tagebucheintrag zum Thema „die Work-Life-Balance““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen Tagebucheintrag zum Thema „die Work-Life-Balance““?"
+  ],
+  "de:writing:a1g49": [
+    "Was schreibst du zu „Beschreiben Sie zum Thema „die Zukunft“ Ihre Erfahrung“?",
+    "Welches Detail ergänzt du zu „Beschreiben Sie zum Thema „die Zukunft“ Ihre Erfahrung“?",
+    "Wie beendest du deinen Text zu „Beschreiben Sie zum Thema „die Zukunft“ Ihre Erfahrung“?"
+  ],
+  "de:writing:a1g50": [
+    "Was schreibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „das Glück““?",
+    "Welches Detail ergänzt du zu „Erzählen Sie eine kurze Geschichte zum Thema „das Glück““?",
+    "Wie beendest du deinen Text zu „Erzählen Sie eine kurze Geschichte zum Thema „das Glück““?"
+  ],
+  "de:writing:a1g51": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „die Gesundheit“ für Ihre Klasse“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „die Gesundheit“ für Ihre Klasse“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „die Gesundheit“ für Ihre Klasse“?"
+  ],
+  "de:writing:a1g52": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „die Ernährung““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „die Ernährung““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „die Ernährung““?"
+  ],
+  "de:writing:a1g53": [
+    "Was schreibst du zu „Erklären Sie kurz das Thema „der Sport““?",
+    "Welches Detail ergänzt du zu „Erklären Sie kurz das Thema „der Sport““?",
+    "Wie beendest du deinen Text zu „Erklären Sie kurz das Thema „der Sport““?"
+  ],
+  "de:writing:a1g54": [
+    "Was schreibst du zu „Schreiben Sie drei einfache Schritte zum Thema „die Familie““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie drei einfache Schritte zum Thema „die Familie““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie drei einfache Schritte zum Thema „die Familie““?"
+  ],
+  "de:writing:a1g55": [
+    "Was schreibst du zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Freunde“ wissen“?",
+    "Welches Detail ergänzt du zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Freunde“ wissen“?",
+    "Wie beendest du deinen Text zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Freunde“ wissen“?"
+  ],
+  "de:writing:a1g56": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Meinung zum Thema „die Arbeit““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Meinung zum Thema „die Arbeit““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Meinung zum Thema „die Arbeit““?"
+  ],
+  "de:writing:a1g57": [
+    "Was schreibst du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „die Schule““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „die Schule““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „die Schule““?"
+  ],
+  "de:writing:a1g58": [
+    "Was schreibst du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „die Ausbildung““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „die Ausbildung““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „die Ausbildung““?"
+  ],
+  "de:writing:a1g59": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Szene zum Thema „das Studium““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Szene zum Thema „das Studium““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Szene zum Thema „das Studium““?"
+  ],
+  "de:writing:a1g60": [
+    "Was schreibst du zu „Schreiben Sie einen Tagebucheintrag zum Thema „das Geld““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen Tagebucheintrag zum Thema „das Geld““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen Tagebucheintrag zum Thema „das Geld““?"
+  ],
+  "de:writing:a1g61": [
+    "Was schreibst du zu „Beschreiben Sie zum Thema „die Wohnung“ Ihre Erfahrung“?",
+    "Welches Detail ergänzt du zu „Beschreiben Sie zum Thema „die Wohnung“ Ihre Erfahrung“?",
+    "Wie beendest du deinen Text zu „Beschreiben Sie zum Thema „die Wohnung“ Ihre Erfahrung“?"
+  ],
+  "de:writing:a1g62": [
+    "Was schreibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Stadt““?",
+    "Welches Detail ergänzt du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Stadt““?",
+    "Wie beendest du deinen Text zu „Erzählen Sie eine kurze Geschichte zum Thema „die Stadt““?"
+  ],
+  "de:writing:a1g63": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „das Dorf“ für Ihre Klasse“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „das Dorf“ für Ihre Klasse“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „das Dorf“ für Ihre Klasse“?"
+  ],
+  "de:writing:a1g64": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „die Umwelt““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „die Umwelt““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „die Umwelt““?"
+  ],
+  "de:writing:a1g65": [
+    "Was schreibst du zu „Erklären Sie kurz das Thema „das Wetter““?",
+    "Welches Detail ergänzt du zu „Erklären Sie kurz das Thema „das Wetter““?",
+    "Wie beendest du deinen Text zu „Erklären Sie kurz das Thema „das Wetter““?"
+  ],
+  "de:writing:a1g66": [
+    "Was schreibst du zu „Schreiben Sie drei einfache Schritte zum Thema „das Klima““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie drei einfache Schritte zum Thema „das Klima““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie drei einfache Schritte zum Thema „das Klima““?"
+  ],
+  "de:writing:a1g67": [
+    "Was schreibst du zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Reise“ wissen“?",
+    "Welches Detail ergänzt du zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Reise“ wissen“?",
+    "Wie beendest du deinen Text zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Reise“ wissen“?"
+  ],
+  "de:writing:a1g68": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Meinung zum Thema „der Urlaub““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Meinung zum Thema „der Urlaub““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Meinung zum Thema „der Urlaub““?"
+  ],
+  "de:writing:a1g69": [
+    "Was schreibst du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „das Hotel““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „das Hotel““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „das Hotel““?"
+  ],
+  "de:writing:a1g70": [
+    "Was schreibst du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „der Verkehr““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „der Verkehr““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „der Verkehr““?"
+  ],
+  "de:writing:a1g71": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Szene zum Thema „die Technik““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Szene zum Thema „die Technik““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Szene zum Thema „die Technik““?"
+  ],
+  "de:writing:a1g72": [
+    "Was schreibst du zu „Schreiben Sie einen Tagebucheintrag zum Thema „das Internet““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen Tagebucheintrag zum Thema „das Internet““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen Tagebucheintrag zum Thema „das Internet““?"
+  ],
+  "de:writing:a1g73": [
+    "Was schreibst du zu „Beschreiben Sie zum Thema „die sozialen Medien“ Ihre Erfahrung“?",
+    "Welches Detail ergänzt du zu „Beschreiben Sie zum Thema „die sozialen Medien“ Ihre Erfahrung“?",
+    "Wie beendest du deinen Text zu „Beschreiben Sie zum Thema „die sozialen Medien“ Ihre Erfahrung“?"
+  ],
+  "de:writing:a1g74": [
+    "Was schreibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „das Handy““?",
+    "Welches Detail ergänzt du zu „Erzählen Sie eine kurze Geschichte zum Thema „das Handy““?",
+    "Wie beendest du deinen Text zu „Erzählen Sie eine kurze Geschichte zum Thema „das Handy““?"
+  ],
+  "de:writing:a1g75": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „die Musik“ für Ihre Klasse“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „die Musik“ für Ihre Klasse“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „die Musik“ für Ihre Klasse“?"
+  ],
+  "de:writing:a1g76": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „das Kino““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „das Kino““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „das Kino““?"
+  ],
+  "de:writing:a1g77": [
+    "Was schreibst du zu „Erklären Sie kurz das Thema „das Fernsehen““?",
+    "Welches Detail ergänzt du zu „Erklären Sie kurz das Thema „das Fernsehen““?",
+    "Wie beendest du deinen Text zu „Erklären Sie kurz das Thema „das Fernsehen““?"
+  ],
+  "de:writing:a1g78": [
+    "Was schreibst du zu „Schreiben Sie drei einfache Schritte zum Thema „das Lesen““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie drei einfache Schritte zum Thema „das Lesen““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie drei einfache Schritte zum Thema „das Lesen““?"
+  ],
+  "de:writing:a1g79": [
+    "Was schreibst du zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Kultur“ wissen“?",
+    "Welches Detail ergänzt du zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Kultur“ wissen“?",
+    "Wie beendest du deinen Text zu „Fassen Sie kurz zusammen, was Sie zum Thema „die Kultur“ wissen“?"
+  ],
+  "de:writing:a1g80": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Meinung zum Thema „die Feste““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Meinung zum Thema „die Feste““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Meinung zum Thema „die Feste““?"
+  ],
+  "de:writing:a1g81": [
+    "Was schreibst du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „das Essen““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „das Essen““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine Nachricht an einen Freund zum Thema „das Essen““?"
+  ],
+  "de:writing:a1g82": [
+    "Was schreibst du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „das Kochen““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „das Kochen““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze formelle Nachricht zum Thema „das Kochen““?"
+  ],
+  "de:writing:a1g83": [
+    "Was schreibst du zu „Schreiben Sie eine kurze Szene zum Thema „die Kleidung““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie eine kurze Szene zum Thema „die Kleidung““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie eine kurze Szene zum Thema „die Kleidung““?"
+  ],
+  "de:writing:a1g84": [
+    "Was schreibst du zu „Schreiben Sie einen Tagebucheintrag zum Thema „das Einkaufen““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen Tagebucheintrag zum Thema „das Einkaufen““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen Tagebucheintrag zum Thema „das Einkaufen““?"
+  ],
+  "de:writing:a1g85": [
+    "Was schreibst du zu „Beschreiben Sie zum Thema „die Freizeit“ Ihre Erfahrung“?",
+    "Welches Detail ergänzt du zu „Beschreiben Sie zum Thema „die Freizeit“ Ihre Erfahrung“?",
+    "Wie beendest du deinen Text zu „Beschreiben Sie zum Thema „die Freizeit“ Ihre Erfahrung“?"
+  ],
+  "de:writing:a1g86": [
+    "Was schreibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Bewegung““?",
+    "Welches Detail ergänzt du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Bewegung““?",
+    "Wie beendest du deinen Text zu „Erzählen Sie eine kurze Geschichte zum Thema „die Bewegung““?"
+  ],
+  "de:writing:a1g87": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „der Schlaf“ für Ihre Klasse“?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „der Schlaf“ für Ihre Klasse“?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „der Schlaf“ für Ihre Klasse“?"
+  ],
+  "de:writing:a1g88": [
+    "Was schreibst du zu „Schreiben Sie einen kurzen Text zum Thema „der Stress““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie einen kurzen Text zum Thema „der Stress““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie einen kurzen Text zum Thema „der Stress““?"
+  ],
+  "de:writing:a1g89": [
+    "Was schreibst du zu „Erklären Sie kurz das Thema „die Freundschaft““?",
+    "Welches Detail ergänzt du zu „Erklären Sie kurz das Thema „die Freundschaft““?",
+    "Wie beendest du deinen Text zu „Erklären Sie kurz das Thema „die Freundschaft““?"
+  ],
+  "de:writing:a1g90": [
+    "Was schreibst du zu „Schreiben Sie drei einfache Schritte zum Thema „die Nachbarschaft““?",
+    "Welches Detail ergänzt du zu „Schreiben Sie drei einfache Schritte zum Thema „die Nachbarschaft““?",
+    "Wie beendest du deinen Text zu „Schreiben Sie drei einfache Schritte zum Thema „die Nachbarschaft““?"
+  ]
+}

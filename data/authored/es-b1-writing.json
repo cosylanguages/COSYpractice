@@ -1,0 +1,502 @@
+{
+  "es:writing:wx13": [
+    "¿Qué posición defiendes sobre «Escribe una carta a un amigo contando cómo ha cambiado tu vida en el último año en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escribe una carta a un amigo contando cómo ha cambiado tu vida en el último año en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escribe una carta a un amigo contando cómo ha cambiado tu vida en el último año en la prueba escrita»?"
+  ],
+  "es:writing:wx14": [
+    "¿Qué posición defiendes sobre «¿Crees que las redes sociales acercan o aíslan a las personas en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «¿Crees que las redes sociales acercan o aíslan a las personas en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «¿Crees que las redes sociales acercan o aíslan a las personas en la prueba escrita»?"
+  ],
+  "es:writing:wgx9": [
+    "¿Qué posición defiendes sobre «Escribe un texto para la web de tu barrio convenciendo a los vecinos de unirse a un club»?",
+    "¿Qué argumento desarrollas sobre «Escribe un texto para la web de tu barrio convenciendo a los vecinos de unirse a un club»?",
+    "¿Qué objeción respondes sobre «Escribe un texto para la web de tu barrio convenciendo a los vecinos de unirse a un club»?"
+  ],
+  "es:writing:wgx11": [
+    "¿Qué posición defiendes sobre «Escribe una carta de reclamación a una empresa por una entrega tardía»?",
+    "¿Qué argumento desarrollas sobre «Escribe una carta de reclamación a una empresa por una entrega tardía»?",
+    "¿Qué objeción respondes sobre «Escribe una carta de reclamación a una empresa por una entrega tardía»?"
+  ],
+  "es:writing:wgx17": [
+    "¿Qué posición defiendes sobre «Escribe un aviso para el tablón de tu edificio sobre un cambio en el día de recogida de basura»?",
+    "¿Qué argumento desarrollas sobre «Escribe un aviso para el tablón de tu edificio sobre un cambio en el día de recogida de basura»?",
+    "¿Qué objeción respondes sobre «Escribe un aviso para el tablón de tu edificio sobre un cambio en el día de recogida de basura»?"
+  ],
+  "es:writing:b1e1": [
+    "¿Qué posición defiendes sobre «Escriba una carta sobre el tema «la salud» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba una carta sobre el tema «la salud» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba una carta sobre el tema «la salud» en la prueba escrita»?"
+  ],
+  "es:writing:b1e2": [
+    "¿Qué posición defiendes sobre «Escriba un correo formal sobre el tema «la alimentación» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un correo formal sobre el tema «la alimentación» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un correo formal sobre el tema «la alimentación» en la prueba escrita»?"
+  ],
+  "es:writing:b1e3": [
+    "¿Qué posición defiendes sobre «Escriba un artículo sobre el tema «el deporte» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un artículo sobre el tema «el deporte» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un artículo sobre el tema «el deporte» en la prueba escrita»?"
+  ],
+  "es:writing:b1e4": [
+    "¿Qué posición defiendes sobre «Escriba un informe breve sobre el tema «la familia» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un informe breve sobre el tema «la familia» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un informe breve sobre el tema «la familia» en la prueba escrita»?"
+  ],
+  "es:writing:b1e5": [
+    "¿Qué posición defiendes sobre «Escriba una carta sobre el tema «los amigos» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba una carta sobre el tema «los amigos» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba una carta sobre el tema «los amigos» en la prueba escrita»?"
+  ],
+  "es:writing:b1e6": [
+    "¿Qué posición defiendes sobre «Escriba un correo formal sobre el tema «el trabajo» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un correo formal sobre el tema «el trabajo» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un correo formal sobre el tema «el trabajo» en la prueba escrita»?"
+  ],
+  "es:writing:b1e7": [
+    "¿Qué posición defiendes sobre «Escriba un artículo sobre el tema «la escuela» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un artículo sobre el tema «la escuela» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un artículo sobre el tema «la escuela» en la prueba escrita»?"
+  ],
+  "es:writing:b1e8": [
+    "¿Qué posición defiendes sobre «Escriba un informe breve sobre el tema «la formación» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un informe breve sobre el tema «la formación» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un informe breve sobre el tema «la formación» en la prueba escrita»?"
+  ],
+  "es:writing:b1e9": [
+    "¿Qué posición defiendes sobre «Escriba una carta sobre el tema «los estudios» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba una carta sobre el tema «los estudios» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba una carta sobre el tema «los estudios» en la prueba escrita»?"
+  ],
+  "es:writing:b1e10": [
+    "¿Qué posición defiendes sobre «Escriba un correo formal sobre el tema «el dinero» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un correo formal sobre el tema «el dinero» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un correo formal sobre el tema «el dinero» en la prueba escrita»?"
+  ],
+  "es:writing:b1e11": [
+    "¿Qué posición defiendes sobre «Escriba un artículo sobre el tema «la vivienda» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un artículo sobre el tema «la vivienda» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un artículo sobre el tema «la vivienda» en la prueba escrita»?"
+  ],
+  "es:writing:b1e12": [
+    "¿Qué posición defiendes sobre «Escriba un informe breve sobre el tema «la ciudad» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un informe breve sobre el tema «la ciudad» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un informe breve sobre el tema «la ciudad» en la prueba escrita»?"
+  ],
+  "es:writing:b1e13": [
+    "¿Qué posición defiendes sobre «Escriba una carta sobre el tema «el pueblo» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba una carta sobre el tema «el pueblo» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba una carta sobre el tema «el pueblo» en la prueba escrita»?"
+  ],
+  "es:writing:b1e14": [
+    "¿Qué posición defiendes sobre «Escriba un correo formal sobre el tema «el medio ambiente» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un correo formal sobre el tema «el medio ambiente» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un correo formal sobre el tema «el medio ambiente» en la prueba escrita»?"
+  ],
+  "es:writing:b1e15": [
+    "¿Qué posición defiendes sobre «Escriba un artículo sobre el tema «el tiempo» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un artículo sobre el tema «el tiempo» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un artículo sobre el tema «el tiempo» en la prueba escrita»?"
+  ],
+  "es:writing:b1e16": [
+    "¿Qué posición defiendes sobre «Escriba un informe breve sobre el tema «el clima» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un informe breve sobre el tema «el clima» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un informe breve sobre el tema «el clima» en la prueba escrita»?"
+  ],
+  "es:writing:b1e17": [
+    "¿Qué posición defiendes sobre «Escriba una carta sobre el tema «los viajes» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba una carta sobre el tema «los viajes» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba una carta sobre el tema «los viajes» en la prueba escrita»?"
+  ],
+  "es:writing:b1e18": [
+    "¿Qué posición defiendes sobre «Escriba un correo formal sobre el tema «las vacaciones» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un correo formal sobre el tema «las vacaciones» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un correo formal sobre el tema «las vacaciones» en la prueba escrita»?"
+  ],
+  "es:writing:b1e19": [
+    "¿Qué posición defiendes sobre «Escriba un artículo sobre el tema «el hotel» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un artículo sobre el tema «el hotel» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un artículo sobre el tema «el hotel» en la prueba escrita»?"
+  ],
+  "es:writing:b1e20": [
+    "¿Qué posición defiendes sobre «Escriba un informe breve sobre el tema «el transporte» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un informe breve sobre el tema «el transporte» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un informe breve sobre el tema «el transporte» en la prueba escrita»?"
+  ],
+  "es:writing:b1e21": [
+    "¿Qué posición defiendes sobre «Escriba una carta sobre el tema «la tecnología» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba una carta sobre el tema «la tecnología» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba una carta sobre el tema «la tecnología» en la prueba escrita»?"
+  ],
+  "es:writing:b1e22": [
+    "¿Qué posición defiendes sobre «Escriba un correo formal sobre el tema «internet» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un correo formal sobre el tema «internet» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un correo formal sobre el tema «internet» en la prueba escrita»?"
+  ],
+  "es:writing:b1e23": [
+    "¿Qué posición defiendes sobre «Escriba un artículo sobre el tema «las redes sociales» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un artículo sobre el tema «las redes sociales» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un artículo sobre el tema «las redes sociales» en la prueba escrita»?"
+  ],
+  "es:writing:b1e24": [
+    "¿Qué posición defiendes sobre «Escriba un informe breve sobre el tema «el móvil» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un informe breve sobre el tema «el móvil» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un informe breve sobre el tema «el móvil» en la prueba escrita»?"
+  ],
+  "es:writing:b1e25": [
+    "¿Qué posición defiendes sobre «Escriba una carta sobre el tema «la música» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba una carta sobre el tema «la música» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba una carta sobre el tema «la música» en la prueba escrita»?"
+  ],
+  "es:writing:b1e26": [
+    "¿Qué posición defiendes sobre «Escriba un correo formal sobre el tema «el cine» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un correo formal sobre el tema «el cine» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un correo formal sobre el tema «el cine» en la prueba escrita»?"
+  ],
+  "es:writing:b1e27": [
+    "¿Qué posición defiendes sobre «Escriba un artículo sobre el tema «la televisión» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un artículo sobre el tema «la televisión» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un artículo sobre el tema «la televisión» en la prueba escrita»?"
+  ],
+  "es:writing:b1e28": [
+    "¿Qué posición defiendes sobre «Escriba un informe breve sobre el tema «la lectura» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un informe breve sobre el tema «la lectura» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un informe breve sobre el tema «la lectura» en la prueba escrita»?"
+  ],
+  "es:writing:b1e29": [
+    "¿Qué posición defiendes sobre «Escriba una carta sobre el tema «la cultura» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba una carta sobre el tema «la cultura» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba una carta sobre el tema «la cultura» en la prueba escrita»?"
+  ],
+  "es:writing:b1e30": [
+    "¿Qué posición defiendes sobre «Escriba un correo formal sobre el tema «las fiestas» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un correo formal sobre el tema «las fiestas» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un correo formal sobre el tema «las fiestas» en la prueba escrita»?"
+  ],
+  "es:writing:b1e31": [
+    "¿Qué posición defiendes sobre «Escriba un artículo sobre el tema «la comida» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un artículo sobre el tema «la comida» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un artículo sobre el tema «la comida» en la prueba escrita»?"
+  ],
+  "es:writing:b1e32": [
+    "¿Qué posición defiendes sobre «Escriba un informe breve sobre el tema «la cocina» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un informe breve sobre el tema «la cocina» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un informe breve sobre el tema «la cocina» en la prueba escrita»?"
+  ],
+  "es:writing:b1e33": [
+    "¿Qué posición defiendes sobre «Escriba una carta sobre el tema «la ropa» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba una carta sobre el tema «la ropa» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba una carta sobre el tema «la ropa» en la prueba escrita»?"
+  ],
+  "es:writing:b1e34": [
+    "¿Qué posición defiendes sobre «Escriba un correo formal sobre el tema «las compras» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un correo formal sobre el tema «las compras» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un correo formal sobre el tema «las compras» en la prueba escrita»?"
+  ],
+  "es:writing:b1e35": [
+    "¿Qué posición defiendes sobre «Escriba un artículo sobre el tema «el tiempo libre» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un artículo sobre el tema «el tiempo libre» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un artículo sobre el tema «el tiempo libre» en la prueba escrita»?"
+  ],
+  "es:writing:b1e36": [
+    "¿Qué posición defiendes sobre «Escriba un informe breve sobre el tema «el ejercicio» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un informe breve sobre el tema «el ejercicio» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un informe breve sobre el tema «el ejercicio» en la prueba escrita»?"
+  ],
+  "es:writing:b1e37": [
+    "¿Qué posición defiendes sobre «Escriba una carta sobre el tema «el sueño» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba una carta sobre el tema «el sueño» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba una carta sobre el tema «el sueño» en la prueba escrita»?"
+  ],
+  "es:writing:b1e38": [
+    "¿Qué posición defiendes sobre «Escriba un correo formal sobre el tema «el estrés» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un correo formal sobre el tema «el estrés» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un correo formal sobre el tema «el estrés» en la prueba escrita»?"
+  ],
+  "es:writing:b1e39": [
+    "¿Qué posición defiendes sobre «Escriba un artículo sobre el tema «la amistad» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un artículo sobre el tema «la amistad» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un artículo sobre el tema «la amistad» en la prueba escrita»?"
+  ],
+  "es:writing:b1e40": [
+    "¿Qué posición defiendes sobre «Escriba un informe breve sobre el tema «el barrio» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un informe breve sobre el tema «el barrio» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un informe breve sobre el tema «el barrio» en la prueba escrita»?"
+  ],
+  "es:writing:b1e41": [
+    "¿Qué posición defiendes sobre «Escriba una carta sobre el tema «el voluntariado» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba una carta sobre el tema «el voluntariado» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba una carta sobre el tema «el voluntariado» en la prueba escrita»?"
+  ],
+  "es:writing:b1e42": [
+    "¿Qué posición defiendes sobre «Escriba un correo formal sobre el tema «la política» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un correo formal sobre el tema «la política» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un correo formal sobre el tema «la política» en la prueba escrita»?"
+  ],
+  "es:writing:b1e43": [
+    "¿Qué posición defiendes sobre «Escriba un artículo sobre el tema «la educación» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un artículo sobre el tema «la educación» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un artículo sobre el tema «la educación» en la prueba escrita»?"
+  ],
+  "es:writing:b1e44": [
+    "¿Qué posición defiendes sobre «Escriba un informe breve sobre el tema «la lengua» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un informe breve sobre el tema «la lengua» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un informe breve sobre el tema «la lengua» en la prueba escrita»?"
+  ],
+  "es:writing:b1e45": [
+    "¿Qué posición defiendes sobre «Escriba una carta sobre el tema «la migración» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba una carta sobre el tema «la migración» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba una carta sobre el tema «la migración» en la prueba escrita»?"
+  ],
+  "es:writing:b1e46": [
+    "¿Qué posición defiendes sobre «Escriba un correo formal sobre el tema «la diversidad» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un correo formal sobre el tema «la diversidad» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un correo formal sobre el tema «la diversidad» en la prueba escrita»?"
+  ],
+  "es:writing:b1e47": [
+    "¿Qué posición defiendes sobre «Escriba un artículo sobre el tema «la tradición» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un artículo sobre el tema «la tradición» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un artículo sobre el tema «la tradición» en la prueba escrita»?"
+  ],
+  "es:writing:b1e48": [
+    "¿Qué posición defiendes sobre «Escriba un informe breve sobre el tema «el equilibrio vida-trabajo» en la prueba escrita»?",
+    "¿Qué argumento desarrollas sobre «Escriba un informe breve sobre el tema «el equilibrio vida-trabajo» en la prueba escrita»?",
+    "¿Qué objeción respondes sobre «Escriba un informe breve sobre el tema «el equilibrio vida-trabajo» en la prueba escrita»?"
+  ],
+  "es:writing:b1g1": [
+    "¿Qué posición defiendes sobre «Describa cómo ha evolucionado el tema «la salud» en su entorno»?",
+    "¿Qué argumento desarrollas sobre «Describa cómo ha evolucionado el tema «la salud» en su entorno»?",
+    "¿Qué objeción respondes sobre «Describa cómo ha evolucionado el tema «la salud» en su entorno»?"
+  ],
+  "es:writing:b1g2": [
+    "¿Qué posición defiendes sobre «Cuente una historia sobre el tema «la alimentación»»?",
+    "¿Qué argumento desarrollas sobre «Cuente una historia sobre el tema «la alimentación»»?",
+    "¿Qué objeción respondes sobre «Cuente una historia sobre el tema «la alimentación»»?"
+  ],
+  "es:writing:b1g3": [
+    "¿Qué posición defiendes sobre «Escriba un texto informativo sobre el tema «el deporte» para una revista local»?",
+    "¿Qué argumento desarrollas sobre «Escriba un texto informativo sobre el tema «el deporte» para una revista local»?",
+    "¿Qué objeción respondes sobre «Escriba un texto informativo sobre el tema «el deporte» para una revista local»?"
+  ],
+  "es:writing:b1g4": [
+    "¿Qué posición defiendes sobre «Escriba un texto para convencer a los lectores sobre el tema «la familia»»?",
+    "¿Qué argumento desarrollas sobre «Escriba un texto para convencer a los lectores sobre el tema «la familia»»?",
+    "¿Qué objeción respondes sobre «Escriba un texto para convencer a los lectores sobre el tema «la familia»»?"
+  ],
+  "es:writing:b1g5": [
+    "¿Qué posición defiendes sobre «Explique el tema «los amigos» y sus consecuencias»?",
+    "¿Qué argumento desarrollas sobre «Explique el tema «los amigos» y sus consecuencias»?",
+    "¿Qué objeción respondes sobre «Explique el tema «los amigos» y sus consecuencias»?"
+  ],
+  "es:writing:b1g6": [
+    "¿Qué posición defiendes sobre «Escriba una guía sobre el tema «el trabajo»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una guía sobre el tema «el trabajo»»?",
+    "¿Qué objeción respondes sobre «Escriba una guía sobre el tema «el trabajo»»?"
+  ],
+  "es:writing:b1g7": [
+    "¿Qué posición defiendes sobre «Resuma dos posiciones sobre el tema «la escuela» y señale la diferencia principal»?",
+    "¿Qué argumento desarrollas sobre «Resuma dos posiciones sobre el tema «la escuela» y señale la diferencia principal»?",
+    "¿Qué objeción respondes sobre «Resuma dos posiciones sobre el tema «la escuela» y señale la diferencia principal»?"
+  ],
+  "es:writing:b1g8": [
+    "¿Qué posición defiendes sobre «Escriba una valoración sobre el tema «la formación»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una valoración sobre el tema «la formación»»?",
+    "¿Qué objeción respondes sobre «Escriba una valoración sobre el tema «la formación»»?"
+  ],
+  "es:writing:b1g9": [
+    "¿Qué posición defiendes sobre «Escriba un mensaje a un amigo sobre el tema «los estudios»»?",
+    "¿Qué argumento desarrollas sobre «Escriba un mensaje a un amigo sobre el tema «los estudios»»?",
+    "¿Qué objeción respondes sobre «Escriba un mensaje a un amigo sobre el tema «los estudios»»?"
+  ],
+  "es:writing:b1g10": [
+    "¿Qué posición defiendes sobre «Escriba un mensaje formal sobre el tema «el dinero»»?",
+    "¿Qué argumento desarrollas sobre «Escriba un mensaje formal sobre el tema «el dinero»»?",
+    "¿Qué objeción respondes sobre «Escriba un mensaje formal sobre el tema «el dinero»»?"
+  ],
+  "es:writing:b1g11": [
+    "¿Qué posición defiendes sobre «Escriba una escena sobre el tema «la vivienda»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una escena sobre el tema «la vivienda»»?",
+    "¿Qué objeción respondes sobre «Escriba una escena sobre el tema «la vivienda»»?"
+  ],
+  "es:writing:b1g12": [
+    "¿Qué posición defiendes sobre «Escriba una entrada de diario sobre el tema «la ciudad»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una entrada de diario sobre el tema «la ciudad»»?",
+    "¿Qué objeción respondes sobre «Escriba una entrada de diario sobre el tema «la ciudad»»?"
+  ],
+  "es:writing:b1g13": [
+    "¿Qué posición defiendes sobre «Describa cómo ha evolucionado el tema «el pueblo» en su entorno»?",
+    "¿Qué argumento desarrollas sobre «Describa cómo ha evolucionado el tema «el pueblo» en su entorno»?",
+    "¿Qué objeción respondes sobre «Describa cómo ha evolucionado el tema «el pueblo» en su entorno»?"
+  ],
+  "es:writing:b1g14": [
+    "¿Qué posición defiendes sobre «Cuente una historia sobre el tema «el medio ambiente»»?",
+    "¿Qué argumento desarrollas sobre «Cuente una historia sobre el tema «el medio ambiente»»?",
+    "¿Qué objeción respondes sobre «Cuente una historia sobre el tema «el medio ambiente»»?"
+  ],
+  "es:writing:b1g15": [
+    "¿Qué posición defiendes sobre «Escriba un texto informativo sobre el tema «el tiempo» para una revista local»?",
+    "¿Qué argumento desarrollas sobre «Escriba un texto informativo sobre el tema «el tiempo» para una revista local»?",
+    "¿Qué objeción respondes sobre «Escriba un texto informativo sobre el tema «el tiempo» para una revista local»?"
+  ],
+  "es:writing:b1g16": [
+    "¿Qué posición defiendes sobre «Escriba un texto para convencer a los lectores sobre el tema «el clima»»?",
+    "¿Qué argumento desarrollas sobre «Escriba un texto para convencer a los lectores sobre el tema «el clima»»?",
+    "¿Qué objeción respondes sobre «Escriba un texto para convencer a los lectores sobre el tema «el clima»»?"
+  ],
+  "es:writing:b1g17": [
+    "¿Qué posición defiendes sobre «Explique el tema «los viajes» y sus consecuencias»?",
+    "¿Qué argumento desarrollas sobre «Explique el tema «los viajes» y sus consecuencias»?",
+    "¿Qué objeción respondes sobre «Explique el tema «los viajes» y sus consecuencias»?"
+  ],
+  "es:writing:b1g18": [
+    "¿Qué posición defiendes sobre «Escriba una guía sobre el tema «las vacaciones»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una guía sobre el tema «las vacaciones»»?",
+    "¿Qué objeción respondes sobre «Escriba una guía sobre el tema «las vacaciones»»?"
+  ],
+  "es:writing:b1g19": [
+    "¿Qué posición defiendes sobre «Resuma dos posiciones sobre el tema «el hotel» y señale la diferencia principal»?",
+    "¿Qué argumento desarrollas sobre «Resuma dos posiciones sobre el tema «el hotel» y señale la diferencia principal»?",
+    "¿Qué objeción respondes sobre «Resuma dos posiciones sobre el tema «el hotel» y señale la diferencia principal»?"
+  ],
+  "es:writing:b1g20": [
+    "¿Qué posición defiendes sobre «Escriba una valoración sobre el tema «el transporte»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una valoración sobre el tema «el transporte»»?",
+    "¿Qué objeción respondes sobre «Escriba una valoración sobre el tema «el transporte»»?"
+  ],
+  "es:writing:b1g21": [
+    "¿Qué posición defiendes sobre «Escriba un mensaje a un amigo sobre el tema «la tecnología»»?",
+    "¿Qué argumento desarrollas sobre «Escriba un mensaje a un amigo sobre el tema «la tecnología»»?",
+    "¿Qué objeción respondes sobre «Escriba un mensaje a un amigo sobre el tema «la tecnología»»?"
+  ],
+  "es:writing:b1g22": [
+    "¿Qué posición defiendes sobre «Escriba un mensaje formal sobre el tema «internet»»?",
+    "¿Qué argumento desarrollas sobre «Escriba un mensaje formal sobre el tema «internet»»?",
+    "¿Qué objeción respondes sobre «Escriba un mensaje formal sobre el tema «internet»»?"
+  ],
+  "es:writing:b1g23": [
+    "¿Qué posición defiendes sobre «Escriba una escena sobre el tema «las redes sociales»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una escena sobre el tema «las redes sociales»»?",
+    "¿Qué objeción respondes sobre «Escriba una escena sobre el tema «las redes sociales»»?"
+  ],
+  "es:writing:b1g24": [
+    "¿Qué posición defiendes sobre «Escriba una entrada de diario sobre el tema «el móvil»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una entrada de diario sobre el tema «el móvil»»?",
+    "¿Qué objeción respondes sobre «Escriba una entrada de diario sobre el tema «el móvil»»?"
+  ],
+  "es:writing:b1g25": [
+    "¿Qué posición defiendes sobre «Describa cómo ha evolucionado el tema «la música» en su entorno»?",
+    "¿Qué argumento desarrollas sobre «Describa cómo ha evolucionado el tema «la música» en su entorno»?",
+    "¿Qué objeción respondes sobre «Describa cómo ha evolucionado el tema «la música» en su entorno»?"
+  ],
+  "es:writing:b1g26": [
+    "¿Qué posición defiendes sobre «Cuente una historia sobre el tema «el cine»»?",
+    "¿Qué argumento desarrollas sobre «Cuente una historia sobre el tema «el cine»»?",
+    "¿Qué objeción respondes sobre «Cuente una historia sobre el tema «el cine»»?"
+  ],
+  "es:writing:b1g27": [
+    "¿Qué posición defiendes sobre «Escriba un texto informativo sobre el tema «la televisión» para una revista local»?",
+    "¿Qué argumento desarrollas sobre «Escriba un texto informativo sobre el tema «la televisión» para una revista local»?",
+    "¿Qué objeción respondes sobre «Escriba un texto informativo sobre el tema «la televisión» para una revista local»?"
+  ],
+  "es:writing:b1g28": [
+    "¿Qué posición defiendes sobre «Escriba un texto para convencer a los lectores sobre el tema «la lectura»»?",
+    "¿Qué argumento desarrollas sobre «Escriba un texto para convencer a los lectores sobre el tema «la lectura»»?",
+    "¿Qué objeción respondes sobre «Escriba un texto para convencer a los lectores sobre el tema «la lectura»»?"
+  ],
+  "es:writing:b1g29": [
+    "¿Qué posición defiendes sobre «Explique el tema «la cultura» y sus consecuencias»?",
+    "¿Qué argumento desarrollas sobre «Explique el tema «la cultura» y sus consecuencias»?",
+    "¿Qué objeción respondes sobre «Explique el tema «la cultura» y sus consecuencias»?"
+  ],
+  "es:writing:b1g30": [
+    "¿Qué posición defiendes sobre «Escriba una guía sobre el tema «las fiestas»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una guía sobre el tema «las fiestas»»?",
+    "¿Qué objeción respondes sobre «Escriba una guía sobre el tema «las fiestas»»?"
+  ],
+  "es:writing:b1g31": [
+    "¿Qué posición defiendes sobre «Resuma dos posiciones sobre el tema «la comida» y señale la diferencia principal»?",
+    "¿Qué argumento desarrollas sobre «Resuma dos posiciones sobre el tema «la comida» y señale la diferencia principal»?",
+    "¿Qué objeción respondes sobre «Resuma dos posiciones sobre el tema «la comida» y señale la diferencia principal»?"
+  ],
+  "es:writing:b1g32": [
+    "¿Qué posición defiendes sobre «Escriba una valoración sobre el tema «la cocina»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una valoración sobre el tema «la cocina»»?",
+    "¿Qué objeción respondes sobre «Escriba una valoración sobre el tema «la cocina»»?"
+  ],
+  "es:writing:b1g33": [
+    "¿Qué posición defiendes sobre «Escriba un mensaje a un amigo sobre el tema «la ropa»»?",
+    "¿Qué argumento desarrollas sobre «Escriba un mensaje a un amigo sobre el tema «la ropa»»?",
+    "¿Qué objeción respondes sobre «Escriba un mensaje a un amigo sobre el tema «la ropa»»?"
+  ],
+  "es:writing:b1g34": [
+    "¿Qué posición defiendes sobre «Escriba un mensaje formal sobre el tema «las compras»»?",
+    "¿Qué argumento desarrollas sobre «Escriba un mensaje formal sobre el tema «las compras»»?",
+    "¿Qué objeción respondes sobre «Escriba un mensaje formal sobre el tema «las compras»»?"
+  ],
+  "es:writing:b1g35": [
+    "¿Qué posición defiendes sobre «Escriba una escena sobre el tema «el tiempo libre»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una escena sobre el tema «el tiempo libre»»?",
+    "¿Qué objeción respondes sobre «Escriba una escena sobre el tema «el tiempo libre»»?"
+  ],
+  "es:writing:b1g36": [
+    "¿Qué posición defiendes sobre «Escriba una entrada de diario sobre el tema «el ejercicio»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una entrada de diario sobre el tema «el ejercicio»»?",
+    "¿Qué objeción respondes sobre «Escriba una entrada de diario sobre el tema «el ejercicio»»?"
+  ],
+  "es:writing:b1g37": [
+    "¿Qué posición defiendes sobre «Describa cómo ha evolucionado el tema «el sueño» en su entorno»?",
+    "¿Qué argumento desarrollas sobre «Describa cómo ha evolucionado el tema «el sueño» en su entorno»?",
+    "¿Qué objeción respondes sobre «Describa cómo ha evolucionado el tema «el sueño» en su entorno»?"
+  ],
+  "es:writing:b1g38": [
+    "¿Qué posición defiendes sobre «Cuente una historia sobre el tema «el estrés»»?",
+    "¿Qué argumento desarrollas sobre «Cuente una historia sobre el tema «el estrés»»?",
+    "¿Qué objeción respondes sobre «Cuente una historia sobre el tema «el estrés»»?"
+  ],
+  "es:writing:b1g39": [
+    "¿Qué posición defiendes sobre «Escriba un texto informativo sobre el tema «la amistad» para una revista local»?",
+    "¿Qué argumento desarrollas sobre «Escriba un texto informativo sobre el tema «la amistad» para una revista local»?",
+    "¿Qué objeción respondes sobre «Escriba un texto informativo sobre el tema «la amistad» para una revista local»?"
+  ],
+  "es:writing:b1g40": [
+    "¿Qué posición defiendes sobre «Escriba un texto para convencer a los lectores sobre el tema «el barrio»»?",
+    "¿Qué argumento desarrollas sobre «Escriba un texto para convencer a los lectores sobre el tema «el barrio»»?",
+    "¿Qué objeción respondes sobre «Escriba un texto para convencer a los lectores sobre el tema «el barrio»»?"
+  ],
+  "es:writing:b1g41": [
+    "¿Qué posición defiendes sobre «Explique el tema «el voluntariado» y sus consecuencias»?",
+    "¿Qué argumento desarrollas sobre «Explique el tema «el voluntariado» y sus consecuencias»?",
+    "¿Qué objeción respondes sobre «Explique el tema «el voluntariado» y sus consecuencias»?"
+  ],
+  "es:writing:b1g42": [
+    "¿Qué posición defiendes sobre «Escriba una guía sobre el tema «la política»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una guía sobre el tema «la política»»?",
+    "¿Qué objeción respondes sobre «Escriba una guía sobre el tema «la política»»?"
+  ],
+  "es:writing:b1g43": [
+    "¿Qué posición defiendes sobre «Resuma dos posiciones sobre el tema «la educación» y señale la diferencia principal»?",
+    "¿Qué argumento desarrollas sobre «Resuma dos posiciones sobre el tema «la educación» y señale la diferencia principal»?",
+    "¿Qué objeción respondes sobre «Resuma dos posiciones sobre el tema «la educación» y señale la diferencia principal»?"
+  ],
+  "es:writing:b1g44": [
+    "¿Qué posición defiendes sobre «Escriba una valoración sobre el tema «la lengua»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una valoración sobre el tema «la lengua»»?",
+    "¿Qué objeción respondes sobre «Escriba una valoración sobre el tema «la lengua»»?"
+  ],
+  "es:writing:b1g45": [
+    "¿Qué posición defiendes sobre «Escriba un mensaje a un amigo sobre el tema «la migración»»?",
+    "¿Qué argumento desarrollas sobre «Escriba un mensaje a un amigo sobre el tema «la migración»»?",
+    "¿Qué objeción respondes sobre «Escriba un mensaje a un amigo sobre el tema «la migración»»?"
+  ],
+  "es:writing:b1g46": [
+    "¿Qué posición defiendes sobre «Escriba un mensaje formal sobre el tema «la diversidad»»?",
+    "¿Qué argumento desarrollas sobre «Escriba un mensaje formal sobre el tema «la diversidad»»?",
+    "¿Qué objeción respondes sobre «Escriba un mensaje formal sobre el tema «la diversidad»»?"
+  ],
+  "es:writing:b1g47": [
+    "¿Qué posición defiendes sobre «Escriba una escena sobre el tema «la tradición»»?",
+    "¿Qué argumento desarrollas sobre «Escriba una escena sobre el tema «la tradición»»?",
+    "¿Qué objeción respondes sobre «Escriba una escena sobre el tema «la tradición»»?"
+  ]
+}

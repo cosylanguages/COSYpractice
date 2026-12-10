@@ -1,0 +1,502 @@
+{
+  "pt:speaking:c26": [
+    "Que lógica profunda existe em «Em que medida deve o Estado regular por lei a língua da publicidade no exame»?",
+    "Que ligações ocultas vês em «Em que medida deve o Estado regular por lei a língua da publicidade no exame»?",
+    "Que prova é decisiva para «Em que medida deve o Estado regular por lei a língua da publicidade no exame»?"
+  ],
+  "pt:speaking:c28": [
+    "Que lógica profunda existe em «Avalie a ideia de que a tradução automática tornará em breve desnecessário aprender línguas no exame»?",
+    "Que ligações ocultas vês em «Avalie a ideia de que a tradução automática tornará em breve desnecessário aprender línguas no exame»?",
+    "Que prova é decisiva para «Avalie a ideia de que a tradução automática tornará em breve desnecessário aprender línguas no exame»?"
+  ],
+  "pt:speaking:c30": [
+    "Que lógica profunda existe em «Deve um Estado proteger a sua língua nacional por lei no exame»?",
+    "Que ligações ocultas vês em «Deve um Estado proteger a sua língua nacional por lei no exame»?",
+    "Que prova é decisiva para «Deve um Estado proteger a sua língua nacional por lei no exame»?"
+  ],
+  "pt:speaking:c32": [
+    "Que lógica profunda existe em «A IA generativa produz texto sem limites no exame»?",
+    "Que ligações ocultas vês em «A IA generativa produz texto sem limites no exame»?",
+    "Que prova é decisiva para «A IA generativa produz texto sem limites no exame»?"
+  ],
+  "pt:speaking:g11": [
+    "Que lógica profunda existe em «Os espaços públicos devem ficar sem publicidade»?",
+    "Que ligações ocultas vês em «Os espaços públicos devem ficar sem publicidade»?",
+    "Que prova é decisiva para «Os espaços públicos devem ficar sem publicidade»?"
+  ],
+  "pt:speaking:g14": [
+    "Que lógica profunda existe em «A escola premeia as notas mais do que a curiosidade»?",
+    "Que ligações ocultas vês em «A escola premeia as notas mais do que a curiosidade»?",
+    "Que prova é decisiva para «A escola premeia as notas mais do que a curiosidade»?"
+  ],
+  "pt:speaking:c35": [
+    "Que lógica profunda existe em «Debata: devem as cidades proibir o automóvel no centro no exame»?",
+    "Que ligações ocultas vês em «Debata: devem as cidades proibir o automóvel no centro no exame»?",
+    "Que prova é decisiva para «Debata: devem as cidades proibir o automóvel no centro no exame»?"
+  ],
+  "pt:speaking:g22": [
+    "Que lógica profunda existe em «Apresenta argumentos a favor ou contra a abolição das propinas»?",
+    "Que ligações ocultas vês em «Apresenta argumentos a favor ou contra a abolição das propinas»?",
+    "Que prova é decisiva para «Apresenta argumentos a favor ou contra a abolição das propinas»?"
+  ],
+  "pt:speaking:c2e1": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «a saúde» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «a saúde» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «a saúde» no exame»?"
+  ],
+  "pt:speaking:c2e2": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «a alimentação» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «a alimentação» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «a alimentação» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e3": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «o desporto» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «o desporto» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «o desporto» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e4": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «a família» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «a família» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «a família» no exame»?"
+  ],
+  "pt:speaking:c2e5": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «os amigos» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «os amigos» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «os amigos» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e6": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «o trabalho» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «o trabalho» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «o trabalho» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e7": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «a escola» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «a escola» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «a escola» no exame»?"
+  ],
+  "pt:speaking:c2e8": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «a formação» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «a formação» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «a formação» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e9": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «os estudos» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «os estudos» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «os estudos» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e10": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «o dinheiro» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «o dinheiro» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «o dinheiro» no exame»?"
+  ],
+  "pt:speaking:c2e11": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «a habitação» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «a habitação» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «a habitação» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e12": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «a cidade» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «a cidade» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «a cidade» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e13": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «a aldeia» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «a aldeia» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «a aldeia» no exame»?"
+  ],
+  "pt:speaking:c2e14": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «o ambiente» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «o ambiente» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «o ambiente» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e15": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «o tempo» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «o tempo» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «o tempo» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e16": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «o clima» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «o clima» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «o clima» no exame»?"
+  ],
+  "pt:speaking:c2e17": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «as viagens» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «as viagens» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «as viagens» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e18": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «as férias» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «as férias» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «as férias» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e19": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «o hotel» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «o hotel» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «o hotel» no exame»?"
+  ],
+  "pt:speaking:c2e20": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «os transportes» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «os transportes» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «os transportes» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e21": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «a tecnologia» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «a tecnologia» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «a tecnologia» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e22": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «a internet» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «a internet» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «a internet» no exame»?"
+  ],
+  "pt:speaking:c2e23": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «as redes sociais» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «as redes sociais» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «as redes sociais» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e24": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «o telemóvel» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «o telemóvel» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «o telemóvel» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e25": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «a música» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «a música» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «a música» no exame»?"
+  ],
+  "pt:speaking:c2e26": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «o cinema» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «o cinema» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «o cinema» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e27": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «a televisão» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «a televisão» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «a televisão» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e28": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «a leitura» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «a leitura» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «a leitura» no exame»?"
+  ],
+  "pt:speaking:c2e29": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «a cultura» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «a cultura» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «a cultura» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e30": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «as festas» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «as festas» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «as festas» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e31": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «a comida» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «a comida» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «a comida» no exame»?"
+  ],
+  "pt:speaking:c2e32": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «a cozinha» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «a cozinha» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «a cozinha» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e33": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «a roupa» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «a roupa» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «a roupa» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e34": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «as compras» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «as compras» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «as compras» no exame»?"
+  ],
+  "pt:speaking:c2e35": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «o tempo livre» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «o tempo livre» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «o tempo livre» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e36": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «o exercício» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «o exercício» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «o exercício» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e37": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «o sono» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «o sono» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «o sono» no exame»?"
+  ],
+  "pt:speaking:c2e38": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «o stress» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «o stress» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «o stress» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e39": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «a amizade» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «a amizade» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «a amizade» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e40": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «o bairro» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «o bairro» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «o bairro» no exame»?"
+  ],
+  "pt:speaking:c2e41": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «o voluntariado» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «o voluntariado» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «o voluntariado» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e42": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «a política» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «a política» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «a política» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2e43": [
+    "Que lógica profunda existe em «Questione os fundamentos do tema «a educação» no exame»?",
+    "Que ligações ocultas vês em «Questione os fundamentos do tema «a educação» no exame»?",
+    "Que prova é decisiva para «Questione os fundamentos do tema «a educação» no exame»?"
+  ],
+  "pt:speaking:c2e44": [
+    "Que lógica profunda existe em «Formule um problema sobre o tema «a língua» e mostre porque não admite uma resposta simples no exame»?",
+    "Que ligações ocultas vês em «Formule um problema sobre o tema «a língua» e mostre porque não admite uma resposta simples no exame»?",
+    "Que prova é decisiva para «Formule um problema sobre o tema «a língua» e mostre porque não admite uma resposta simples no exame»?"
+  ],
+  "pt:speaking:c2e45": [
+    "Que lógica profunda existe em «Proponha uma interpretação original do tema «a migração» e teste-a com duas objeções no exame»?",
+    "Que ligações ocultas vês em «Proponha uma interpretação original do tema «a migração» e teste-a com duas objeções no exame»?",
+    "Que prova é decisiva para «Proponha uma interpretação original do tema «a migração» e teste-a com duas objeções no exame»?"
+  ],
+  "pt:speaking:c2g1": [
+    "Que lógica profunda existe em «Formule cinco conjeturas sobre o tema «a saúde»»?",
+    "Que ligações ocultas vês em «Formule cinco conjeturas sobre o tema «a saúde»»?",
+    "Que prova é decisiva para «Formule cinco conjeturas sobre o tema «a saúde»»?"
+  ],
+  "pt:speaking:c2g2": [
+    "Que lógica profunda existe em «Analise a genealogia dos discursos sobre o tema «a alimentação»»?",
+    "Que ligações ocultas vês em «Analise a genealogia dos discursos sobre o tema «a alimentação»»?",
+    "Que prova é decisiva para «Analise a genealogia dos discursos sobre o tema «a alimentação»»?"
+  ],
+  "pt:speaking:c2g3": [
+    "Que lógica profunda existe em «Descreva os paradoxos do tema «o desporto» na sua sociedade»?",
+    "Que ligações ocultas vês em «Descreva os paradoxos do tema «o desporto» na sua sociedade»?",
+    "Que prova é decisiva para «Descreva os paradoxos do tema «o desporto» na sua sociedade»?"
+  ],
+  "pt:speaking:c2g4": [
+    "Que lógica profunda existe em «Compare duas tradições intelectuais sobre o tema «a família»»?",
+    "Que ligações ocultas vês em «Compare duas tradições intelectuais sobre o tema «a família»»?",
+    "Que prova é decisiva para «Compare duas tradições intelectuais sobre o tema «a família»»?"
+  ],
+  "pt:speaking:c2g5": [
+    "Que lógica profunda existe em ««os amigos»: emancipação ou nova forma de controlo»?",
+    "Que ligações ocultas vês em ««os amigos»: emancipação ou nova forma de controlo»?",
+    "Que prova é decisiva para ««os amigos»: emancipação ou nova forma de controlo»?"
+  ],
+  "pt:speaking:c2g6": [
+    "Que lógica profunda existe em «Conte uma experiência sobre o tema «o trabalho» que abalou um quadro que considerava evidente»?",
+    "Que ligações ocultas vês em «Conte uma experiência sobre o tema «o trabalho» que abalou um quadro que considerava evidente»?",
+    "Que prova é decisiva para «Conte uma experiência sobre o tema «o trabalho» que abalou um quadro que considerava evidente»?"
+  ],
+  "pt:speaking:c2g7": [
+    "Que lógica profunda existe em «Negocie sobre o tema «a escola» num conflito em que cada parte invoca um princípio legítimo»?",
+    "Que ligações ocultas vês em «Negocie sobre o tema «a escola» num conflito em que cada parte invoca um princípio legítimo»?",
+    "Que prova é decisiva para «Negocie sobre o tema «a escola» num conflito em que cada parte invoca um princípio legítimo»?"
+  ],
+  "pt:speaking:c2g8": [
+    "Que lógica profunda existe em «Desenhe uma reforma sobre o tema «a formação»»?",
+    "Que ligações ocultas vês em «Desenhe uma reforma sobre o tema «a formação»»?",
+    "Que prova é decisiva para «Desenhe uma reforma sobre o tema «a formação»»?"
+  ],
+  "pt:speaking:c2g9": [
+    "Que lógica profunda existe em «Formule três hipóteses rivais sobre o tema «os estudos»»?",
+    "Que ligações ocultas vês em «Formule três hipóteses rivais sobre o tema «os estudos»»?",
+    "Que prova é decisiva para «Formule três hipóteses rivais sobre o tema «os estudos»»?"
+  ],
+  "pt:speaking:c2g10": [
+    "Que lógica profunda existe em «Elabore uma estratégia sobre o tema «o dinheiro»»?",
+    "Que ligações ocultas vês em «Elabore uma estratégia sobre o tema «o dinheiro»»?",
+    "Que prova é decisiva para «Elabore uma estratégia sobre o tema «o dinheiro»»?"
+  ],
+  "pt:speaking:c2g11": [
+    "Que lógica profunda existe em «Apresente uma tese contraintuitiva sobre o tema «a habitação»»?",
+    "Que ligações ocultas vês em «Apresente uma tese contraintuitiva sobre o tema «a habitação»»?",
+    "Que prova é decisiva para «Apresente uma tese contraintuitiva sobre o tema «a habitação»»?"
+  ],
+  "pt:speaking:c2g12": [
+    "Que lógica profunda existe em «Aponte três aporias do tema «a cidade»»?",
+    "Que ligações ocultas vês em «Aponte três aporias do tema «a cidade»»?",
+    "Que prova é decisiva para «Aponte três aporias do tema «a cidade»»?"
+  ],
+  "pt:speaking:c2g13": [
+    "Que lógica profunda existe em «Formule cinco conjeturas sobre o tema «a aldeia»»?",
+    "Que ligações ocultas vês em «Formule cinco conjeturas sobre o tema «a aldeia»»?",
+    "Que prova é decisiva para «Formule cinco conjeturas sobre o tema «a aldeia»»?"
+  ],
+  "pt:speaking:c2g14": [
+    "Que lógica profunda existe em «Analise a genealogia dos discursos sobre o tema «o ambiente»»?",
+    "Que ligações ocultas vês em «Analise a genealogia dos discursos sobre o tema «o ambiente»»?",
+    "Que prova é decisiva para «Analise a genealogia dos discursos sobre o tema «o ambiente»»?"
+  ],
+  "pt:speaking:c2g15": [
+    "Que lógica profunda existe em «Descreva os paradoxos do tema «o tempo» na sua sociedade»?",
+    "Que ligações ocultas vês em «Descreva os paradoxos do tema «o tempo» na sua sociedade»?",
+    "Que prova é decisiva para «Descreva os paradoxos do tema «o tempo» na sua sociedade»?"
+  ],
+  "pt:speaking:c2g16": [
+    "Que lógica profunda existe em «Compare duas tradições intelectuais sobre o tema «o clima»»?",
+    "Que ligações ocultas vês em «Compare duas tradições intelectuais sobre o tema «o clima»»?",
+    "Que prova é decisiva para «Compare duas tradições intelectuais sobre o tema «o clima»»?"
+  ],
+  "pt:speaking:c2g17": [
+    "Que lógica profunda existe em ««as viagens»: emancipação ou nova forma de controlo»?",
+    "Que ligações ocultas vês em ««as viagens»: emancipação ou nova forma de controlo»?",
+    "Que prova é decisiva para ««as viagens»: emancipação ou nova forma de controlo»?"
+  ],
+  "pt:speaking:c2g18": [
+    "Que lógica profunda existe em «Conte uma experiência sobre o tema «as férias» que abalou um quadro que considerava evidente»?",
+    "Que ligações ocultas vês em «Conte uma experiência sobre o tema «as férias» que abalou um quadro que considerava evidente»?",
+    "Que prova é decisiva para «Conte uma experiência sobre o tema «as férias» que abalou um quadro que considerava evidente»?"
+  ],
+  "pt:speaking:c2g19": [
+    "Que lógica profunda existe em «Negocie sobre o tema «o hotel» num conflito em que cada parte invoca um princípio legítimo»?",
+    "Que ligações ocultas vês em «Negocie sobre o tema «o hotel» num conflito em que cada parte invoca um princípio legítimo»?",
+    "Que prova é decisiva para «Negocie sobre o tema «o hotel» num conflito em que cada parte invoca um princípio legítimo»?"
+  ],
+  "pt:speaking:c2g20": [
+    "Que lógica profunda existe em «Desenhe uma reforma sobre o tema «os transportes»»?",
+    "Que ligações ocultas vês em «Desenhe uma reforma sobre o tema «os transportes»»?",
+    "Que prova é decisiva para «Desenhe uma reforma sobre o tema «os transportes»»?"
+  ],
+  "pt:speaking:c2g21": [
+    "Que lógica profunda existe em «Formule três hipóteses rivais sobre o tema «a tecnologia»»?",
+    "Que ligações ocultas vês em «Formule três hipóteses rivais sobre o tema «a tecnologia»»?",
+    "Que prova é decisiva para «Formule três hipóteses rivais sobre o tema «a tecnologia»»?"
+  ],
+  "pt:speaking:c2g22": [
+    "Que lógica profunda existe em «Elabore uma estratégia sobre o tema «a internet»»?",
+    "Que ligações ocultas vês em «Elabore uma estratégia sobre o tema «a internet»»?",
+    "Que prova é decisiva para «Elabore uma estratégia sobre o tema «a internet»»?"
+  ],
+  "pt:speaking:c2g23": [
+    "Que lógica profunda existe em «Apresente uma tese contraintuitiva sobre o tema «as redes sociais»»?",
+    "Que ligações ocultas vês em «Apresente uma tese contraintuitiva sobre o tema «as redes sociais»»?",
+    "Que prova é decisiva para «Apresente uma tese contraintuitiva sobre o tema «as redes sociais»»?"
+  ],
+  "pt:speaking:c2g24": [
+    "Que lógica profunda existe em «Aponte três aporias do tema «o telemóvel»»?",
+    "Que ligações ocultas vês em «Aponte três aporias do tema «o telemóvel»»?",
+    "Que prova é decisiva para «Aponte três aporias do tema «o telemóvel»»?"
+  ],
+  "pt:speaking:c2g25": [
+    "Que lógica profunda existe em «Formule cinco conjeturas sobre o tema «a música»»?",
+    "Que ligações ocultas vês em «Formule cinco conjeturas sobre o tema «a música»»?",
+    "Que prova é decisiva para «Formule cinco conjeturas sobre o tema «a música»»?"
+  ],
+  "pt:speaking:c2g26": [
+    "Que lógica profunda existe em «Analise a genealogia dos discursos sobre o tema «o cinema»»?",
+    "Que ligações ocultas vês em «Analise a genealogia dos discursos sobre o tema «o cinema»»?",
+    "Que prova é decisiva para «Analise a genealogia dos discursos sobre o tema «o cinema»»?"
+  ],
+  "pt:speaking:c2g27": [
+    "Que lógica profunda existe em «Descreva os paradoxos do tema «a televisão» na sua sociedade»?",
+    "Que ligações ocultas vês em «Descreva os paradoxos do tema «a televisão» na sua sociedade»?",
+    "Que prova é decisiva para «Descreva os paradoxos do tema «a televisão» na sua sociedade»?"
+  ],
+  "pt:speaking:c2g28": [
+    "Que lógica profunda existe em «Compare duas tradições intelectuais sobre o tema «a leitura»»?",
+    "Que ligações ocultas vês em «Compare duas tradições intelectuais sobre o tema «a leitura»»?",
+    "Que prova é decisiva para «Compare duas tradições intelectuais sobre o tema «a leitura»»?"
+  ],
+  "pt:speaking:c2g29": [
+    "Que lógica profunda existe em ««a cultura»: emancipação ou nova forma de controlo»?",
+    "Que ligações ocultas vês em ««a cultura»: emancipação ou nova forma de controlo»?",
+    "Que prova é decisiva para ««a cultura»: emancipação ou nova forma de controlo»?"
+  ],
+  "pt:speaking:c2g30": [
+    "Que lógica profunda existe em «Conte uma experiência sobre o tema «as festas» que abalou um quadro que considerava evidente»?",
+    "Que ligações ocultas vês em «Conte uma experiência sobre o tema «as festas» que abalou um quadro que considerava evidente»?",
+    "Que prova é decisiva para «Conte uma experiência sobre o tema «as festas» que abalou um quadro que considerava evidente»?"
+  ],
+  "pt:speaking:c2g31": [
+    "Que lógica profunda existe em «Negocie sobre o tema «a comida» num conflito em que cada parte invoca um princípio legítimo»?",
+    "Que ligações ocultas vês em «Negocie sobre o tema «a comida» num conflito em que cada parte invoca um princípio legítimo»?",
+    "Que prova é decisiva para «Negocie sobre o tema «a comida» num conflito em que cada parte invoca um princípio legítimo»?"
+  ],
+  "pt:speaking:c2g32": [
+    "Que lógica profunda existe em «Desenhe uma reforma sobre o tema «a cozinha»»?",
+    "Que ligações ocultas vês em «Desenhe uma reforma sobre o tema «a cozinha»»?",
+    "Que prova é decisiva para «Desenhe uma reforma sobre o tema «a cozinha»»?"
+  ],
+  "pt:speaking:c2g33": [
+    "Que lógica profunda existe em «Formule três hipóteses rivais sobre o tema «a roupa»»?",
+    "Que ligações ocultas vês em «Formule três hipóteses rivais sobre o tema «a roupa»»?",
+    "Que prova é decisiva para «Formule três hipóteses rivais sobre o tema «a roupa»»?"
+  ],
+  "pt:speaking:c2g34": [
+    "Que lógica profunda existe em «Elabore uma estratégia sobre o tema «as compras»»?",
+    "Que ligações ocultas vês em «Elabore uma estratégia sobre o tema «as compras»»?",
+    "Que prova é decisiva para «Elabore uma estratégia sobre o tema «as compras»»?"
+  ],
+  "pt:speaking:c2g35": [
+    "Que lógica profunda existe em «Apresente uma tese contraintuitiva sobre o tema «o tempo livre»»?",
+    "Que ligações ocultas vês em «Apresente uma tese contraintuitiva sobre o tema «o tempo livre»»?",
+    "Que prova é decisiva para «Apresente uma tese contraintuitiva sobre o tema «o tempo livre»»?"
+  ],
+  "pt:speaking:c2g36": [
+    "Que lógica profunda existe em «Aponte três aporias do tema «o exercício»»?",
+    "Que ligações ocultas vês em «Aponte três aporias do tema «o exercício»»?",
+    "Que prova é decisiva para «Aponte três aporias do tema «o exercício»»?"
+  ],
+  "pt:speaking:c2g37": [
+    "Que lógica profunda existe em «Formule cinco conjeturas sobre o tema «o sono»»?",
+    "Que ligações ocultas vês em «Formule cinco conjeturas sobre o tema «o sono»»?",
+    "Que prova é decisiva para «Formule cinco conjeturas sobre o tema «o sono»»?"
+  ],
+  "pt:speaking:c2g38": [
+    "Que lógica profunda existe em «Analise a genealogia dos discursos sobre o tema «o stress»»?",
+    "Que ligações ocultas vês em «Analise a genealogia dos discursos sobre o tema «o stress»»?",
+    "Que prova é decisiva para «Analise a genealogia dos discursos sobre o tema «o stress»»?"
+  ],
+  "pt:speaking:c2g39": [
+    "Que lógica profunda existe em «Descreva os paradoxos do tema «a amizade» na sua sociedade»?",
+    "Que ligações ocultas vês em «Descreva os paradoxos do tema «a amizade» na sua sociedade»?",
+    "Que prova é decisiva para «Descreva os paradoxos do tema «a amizade» na sua sociedade»?"
+  ],
+  "pt:speaking:c2g40": [
+    "Que lógica profunda existe em «Compare duas tradições intelectuais sobre o tema «o bairro»»?",
+    "Que ligações ocultas vês em «Compare duas tradições intelectuais sobre o tema «o bairro»»?",
+    "Que prova é decisiva para «Compare duas tradições intelectuais sobre o tema «o bairro»»?"
+  ],
+  "pt:speaking:c2g41": [
+    "Que lógica profunda existe em ««o voluntariado»: emancipação ou nova forma de controlo»?",
+    "Que ligações ocultas vês em ««o voluntariado»: emancipação ou nova forma de controlo»?",
+    "Que prova é decisiva para ««o voluntariado»: emancipação ou nova forma de controlo»?"
+  ],
+  "pt:speaking:c2g42": [
+    "Que lógica profunda existe em «Conte uma experiência sobre o tema «a política» que abalou um quadro que considerava evidente»?",
+    "Que ligações ocultas vês em «Conte uma experiência sobre o tema «a política» que abalou um quadro que considerava evidente»?",
+    "Que prova é decisiva para «Conte uma experiência sobre o tema «a política» que abalou um quadro que considerava evidente»?"
+  ],
+  "pt:speaking:c2g43": [
+    "Que lógica profunda existe em «Negocie sobre o tema «a educação» num conflito em que cada parte invoca um princípio legítimo»?",
+    "Que ligações ocultas vês em «Negocie sobre o tema «a educação» num conflito em que cada parte invoca um princípio legítimo»?",
+    "Que prova é decisiva para «Negocie sobre o tema «a educação» num conflito em que cada parte invoca um princípio legítimo»?"
+  ],
+  "pt:speaking:c2g44": [
+    "Que lógica profunda existe em «Desenhe uma reforma sobre o tema «a língua»»?",
+    "Que ligações ocultas vês em «Desenhe uma reforma sobre o tema «a língua»»?",
+    "Que prova é decisiva para «Desenhe uma reforma sobre o tema «a língua»»?"
+  ],
+  "pt:speaking:c2g45": [
+    "Que lógica profunda existe em «Formule três hipóteses rivais sobre o tema «a migração»»?",
+    "Que ligações ocultas vês em «Formule três hipóteses rivais sobre o tema «a migração»»?",
+    "Que prova é decisiva para «Formule três hipóteses rivais sobre o tema «a migração»»?"
+  ],
+  "pt:speaking:c2g46": [
+    "Que lógica profunda existe em «Elabore uma estratégia sobre o tema «a diversidade»»?",
+    "Que ligações ocultas vês em «Elabore uma estratégia sobre o tema «a diversidade»»?",
+    "Que prova é decisiva para «Elabore uma estratégia sobre o tema «a diversidade»»?"
+  ],
+  "pt:speaking:c2g47": [
+    "Que lógica profunda existe em «Apresente uma tese contraintuitiva sobre o tema «a tradição»»?",
+    "Que ligações ocultas vês em «Apresente uma tese contraintuitiva sobre o tema «a tradição»»?",
+    "Que prova é decisiva para «Apresente uma tese contraintuitiva sobre o tema «a tradição»»?"
+  ]
+}

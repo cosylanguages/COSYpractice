@@ -1,0 +1,502 @@
+{
+  "es:speaking:c9": [
+    "Cuéntame más sobre «Describe tu barrio: ¿qué hay cerca de tu casa y qué te gusta de ese lugar en el examen».",
+    "¿Qué te gusta y qué no de «Describe tu barrio: ¿qué hay cerca de tu casa y qué te gusta de ese lugar en el examen»?",
+    "¿Qué experiencia tienes con «Describe tu barrio: ¿qué hay cerca de tu casa y qué te gusta de ese lugar en el examen»?"
+  ],
+  "es:speaking:c10": [
+    "Cuéntame más sobre «¿Qué hiciste el fin de semana pasado en el examen».",
+    "¿Qué te gusta y qué no de «¿Qué hiciste el fin de semana pasado en el examen»?",
+    "¿Qué experiencia tienes con «¿Qué hiciste el fin de semana pasado en el examen»?"
+  ],
+  "es:speaking:c11": [
+    "Cuéntame más sobre «Describe un día memorable de tus últimas vacaciones: quién estaba, dónde fue y qué pasaba en el examen».",
+    "¿Qué te gusta y qué no de «Describe un día memorable de tus últimas vacaciones: quién estaba, dónde fue y qué pasaba en el examen»?",
+    "¿Qué experiencia tienes con «Describe un día memorable de tus últimas vacaciones: quién estaba, dónde fue y qué pasaba en el examen»?"
+  ],
+  "es:speaking:c12": [
+    "Cuéntame más sobre «Quieres devolver una camisa que te queda pequeña en el examen».",
+    "¿Qué te gusta y qué no de «Quieres devolver una camisa que te queda pequeña en el examen»?",
+    "¿Qué experiencia tienes con «Quieres devolver una camisa que te queda pequeña en el examen»?"
+  ],
+  "es:speaking:c13": [
+    "Cuéntame más sobre «¿Prefieres cocinar en casa o comer fuera en el examen».",
+    "¿Qué te gusta y qué no de «¿Prefieres cocinar en casa o comer fuera en el examen»?",
+    "¿Qué experiencia tienes con «¿Prefieres cocinar en casa o comer fuera en el examen»?"
+  ],
+  "es:speaking:c14": [
+    "Cuéntame más sobre «¿Cuáles son tus planes para el próximo verano en el examen».",
+    "¿Qué te gusta y qué no de «¿Cuáles son tus planes para el próximo verano en el examen»?",
+    "¿Qué experiencia tienes con «¿Cuáles son tus planes para el próximo verano en el examen»?"
+  ],
+  "es:speaking:c15": [
+    "Cuéntame más sobre «¿Cómo vas al trabajo o a tus estudios en el examen».",
+    "¿Qué te gusta y qué no de «¿Cómo vas al trabajo o a tus estudios en el examen»?",
+    "¿Qué experiencia tienes con «¿Cómo vas al trabajo o a tus estudios en el examen»?"
+  ],
+  "es:speaking:c16": [
+    "Cuéntame más sobre «Cuenta la última salida con amigos: ¿adónde fuisteis y qué hicisteis en el examen».",
+    "¿Qué te gusta y qué no de «Cuenta la última salida con amigos: ¿adónde fuisteis y qué hicisteis en el examen»?",
+    "¿Qué experiencia tienes con «Cuenta la última salida con amigos: ¿adónde fuisteis y qué hicisteis en el examen»?"
+  ],
+  "es:speaking:g4": [
+    "Cuéntame más sobre «Elige una foto de tu teléfono y cuenta su historia».",
+    "¿Qué te gusta y qué no de «Elige una foto de tu teléfono y cuenta su historia»?",
+    "¿Qué experiencia tienes con «Elige una foto de tu teléfono y cuenta su historia»?"
+  ],
+  "es:speaking:g5": [
+    "Cuéntame más sobre «Organiza una pequeña fiesta con un amigo».",
+    "¿Qué te gusta y qué no de «Organiza una pequeña fiesta con un amigo»?",
+    "¿Qué experiencia tienes con «Organiza una pequeña fiesta con un amigo»?"
+  ],
+  "es:speaking:g6": [
+    "Cuéntame más sobre «Has perdido tu bolsa en el autobús».",
+    "¿Qué te gusta y qué no de «Has perdido tu bolsa en el autobús»?",
+    "¿Qué experiencia tienes con «Has perdido tu bolsa en el autobús»?"
+  ],
+  "es:speaking:gx2": [
+    "Cuéntame más sobre «Piensa en una persona que conoces bien».",
+    "¿Qué te gusta y qué no de «Piensa en una persona que conoces bien»?",
+    "¿Qué experiencia tienes con «Piensa en una persona que conoces bien»?"
+  ],
+  "es:speaking:g16": [
+    "Cuéntame más sobre «Piense en dos tiendas cerca de casa».",
+    "¿Qué te gusta y qué no de «Piense en dos tiendas cerca de casa»?",
+    "¿Qué experiencia tienes con «Piense en dos tiendas cerca de casa»?"
+  ],
+  "es:speaking:g17": [
+    "Cuéntame más sobre «Planifique un sábado libre con un amigo».",
+    "¿Qué te gusta y qué no de «Planifique un sábado libre con un amigo»?",
+    "¿Qué experiencia tienes con «Planifique un sábado libre con un amigo»?"
+  ],
+  "es:speaking:c37": [
+    "Cuéntame más sobre «Cuente una experiencia reciente que le gustó: dónde fue, con quién y qué pasó en el examen».",
+    "¿Qué te gusta y qué no de «Cuente una experiencia reciente que le gustó: dónde fue, con quién y qué pasó en el examen»?",
+    "¿Qué experiencia tienes con «Cuente una experiencia reciente que le gustó: dónde fue, con quién y qué pasó en el examen»?"
+  ],
+  "es:speaking:c38": [
+    "Cuéntame más sobre «Imagina una familia en un parque en el examen».",
+    "¿Qué te gusta y qué no de «Imagina una familia en un parque en el examen»?",
+    "¿Qué experiencia tienes con «Imagina una familia en un parque en el examen»?"
+  ],
+  "es:speaking:c42": [
+    "Cuéntame más sobre «Háblame de la última película que viste en el examen».",
+    "¿Qué te gusta y qué no de «Háblame de la última película que viste en el examen»?",
+    "¿Qué experiencia tienes con «Háblame de la última película que viste en el examen»?"
+  ],
+  "es:speaking:c43": [
+    "Cuéntame más sobre «Estás organizando una excursión con un amigo en el examen».",
+    "¿Qué te gusta y qué no de «Estás organizando una excursión con un amigo en el examen»?",
+    "¿Qué experiencia tienes con «Estás organizando una excursión con un amigo en el examen»?"
+  ],
+  "es:speaking:c44": [
+    "Cuéntame más sobre «Describe un lugar de tu ciudad que los turistas deberían ver en el examen».",
+    "¿Qué te gusta y qué no de «Describe un lugar de tu ciudad que los turistas deberían ver en el examen»?",
+    "¿Qué experiencia tienes con «Describe un lugar de tu ciudad que los turistas deberían ver en el examen»?"
+  ],
+  "es:speaking:g19": [
+    "Cuéntame más sobre «Describe tu tienda favorita».",
+    "¿Qué te gusta y qué no de «Describe tu tienda favorita»?",
+    "¿Qué experiencia tienes con «Describe tu tienda favorita»?"
+  ],
+  "es:speaking:a2e1": [
+    "Cuéntame más sobre «Preséntese y hable sobre el tema «la salud» en el examen».",
+    "¿Qué te gusta y qué no de «Preséntese y hable sobre el tema «la salud» en el examen»?",
+    "¿Qué experiencia tienes con «Preséntese y hable sobre el tema «la salud» en el examen»?"
+  ],
+  "es:speaking:a2e2": [
+    "Cuéntame más sobre «Describa una experiencia sobre el tema «la alimentación» en el examen».",
+    "¿Qué te gusta y qué no de «Describa una experiencia sobre el tema «la alimentación» en el examen»?",
+    "¿Qué experiencia tienes con «Describa una experiencia sobre el tema «la alimentación» en el examen»?"
+  ],
+  "es:speaking:a2e3": [
+    "Cuéntame más sobre «¿Qué opina sobre el tema «el deporte» en el examen».",
+    "¿Qué te gusta y qué no de «¿Qué opina sobre el tema «el deporte» en el examen»?",
+    "¿Qué experiencia tienes con «¿Qué opina sobre el tema «el deporte» en el examen»?"
+  ],
+  "es:speaking:a2e4": [
+    "Cuéntame más sobre «Haga una propuesta sobre el tema «la familia» en el examen».",
+    "¿Qué te gusta y qué no de «Haga una propuesta sobre el tema «la familia» en el examen»?",
+    "¿Qué experiencia tienes con «Haga una propuesta sobre el tema «la familia» en el examen»?"
+  ],
+  "es:speaking:a2e5": [
+    "Cuéntame más sobre «Preséntese y hable sobre el tema «los amigos» en el examen».",
+    "¿Qué te gusta y qué no de «Preséntese y hable sobre el tema «los amigos» en el examen»?",
+    "¿Qué experiencia tienes con «Preséntese y hable sobre el tema «los amigos» en el examen»?"
+  ],
+  "es:speaking:a2e6": [
+    "Cuéntame más sobre «Describa una experiencia sobre el tema «el trabajo» en el examen».",
+    "¿Qué te gusta y qué no de «Describa una experiencia sobre el tema «el trabajo» en el examen»?",
+    "¿Qué experiencia tienes con «Describa una experiencia sobre el tema «el trabajo» en el examen»?"
+  ],
+  "es:speaking:a2e7": [
+    "Cuéntame más sobre «¿Qué opina sobre el tema «la escuela» en el examen».",
+    "¿Qué te gusta y qué no de «¿Qué opina sobre el tema «la escuela» en el examen»?",
+    "¿Qué experiencia tienes con «¿Qué opina sobre el tema «la escuela» en el examen»?"
+  ],
+  "es:speaking:a2e8": [
+    "Cuéntame más sobre «Haga una propuesta sobre el tema «la formación» en el examen».",
+    "¿Qué te gusta y qué no de «Haga una propuesta sobre el tema «la formación» en el examen»?",
+    "¿Qué experiencia tienes con «Haga una propuesta sobre el tema «la formación» en el examen»?"
+  ],
+  "es:speaking:a2e9": [
+    "Cuéntame más sobre «Preséntese y hable sobre el tema «los estudios» en el examen».",
+    "¿Qué te gusta y qué no de «Preséntese y hable sobre el tema «los estudios» en el examen»?",
+    "¿Qué experiencia tienes con «Preséntese y hable sobre el tema «los estudios» en el examen»?"
+  ],
+  "es:speaking:a2e10": [
+    "Cuéntame más sobre «Describa una experiencia sobre el tema «el dinero» en el examen».",
+    "¿Qué te gusta y qué no de «Describa una experiencia sobre el tema «el dinero» en el examen»?",
+    "¿Qué experiencia tienes con «Describa una experiencia sobre el tema «el dinero» en el examen»?"
+  ],
+  "es:speaking:a2e11": [
+    "Cuéntame más sobre «¿Qué opina sobre el tema «la vivienda» en el examen».",
+    "¿Qué te gusta y qué no de «¿Qué opina sobre el tema «la vivienda» en el examen»?",
+    "¿Qué experiencia tienes con «¿Qué opina sobre el tema «la vivienda» en el examen»?"
+  ],
+  "es:speaking:a2e12": [
+    "Cuéntame más sobre «Haga una propuesta sobre el tema «la ciudad» en el examen».",
+    "¿Qué te gusta y qué no de «Haga una propuesta sobre el tema «la ciudad» en el examen»?",
+    "¿Qué experiencia tienes con «Haga una propuesta sobre el tema «la ciudad» en el examen»?"
+  ],
+  "es:speaking:a2e13": [
+    "Cuéntame más sobre «Preséntese y hable sobre el tema «el pueblo» en el examen».",
+    "¿Qué te gusta y qué no de «Preséntese y hable sobre el tema «el pueblo» en el examen»?",
+    "¿Qué experiencia tienes con «Preséntese y hable sobre el tema «el pueblo» en el examen»?"
+  ],
+  "es:speaking:a2e14": [
+    "Cuéntame más sobre «Describa una experiencia sobre el tema «el medio ambiente» en el examen».",
+    "¿Qué te gusta y qué no de «Describa una experiencia sobre el tema «el medio ambiente» en el examen»?",
+    "¿Qué experiencia tienes con «Describa una experiencia sobre el tema «el medio ambiente» en el examen»?"
+  ],
+  "es:speaking:a2e15": [
+    "Cuéntame más sobre «¿Qué opina sobre el tema «el tiempo» en el examen».",
+    "¿Qué te gusta y qué no de «¿Qué opina sobre el tema «el tiempo» en el examen»?",
+    "¿Qué experiencia tienes con «¿Qué opina sobre el tema «el tiempo» en el examen»?"
+  ],
+  "es:speaking:a2e16": [
+    "Cuéntame más sobre «Haga una propuesta sobre el tema «el clima» en el examen».",
+    "¿Qué te gusta y qué no de «Haga una propuesta sobre el tema «el clima» en el examen»?",
+    "¿Qué experiencia tienes con «Haga una propuesta sobre el tema «el clima» en el examen»?"
+  ],
+  "es:speaking:a2e17": [
+    "Cuéntame más sobre «Preséntese y hable sobre el tema «los viajes» en el examen».",
+    "¿Qué te gusta y qué no de «Preséntese y hable sobre el tema «los viajes» en el examen»?",
+    "¿Qué experiencia tienes con «Preséntese y hable sobre el tema «los viajes» en el examen»?"
+  ],
+  "es:speaking:a2e18": [
+    "Cuéntame más sobre «Describa una experiencia sobre el tema «las vacaciones» en el examen».",
+    "¿Qué te gusta y qué no de «Describa una experiencia sobre el tema «las vacaciones» en el examen»?",
+    "¿Qué experiencia tienes con «Describa una experiencia sobre el tema «las vacaciones» en el examen»?"
+  ],
+  "es:speaking:a2e19": [
+    "Cuéntame más sobre «¿Qué opina sobre el tema «el hotel» en el examen».",
+    "¿Qué te gusta y qué no de «¿Qué opina sobre el tema «el hotel» en el examen»?",
+    "¿Qué experiencia tienes con «¿Qué opina sobre el tema «el hotel» en el examen»?"
+  ],
+  "es:speaking:a2e20": [
+    "Cuéntame más sobre «Haga una propuesta sobre el tema «el transporte» en el examen».",
+    "¿Qué te gusta y qué no de «Haga una propuesta sobre el tema «el transporte» en el examen»?",
+    "¿Qué experiencia tienes con «Haga una propuesta sobre el tema «el transporte» en el examen»?"
+  ],
+  "es:speaking:a2e21": [
+    "Cuéntame más sobre «Preséntese y hable sobre el tema «la tecnología» en el examen».",
+    "¿Qué te gusta y qué no de «Preséntese y hable sobre el tema «la tecnología» en el examen»?",
+    "¿Qué experiencia tienes con «Preséntese y hable sobre el tema «la tecnología» en el examen»?"
+  ],
+  "es:speaking:a2e22": [
+    "Cuéntame más sobre «Describa una experiencia sobre el tema «internet» en el examen».",
+    "¿Qué te gusta y qué no de «Describa una experiencia sobre el tema «internet» en el examen»?",
+    "¿Qué experiencia tienes con «Describa una experiencia sobre el tema «internet» en el examen»?"
+  ],
+  "es:speaking:a2e23": [
+    "Cuéntame más sobre «¿Qué opina sobre el tema «las redes sociales» en el examen».",
+    "¿Qué te gusta y qué no de «¿Qué opina sobre el tema «las redes sociales» en el examen»?",
+    "¿Qué experiencia tienes con «¿Qué opina sobre el tema «las redes sociales» en el examen»?"
+  ],
+  "es:speaking:a2e24": [
+    "Cuéntame más sobre «Haga una propuesta sobre el tema «el móvil» en el examen».",
+    "¿Qué te gusta y qué no de «Haga una propuesta sobre el tema «el móvil» en el examen»?",
+    "¿Qué experiencia tienes con «Haga una propuesta sobre el tema «el móvil» en el examen»?"
+  ],
+  "es:speaking:a2e25": [
+    "Cuéntame más sobre «Preséntese y hable sobre el tema «la música» en el examen».",
+    "¿Qué te gusta y qué no de «Preséntese y hable sobre el tema «la música» en el examen»?",
+    "¿Qué experiencia tienes con «Preséntese y hable sobre el tema «la música» en el examen»?"
+  ],
+  "es:speaking:a2e26": [
+    "Cuéntame más sobre «Describa una experiencia sobre el tema «el cine» en el examen».",
+    "¿Qué te gusta y qué no de «Describa una experiencia sobre el tema «el cine» en el examen»?",
+    "¿Qué experiencia tienes con «Describa una experiencia sobre el tema «el cine» en el examen»?"
+  ],
+  "es:speaking:a2e27": [
+    "Cuéntame más sobre «¿Qué opina sobre el tema «la televisión» en el examen».",
+    "¿Qué te gusta y qué no de «¿Qué opina sobre el tema «la televisión» en el examen»?",
+    "¿Qué experiencia tienes con «¿Qué opina sobre el tema «la televisión» en el examen»?"
+  ],
+  "es:speaking:a2e28": [
+    "Cuéntame más sobre «Haga una propuesta sobre el tema «la lectura» en el examen».",
+    "¿Qué te gusta y qué no de «Haga una propuesta sobre el tema «la lectura» en el examen»?",
+    "¿Qué experiencia tienes con «Haga una propuesta sobre el tema «la lectura» en el examen»?"
+  ],
+  "es:speaking:a2e29": [
+    "Cuéntame más sobre «Preséntese y hable sobre el tema «la cultura» en el examen».",
+    "¿Qué te gusta y qué no de «Preséntese y hable sobre el tema «la cultura» en el examen»?",
+    "¿Qué experiencia tienes con «Preséntese y hable sobre el tema «la cultura» en el examen»?"
+  ],
+  "es:speaking:a2e30": [
+    "Cuéntame más sobre «Describa una experiencia sobre el tema «las fiestas» en el examen».",
+    "¿Qué te gusta y qué no de «Describa una experiencia sobre el tema «las fiestas» en el examen»?",
+    "¿Qué experiencia tienes con «Describa una experiencia sobre el tema «las fiestas» en el examen»?"
+  ],
+  "es:speaking:a2e31": [
+    "Cuéntame más sobre «¿Qué opina sobre el tema «la comida» en el examen».",
+    "¿Qué te gusta y qué no de «¿Qué opina sobre el tema «la comida» en el examen»?",
+    "¿Qué experiencia tienes con «¿Qué opina sobre el tema «la comida» en el examen»?"
+  ],
+  "es:speaking:a2e32": [
+    "Cuéntame más sobre «Haga una propuesta sobre el tema «la cocina» en el examen».",
+    "¿Qué te gusta y qué no de «Haga una propuesta sobre el tema «la cocina» en el examen»?",
+    "¿Qué experiencia tienes con «Haga una propuesta sobre el tema «la cocina» en el examen»?"
+  ],
+  "es:speaking:a2e33": [
+    "Cuéntame más sobre «Preséntese y hable sobre el tema «la ropa» en el examen».",
+    "¿Qué te gusta y qué no de «Preséntese y hable sobre el tema «la ropa» en el examen»?",
+    "¿Qué experiencia tienes con «Preséntese y hable sobre el tema «la ropa» en el examen»?"
+  ],
+  "es:speaking:a2e34": [
+    "Cuéntame más sobre «Describa una experiencia sobre el tema «las compras» en el examen».",
+    "¿Qué te gusta y qué no de «Describa una experiencia sobre el tema «las compras» en el examen»?",
+    "¿Qué experiencia tienes con «Describa una experiencia sobre el tema «las compras» en el examen»?"
+  ],
+  "es:speaking:a2e35": [
+    "Cuéntame más sobre «¿Qué opina sobre el tema «el tiempo libre» en el examen».",
+    "¿Qué te gusta y qué no de «¿Qué opina sobre el tema «el tiempo libre» en el examen»?",
+    "¿Qué experiencia tienes con «¿Qué opina sobre el tema «el tiempo libre» en el examen»?"
+  ],
+  "es:speaking:a2e36": [
+    "Cuéntame más sobre «Haga una propuesta sobre el tema «el ejercicio» en el examen».",
+    "¿Qué te gusta y qué no de «Haga una propuesta sobre el tema «el ejercicio» en el examen»?",
+    "¿Qué experiencia tienes con «Haga una propuesta sobre el tema «el ejercicio» en el examen»?"
+  ],
+  "es:speaking:a2e37": [
+    "Cuéntame más sobre «Preséntese y hable sobre el tema «el sueño» en el examen».",
+    "¿Qué te gusta y qué no de «Preséntese y hable sobre el tema «el sueño» en el examen»?",
+    "¿Qué experiencia tienes con «Preséntese y hable sobre el tema «el sueño» en el examen»?"
+  ],
+  "es:speaking:a2g1": [
+    "Cuéntame más sobre «Dé cinco ideas sobre el tema «la salud»».",
+    "¿Qué te gusta y qué no de «Dé cinco ideas sobre el tema «la salud»»?",
+    "¿Qué experiencia tienes con «Dé cinco ideas sobre el tema «la salud»»?"
+  ],
+  "es:speaking:a2g2": [
+    "Cuéntame más sobre «¿Cuáles son las razones más importantes sobre el tema «la alimentación»».",
+    "¿Qué te gusta y qué no de «¿Cuáles son las razones más importantes sobre el tema «la alimentación»»?",
+    "¿Qué experiencia tienes con «¿Cuáles son las razones más importantes sobre el tema «la alimentación»»?"
+  ],
+  "es:speaking:a2g3": [
+    "Cuéntame más sobre «Describa su experiencia sobre el tema «el deporte»».",
+    "¿Qué te gusta y qué no de «Describa su experiencia sobre el tema «el deporte»»?",
+    "¿Qué experiencia tienes con «Describa su experiencia sobre el tema «el deporte»»?"
+  ],
+  "es:speaking:a2g4": [
+    "Cuéntame más sobre «Compare dos opiniones sobre el tema «la familia»».",
+    "¿Qué te gusta y qué no de «Compare dos opiniones sobre el tema «la familia»»?",
+    "¿Qué experiencia tienes con «Compare dos opiniones sobre el tema «la familia»»?"
+  ],
+  "es:speaking:a2g5": [
+    "Cuéntame más sobre «Algunas personas dicen que el tema «los amigos» es muy importante».",
+    "¿Qué te gusta y qué no de «Algunas personas dicen que el tema «los amigos» es muy importante»?",
+    "¿Qué experiencia tienes con «Algunas personas dicen que el tema «los amigos» es muy importante»?"
+  ],
+  "es:speaking:a2g6": [
+    "Cuéntame más sobre «Cuente una historia sobre el tema «el trabajo»».",
+    "¿Qué te gusta y qué no de «Cuente una historia sobre el tema «el trabajo»»?",
+    "¿Qué experiencia tienes con «Cuente una historia sobre el tema «el trabajo»»?"
+  ],
+  "es:speaking:a2g7": [
+    "Cuéntame más sobre «Quiere convencer a alguien sobre el tema «la escuela»».",
+    "¿Qué te gusta y qué no de «Quiere convencer a alguien sobre el tema «la escuela»»?",
+    "¿Qué experiencia tienes con «Quiere convencer a alguien sobre el tema «la escuela»»?"
+  ],
+  "es:speaking:a2g8": [
+    "Cuéntame más sobre «Tiene un problema sobre el tema «la formación»».",
+    "¿Qué te gusta y qué no de «Tiene un problema sobre el tema «la formación»»?",
+    "¿Qué experiencia tienes con «Tiene un problema sobre el tema «la formación»»?"
+  ],
+  "es:speaking:a2g9": [
+    "Cuéntame más sobre «Haga tres preguntas sobre el tema «los estudios»».",
+    "¿Qué te gusta y qué no de «Haga tres preguntas sobre el tema «los estudios»»?",
+    "¿Qué experiencia tienes con «Haga tres preguntas sobre el tema «los estudios»»?"
+  ],
+  "es:speaking:a2g10": [
+    "Cuéntame más sobre «Planee algo sobre el tema «el dinero»».",
+    "¿Qué te gusta y qué no de «Planee algo sobre el tema «el dinero»»?",
+    "¿Qué experiencia tienes con «Planee algo sobre el tema «el dinero»»?"
+  ],
+  "es:speaking:a2g11": [
+    "Cuéntame más sobre «Presente su opinión sobre el tema «la vivienda»».",
+    "¿Qué te gusta y qué no de «Presente su opinión sobre el tema «la vivienda»»?",
+    "¿Qué experiencia tienes con «Presente su opinión sobre el tema «la vivienda»»?"
+  ],
+  "es:speaking:a2g12": [
+    "Cuéntame más sobre «Diga tres problemas sobre el tema «la ciudad»».",
+    "¿Qué te gusta y qué no de «Diga tres problemas sobre el tema «la ciudad»»?",
+    "¿Qué experiencia tienes con «Diga tres problemas sobre el tema «la ciudad»»?"
+  ],
+  "es:speaking:a2g13": [
+    "Cuéntame más sobre «Dé cinco ideas sobre el tema «el pueblo»».",
+    "¿Qué te gusta y qué no de «Dé cinco ideas sobre el tema «el pueblo»»?",
+    "¿Qué experiencia tienes con «Dé cinco ideas sobre el tema «el pueblo»»?"
+  ],
+  "es:speaking:a2g14": [
+    "Cuéntame más sobre «¿Cuáles son las razones más importantes sobre el tema «el medio ambiente»».",
+    "¿Qué te gusta y qué no de «¿Cuáles son las razones más importantes sobre el tema «el medio ambiente»»?",
+    "¿Qué experiencia tienes con «¿Cuáles son las razones más importantes sobre el tema «el medio ambiente»»?"
+  ],
+  "es:speaking:a2g15": [
+    "Cuéntame más sobre «Describa su experiencia sobre el tema «el tiempo»».",
+    "¿Qué te gusta y qué no de «Describa su experiencia sobre el tema «el tiempo»»?",
+    "¿Qué experiencia tienes con «Describa su experiencia sobre el tema «el tiempo»»?"
+  ],
+  "es:speaking:a2g16": [
+    "Cuéntame más sobre «Compare dos opiniones sobre el tema «el clima»».",
+    "¿Qué te gusta y qué no de «Compare dos opiniones sobre el tema «el clima»»?",
+    "¿Qué experiencia tienes con «Compare dos opiniones sobre el tema «el clima»»?"
+  ],
+  "es:speaking:a2g17": [
+    "Cuéntame más sobre «Algunas personas dicen que el tema «los viajes» es muy importante».",
+    "¿Qué te gusta y qué no de «Algunas personas dicen que el tema «los viajes» es muy importante»?",
+    "¿Qué experiencia tienes con «Algunas personas dicen que el tema «los viajes» es muy importante»?"
+  ],
+  "es:speaking:a2g18": [
+    "Cuéntame más sobre «Cuente una historia sobre el tema «las vacaciones»».",
+    "¿Qué te gusta y qué no de «Cuente una historia sobre el tema «las vacaciones»»?",
+    "¿Qué experiencia tienes con «Cuente una historia sobre el tema «las vacaciones»»?"
+  ],
+  "es:speaking:a2g19": [
+    "Cuéntame más sobre «Quiere convencer a alguien sobre el tema «el hotel»».",
+    "¿Qué te gusta y qué no de «Quiere convencer a alguien sobre el tema «el hotel»»?",
+    "¿Qué experiencia tienes con «Quiere convencer a alguien sobre el tema «el hotel»»?"
+  ],
+  "es:speaking:a2g20": [
+    "Cuéntame más sobre «Tiene un problema sobre el tema «el transporte»».",
+    "¿Qué te gusta y qué no de «Tiene un problema sobre el tema «el transporte»»?",
+    "¿Qué experiencia tienes con «Tiene un problema sobre el tema «el transporte»»?"
+  ],
+  "es:speaking:a2g21": [
+    "Cuéntame más sobre «Haga tres preguntas sobre el tema «la tecnología»».",
+    "¿Qué te gusta y qué no de «Haga tres preguntas sobre el tema «la tecnología»»?",
+    "¿Qué experiencia tienes con «Haga tres preguntas sobre el tema «la tecnología»»?"
+  ],
+  "es:speaking:a2g22": [
+    "Cuéntame más sobre «Planee algo sobre el tema «internet»».",
+    "¿Qué te gusta y qué no de «Planee algo sobre el tema «internet»»?",
+    "¿Qué experiencia tienes con «Planee algo sobre el tema «internet»»?"
+  ],
+  "es:speaking:a2g23": [
+    "Cuéntame más sobre «Presente su opinión sobre el tema «las redes sociales»».",
+    "¿Qué te gusta y qué no de «Presente su opinión sobre el tema «las redes sociales»»?",
+    "¿Qué experiencia tienes con «Presente su opinión sobre el tema «las redes sociales»»?"
+  ],
+  "es:speaking:a2g24": [
+    "Cuéntame más sobre «Diga tres problemas sobre el tema «el móvil»».",
+    "¿Qué te gusta y qué no de «Diga tres problemas sobre el tema «el móvil»»?",
+    "¿Qué experiencia tienes con «Diga tres problemas sobre el tema «el móvil»»?"
+  ],
+  "es:speaking:a2g25": [
+    "Cuéntame más sobre «Dé cinco ideas sobre el tema «la música»».",
+    "¿Qué te gusta y qué no de «Dé cinco ideas sobre el tema «la música»»?",
+    "¿Qué experiencia tienes con «Dé cinco ideas sobre el tema «la música»»?"
+  ],
+  "es:speaking:a2g26": [
+    "Cuéntame más sobre «¿Cuáles son las razones más importantes sobre el tema «el cine»».",
+    "¿Qué te gusta y qué no de «¿Cuáles son las razones más importantes sobre el tema «el cine»»?",
+    "¿Qué experiencia tienes con «¿Cuáles son las razones más importantes sobre el tema «el cine»»?"
+  ],
+  "es:speaking:a2g27": [
+    "Cuéntame más sobre «Describa su experiencia sobre el tema «la televisión»».",
+    "¿Qué te gusta y qué no de «Describa su experiencia sobre el tema «la televisión»»?",
+    "¿Qué experiencia tienes con «Describa su experiencia sobre el tema «la televisión»»?"
+  ],
+  "es:speaking:a2g28": [
+    "Cuéntame más sobre «Compare dos opiniones sobre el tema «la lectura»».",
+    "¿Qué te gusta y qué no de «Compare dos opiniones sobre el tema «la lectura»»?",
+    "¿Qué experiencia tienes con «Compare dos opiniones sobre el tema «la lectura»»?"
+  ],
+  "es:speaking:a2g29": [
+    "Cuéntame más sobre «Algunas personas dicen que el tema «la cultura» es muy importante».",
+    "¿Qué te gusta y qué no de «Algunas personas dicen que el tema «la cultura» es muy importante»?",
+    "¿Qué experiencia tienes con «Algunas personas dicen que el tema «la cultura» es muy importante»?"
+  ],
+  "es:speaking:a2g30": [
+    "Cuéntame más sobre «Cuente una historia sobre el tema «las fiestas»».",
+    "¿Qué te gusta y qué no de «Cuente una historia sobre el tema «las fiestas»»?",
+    "¿Qué experiencia tienes con «Cuente una historia sobre el tema «las fiestas»»?"
+  ],
+  "es:speaking:a2g31": [
+    "Cuéntame más sobre «Quiere convencer a alguien sobre el tema «la comida»».",
+    "¿Qué te gusta y qué no de «Quiere convencer a alguien sobre el tema «la comida»»?",
+    "¿Qué experiencia tienes con «Quiere convencer a alguien sobre el tema «la comida»»?"
+  ],
+  "es:speaking:a2g32": [
+    "Cuéntame más sobre «Tiene un problema sobre el tema «la cocina»».",
+    "¿Qué te gusta y qué no de «Tiene un problema sobre el tema «la cocina»»?",
+    "¿Qué experiencia tienes con «Tiene un problema sobre el tema «la cocina»»?"
+  ],
+  "es:speaking:a2g33": [
+    "Cuéntame más sobre «Haga tres preguntas sobre el tema «la ropa»».",
+    "¿Qué te gusta y qué no de «Haga tres preguntas sobre el tema «la ropa»»?",
+    "¿Qué experiencia tienes con «Haga tres preguntas sobre el tema «la ropa»»?"
+  ],
+  "es:speaking:a2g34": [
+    "Cuéntame más sobre «Planee algo sobre el tema «las compras»».",
+    "¿Qué te gusta y qué no de «Planee algo sobre el tema «las compras»»?",
+    "¿Qué experiencia tienes con «Planee algo sobre el tema «las compras»»?"
+  ],
+  "es:speaking:a2g35": [
+    "Cuéntame más sobre «Presente su opinión sobre el tema «el tiempo libre»».",
+    "¿Qué te gusta y qué no de «Presente su opinión sobre el tema «el tiempo libre»»?",
+    "¿Qué experiencia tienes con «Presente su opinión sobre el tema «el tiempo libre»»?"
+  ],
+  "es:speaking:a2g36": [
+    "Cuéntame más sobre «Diga tres problemas sobre el tema «el ejercicio»».",
+    "¿Qué te gusta y qué no de «Diga tres problemas sobre el tema «el ejercicio»»?",
+    "¿Qué experiencia tienes con «Diga tres problemas sobre el tema «el ejercicio»»?"
+  ],
+  "es:speaking:a2g37": [
+    "Cuéntame más sobre «Dé cinco ideas sobre el tema «el sueño»».",
+    "¿Qué te gusta y qué no de «Dé cinco ideas sobre el tema «el sueño»»?",
+    "¿Qué experiencia tienes con «Dé cinco ideas sobre el tema «el sueño»»?"
+  ],
+  "es:speaking:a2g38": [
+    "Cuéntame más sobre «¿Cuáles son las razones más importantes sobre el tema «el estrés»».",
+    "¿Qué te gusta y qué no de «¿Cuáles son las razones más importantes sobre el tema «el estrés»»?",
+    "¿Qué experiencia tienes con «¿Cuáles son las razones más importantes sobre el tema «el estrés»»?"
+  ],
+  "es:speaking:a2g39": [
+    "Cuéntame más sobre «Describa su experiencia sobre el tema «la amistad»».",
+    "¿Qué te gusta y qué no de «Describa su experiencia sobre el tema «la amistad»»?",
+    "¿Qué experiencia tienes con «Describa su experiencia sobre el tema «la amistad»»?"
+  ],
+  "es:speaking:a2g40": [
+    "Cuéntame más sobre «Compare dos opiniones sobre el tema «el barrio»».",
+    "¿Qué te gusta y qué no de «Compare dos opiniones sobre el tema «el barrio»»?",
+    "¿Qué experiencia tienes con «Compare dos opiniones sobre el tema «el barrio»»?"
+  ],
+  "es:speaking:a2g41": [
+    "Cuéntame más sobre «Algunas personas dicen que el tema «el voluntariado» es muy importante».",
+    "¿Qué te gusta y qué no de «Algunas personas dicen que el tema «el voluntariado» es muy importante»?",
+    "¿Qué experiencia tienes con «Algunas personas dicen que el tema «el voluntariado» es muy importante»?"
+  ],
+  "es:speaking:a2g42": [
+    "Cuéntame más sobre «Cuente una historia sobre el tema «la política»».",
+    "¿Qué te gusta y qué no de «Cuente una historia sobre el tema «la política»»?",
+    "¿Qué experiencia tienes con «Cuente una historia sobre el tema «la política»»?"
+  ],
+  "es:speaking:a2g43": [
+    "Cuéntame más sobre «Quiere convencer a alguien sobre el tema «la educación»».",
+    "¿Qué te gusta y qué no de «Quiere convencer a alguien sobre el tema «la educación»»?",
+    "¿Qué experiencia tienes con «Quiere convencer a alguien sobre el tema «la educación»»?"
+  ]
+}

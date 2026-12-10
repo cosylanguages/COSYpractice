@@ -1,0 +1,502 @@
+{
+  "es:writing:wx1": [
+    "¿Qué escribes sobre «Rellena una ficha de inscripción a un curso de español: nombre, apellidos, nacionalidad, edad, dirección y lengua materna»?",
+    "¿Qué detalle añades sobre «Rellena una ficha de inscripción a un curso de español: nombre, apellidos, nacionalidad, edad, dirección y lengua materna»?",
+    "¿Cómo terminas tu texto sobre «Rellena una ficha de inscripción a un curso de español: nombre, apellidos, nacionalidad, edad, dirección y lengua materna»?"
+  ],
+  "es:writing:wx2": [
+    "¿Qué escribes sobre «Escribe un mensaje a tu vecino: te vas el fin de semana, pídele que riegue las plantas y dile dónde está la llave»?",
+    "¿Qué detalle añades sobre «Escribe un mensaje a tu vecino: te vas el fin de semana, pídele que riegue las plantas y dile dónde está la llave»?",
+    "¿Cómo terminas tu texto sobre «Escribe un mensaje a tu vecino: te vas el fin de semana, pídele que riegue las plantas y dile dónde está la llave»?"
+  ],
+  "es:writing:wx3": [
+    "¿Qué escribes sobre «Estás de vacaciones»?",
+    "¿Qué detalle añades sobre «Estás de vacaciones»?",
+    "¿Cómo terminas tu texto sobre «Estás de vacaciones»?"
+  ],
+  "es:writing:wx4": [
+    "¿Qué escribes sobre «Preséntate en cinco frases: tu nombre, tu edad, tu trabajo o estudios, tu ciudad y lo que te gusta hacer»?",
+    "¿Qué detalle añades sobre «Preséntate en cinco frases: tu nombre, tu edad, tu trabajo o estudios, tu ciudad y lo que te gusta hacer»?",
+    "¿Cómo terminas tu texto sobre «Preséntate en cinco frases: tu nombre, tu edad, tu trabajo o estudios, tu ciudad y lo que te gusta hacer»?"
+  ],
+  "es:writing:wx5": [
+    "¿Qué escribes sobre «Escribe una invitación para tu cumpleaños: el día, la hora, el lugar y lo que tus amigos deben traer»?",
+    "¿Qué detalle añades sobre «Escribe una invitación para tu cumpleaños: el día, la hora, el lugar y lo que tus amigos deben traer»?",
+    "¿Cómo terminas tu texto sobre «Escribe una invitación para tu cumpleaños: el día, la hora, el lugar y lo que tus amigos deben traer»?"
+  ],
+  "es:writing:wx6": [
+    "¿Qué escribes sobre «Describe a tu familia en cinco frases: quiénes son, dónde están y qué están haciendo»?",
+    "¿Qué detalle añades sobre «Describe a tu familia en cinco frases: quiénes son, dónde están y qué están haciendo»?",
+    "¿Cómo terminas tu texto sobre «Describe a tu familia en cinco frases: quiénes son, dónde están y qué están haciendo»?"
+  ],
+  "es:writing:wgx1": [
+    "¿Qué escribes sobre «Describe tu habitación en cinco frases: qué hay, dónde están las cosas y qué te gusta más»?",
+    "¿Qué detalle añades sobre «Describe tu habitación en cinco frases: qué hay, dónde están las cosas y qué te gusta más»?",
+    "¿Cómo terminas tu texto sobre «Describe tu habitación en cinco frases: qué hay, dónde están las cosas y qué te gusta más»?"
+  ],
+  "es:writing:wgx2": [
+    "¿Qué escribes sobre «Escribe un mensaje a un amigo proponiendo veros esta tarde»?",
+    "¿Qué detalle añades sobre «Escribe un mensaje a un amigo proponiendo veros esta tarde»?",
+    "¿Cómo terminas tu texto sobre «Escribe un mensaje a un amigo proponiendo veros esta tarde»?"
+  ],
+  "es:writing:wgx3": [
+    "¿Qué escribes sobre «Escribe tres frases sobre hoy: qué has hecho, qué has comido y cómo te sientes»?",
+    "¿Qué detalle añades sobre «Escribe tres frases sobre hoy: qué has hecho, qué has comido y cómo te sientes»?",
+    "¿Cómo terminas tu texto sobre «Escribe tres frases sobre hoy: qué has hecho, qué has comido y cómo te sientes»?"
+  ],
+  "es:writing:wgx4": [
+    "¿Qué escribes sobre «Escribe cuatro instrucciones cortas para preparar un té»?",
+    "¿Qué detalle añades sobre «Escribe cuatro instrucciones cortas para preparar un té»?",
+    "¿Cómo terminas tu texto sobre «Escribe cuatro instrucciones cortas para preparar un té»?"
+  ],
+  "es:writing:a1g1": [
+    "¿Qué escribes sobre «Describa su experiencia sobre el tema «la salud»»?",
+    "¿Qué detalle añades sobre «Describa su experiencia sobre el tema «la salud»»?",
+    "¿Cómo terminas tu texto sobre «Describa su experiencia sobre el tema «la salud»»?"
+  ],
+  "es:writing:a1g2": [
+    "¿Qué escribes sobre «Cuente una historia corta sobre el tema «la alimentación»»?",
+    "¿Qué detalle añades sobre «Cuente una historia corta sobre el tema «la alimentación»»?",
+    "¿Cómo terminas tu texto sobre «Cuente una historia corta sobre el tema «la alimentación»»?"
+  ],
+  "es:writing:a1g3": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «el deporte» para su clase»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «el deporte» para su clase»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «el deporte» para su clase»?"
+  ],
+  "es:writing:a1g4": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «la familia»»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «la familia»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «la familia»»?"
+  ],
+  "es:writing:a1g5": [
+    "¿Qué escribes sobre «Explique brevemente el tema «los amigos»»?",
+    "¿Qué detalle añades sobre «Explique brevemente el tema «los amigos»»?",
+    "¿Cómo terminas tu texto sobre «Explique brevemente el tema «los amigos»»?"
+  ],
+  "es:writing:a1g6": [
+    "¿Qué escribes sobre «Escriba tres pasos sencillos sobre el tema «el trabajo»»?",
+    "¿Qué detalle añades sobre «Escriba tres pasos sencillos sobre el tema «el trabajo»»?",
+    "¿Cómo terminas tu texto sobre «Escriba tres pasos sencillos sobre el tema «el trabajo»»?"
+  ],
+  "es:writing:a1g7": [
+    "¿Qué escribes sobre «Resuma brevemente lo que sabe sobre el tema «la escuela»»?",
+    "¿Qué detalle añades sobre «Resuma brevemente lo que sabe sobre el tema «la escuela»»?",
+    "¿Cómo terminas tu texto sobre «Resuma brevemente lo que sabe sobre el tema «la escuela»»?"
+  ],
+  "es:writing:a1g8": [
+    "¿Qué escribes sobre «Escriba una opinión corta sobre el tema «la formación»»?",
+    "¿Qué detalle añades sobre «Escriba una opinión corta sobre el tema «la formación»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una opinión corta sobre el tema «la formación»»?"
+  ],
+  "es:writing:a1g9": [
+    "¿Qué escribes sobre «Escriba un mensaje a un amigo sobre el tema «los estudios»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje a un amigo sobre el tema «los estudios»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje a un amigo sobre el tema «los estudios»»?"
+  ],
+  "es:writing:a1g10": [
+    "¿Qué escribes sobre «Escriba un mensaje formal corto sobre el tema «el dinero»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje formal corto sobre el tema «el dinero»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje formal corto sobre el tema «el dinero»»?"
+  ],
+  "es:writing:a1g11": [
+    "¿Qué escribes sobre «Escriba una escena corta sobre el tema «la vivienda»»?",
+    "¿Qué detalle añades sobre «Escriba una escena corta sobre el tema «la vivienda»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una escena corta sobre el tema «la vivienda»»?"
+  ],
+  "es:writing:a1g12": [
+    "¿Qué escribes sobre «Escriba una entrada de diario sobre el tema «la ciudad»»?",
+    "¿Qué detalle añades sobre «Escriba una entrada de diario sobre el tema «la ciudad»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una entrada de diario sobre el tema «la ciudad»»?"
+  ],
+  "es:writing:a1g13": [
+    "¿Qué escribes sobre «Describa su experiencia sobre el tema «el pueblo»»?",
+    "¿Qué detalle añades sobre «Describa su experiencia sobre el tema «el pueblo»»?",
+    "¿Cómo terminas tu texto sobre «Describa su experiencia sobre el tema «el pueblo»»?"
+  ],
+  "es:writing:a1g14": [
+    "¿Qué escribes sobre «Cuente una historia corta sobre el tema «el medio ambiente»»?",
+    "¿Qué detalle añades sobre «Cuente una historia corta sobre el tema «el medio ambiente»»?",
+    "¿Cómo terminas tu texto sobre «Cuente una historia corta sobre el tema «el medio ambiente»»?"
+  ],
+  "es:writing:a1g15": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «el tiempo» para su clase»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «el tiempo» para su clase»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «el tiempo» para su clase»?"
+  ],
+  "es:writing:a1g16": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «el clima»»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «el clima»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «el clima»»?"
+  ],
+  "es:writing:a1g17": [
+    "¿Qué escribes sobre «Explique brevemente el tema «los viajes»»?",
+    "¿Qué detalle añades sobre «Explique brevemente el tema «los viajes»»?",
+    "¿Cómo terminas tu texto sobre «Explique brevemente el tema «los viajes»»?"
+  ],
+  "es:writing:a1g18": [
+    "¿Qué escribes sobre «Escriba tres pasos sencillos sobre el tema «las vacaciones»»?",
+    "¿Qué detalle añades sobre «Escriba tres pasos sencillos sobre el tema «las vacaciones»»?",
+    "¿Cómo terminas tu texto sobre «Escriba tres pasos sencillos sobre el tema «las vacaciones»»?"
+  ],
+  "es:writing:a1g19": [
+    "¿Qué escribes sobre «Resuma brevemente lo que sabe sobre el tema «el hotel»»?",
+    "¿Qué detalle añades sobre «Resuma brevemente lo que sabe sobre el tema «el hotel»»?",
+    "¿Cómo terminas tu texto sobre «Resuma brevemente lo que sabe sobre el tema «el hotel»»?"
+  ],
+  "es:writing:a1g20": [
+    "¿Qué escribes sobre «Escriba una opinión corta sobre el tema «el transporte»»?",
+    "¿Qué detalle añades sobre «Escriba una opinión corta sobre el tema «el transporte»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una opinión corta sobre el tema «el transporte»»?"
+  ],
+  "es:writing:a1g21": [
+    "¿Qué escribes sobre «Escriba un mensaje a un amigo sobre el tema «la tecnología»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje a un amigo sobre el tema «la tecnología»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje a un amigo sobre el tema «la tecnología»»?"
+  ],
+  "es:writing:a1g22": [
+    "¿Qué escribes sobre «Escriba un mensaje formal corto sobre el tema «internet»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje formal corto sobre el tema «internet»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje formal corto sobre el tema «internet»»?"
+  ],
+  "es:writing:a1g23": [
+    "¿Qué escribes sobre «Escriba una escena corta sobre el tema «las redes sociales»»?",
+    "¿Qué detalle añades sobre «Escriba una escena corta sobre el tema «las redes sociales»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una escena corta sobre el tema «las redes sociales»»?"
+  ],
+  "es:writing:a1g24": [
+    "¿Qué escribes sobre «Escriba una entrada de diario sobre el tema «el móvil»»?",
+    "¿Qué detalle añades sobre «Escriba una entrada de diario sobre el tema «el móvil»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una entrada de diario sobre el tema «el móvil»»?"
+  ],
+  "es:writing:a1g25": [
+    "¿Qué escribes sobre «Describa su experiencia sobre el tema «la música»»?",
+    "¿Qué detalle añades sobre «Describa su experiencia sobre el tema «la música»»?",
+    "¿Cómo terminas tu texto sobre «Describa su experiencia sobre el tema «la música»»?"
+  ],
+  "es:writing:a1g26": [
+    "¿Qué escribes sobre «Cuente una historia corta sobre el tema «el cine»»?",
+    "¿Qué detalle añades sobre «Cuente una historia corta sobre el tema «el cine»»?",
+    "¿Cómo terminas tu texto sobre «Cuente una historia corta sobre el tema «el cine»»?"
+  ],
+  "es:writing:a1g27": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «la televisión» para su clase»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «la televisión» para su clase»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «la televisión» para su clase»?"
+  ],
+  "es:writing:a1g28": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «la lectura»»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «la lectura»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «la lectura»»?"
+  ],
+  "es:writing:a1g29": [
+    "¿Qué escribes sobre «Explique brevemente el tema «la cultura»»?",
+    "¿Qué detalle añades sobre «Explique brevemente el tema «la cultura»»?",
+    "¿Cómo terminas tu texto sobre «Explique brevemente el tema «la cultura»»?"
+  ],
+  "es:writing:a1g30": [
+    "¿Qué escribes sobre «Escriba tres pasos sencillos sobre el tema «las fiestas»»?",
+    "¿Qué detalle añades sobre «Escriba tres pasos sencillos sobre el tema «las fiestas»»?",
+    "¿Cómo terminas tu texto sobre «Escriba tres pasos sencillos sobre el tema «las fiestas»»?"
+  ],
+  "es:writing:a1g31": [
+    "¿Qué escribes sobre «Resuma brevemente lo que sabe sobre el tema «la comida»»?",
+    "¿Qué detalle añades sobre «Resuma brevemente lo que sabe sobre el tema «la comida»»?",
+    "¿Cómo terminas tu texto sobre «Resuma brevemente lo que sabe sobre el tema «la comida»»?"
+  ],
+  "es:writing:a1g32": [
+    "¿Qué escribes sobre «Escriba una opinión corta sobre el tema «la cocina»»?",
+    "¿Qué detalle añades sobre «Escriba una opinión corta sobre el tema «la cocina»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una opinión corta sobre el tema «la cocina»»?"
+  ],
+  "es:writing:a1g33": [
+    "¿Qué escribes sobre «Escriba un mensaje a un amigo sobre el tema «la ropa»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje a un amigo sobre el tema «la ropa»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje a un amigo sobre el tema «la ropa»»?"
+  ],
+  "es:writing:a1g34": [
+    "¿Qué escribes sobre «Escriba un mensaje formal corto sobre el tema «las compras»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje formal corto sobre el tema «las compras»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje formal corto sobre el tema «las compras»»?"
+  ],
+  "es:writing:a1g35": [
+    "¿Qué escribes sobre «Escriba una escena corta sobre el tema «el tiempo libre»»?",
+    "¿Qué detalle añades sobre «Escriba una escena corta sobre el tema «el tiempo libre»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una escena corta sobre el tema «el tiempo libre»»?"
+  ],
+  "es:writing:a1g36": [
+    "¿Qué escribes sobre «Escriba una entrada de diario sobre el tema «el ejercicio»»?",
+    "¿Qué detalle añades sobre «Escriba una entrada de diario sobre el tema «el ejercicio»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una entrada de diario sobre el tema «el ejercicio»»?"
+  ],
+  "es:writing:a1g37": [
+    "¿Qué escribes sobre «Describa su experiencia sobre el tema «el sueño»»?",
+    "¿Qué detalle añades sobre «Describa su experiencia sobre el tema «el sueño»»?",
+    "¿Cómo terminas tu texto sobre «Describa su experiencia sobre el tema «el sueño»»?"
+  ],
+  "es:writing:a1g38": [
+    "¿Qué escribes sobre «Cuente una historia corta sobre el tema «el estrés»»?",
+    "¿Qué detalle añades sobre «Cuente una historia corta sobre el tema «el estrés»»?",
+    "¿Cómo terminas tu texto sobre «Cuente una historia corta sobre el tema «el estrés»»?"
+  ],
+  "es:writing:a1g39": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «la amistad» para su clase»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «la amistad» para su clase»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «la amistad» para su clase»?"
+  ],
+  "es:writing:a1g40": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «el barrio»»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «el barrio»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «el barrio»»?"
+  ],
+  "es:writing:a1g41": [
+    "¿Qué escribes sobre «Explique brevemente el tema «el voluntariado»»?",
+    "¿Qué detalle añades sobre «Explique brevemente el tema «el voluntariado»»?",
+    "¿Cómo terminas tu texto sobre «Explique brevemente el tema «el voluntariado»»?"
+  ],
+  "es:writing:a1g42": [
+    "¿Qué escribes sobre «Escriba tres pasos sencillos sobre el tema «la política»»?",
+    "¿Qué detalle añades sobre «Escriba tres pasos sencillos sobre el tema «la política»»?",
+    "¿Cómo terminas tu texto sobre «Escriba tres pasos sencillos sobre el tema «la política»»?"
+  ],
+  "es:writing:a1g43": [
+    "¿Qué escribes sobre «Resuma brevemente lo que sabe sobre el tema «la educación»»?",
+    "¿Qué detalle añades sobre «Resuma brevemente lo que sabe sobre el tema «la educación»»?",
+    "¿Cómo terminas tu texto sobre «Resuma brevemente lo que sabe sobre el tema «la educación»»?"
+  ],
+  "es:writing:a1g44": [
+    "¿Qué escribes sobre «Escriba una opinión corta sobre el tema «la lengua»»?",
+    "¿Qué detalle añades sobre «Escriba una opinión corta sobre el tema «la lengua»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una opinión corta sobre el tema «la lengua»»?"
+  ],
+  "es:writing:a1g45": [
+    "¿Qué escribes sobre «Escriba un mensaje a un amigo sobre el tema «la migración»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje a un amigo sobre el tema «la migración»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje a un amigo sobre el tema «la migración»»?"
+  ],
+  "es:writing:a1g46": [
+    "¿Qué escribes sobre «Escriba un mensaje formal corto sobre el tema «la diversidad»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje formal corto sobre el tema «la diversidad»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje formal corto sobre el tema «la diversidad»»?"
+  ],
+  "es:writing:a1g47": [
+    "¿Qué escribes sobre «Escriba una escena corta sobre el tema «la tradición»»?",
+    "¿Qué detalle añades sobre «Escriba una escena corta sobre el tema «la tradición»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una escena corta sobre el tema «la tradición»»?"
+  ],
+  "es:writing:a1g48": [
+    "¿Qué escribes sobre «Escriba una entrada de diario sobre el tema «el equilibrio vida-trabajo»»?",
+    "¿Qué detalle añades sobre «Escriba una entrada de diario sobre el tema «el equilibrio vida-trabajo»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una entrada de diario sobre el tema «el equilibrio vida-trabajo»»?"
+  ],
+  "es:writing:a1g49": [
+    "¿Qué escribes sobre «Describa su experiencia sobre el tema «el futuro»»?",
+    "¿Qué detalle añades sobre «Describa su experiencia sobre el tema «el futuro»»?",
+    "¿Cómo terminas tu texto sobre «Describa su experiencia sobre el tema «el futuro»»?"
+  ],
+  "es:writing:a1g50": [
+    "¿Qué escribes sobre «Cuente una historia corta sobre el tema «la felicidad»»?",
+    "¿Qué detalle añades sobre «Cuente una historia corta sobre el tema «la felicidad»»?",
+    "¿Cómo terminas tu texto sobre «Cuente una historia corta sobre el tema «la felicidad»»?"
+  ],
+  "es:writing:a1g51": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «la salud» para su clase»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «la salud» para su clase»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «la salud» para su clase»?"
+  ],
+  "es:writing:a1g52": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «la alimentación»»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «la alimentación»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «la alimentación»»?"
+  ],
+  "es:writing:a1g53": [
+    "¿Qué escribes sobre «Explique brevemente el tema «el deporte»»?",
+    "¿Qué detalle añades sobre «Explique brevemente el tema «el deporte»»?",
+    "¿Cómo terminas tu texto sobre «Explique brevemente el tema «el deporte»»?"
+  ],
+  "es:writing:a1g54": [
+    "¿Qué escribes sobre «Escriba tres pasos sencillos sobre el tema «la familia»»?",
+    "¿Qué detalle añades sobre «Escriba tres pasos sencillos sobre el tema «la familia»»?",
+    "¿Cómo terminas tu texto sobre «Escriba tres pasos sencillos sobre el tema «la familia»»?"
+  ],
+  "es:writing:a1g55": [
+    "¿Qué escribes sobre «Resuma brevemente lo que sabe sobre el tema «los amigos»»?",
+    "¿Qué detalle añades sobre «Resuma brevemente lo que sabe sobre el tema «los amigos»»?",
+    "¿Cómo terminas tu texto sobre «Resuma brevemente lo que sabe sobre el tema «los amigos»»?"
+  ],
+  "es:writing:a1g56": [
+    "¿Qué escribes sobre «Escriba una opinión corta sobre el tema «el trabajo»»?",
+    "¿Qué detalle añades sobre «Escriba una opinión corta sobre el tema «el trabajo»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una opinión corta sobre el tema «el trabajo»»?"
+  ],
+  "es:writing:a1g57": [
+    "¿Qué escribes sobre «Escriba un mensaje a un amigo sobre el tema «la escuela»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje a un amigo sobre el tema «la escuela»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje a un amigo sobre el tema «la escuela»»?"
+  ],
+  "es:writing:a1g58": [
+    "¿Qué escribes sobre «Escriba un mensaje formal corto sobre el tema «la formación»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje formal corto sobre el tema «la formación»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje formal corto sobre el tema «la formación»»?"
+  ],
+  "es:writing:a1g59": [
+    "¿Qué escribes sobre «Escriba una escena corta sobre el tema «los estudios»»?",
+    "¿Qué detalle añades sobre «Escriba una escena corta sobre el tema «los estudios»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una escena corta sobre el tema «los estudios»»?"
+  ],
+  "es:writing:a1g60": [
+    "¿Qué escribes sobre «Escriba una entrada de diario sobre el tema «el dinero»»?",
+    "¿Qué detalle añades sobre «Escriba una entrada de diario sobre el tema «el dinero»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una entrada de diario sobre el tema «el dinero»»?"
+  ],
+  "es:writing:a1g61": [
+    "¿Qué escribes sobre «Describa su experiencia sobre el tema «la vivienda»»?",
+    "¿Qué detalle añades sobre «Describa su experiencia sobre el tema «la vivienda»»?",
+    "¿Cómo terminas tu texto sobre «Describa su experiencia sobre el tema «la vivienda»»?"
+  ],
+  "es:writing:a1g62": [
+    "¿Qué escribes sobre «Cuente una historia corta sobre el tema «la ciudad»»?",
+    "¿Qué detalle añades sobre «Cuente una historia corta sobre el tema «la ciudad»»?",
+    "¿Cómo terminas tu texto sobre «Cuente una historia corta sobre el tema «la ciudad»»?"
+  ],
+  "es:writing:a1g63": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «el pueblo» para su clase»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «el pueblo» para su clase»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «el pueblo» para su clase»?"
+  ],
+  "es:writing:a1g64": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «el medio ambiente»»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «el medio ambiente»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «el medio ambiente»»?"
+  ],
+  "es:writing:a1g65": [
+    "¿Qué escribes sobre «Explique brevemente el tema «el tiempo»»?",
+    "¿Qué detalle añades sobre «Explique brevemente el tema «el tiempo»»?",
+    "¿Cómo terminas tu texto sobre «Explique brevemente el tema «el tiempo»»?"
+  ],
+  "es:writing:a1g66": [
+    "¿Qué escribes sobre «Escriba tres pasos sencillos sobre el tema «el clima»»?",
+    "¿Qué detalle añades sobre «Escriba tres pasos sencillos sobre el tema «el clima»»?",
+    "¿Cómo terminas tu texto sobre «Escriba tres pasos sencillos sobre el tema «el clima»»?"
+  ],
+  "es:writing:a1g67": [
+    "¿Qué escribes sobre «Resuma brevemente lo que sabe sobre el tema «los viajes»»?",
+    "¿Qué detalle añades sobre «Resuma brevemente lo que sabe sobre el tema «los viajes»»?",
+    "¿Cómo terminas tu texto sobre «Resuma brevemente lo que sabe sobre el tema «los viajes»»?"
+  ],
+  "es:writing:a1g68": [
+    "¿Qué escribes sobre «Escriba una opinión corta sobre el tema «las vacaciones»»?",
+    "¿Qué detalle añades sobre «Escriba una opinión corta sobre el tema «las vacaciones»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una opinión corta sobre el tema «las vacaciones»»?"
+  ],
+  "es:writing:a1g69": [
+    "¿Qué escribes sobre «Escriba un mensaje a un amigo sobre el tema «el hotel»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje a un amigo sobre el tema «el hotel»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje a un amigo sobre el tema «el hotel»»?"
+  ],
+  "es:writing:a1g70": [
+    "¿Qué escribes sobre «Escriba un mensaje formal corto sobre el tema «el transporte»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje formal corto sobre el tema «el transporte»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje formal corto sobre el tema «el transporte»»?"
+  ],
+  "es:writing:a1g71": [
+    "¿Qué escribes sobre «Escriba una escena corta sobre el tema «la tecnología»»?",
+    "¿Qué detalle añades sobre «Escriba una escena corta sobre el tema «la tecnología»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una escena corta sobre el tema «la tecnología»»?"
+  ],
+  "es:writing:a1g72": [
+    "¿Qué escribes sobre «Escriba una entrada de diario sobre el tema «internet»»?",
+    "¿Qué detalle añades sobre «Escriba una entrada de diario sobre el tema «internet»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una entrada de diario sobre el tema «internet»»?"
+  ],
+  "es:writing:a1g73": [
+    "¿Qué escribes sobre «Describa su experiencia sobre el tema «las redes sociales»»?",
+    "¿Qué detalle añades sobre «Describa su experiencia sobre el tema «las redes sociales»»?",
+    "¿Cómo terminas tu texto sobre «Describa su experiencia sobre el tema «las redes sociales»»?"
+  ],
+  "es:writing:a1g74": [
+    "¿Qué escribes sobre «Cuente una historia corta sobre el tema «el móvil»»?",
+    "¿Qué detalle añades sobre «Cuente una historia corta sobre el tema «el móvil»»?",
+    "¿Cómo terminas tu texto sobre «Cuente una historia corta sobre el tema «el móvil»»?"
+  ],
+  "es:writing:a1g75": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «la música» para su clase»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «la música» para su clase»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «la música» para su clase»?"
+  ],
+  "es:writing:a1g76": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «el cine»»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «el cine»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «el cine»»?"
+  ],
+  "es:writing:a1g77": [
+    "¿Qué escribes sobre «Explique brevemente el tema «la televisión»»?",
+    "¿Qué detalle añades sobre «Explique brevemente el tema «la televisión»»?",
+    "¿Cómo terminas tu texto sobre «Explique brevemente el tema «la televisión»»?"
+  ],
+  "es:writing:a1g78": [
+    "¿Qué escribes sobre «Escriba tres pasos sencillos sobre el tema «la lectura»»?",
+    "¿Qué detalle añades sobre «Escriba tres pasos sencillos sobre el tema «la lectura»»?",
+    "¿Cómo terminas tu texto sobre «Escriba tres pasos sencillos sobre el tema «la lectura»»?"
+  ],
+  "es:writing:a1g79": [
+    "¿Qué escribes sobre «Resuma brevemente lo que sabe sobre el tema «la cultura»»?",
+    "¿Qué detalle añades sobre «Resuma brevemente lo que sabe sobre el tema «la cultura»»?",
+    "¿Cómo terminas tu texto sobre «Resuma brevemente lo que sabe sobre el tema «la cultura»»?"
+  ],
+  "es:writing:a1g80": [
+    "¿Qué escribes sobre «Escriba una opinión corta sobre el tema «las fiestas»»?",
+    "¿Qué detalle añades sobre «Escriba una opinión corta sobre el tema «las fiestas»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una opinión corta sobre el tema «las fiestas»»?"
+  ],
+  "es:writing:a1g81": [
+    "¿Qué escribes sobre «Escriba un mensaje a un amigo sobre el tema «la comida»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje a un amigo sobre el tema «la comida»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje a un amigo sobre el tema «la comida»»?"
+  ],
+  "es:writing:a1g82": [
+    "¿Qué escribes sobre «Escriba un mensaje formal corto sobre el tema «la cocina»»?",
+    "¿Qué detalle añades sobre «Escriba un mensaje formal corto sobre el tema «la cocina»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un mensaje formal corto sobre el tema «la cocina»»?"
+  ],
+  "es:writing:a1g83": [
+    "¿Qué escribes sobre «Escriba una escena corta sobre el tema «la ropa»»?",
+    "¿Qué detalle añades sobre «Escriba una escena corta sobre el tema «la ropa»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una escena corta sobre el tema «la ropa»»?"
+  ],
+  "es:writing:a1g84": [
+    "¿Qué escribes sobre «Escriba una entrada de diario sobre el tema «las compras»»?",
+    "¿Qué detalle añades sobre «Escriba una entrada de diario sobre el tema «las compras»»?",
+    "¿Cómo terminas tu texto sobre «Escriba una entrada de diario sobre el tema «las compras»»?"
+  ],
+  "es:writing:a1g85": [
+    "¿Qué escribes sobre «Describa su experiencia sobre el tema «el tiempo libre»»?",
+    "¿Qué detalle añades sobre «Describa su experiencia sobre el tema «el tiempo libre»»?",
+    "¿Cómo terminas tu texto sobre «Describa su experiencia sobre el tema «el tiempo libre»»?"
+  ],
+  "es:writing:a1g86": [
+    "¿Qué escribes sobre «Cuente una historia corta sobre el tema «el ejercicio»»?",
+    "¿Qué detalle añades sobre «Cuente una historia corta sobre el tema «el ejercicio»»?",
+    "¿Cómo terminas tu texto sobre «Cuente una historia corta sobre el tema «el ejercicio»»?"
+  ],
+  "es:writing:a1g87": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «el sueño» para su clase»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «el sueño» para su clase»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «el sueño» para su clase»?"
+  ],
+  "es:writing:a1g88": [
+    "¿Qué escribes sobre «Escriba un texto corto sobre el tema «el estrés»»?",
+    "¿Qué detalle añades sobre «Escriba un texto corto sobre el tema «el estrés»»?",
+    "¿Cómo terminas tu texto sobre «Escriba un texto corto sobre el tema «el estrés»»?"
+  ],
+  "es:writing:a1g89": [
+    "¿Qué escribes sobre «Explique brevemente el tema «la amistad»»?",
+    "¿Qué detalle añades sobre «Explique brevemente el tema «la amistad»»?",
+    "¿Cómo terminas tu texto sobre «Explique brevemente el tema «la amistad»»?"
+  ],
+  "es:writing:a1g90": [
+    "¿Qué escribes sobre «Escriba tres pasos sencillos sobre el tema «el barrio»»?",
+    "¿Qué detalle añades sobre «Escriba tres pasos sencillos sobre el tema «el barrio»»?",
+    "¿Cómo terminas tu texto sobre «Escriba tres pasos sencillos sobre el tema «el barrio»»?"
+  ]
+}

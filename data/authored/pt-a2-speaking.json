@@ -1,0 +1,502 @@
+{
+  "pt:speaking:c9": [
+    "Conta-me mais sobre «Descreva o seu bairro: o que há perto da sua casa e do que gosta nesse lugar no exame».",
+    "Do que gostas e do que não gostas em «Descreva o seu bairro: o que há perto da sua casa e do que gosta nesse lugar no exame»?",
+    "Que experiência tens com «Descreva o seu bairro: o que há perto da sua casa e do que gosta nesse lugar no exame»?"
+  ],
+  "pt:speaking:c10": [
+    "Conta-me mais sobre «O que fez no fim de semana passado no exame».",
+    "Do que gostas e do que não gostas em «O que fez no fim de semana passado no exame»?",
+    "Que experiência tens com «O que fez no fim de semana passado no exame»?"
+  ],
+  "pt:speaking:c11": [
+    "Conta-me mais sobre «Descreve um dia memorável das tuas últimas férias: quem estava, onde foi e o que acontecia no exame».",
+    "Do que gostas e do que não gostas em «Descreve um dia memorável das tuas últimas férias: quem estava, onde foi e o que acontecia no exame»?",
+    "Que experiência tens com «Descreve um dia memorável das tuas últimas férias: quem estava, onde foi e o que acontecia no exame»?"
+  ],
+  "pt:speaking:c12": [
+    "Conta-me mais sobre «Quer devolver uma camisa que é pequena no exame».",
+    "Do que gostas e do que não gostas em «Quer devolver uma camisa que é pequena no exame»?",
+    "Que experiência tens com «Quer devolver uma camisa que é pequena no exame»?"
+  ],
+  "pt:speaking:c13": [
+    "Conta-me mais sobre «Prefere cozinhar em casa ou comer fora no exame».",
+    "Do que gostas e do que não gostas em «Prefere cozinhar em casa ou comer fora no exame»?",
+    "Que experiência tens com «Prefere cozinhar em casa ou comer fora no exame»?"
+  ],
+  "pt:speaking:c14": [
+    "Conta-me mais sobre «Quais são os seus planos para o próximo verão no exame».",
+    "Do que gostas e do que não gostas em «Quais são os seus planos para o próximo verão no exame»?",
+    "Que experiência tens com «Quais são os seus planos para o próximo verão no exame»?"
+  ],
+  "pt:speaking:c15": [
+    "Conta-me mais sobre «Como vai para o trabalho ou para os seus estudos no exame».",
+    "Do que gostas e do que não gostas em «Como vai para o trabalho ou para os seus estudos no exame»?",
+    "Que experiência tens com «Como vai para o trabalho ou para os seus estudos no exame»?"
+  ],
+  "pt:speaking:c16": [
+    "Conta-me mais sobre «Conte a última saída com amigos: onde foram e o que fizeram no exame».",
+    "Do que gostas e do que não gostas em «Conte a última saída com amigos: onde foram e o que fizeram no exame»?",
+    "Que experiência tens com «Conte a última saída com amigos: onde foram e o que fizeram no exame»?"
+  ],
+  "pt:speaking:g4": [
+    "Conta-me mais sobre «Escolha uma foto no seu telemóvel e conte a sua história».",
+    "Do que gostas e do que não gostas em «Escolha uma foto no seu telemóvel e conte a sua história»?",
+    "Que experiência tens com «Escolha uma foto no seu telemóvel e conte a sua história»?"
+  ],
+  "pt:speaking:g5": [
+    "Conta-me mais sobre «Planeie uma pequena festa com um amigo».",
+    "Do que gostas e do que não gostas em «Planeie uma pequena festa com um amigo»?",
+    "Que experiência tens com «Planeie uma pequena festa com um amigo»?"
+  ],
+  "pt:speaking:g6": [
+    "Conta-me mais sobre «Perdeu a sua mala no autocarro».",
+    "Do que gostas e do que não gostas em «Perdeu a sua mala no autocarro»?",
+    "Que experiência tens com «Perdeu a sua mala no autocarro»?"
+  ],
+  "pt:speaking:p4": [
+    "Conta-me mais sobre «Explique como chegar da sua casa à estação de comboios mais próxima: que ruas apanhar, que transporte usar e quanto tempo demora no exame».",
+    "Do que gostas e do que não gostas em «Explique como chegar da sua casa à estação de comboios mais próxima: que ruas apanhar, que transporte usar e quanto tempo demora no exame»?",
+    "Que experiência tens com «Explique como chegar da sua casa à estação de comboios mais próxima: que ruas apanhar, que transporte usar e quanto tempo demora no exame»?"
+  ],
+  "pt:speaking:gx2": [
+    "Conta-me mais sobre «Pense numa pessoa que conhece bem».",
+    "Do que gostas e do que não gostas em «Pense numa pessoa que conhece bem»?",
+    "Que experiência tens com «Pense numa pessoa que conhece bem»?"
+  ],
+  "pt:speaking:g16": [
+    "Conta-me mais sobre «Pense em duas lojas perto de casa».",
+    "Do que gostas e do que não gostas em «Pense em duas lojas perto de casa»?",
+    "Que experiência tens com «Pense em duas lojas perto de casa»?"
+  ],
+  "pt:speaking:g17": [
+    "Conta-me mais sobre «Planeie um sábado livre com um amigo».",
+    "Do que gostas e do que não gostas em «Planeie um sábado livre com um amigo»?",
+    "Que experiência tens com «Planeie um sábado livre com um amigo»?"
+  ],
+  "pt:speaking:c37": [
+    "Conta-me mais sobre «Conte uma experiência recente de que gostou: onde foi, com quem e o que aconteceu no exame».",
+    "Do que gostas e do que não gostas em «Conte uma experiência recente de que gostou: onde foi, com quem e o que aconteceu no exame»?",
+    "Que experiência tens com «Conte uma experiência recente de que gostou: onde foi, com quem e o que aconteceu no exame»?"
+  ],
+  "pt:speaking:c41": [
+    "Conta-me mais sobre «Fala-me do último filme que viste no exame».",
+    "Do que gostas e do que não gostas em «Fala-me do último filme que viste no exame»?",
+    "Que experiência tens com «Fala-me do último filme que viste no exame»?"
+  ],
+  "pt:speaking:c42": [
+    "Conta-me mais sobre «Estás a organizar um passeio com um amigo no exame».",
+    "Do que gostas e do que não gostas em «Estás a organizar um passeio com um amigo no exame»?",
+    "Que experiência tens com «Estás a organizar um passeio com um amigo no exame»?"
+  ],
+  "pt:speaking:c43": [
+    "Conta-me mais sobre «Descreve um lugar da tua cidade que os turistas deviam ver no exame».",
+    "Do que gostas e do que não gostas em «Descreve um lugar da tua cidade que os turistas deviam ver no exame»?",
+    "Que experiência tens com «Descreve um lugar da tua cidade que os turistas deviam ver no exame»?"
+  ],
+  "pt:speaking:g19": [
+    "Conta-me mais sobre «Descreve a tua loja preferida».",
+    "Do que gostas e do que não gostas em «Descreve a tua loja preferida»?",
+    "Que experiência tens com «Descreve a tua loja preferida»?"
+  ],
+  "pt:speaking:a2e1": [
+    "Conta-me mais sobre «Apresente-se e fale sobre o tema «a saúde» no exame».",
+    "Do que gostas e do que não gostas em «Apresente-se e fale sobre o tema «a saúde» no exame»?",
+    "Que experiência tens com «Apresente-se e fale sobre o tema «a saúde» no exame»?"
+  ],
+  "pt:speaking:a2e2": [
+    "Conta-me mais sobre «Descreva uma experiência sobre o tema «a alimentação» no exame».",
+    "Do que gostas e do que não gostas em «Descreva uma experiência sobre o tema «a alimentação» no exame»?",
+    "Que experiência tens com «Descreva uma experiência sobre o tema «a alimentação» no exame»?"
+  ],
+  "pt:speaking:a2e3": [
+    "Conta-me mais sobre «O que pensa sobre o tema «o desporto» no exame».",
+    "Do que gostas e do que não gostas em «O que pensa sobre o tema «o desporto» no exame»?",
+    "Que experiência tens com «O que pensa sobre o tema «o desporto» no exame»?"
+  ],
+  "pt:speaking:a2e4": [
+    "Conta-me mais sobre «Faça uma proposta sobre o tema «a família» no exame».",
+    "Do que gostas e do que não gostas em «Faça uma proposta sobre o tema «a família» no exame»?",
+    "Que experiência tens com «Faça uma proposta sobre o tema «a família» no exame»?"
+  ],
+  "pt:speaking:a2e5": [
+    "Conta-me mais sobre «Apresente-se e fale sobre o tema «os amigos» no exame».",
+    "Do que gostas e do que não gostas em «Apresente-se e fale sobre o tema «os amigos» no exame»?",
+    "Que experiência tens com «Apresente-se e fale sobre o tema «os amigos» no exame»?"
+  ],
+  "pt:speaking:a2e6": [
+    "Conta-me mais sobre «Descreva uma experiência sobre o tema «o trabalho» no exame».",
+    "Do que gostas e do que não gostas em «Descreva uma experiência sobre o tema «o trabalho» no exame»?",
+    "Que experiência tens com «Descreva uma experiência sobre o tema «o trabalho» no exame»?"
+  ],
+  "pt:speaking:a2e7": [
+    "Conta-me mais sobre «O que pensa sobre o tema «a escola» no exame».",
+    "Do que gostas e do que não gostas em «O que pensa sobre o tema «a escola» no exame»?",
+    "Que experiência tens com «O que pensa sobre o tema «a escola» no exame»?"
+  ],
+  "pt:speaking:a2e8": [
+    "Conta-me mais sobre «Faça uma proposta sobre o tema «a formação» no exame».",
+    "Do que gostas e do que não gostas em «Faça uma proposta sobre o tema «a formação» no exame»?",
+    "Que experiência tens com «Faça uma proposta sobre o tema «a formação» no exame»?"
+  ],
+  "pt:speaking:a2e9": [
+    "Conta-me mais sobre «Apresente-se e fale sobre o tema «os estudos» no exame».",
+    "Do que gostas e do que não gostas em «Apresente-se e fale sobre o tema «os estudos» no exame»?",
+    "Que experiência tens com «Apresente-se e fale sobre o tema «os estudos» no exame»?"
+  ],
+  "pt:speaking:a2e10": [
+    "Conta-me mais sobre «Descreva uma experiência sobre o tema «o dinheiro» no exame».",
+    "Do que gostas e do que não gostas em «Descreva uma experiência sobre o tema «o dinheiro» no exame»?",
+    "Que experiência tens com «Descreva uma experiência sobre o tema «o dinheiro» no exame»?"
+  ],
+  "pt:speaking:a2e11": [
+    "Conta-me mais sobre «O que pensa sobre o tema «a habitação» no exame».",
+    "Do que gostas e do que não gostas em «O que pensa sobre o tema «a habitação» no exame»?",
+    "Que experiência tens com «O que pensa sobre o tema «a habitação» no exame»?"
+  ],
+  "pt:speaking:a2e12": [
+    "Conta-me mais sobre «Faça uma proposta sobre o tema «a cidade» no exame».",
+    "Do que gostas e do que não gostas em «Faça uma proposta sobre o tema «a cidade» no exame»?",
+    "Que experiência tens com «Faça uma proposta sobre o tema «a cidade» no exame»?"
+  ],
+  "pt:speaking:a2e13": [
+    "Conta-me mais sobre «Apresente-se e fale sobre o tema «a aldeia» no exame».",
+    "Do que gostas e do que não gostas em «Apresente-se e fale sobre o tema «a aldeia» no exame»?",
+    "Que experiência tens com «Apresente-se e fale sobre o tema «a aldeia» no exame»?"
+  ],
+  "pt:speaking:a2e14": [
+    "Conta-me mais sobre «Descreva uma experiência sobre o tema «o ambiente» no exame».",
+    "Do que gostas e do que não gostas em «Descreva uma experiência sobre o tema «o ambiente» no exame»?",
+    "Que experiência tens com «Descreva uma experiência sobre o tema «o ambiente» no exame»?"
+  ],
+  "pt:speaking:a2e15": [
+    "Conta-me mais sobre «O que pensa sobre o tema «o tempo» no exame».",
+    "Do que gostas e do que não gostas em «O que pensa sobre o tema «o tempo» no exame»?",
+    "Que experiência tens com «O que pensa sobre o tema «o tempo» no exame»?"
+  ],
+  "pt:speaking:a2e16": [
+    "Conta-me mais sobre «Faça uma proposta sobre o tema «o clima» no exame».",
+    "Do que gostas e do que não gostas em «Faça uma proposta sobre o tema «o clima» no exame»?",
+    "Que experiência tens com «Faça uma proposta sobre o tema «o clima» no exame»?"
+  ],
+  "pt:speaking:a2e17": [
+    "Conta-me mais sobre «Apresente-se e fale sobre o tema «as viagens» no exame».",
+    "Do que gostas e do que não gostas em «Apresente-se e fale sobre o tema «as viagens» no exame»?",
+    "Que experiência tens com «Apresente-se e fale sobre o tema «as viagens» no exame»?"
+  ],
+  "pt:speaking:a2e18": [
+    "Conta-me mais sobre «Descreva uma experiência sobre o tema «as férias» no exame».",
+    "Do que gostas e do que não gostas em «Descreva uma experiência sobre o tema «as férias» no exame»?",
+    "Que experiência tens com «Descreva uma experiência sobre o tema «as férias» no exame»?"
+  ],
+  "pt:speaking:a2e19": [
+    "Conta-me mais sobre «O que pensa sobre o tema «o hotel» no exame».",
+    "Do que gostas e do que não gostas em «O que pensa sobre o tema «o hotel» no exame»?",
+    "Que experiência tens com «O que pensa sobre o tema «o hotel» no exame»?"
+  ],
+  "pt:speaking:a2e20": [
+    "Conta-me mais sobre «Faça uma proposta sobre o tema «os transportes» no exame».",
+    "Do que gostas e do que não gostas em «Faça uma proposta sobre o tema «os transportes» no exame»?",
+    "Que experiência tens com «Faça uma proposta sobre o tema «os transportes» no exame»?"
+  ],
+  "pt:speaking:a2e21": [
+    "Conta-me mais sobre «Apresente-se e fale sobre o tema «a tecnologia» no exame».",
+    "Do que gostas e do que não gostas em «Apresente-se e fale sobre o tema «a tecnologia» no exame»?",
+    "Que experiência tens com «Apresente-se e fale sobre o tema «a tecnologia» no exame»?"
+  ],
+  "pt:speaking:a2e22": [
+    "Conta-me mais sobre «Descreva uma experiência sobre o tema «a internet» no exame».",
+    "Do que gostas e do que não gostas em «Descreva uma experiência sobre o tema «a internet» no exame»?",
+    "Que experiência tens com «Descreva uma experiência sobre o tema «a internet» no exame»?"
+  ],
+  "pt:speaking:a2e23": [
+    "Conta-me mais sobre «O que pensa sobre o tema «as redes sociais» no exame».",
+    "Do que gostas e do que não gostas em «O que pensa sobre o tema «as redes sociais» no exame»?",
+    "Que experiência tens com «O que pensa sobre o tema «as redes sociais» no exame»?"
+  ],
+  "pt:speaking:a2e24": [
+    "Conta-me mais sobre «Faça uma proposta sobre o tema «o telemóvel» no exame».",
+    "Do que gostas e do que não gostas em «Faça uma proposta sobre o tema «o telemóvel» no exame»?",
+    "Que experiência tens com «Faça uma proposta sobre o tema «o telemóvel» no exame»?"
+  ],
+  "pt:speaking:a2e25": [
+    "Conta-me mais sobre «Apresente-se e fale sobre o tema «a música» no exame».",
+    "Do que gostas e do que não gostas em «Apresente-se e fale sobre o tema «a música» no exame»?",
+    "Que experiência tens com «Apresente-se e fale sobre o tema «a música» no exame»?"
+  ],
+  "pt:speaking:a2e26": [
+    "Conta-me mais sobre «Descreva uma experiência sobre o tema «o cinema» no exame».",
+    "Do que gostas e do que não gostas em «Descreva uma experiência sobre o tema «o cinema» no exame»?",
+    "Que experiência tens com «Descreva uma experiência sobre o tema «o cinema» no exame»?"
+  ],
+  "pt:speaking:a2e27": [
+    "Conta-me mais sobre «O que pensa sobre o tema «a televisão» no exame».",
+    "Do que gostas e do que não gostas em «O que pensa sobre o tema «a televisão» no exame»?",
+    "Que experiência tens com «O que pensa sobre o tema «a televisão» no exame»?"
+  ],
+  "pt:speaking:a2e28": [
+    "Conta-me mais sobre «Faça uma proposta sobre o tema «a leitura» no exame».",
+    "Do que gostas e do que não gostas em «Faça uma proposta sobre o tema «a leitura» no exame»?",
+    "Que experiência tens com «Faça uma proposta sobre o tema «a leitura» no exame»?"
+  ],
+  "pt:speaking:a2e29": [
+    "Conta-me mais sobre «Apresente-se e fale sobre o tema «a cultura» no exame».",
+    "Do que gostas e do que não gostas em «Apresente-se e fale sobre o tema «a cultura» no exame»?",
+    "Que experiência tens com «Apresente-se e fale sobre o tema «a cultura» no exame»?"
+  ],
+  "pt:speaking:a2e30": [
+    "Conta-me mais sobre «Descreva uma experiência sobre o tema «as festas» no exame».",
+    "Do que gostas e do que não gostas em «Descreva uma experiência sobre o tema «as festas» no exame»?",
+    "Que experiência tens com «Descreva uma experiência sobre o tema «as festas» no exame»?"
+  ],
+  "pt:speaking:a2e31": [
+    "Conta-me mais sobre «O que pensa sobre o tema «a comida» no exame».",
+    "Do que gostas e do que não gostas em «O que pensa sobre o tema «a comida» no exame»?",
+    "Que experiência tens com «O que pensa sobre o tema «a comida» no exame»?"
+  ],
+  "pt:speaking:a2e32": [
+    "Conta-me mais sobre «Faça uma proposta sobre o tema «a cozinha» no exame».",
+    "Do que gostas e do que não gostas em «Faça uma proposta sobre o tema «a cozinha» no exame»?",
+    "Que experiência tens com «Faça uma proposta sobre o tema «a cozinha» no exame»?"
+  ],
+  "pt:speaking:a2e33": [
+    "Conta-me mais sobre «Apresente-se e fale sobre o tema «a roupa» no exame».",
+    "Do que gostas e do que não gostas em «Apresente-se e fale sobre o tema «a roupa» no exame»?",
+    "Que experiência tens com «Apresente-se e fale sobre o tema «a roupa» no exame»?"
+  ],
+  "pt:speaking:a2e34": [
+    "Conta-me mais sobre «Descreva uma experiência sobre o tema «as compras» no exame».",
+    "Do que gostas e do que não gostas em «Descreva uma experiência sobre o tema «as compras» no exame»?",
+    "Que experiência tens com «Descreva uma experiência sobre o tema «as compras» no exame»?"
+  ],
+  "pt:speaking:a2e35": [
+    "Conta-me mais sobre «O que pensa sobre o tema «o tempo livre» no exame».",
+    "Do que gostas e do que não gostas em «O que pensa sobre o tema «o tempo livre» no exame»?",
+    "Que experiência tens com «O que pensa sobre o tema «o tempo livre» no exame»?"
+  ],
+  "pt:speaking:a2e36": [
+    "Conta-me mais sobre «Faça uma proposta sobre o tema «o exercício» no exame».",
+    "Do que gostas e do que não gostas em «Faça uma proposta sobre o tema «o exercício» no exame»?",
+    "Que experiência tens com «Faça uma proposta sobre o tema «o exercício» no exame»?"
+  ],
+  "pt:speaking:a2e37": [
+    "Conta-me mais sobre «Apresente-se e fale sobre o tema «o sono» no exame».",
+    "Do que gostas e do que não gostas em «Apresente-se e fale sobre o tema «o sono» no exame»?",
+    "Que experiência tens com «Apresente-se e fale sobre o tema «o sono» no exame»?"
+  ],
+  "pt:speaking:a2g1": [
+    "Conta-me mais sobre «Dê cinco ideias sobre o tema «a saúde»».",
+    "Do que gostas e do que não gostas em «Dê cinco ideias sobre o tema «a saúde»»?",
+    "Que experiência tens com «Dê cinco ideias sobre o tema «a saúde»»?"
+  ],
+  "pt:speaking:a2g2": [
+    "Conta-me mais sobre «Quais são as razões mais importantes sobre o tema «a alimentação»».",
+    "Do que gostas e do que não gostas em «Quais são as razões mais importantes sobre o tema «a alimentação»»?",
+    "Que experiência tens com «Quais são as razões mais importantes sobre o tema «a alimentação»»?"
+  ],
+  "pt:speaking:a2g3": [
+    "Conta-me mais sobre «Descreva a sua experiência sobre o tema «o desporto»».",
+    "Do que gostas e do que não gostas em «Descreva a sua experiência sobre o tema «o desporto»»?",
+    "Que experiência tens com «Descreva a sua experiência sobre o tema «o desporto»»?"
+  ],
+  "pt:speaking:a2g4": [
+    "Conta-me mais sobre «Compare duas opiniões sobre o tema «a família»».",
+    "Do que gostas e do que não gostas em «Compare duas opiniões sobre o tema «a família»»?",
+    "Que experiência tens com «Compare duas opiniões sobre o tema «a família»»?"
+  ],
+  "pt:speaking:a2g5": [
+    "Conta-me mais sobre «Algumas pessoas dizem que o tema «os amigos» é muito importante».",
+    "Do que gostas e do que não gostas em «Algumas pessoas dizem que o tema «os amigos» é muito importante»?",
+    "Que experiência tens com «Algumas pessoas dizem que o tema «os amigos» é muito importante»?"
+  ],
+  "pt:speaking:a2g6": [
+    "Conta-me mais sobre «Conte uma história sobre o tema «o trabalho»».",
+    "Do que gostas e do que não gostas em «Conte uma história sobre o tema «o trabalho»»?",
+    "Que experiência tens com «Conte uma história sobre o tema «o trabalho»»?"
+  ],
+  "pt:speaking:a2g7": [
+    "Conta-me mais sobre «Quer convencer alguém sobre o tema «a escola»».",
+    "Do que gostas e do que não gostas em «Quer convencer alguém sobre o tema «a escola»»?",
+    "Que experiência tens com «Quer convencer alguém sobre o tema «a escola»»?"
+  ],
+  "pt:speaking:a2g8": [
+    "Conta-me mais sobre «Tem um problema sobre o tema «a formação»».",
+    "Do que gostas e do que não gostas em «Tem um problema sobre o tema «a formação»»?",
+    "Que experiência tens com «Tem um problema sobre o tema «a formação»»?"
+  ],
+  "pt:speaking:a2g9": [
+    "Conta-me mais sobre «Faça três perguntas sobre o tema «os estudos»».",
+    "Do que gostas e do que não gostas em «Faça três perguntas sobre o tema «os estudos»»?",
+    "Que experiência tens com «Faça três perguntas sobre o tema «os estudos»»?"
+  ],
+  "pt:speaking:a2g10": [
+    "Conta-me mais sobre «Planeie algo sobre o tema «o dinheiro»».",
+    "Do que gostas e do que não gostas em «Planeie algo sobre o tema «o dinheiro»»?",
+    "Que experiência tens com «Planeie algo sobre o tema «o dinheiro»»?"
+  ],
+  "pt:speaking:a2g11": [
+    "Conta-me mais sobre «Apresente a sua opinião sobre o tema «a habitação»».",
+    "Do que gostas e do que não gostas em «Apresente a sua opinião sobre o tema «a habitação»»?",
+    "Que experiência tens com «Apresente a sua opinião sobre o tema «a habitação»»?"
+  ],
+  "pt:speaking:a2g12": [
+    "Conta-me mais sobre «Diga três problemas sobre o tema «a cidade»».",
+    "Do que gostas e do que não gostas em «Diga três problemas sobre o tema «a cidade»»?",
+    "Que experiência tens com «Diga três problemas sobre o tema «a cidade»»?"
+  ],
+  "pt:speaking:a2g13": [
+    "Conta-me mais sobre «Dê cinco ideias sobre o tema «a aldeia»».",
+    "Do que gostas e do que não gostas em «Dê cinco ideias sobre o tema «a aldeia»»?",
+    "Que experiência tens com «Dê cinco ideias sobre o tema «a aldeia»»?"
+  ],
+  "pt:speaking:a2g14": [
+    "Conta-me mais sobre «Quais são as razões mais importantes sobre o tema «o ambiente»».",
+    "Do que gostas e do que não gostas em «Quais são as razões mais importantes sobre o tema «o ambiente»»?",
+    "Que experiência tens com «Quais são as razões mais importantes sobre o tema «o ambiente»»?"
+  ],
+  "pt:speaking:a2g15": [
+    "Conta-me mais sobre «Descreva a sua experiência sobre o tema «o tempo»».",
+    "Do que gostas e do que não gostas em «Descreva a sua experiência sobre o tema «o tempo»»?",
+    "Que experiência tens com «Descreva a sua experiência sobre o tema «o tempo»»?"
+  ],
+  "pt:speaking:a2g16": [
+    "Conta-me mais sobre «Compare duas opiniões sobre o tema «o clima»».",
+    "Do que gostas e do que não gostas em «Compare duas opiniões sobre o tema «o clima»»?",
+    "Que experiência tens com «Compare duas opiniões sobre o tema «o clima»»?"
+  ],
+  "pt:speaking:a2g17": [
+    "Conta-me mais sobre «Algumas pessoas dizem que o tema «as viagens» é muito importante».",
+    "Do que gostas e do que não gostas em «Algumas pessoas dizem que o tema «as viagens» é muito importante»?",
+    "Que experiência tens com «Algumas pessoas dizem que o tema «as viagens» é muito importante»?"
+  ],
+  "pt:speaking:a2g18": [
+    "Conta-me mais sobre «Conte uma história sobre o tema «as férias»».",
+    "Do que gostas e do que não gostas em «Conte uma história sobre o tema «as férias»»?",
+    "Que experiência tens com «Conte uma história sobre o tema «as férias»»?"
+  ],
+  "pt:speaking:a2g19": [
+    "Conta-me mais sobre «Quer convencer alguém sobre o tema «o hotel»».",
+    "Do que gostas e do que não gostas em «Quer convencer alguém sobre o tema «o hotel»»?",
+    "Que experiência tens com «Quer convencer alguém sobre o tema «o hotel»»?"
+  ],
+  "pt:speaking:a2g20": [
+    "Conta-me mais sobre «Tem um problema sobre o tema «os transportes»».",
+    "Do que gostas e do que não gostas em «Tem um problema sobre o tema «os transportes»»?",
+    "Que experiência tens com «Tem um problema sobre o tema «os transportes»»?"
+  ],
+  "pt:speaking:a2g21": [
+    "Conta-me mais sobre «Faça três perguntas sobre o tema «a tecnologia»».",
+    "Do que gostas e do que não gostas em «Faça três perguntas sobre o tema «a tecnologia»»?",
+    "Que experiência tens com «Faça três perguntas sobre o tema «a tecnologia»»?"
+  ],
+  "pt:speaking:a2g22": [
+    "Conta-me mais sobre «Planeie algo sobre o tema «a internet»».",
+    "Do que gostas e do que não gostas em «Planeie algo sobre o tema «a internet»»?",
+    "Que experiência tens com «Planeie algo sobre o tema «a internet»»?"
+  ],
+  "pt:speaking:a2g23": [
+    "Conta-me mais sobre «Apresente a sua opinião sobre o tema «as redes sociais»».",
+    "Do que gostas e do que não gostas em «Apresente a sua opinião sobre o tema «as redes sociais»»?",
+    "Que experiência tens com «Apresente a sua opinião sobre o tema «as redes sociais»»?"
+  ],
+  "pt:speaking:a2g24": [
+    "Conta-me mais sobre «Diga três problemas sobre o tema «o telemóvel»».",
+    "Do que gostas e do que não gostas em «Diga três problemas sobre o tema «o telemóvel»»?",
+    "Que experiência tens com «Diga três problemas sobre o tema «o telemóvel»»?"
+  ],
+  "pt:speaking:a2g25": [
+    "Conta-me mais sobre «Dê cinco ideias sobre o tema «a música»».",
+    "Do que gostas e do que não gostas em «Dê cinco ideias sobre o tema «a música»»?",
+    "Que experiência tens com «Dê cinco ideias sobre o tema «a música»»?"
+  ],
+  "pt:speaking:a2g26": [
+    "Conta-me mais sobre «Quais são as razões mais importantes sobre o tema «o cinema»».",
+    "Do que gostas e do que não gostas em «Quais são as razões mais importantes sobre o tema «o cinema»»?",
+    "Que experiência tens com «Quais são as razões mais importantes sobre o tema «o cinema»»?"
+  ],
+  "pt:speaking:a2g27": [
+    "Conta-me mais sobre «Descreva a sua experiência sobre o tema «a televisão»».",
+    "Do que gostas e do que não gostas em «Descreva a sua experiência sobre o tema «a televisão»»?",
+    "Que experiência tens com «Descreva a sua experiência sobre o tema «a televisão»»?"
+  ],
+  "pt:speaking:a2g28": [
+    "Conta-me mais sobre «Compare duas opiniões sobre o tema «a leitura»».",
+    "Do que gostas e do que não gostas em «Compare duas opiniões sobre o tema «a leitura»»?",
+    "Que experiência tens com «Compare duas opiniões sobre o tema «a leitura»»?"
+  ],
+  "pt:speaking:a2g29": [
+    "Conta-me mais sobre «Algumas pessoas dizem que o tema «a cultura» é muito importante».",
+    "Do que gostas e do que não gostas em «Algumas pessoas dizem que o tema «a cultura» é muito importante»?",
+    "Que experiência tens com «Algumas pessoas dizem que o tema «a cultura» é muito importante»?"
+  ],
+  "pt:speaking:a2g30": [
+    "Conta-me mais sobre «Conte uma história sobre o tema «as festas»».",
+    "Do que gostas e do que não gostas em «Conte uma história sobre o tema «as festas»»?",
+    "Que experiência tens com «Conte uma história sobre o tema «as festas»»?"
+  ],
+  "pt:speaking:a2g31": [
+    "Conta-me mais sobre «Quer convencer alguém sobre o tema «a comida»».",
+    "Do que gostas e do que não gostas em «Quer convencer alguém sobre o tema «a comida»»?",
+    "Que experiência tens com «Quer convencer alguém sobre o tema «a comida»»?"
+  ],
+  "pt:speaking:a2g32": [
+    "Conta-me mais sobre «Tem um problema sobre o tema «a cozinha»».",
+    "Do que gostas e do que não gostas em «Tem um problema sobre o tema «a cozinha»»?",
+    "Que experiência tens com «Tem um problema sobre o tema «a cozinha»»?"
+  ],
+  "pt:speaking:a2g33": [
+    "Conta-me mais sobre «Faça três perguntas sobre o tema «a roupa»».",
+    "Do que gostas e do que não gostas em «Faça três perguntas sobre o tema «a roupa»»?",
+    "Que experiência tens com «Faça três perguntas sobre o tema «a roupa»»?"
+  ],
+  "pt:speaking:a2g34": [
+    "Conta-me mais sobre «Planeie algo sobre o tema «as compras»».",
+    "Do que gostas e do que não gostas em «Planeie algo sobre o tema «as compras»»?",
+    "Que experiência tens com «Planeie algo sobre o tema «as compras»»?"
+  ],
+  "pt:speaking:a2g35": [
+    "Conta-me mais sobre «Apresente a sua opinião sobre o tema «o tempo livre»».",
+    "Do que gostas e do que não gostas em «Apresente a sua opinião sobre o tema «o tempo livre»»?",
+    "Que experiência tens com «Apresente a sua opinião sobre o tema «o tempo livre»»?"
+  ],
+  "pt:speaking:a2g36": [
+    "Conta-me mais sobre «Diga três problemas sobre o tema «o exercício»».",
+    "Do que gostas e do que não gostas em «Diga três problemas sobre o tema «o exercício»»?",
+    "Que experiência tens com «Diga três problemas sobre o tema «o exercício»»?"
+  ],
+  "pt:speaking:a2g37": [
+    "Conta-me mais sobre «Dê cinco ideias sobre o tema «o sono»».",
+    "Do que gostas e do que não gostas em «Dê cinco ideias sobre o tema «o sono»»?",
+    "Que experiência tens com «Dê cinco ideias sobre o tema «o sono»»?"
+  ],
+  "pt:speaking:a2g38": [
+    "Conta-me mais sobre «Quais são as razões mais importantes sobre o tema «o stress»».",
+    "Do que gostas e do que não gostas em «Quais são as razões mais importantes sobre o tema «o stress»»?",
+    "Que experiência tens com «Quais são as razões mais importantes sobre o tema «o stress»»?"
+  ],
+  "pt:speaking:a2g39": [
+    "Conta-me mais sobre «Descreva a sua experiência sobre o tema «a amizade»».",
+    "Do que gostas e do que não gostas em «Descreva a sua experiência sobre o tema «a amizade»»?",
+    "Que experiência tens com «Descreva a sua experiência sobre o tema «a amizade»»?"
+  ],
+  "pt:speaking:a2g40": [
+    "Conta-me mais sobre «Compare duas opiniões sobre o tema «o bairro»».",
+    "Do que gostas e do que não gostas em «Compare duas opiniões sobre o tema «o bairro»»?",
+    "Que experiência tens com «Compare duas opiniões sobre o tema «o bairro»»?"
+  ],
+  "pt:speaking:a2g41": [
+    "Conta-me mais sobre «Algumas pessoas dizem que o tema «o voluntariado» é muito importante».",
+    "Do que gostas e do que não gostas em «Algumas pessoas dizem que o tema «o voluntariado» é muito importante»?",
+    "Que experiência tens com «Algumas pessoas dizem que o tema «o voluntariado» é muito importante»?"
+  ],
+  "pt:speaking:a2g42": [
+    "Conta-me mais sobre «Conte uma história sobre o tema «a política»».",
+    "Do que gostas e do que não gostas em «Conte uma história sobre o tema «a política»»?",
+    "Que experiência tens com «Conte uma história sobre o tema «a política»»?"
+  ],
+  "pt:speaking:a2g43": [
+    "Conta-me mais sobre «Quer convencer alguém sobre o tema «a educação»».",
+    "Do que gostas e do que não gostas em «Quer convencer alguém sobre o tema «a educação»»?",
+    "Que experiência tens com «Quer convencer alguém sobre o tema «a educação»»?"
+  ]
+}

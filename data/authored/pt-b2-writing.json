@@ -1,0 +1,502 @@
+{
+  "pt:writing:wx15": [
+    "Qual é a tua tese principal sobre «Escreve à câmara municipal a propor uma horta comunitária no teu bairro na prova escrita»?",
+    "Que provas usas sobre «Escreve à câmara municipal a propor uma horta comunitária no teu bairro na prova escrita»?",
+    "Que objeção antecipas sobre «Escreve à câmara municipal a propor uma horta comunitária no teu bairro na prova escrita»?"
+  ],
+  "pt:writing:wx16": [
+    "Qual é a tua tese principal sobre «Escreve um artigo sobre o telemóvel na escola para a revista do teu liceu na prova escrita»?",
+    "Que provas usas sobre «Escreve um artigo sobre o telemóvel na escola para a revista do teu liceu na prova escrita»?",
+    "Que objeção antecipas sobre «Escreve um artigo sobre o telemóvel na escola para a revista do teu liceu na prova escrita»?"
+  ],
+  "pt:writing:wx17": [
+    "Qual é a tua tese principal sobre «Escreve um texto para o jornal local sobre a redução do horário de trabalho na prova escrita»?",
+    "Que provas usas sobre «Escreve um texto para o jornal local sobre a redução do horário de trabalho na prova escrita»?",
+    "Que objeção antecipas sobre «Escreve um texto para o jornal local sobre a redução do horário de trabalho na prova escrita»?"
+  ],
+  "pt:writing:wx18": [
+    "Qual é a tua tese principal sobre «Escreve uma carta de leitor a comentar um artigo sobre o turismo de massas na tua região na prova escrita»?",
+    "Que provas usas sobre «Escreve uma carta de leitor a comentar um artigo sobre o turismo de massas na tua região na prova escrita»?",
+    "Que objeção antecipas sobre «Escreve uma carta de leitor a comentar um artigo sobre o turismo de massas na tua região na prova escrita»?"
+  ],
+  "pt:writing:wgx10": [
+    "Qual é a tua tese principal sobre «Escreve três ideias principais sobre o sono e explica porque é que cada uma importa, em cerca de cem palavras»?",
+    "Que provas usas sobre «Escreve três ideias principais sobre o sono e explica porque é que cada uma importa, em cerca de cem palavras»?",
+    "Que objeção antecipas sobre «Escreve três ideias principais sobre o sono e explica porque é que cada uma importa, em cerca de cem palavras»?"
+  ],
+  "pt:writing:wgx12": [
+    "Qual é a tua tese principal sobre «Descreve um lugar importante para ti com detalhes sensoriais (visão, som, cheiro) e explica porque importa»?",
+    "Que provas usas sobre «Descreve um lugar importante para ti com detalhes sensoriais (visão, som, cheiro) e explica porque importa»?",
+    "Que objeção antecipas sobre «Descreve um lugar importante para ti com detalhes sensoriais (visão, som, cheiro) e explica porque importa»?"
+  ],
+  "pt:writing:wy1": [
+    "Qual é a tua tese principal sobre «Escreve uma crítica breve de um livro, filme ou jogo para uma revista local»?",
+    "Que provas usas sobre «Escreve uma crítica breve de um livro, filme ou jogo para uma revista local»?",
+    "Que objeção antecipas sobre «Escreve uma crítica breve de um livro, filme ou jogo para uma revista local»?"
+  ],
+  "pt:writing:b2e1": [
+    "Qual é a tua tese principal sobre «Escreva um artigo sobre o tema «a saúde» na prova escrita»?",
+    "Que provas usas sobre «Escreva um artigo sobre o tema «a saúde» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um artigo sobre o tema «a saúde» na prova escrita»?"
+  ],
+  "pt:writing:b2e2": [
+    "Qual é a tua tese principal sobre «Escreva uma carta formal sobre o tema «a alimentação» na prova escrita»?",
+    "Que provas usas sobre «Escreva uma carta formal sobre o tema «a alimentação» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva uma carta formal sobre o tema «a alimentação» na prova escrita»?"
+  ],
+  "pt:writing:b2e3": [
+    "Qual é a tua tese principal sobre «Escreva um relatório sobre o tema «o desporto» na prova escrita»?",
+    "Que provas usas sobre «Escreva um relatório sobre o tema «o desporto» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um relatório sobre o tema «o desporto» na prova escrita»?"
+  ],
+  "pt:writing:b2e4": [
+    "Qual é a tua tese principal sobre «Escreva um texto de opinião sobre o tema «a família» na prova escrita»?",
+    "Que provas usas sobre «Escreva um texto de opinião sobre o tema «a família» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um texto de opinião sobre o tema «a família» na prova escrita»?"
+  ],
+  "pt:writing:b2e5": [
+    "Qual é a tua tese principal sobre «Escreva um artigo sobre o tema «os amigos» na prova escrita»?",
+    "Que provas usas sobre «Escreva um artigo sobre o tema «os amigos» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um artigo sobre o tema «os amigos» na prova escrita»?"
+  ],
+  "pt:writing:b2e6": [
+    "Qual é a tua tese principal sobre «Escreva uma carta formal sobre o tema «o trabalho» na prova escrita»?",
+    "Que provas usas sobre «Escreva uma carta formal sobre o tema «o trabalho» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva uma carta formal sobre o tema «o trabalho» na prova escrita»?"
+  ],
+  "pt:writing:b2e7": [
+    "Qual é a tua tese principal sobre «Escreva um relatório sobre o tema «a escola» na prova escrita»?",
+    "Que provas usas sobre «Escreva um relatório sobre o tema «a escola» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um relatório sobre o tema «a escola» na prova escrita»?"
+  ],
+  "pt:writing:b2e8": [
+    "Qual é a tua tese principal sobre «Escreva um texto de opinião sobre o tema «a formação» na prova escrita»?",
+    "Que provas usas sobre «Escreva um texto de opinião sobre o tema «a formação» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um texto de opinião sobre o tema «a formação» na prova escrita»?"
+  ],
+  "pt:writing:b2e9": [
+    "Qual é a tua tese principal sobre «Escreva um artigo sobre o tema «os estudos» na prova escrita»?",
+    "Que provas usas sobre «Escreva um artigo sobre o tema «os estudos» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um artigo sobre o tema «os estudos» na prova escrita»?"
+  ],
+  "pt:writing:b2e10": [
+    "Qual é a tua tese principal sobre «Escreva uma carta formal sobre o tema «o dinheiro» na prova escrita»?",
+    "Que provas usas sobre «Escreva uma carta formal sobre o tema «o dinheiro» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva uma carta formal sobre o tema «o dinheiro» na prova escrita»?"
+  ],
+  "pt:writing:b2e11": [
+    "Qual é a tua tese principal sobre «Escreva um relatório sobre o tema «a habitação» na prova escrita»?",
+    "Que provas usas sobre «Escreva um relatório sobre o tema «a habitação» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um relatório sobre o tema «a habitação» na prova escrita»?"
+  ],
+  "pt:writing:b2e12": [
+    "Qual é a tua tese principal sobre «Escreva um texto de opinião sobre o tema «a cidade» na prova escrita»?",
+    "Que provas usas sobre «Escreva um texto de opinião sobre o tema «a cidade» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um texto de opinião sobre o tema «a cidade» na prova escrita»?"
+  ],
+  "pt:writing:b2e13": [
+    "Qual é a tua tese principal sobre «Escreva um artigo sobre o tema «a aldeia» na prova escrita»?",
+    "Que provas usas sobre «Escreva um artigo sobre o tema «a aldeia» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um artigo sobre o tema «a aldeia» na prova escrita»?"
+  ],
+  "pt:writing:b2e14": [
+    "Qual é a tua tese principal sobre «Escreva uma carta formal sobre o tema «o ambiente» na prova escrita»?",
+    "Que provas usas sobre «Escreva uma carta formal sobre o tema «o ambiente» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva uma carta formal sobre o tema «o ambiente» na prova escrita»?"
+  ],
+  "pt:writing:b2e15": [
+    "Qual é a tua tese principal sobre «Escreva um relatório sobre o tema «o tempo» na prova escrita»?",
+    "Que provas usas sobre «Escreva um relatório sobre o tema «o tempo» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um relatório sobre o tema «o tempo» na prova escrita»?"
+  ],
+  "pt:writing:b2e16": [
+    "Qual é a tua tese principal sobre «Escreva um texto de opinião sobre o tema «o clima» na prova escrita»?",
+    "Que provas usas sobre «Escreva um texto de opinião sobre o tema «o clima» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um texto de opinião sobre o tema «o clima» na prova escrita»?"
+  ],
+  "pt:writing:b2e17": [
+    "Qual é a tua tese principal sobre «Escreva um artigo sobre o tema «as viagens» na prova escrita»?",
+    "Que provas usas sobre «Escreva um artigo sobre o tema «as viagens» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um artigo sobre o tema «as viagens» na prova escrita»?"
+  ],
+  "pt:writing:b2e18": [
+    "Qual é a tua tese principal sobre «Escreva uma carta formal sobre o tema «as férias» na prova escrita»?",
+    "Que provas usas sobre «Escreva uma carta formal sobre o tema «as férias» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva uma carta formal sobre o tema «as férias» na prova escrita»?"
+  ],
+  "pt:writing:b2e19": [
+    "Qual é a tua tese principal sobre «Escreva um relatório sobre o tema «o hotel» na prova escrita»?",
+    "Que provas usas sobre «Escreva um relatório sobre o tema «o hotel» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um relatório sobre o tema «o hotel» na prova escrita»?"
+  ],
+  "pt:writing:b2e20": [
+    "Qual é a tua tese principal sobre «Escreva um texto de opinião sobre o tema «os transportes» na prova escrita»?",
+    "Que provas usas sobre «Escreva um texto de opinião sobre o tema «os transportes» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um texto de opinião sobre o tema «os transportes» na prova escrita»?"
+  ],
+  "pt:writing:b2e21": [
+    "Qual é a tua tese principal sobre «Escreva um artigo sobre o tema «a tecnologia» na prova escrita»?",
+    "Que provas usas sobre «Escreva um artigo sobre o tema «a tecnologia» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um artigo sobre o tema «a tecnologia» na prova escrita»?"
+  ],
+  "pt:writing:b2e22": [
+    "Qual é a tua tese principal sobre «Escreva uma carta formal sobre o tema «a internet» na prova escrita»?",
+    "Que provas usas sobre «Escreva uma carta formal sobre o tema «a internet» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva uma carta formal sobre o tema «a internet» na prova escrita»?"
+  ],
+  "pt:writing:b2e23": [
+    "Qual é a tua tese principal sobre «Escreva um relatório sobre o tema «as redes sociais» na prova escrita»?",
+    "Que provas usas sobre «Escreva um relatório sobre o tema «as redes sociais» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um relatório sobre o tema «as redes sociais» na prova escrita»?"
+  ],
+  "pt:writing:b2e24": [
+    "Qual é a tua tese principal sobre «Escreva um texto de opinião sobre o tema «o telemóvel» na prova escrita»?",
+    "Que provas usas sobre «Escreva um texto de opinião sobre o tema «o telemóvel» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um texto de opinião sobre o tema «o telemóvel» na prova escrita»?"
+  ],
+  "pt:writing:b2e25": [
+    "Qual é a tua tese principal sobre «Escreva um artigo sobre o tema «a música» na prova escrita»?",
+    "Que provas usas sobre «Escreva um artigo sobre o tema «a música» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um artigo sobre o tema «a música» na prova escrita»?"
+  ],
+  "pt:writing:b2e26": [
+    "Qual é a tua tese principal sobre «Escreva uma carta formal sobre o tema «o cinema» na prova escrita»?",
+    "Que provas usas sobre «Escreva uma carta formal sobre o tema «o cinema» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva uma carta formal sobre o tema «o cinema» na prova escrita»?"
+  ],
+  "pt:writing:b2e27": [
+    "Qual é a tua tese principal sobre «Escreva um relatório sobre o tema «a televisão» na prova escrita»?",
+    "Que provas usas sobre «Escreva um relatório sobre o tema «a televisão» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um relatório sobre o tema «a televisão» na prova escrita»?"
+  ],
+  "pt:writing:b2e28": [
+    "Qual é a tua tese principal sobre «Escreva um texto de opinião sobre o tema «a leitura» na prova escrita»?",
+    "Que provas usas sobre «Escreva um texto de opinião sobre o tema «a leitura» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um texto de opinião sobre o tema «a leitura» na prova escrita»?"
+  ],
+  "pt:writing:b2e29": [
+    "Qual é a tua tese principal sobre «Escreva um artigo sobre o tema «a cultura» na prova escrita»?",
+    "Que provas usas sobre «Escreva um artigo sobre o tema «a cultura» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um artigo sobre o tema «a cultura» na prova escrita»?"
+  ],
+  "pt:writing:b2e30": [
+    "Qual é a tua tese principal sobre «Escreva uma carta formal sobre o tema «as festas» na prova escrita»?",
+    "Que provas usas sobre «Escreva uma carta formal sobre o tema «as festas» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva uma carta formal sobre o tema «as festas» na prova escrita»?"
+  ],
+  "pt:writing:b2e31": [
+    "Qual é a tua tese principal sobre «Escreva um relatório sobre o tema «a comida» na prova escrita»?",
+    "Que provas usas sobre «Escreva um relatório sobre o tema «a comida» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um relatório sobre o tema «a comida» na prova escrita»?"
+  ],
+  "pt:writing:b2e32": [
+    "Qual é a tua tese principal sobre «Escreva um texto de opinião sobre o tema «a cozinha» na prova escrita»?",
+    "Que provas usas sobre «Escreva um texto de opinião sobre o tema «a cozinha» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um texto de opinião sobre o tema «a cozinha» na prova escrita»?"
+  ],
+  "pt:writing:b2e33": [
+    "Qual é a tua tese principal sobre «Escreva um artigo sobre o tema «a roupa» na prova escrita»?",
+    "Que provas usas sobre «Escreva um artigo sobre o tema «a roupa» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um artigo sobre o tema «a roupa» na prova escrita»?"
+  ],
+  "pt:writing:b2e34": [
+    "Qual é a tua tese principal sobre «Escreva uma carta formal sobre o tema «as compras» na prova escrita»?",
+    "Que provas usas sobre «Escreva uma carta formal sobre o tema «as compras» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva uma carta formal sobre o tema «as compras» na prova escrita»?"
+  ],
+  "pt:writing:b2e35": [
+    "Qual é a tua tese principal sobre «Escreva um relatório sobre o tema «o tempo livre» na prova escrita»?",
+    "Que provas usas sobre «Escreva um relatório sobre o tema «o tempo livre» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um relatório sobre o tema «o tempo livre» na prova escrita»?"
+  ],
+  "pt:writing:b2e36": [
+    "Qual é a tua tese principal sobre «Escreva um texto de opinião sobre o tema «o exercício» na prova escrita»?",
+    "Que provas usas sobre «Escreva um texto de opinião sobre o tema «o exercício» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um texto de opinião sobre o tema «o exercício» na prova escrita»?"
+  ],
+  "pt:writing:b2e37": [
+    "Qual é a tua tese principal sobre «Escreva um artigo sobre o tema «o sono» na prova escrita»?",
+    "Que provas usas sobre «Escreva um artigo sobre o tema «o sono» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um artigo sobre o tema «o sono» na prova escrita»?"
+  ],
+  "pt:writing:b2e38": [
+    "Qual é a tua tese principal sobre «Escreva uma carta formal sobre o tema «o stress» na prova escrita»?",
+    "Que provas usas sobre «Escreva uma carta formal sobre o tema «o stress» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva uma carta formal sobre o tema «o stress» na prova escrita»?"
+  ],
+  "pt:writing:b2e39": [
+    "Qual é a tua tese principal sobre «Escreva um relatório sobre o tema «a amizade» na prova escrita»?",
+    "Que provas usas sobre «Escreva um relatório sobre o tema «a amizade» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um relatório sobre o tema «a amizade» na prova escrita»?"
+  ],
+  "pt:writing:b2e40": [
+    "Qual é a tua tese principal sobre «Escreva um texto de opinião sobre o tema «o bairro» na prova escrita»?",
+    "Que provas usas sobre «Escreva um texto de opinião sobre o tema «o bairro» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um texto de opinião sobre o tema «o bairro» na prova escrita»?"
+  ],
+  "pt:writing:b2e41": [
+    "Qual é a tua tese principal sobre «Escreva um artigo sobre o tema «o voluntariado» na prova escrita»?",
+    "Que provas usas sobre «Escreva um artigo sobre o tema «o voluntariado» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um artigo sobre o tema «o voluntariado» na prova escrita»?"
+  ],
+  "pt:writing:b2e42": [
+    "Qual é a tua tese principal sobre «Escreva uma carta formal sobre o tema «a política» na prova escrita»?",
+    "Que provas usas sobre «Escreva uma carta formal sobre o tema «a política» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva uma carta formal sobre o tema «a política» na prova escrita»?"
+  ],
+  "pt:writing:b2e43": [
+    "Qual é a tua tese principal sobre «Escreva um relatório sobre o tema «a educação» na prova escrita»?",
+    "Que provas usas sobre «Escreva um relatório sobre o tema «a educação» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um relatório sobre o tema «a educação» na prova escrita»?"
+  ],
+  "pt:writing:b2e44": [
+    "Qual é a tua tese principal sobre «Escreva um texto de opinião sobre o tema «a língua» na prova escrita»?",
+    "Que provas usas sobre «Escreva um texto de opinião sobre o tema «a língua» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um texto de opinião sobre o tema «a língua» na prova escrita»?"
+  ],
+  "pt:writing:b2e45": [
+    "Qual é a tua tese principal sobre «Escreva um artigo sobre o tema «a migração» na prova escrita»?",
+    "Que provas usas sobre «Escreva um artigo sobre o tema «a migração» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva um artigo sobre o tema «a migração» na prova escrita»?"
+  ],
+  "pt:writing:b2e46": [
+    "Qual é a tua tese principal sobre «Escreva uma carta formal sobre o tema «a diversidade» na prova escrita»?",
+    "Que provas usas sobre «Escreva uma carta formal sobre o tema «a diversidade» na prova escrita»?",
+    "Que objeção antecipas sobre «Escreva uma carta formal sobre o tema «a diversidade» na prova escrita»?"
+  ],
+  "pt:writing:b2g1": [
+    "Qual é a tua tese principal sobre «Descreva a evolução do tema «a saúde» e explique que fatores a influenciaram»?",
+    "Que provas usas sobre «Descreva a evolução do tema «a saúde» e explique que fatores a influenciaram»?",
+    "Que objeção antecipas sobre «Descreva a evolução do tema «a saúde» e explique que fatores a influenciaram»?"
+  ],
+  "pt:writing:b2g2": [
+    "Qual é a tua tese principal sobre «Conte uma experiência sobre o tema «a alimentação» que mudou a sua atitude»?",
+    "Que provas usas sobre «Conte uma experiência sobre o tema «a alimentação» que mudou a sua atitude»?",
+    "Que objeção antecipas sobre «Conte uma experiência sobre o tema «a alimentação» que mudou a sua atitude»?"
+  ],
+  "pt:writing:b2g3": [
+    "Qual é a tua tese principal sobre «Escreva um texto analítico sobre o tema «o desporto»»?",
+    "Que provas usas sobre «Escreva um texto analítico sobre o tema «o desporto»»?",
+    "Que objeção antecipas sobre «Escreva um texto analítico sobre o tema «o desporto»»?"
+  ],
+  "pt:writing:b2g4": [
+    "Qual é a tua tese principal sobre «Escreva um texto persuasivo sobre o tema «a família»»?",
+    "Que provas usas sobre «Escreva um texto persuasivo sobre o tema «a família»»?",
+    "Que objeção antecipas sobre «Escreva um texto persuasivo sobre o tema «a família»»?"
+  ],
+  "pt:writing:b2g5": [
+    "Qual é a tua tese principal sobre «Explique os mecanismos do tema «os amigos» e as suas consequências»?",
+    "Que provas usas sobre «Explique os mecanismos do tema «os amigos» e as suas consequências»?",
+    "Que objeção antecipas sobre «Explique os mecanismos do tema «os amigos» e as suas consequências»?"
+  ],
+  "pt:writing:b2g6": [
+    "Qual é a tua tese principal sobre «Escreva um guia sobre o tema «o trabalho»»?",
+    "Que provas usas sobre «Escreva um guia sobre o tema «o trabalho»»?",
+    "Que objeção antecipas sobre «Escreva um guia sobre o tema «o trabalho»»?"
+  ],
+  "pt:writing:b2g7": [
+    "Qual é a tua tese principal sobre «Resuma um debate sobre o tema «a escola» e mostre o núcleo do conflito»?",
+    "Que provas usas sobre «Resuma um debate sobre o tema «a escola» e mostre o núcleo do conflito»?",
+    "Que objeção antecipas sobre «Resuma um debate sobre o tema «a escola» e mostre o núcleo do conflito»?"
+  ],
+  "pt:writing:b2g8": [
+    "Qual é a tua tese principal sobre «Escreva uma avaliação crítica sobre o tema «a formação»»?",
+    "Que provas usas sobre «Escreva uma avaliação crítica sobre o tema «a formação»»?",
+    "Que objeção antecipas sobre «Escreva uma avaliação crítica sobre o tema «a formação»»?"
+  ],
+  "pt:writing:b2g9": [
+    "Qual é a tua tese principal sobre «Escreva uma mensagem a um amigo sobre o tema «os estudos»»?",
+    "Que provas usas sobre «Escreva uma mensagem a um amigo sobre o tema «os estudos»»?",
+    "Que objeção antecipas sobre «Escreva uma mensagem a um amigo sobre o tema «os estudos»»?"
+  ],
+  "pt:writing:b2g10": [
+    "Qual é a tua tese principal sobre «Escreva uma mensagem formal sobre o tema «o dinheiro»»?",
+    "Que provas usas sobre «Escreva uma mensagem formal sobre o tema «o dinheiro»»?",
+    "Que objeção antecipas sobre «Escreva uma mensagem formal sobre o tema «o dinheiro»»?"
+  ],
+  "pt:writing:b2g11": [
+    "Qual é a tua tese principal sobre «Escreva uma cena sobre o tema «a habitação» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido»?",
+    "Que provas usas sobre «Escreva uma cena sobre o tema «a habitação» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido»?",
+    "Que objeção antecipas sobre «Escreva uma cena sobre o tema «a habitação» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido»?"
+  ],
+  "pt:writing:b2g12": [
+    "Qual é a tua tese principal sobre «Escreva uma entrada de diário sobre o tema «a cidade»»?",
+    "Que provas usas sobre «Escreva uma entrada de diário sobre o tema «a cidade»»?",
+    "Que objeção antecipas sobre «Escreva uma entrada de diário sobre o tema «a cidade»»?"
+  ],
+  "pt:writing:b2g13": [
+    "Qual é a tua tese principal sobre «Descreva a evolução do tema «a aldeia» e explique que fatores a influenciaram»?",
+    "Que provas usas sobre «Descreva a evolução do tema «a aldeia» e explique que fatores a influenciaram»?",
+    "Que objeção antecipas sobre «Descreva a evolução do tema «a aldeia» e explique que fatores a influenciaram»?"
+  ],
+  "pt:writing:b2g14": [
+    "Qual é a tua tese principal sobre «Conte uma experiência sobre o tema «o ambiente» que mudou a sua atitude»?",
+    "Que provas usas sobre «Conte uma experiência sobre o tema «o ambiente» que mudou a sua atitude»?",
+    "Que objeção antecipas sobre «Conte uma experiência sobre o tema «o ambiente» que mudou a sua atitude»?"
+  ],
+  "pt:writing:b2g15": [
+    "Qual é a tua tese principal sobre «Escreva um texto analítico sobre o tema «o tempo»»?",
+    "Que provas usas sobre «Escreva um texto analítico sobre o tema «o tempo»»?",
+    "Que objeção antecipas sobre «Escreva um texto analítico sobre o tema «o tempo»»?"
+  ],
+  "pt:writing:b2g16": [
+    "Qual é a tua tese principal sobre «Escreva um texto persuasivo sobre o tema «o clima»»?",
+    "Que provas usas sobre «Escreva um texto persuasivo sobre o tema «o clima»»?",
+    "Que objeção antecipas sobre «Escreva um texto persuasivo sobre o tema «o clima»»?"
+  ],
+  "pt:writing:b2g17": [
+    "Qual é a tua tese principal sobre «Explique os mecanismos do tema «as viagens» e as suas consequências»?",
+    "Que provas usas sobre «Explique os mecanismos do tema «as viagens» e as suas consequências»?",
+    "Que objeção antecipas sobre «Explique os mecanismos do tema «as viagens» e as suas consequências»?"
+  ],
+  "pt:writing:b2g18": [
+    "Qual é a tua tese principal sobre «Escreva um guia sobre o tema «as férias»»?",
+    "Que provas usas sobre «Escreva um guia sobre o tema «as férias»»?",
+    "Que objeção antecipas sobre «Escreva um guia sobre o tema «as férias»»?"
+  ],
+  "pt:writing:b2g19": [
+    "Qual é a tua tese principal sobre «Resuma um debate sobre o tema «o hotel» e mostre o núcleo do conflito»?",
+    "Que provas usas sobre «Resuma um debate sobre o tema «o hotel» e mostre o núcleo do conflito»?",
+    "Que objeção antecipas sobre «Resuma um debate sobre o tema «o hotel» e mostre o núcleo do conflito»?"
+  ],
+  "pt:writing:b2g20": [
+    "Qual é a tua tese principal sobre «Escreva uma avaliação crítica sobre o tema «os transportes»»?",
+    "Que provas usas sobre «Escreva uma avaliação crítica sobre o tema «os transportes»»?",
+    "Que objeção antecipas sobre «Escreva uma avaliação crítica sobre o tema «os transportes»»?"
+  ],
+  "pt:writing:b2g21": [
+    "Qual é a tua tese principal sobre «Escreva uma mensagem a um amigo sobre o tema «a tecnologia»»?",
+    "Que provas usas sobre «Escreva uma mensagem a um amigo sobre o tema «a tecnologia»»?",
+    "Que objeção antecipas sobre «Escreva uma mensagem a um amigo sobre o tema «a tecnologia»»?"
+  ],
+  "pt:writing:b2g22": [
+    "Qual é a tua tese principal sobre «Escreva uma mensagem formal sobre o tema «a internet»»?",
+    "Que provas usas sobre «Escreva uma mensagem formal sobre o tema «a internet»»?",
+    "Que objeção antecipas sobre «Escreva uma mensagem formal sobre o tema «a internet»»?"
+  ],
+  "pt:writing:b2g23": [
+    "Qual é a tua tese principal sobre «Escreva uma cena sobre o tema «as redes sociais» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido»?",
+    "Que provas usas sobre «Escreva uma cena sobre o tema «as redes sociais» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido»?",
+    "Que objeção antecipas sobre «Escreva uma cena sobre o tema «as redes sociais» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido»?"
+  ],
+  "pt:writing:b2g24": [
+    "Qual é a tua tese principal sobre «Escreva uma entrada de diário sobre o tema «o telemóvel»»?",
+    "Que provas usas sobre «Escreva uma entrada de diário sobre o tema «o telemóvel»»?",
+    "Que objeção antecipas sobre «Escreva uma entrada de diário sobre o tema «o telemóvel»»?"
+  ],
+  "pt:writing:b2g25": [
+    "Qual é a tua tese principal sobre «Descreva a evolução do tema «a música» e explique que fatores a influenciaram»?",
+    "Que provas usas sobre «Descreva a evolução do tema «a música» e explique que fatores a influenciaram»?",
+    "Que objeção antecipas sobre «Descreva a evolução do tema «a música» e explique que fatores a influenciaram»?"
+  ],
+  "pt:writing:b2g26": [
+    "Qual é a tua tese principal sobre «Conte uma experiência sobre o tema «o cinema» que mudou a sua atitude»?",
+    "Que provas usas sobre «Conte uma experiência sobre o tema «o cinema» que mudou a sua atitude»?",
+    "Que objeção antecipas sobre «Conte uma experiência sobre o tema «o cinema» que mudou a sua atitude»?"
+  ],
+  "pt:writing:b2g27": [
+    "Qual é a tua tese principal sobre «Escreva um texto analítico sobre o tema «a televisão»»?",
+    "Que provas usas sobre «Escreva um texto analítico sobre o tema «a televisão»»?",
+    "Que objeção antecipas sobre «Escreva um texto analítico sobre o tema «a televisão»»?"
+  ],
+  "pt:writing:b2g28": [
+    "Qual é a tua tese principal sobre «Escreva um texto persuasivo sobre o tema «a leitura»»?",
+    "Que provas usas sobre «Escreva um texto persuasivo sobre o tema «a leitura»»?",
+    "Que objeção antecipas sobre «Escreva um texto persuasivo sobre o tema «a leitura»»?"
+  ],
+  "pt:writing:b2g29": [
+    "Qual é a tua tese principal sobre «Explique os mecanismos do tema «a cultura» e as suas consequências»?",
+    "Que provas usas sobre «Explique os mecanismos do tema «a cultura» e as suas consequências»?",
+    "Que objeção antecipas sobre «Explique os mecanismos do tema «a cultura» e as suas consequências»?"
+  ],
+  "pt:writing:b2g30": [
+    "Qual é a tua tese principal sobre «Escreva um guia sobre o tema «as festas»»?",
+    "Que provas usas sobre «Escreva um guia sobre o tema «as festas»»?",
+    "Que objeção antecipas sobre «Escreva um guia sobre o tema «as festas»»?"
+  ],
+  "pt:writing:b2g31": [
+    "Qual é a tua tese principal sobre «Resuma um debate sobre o tema «a comida» e mostre o núcleo do conflito»?",
+    "Que provas usas sobre «Resuma um debate sobre o tema «a comida» e mostre o núcleo do conflito»?",
+    "Que objeção antecipas sobre «Resuma um debate sobre o tema «a comida» e mostre o núcleo do conflito»?"
+  ],
+  "pt:writing:b2g32": [
+    "Qual é a tua tese principal sobre «Escreva uma avaliação crítica sobre o tema «a cozinha»»?",
+    "Que provas usas sobre «Escreva uma avaliação crítica sobre o tema «a cozinha»»?",
+    "Que objeção antecipas sobre «Escreva uma avaliação crítica sobre o tema «a cozinha»»?"
+  ],
+  "pt:writing:b2g33": [
+    "Qual é a tua tese principal sobre «Escreva uma mensagem a um amigo sobre o tema «a roupa»»?",
+    "Que provas usas sobre «Escreva uma mensagem a um amigo sobre o tema «a roupa»»?",
+    "Que objeção antecipas sobre «Escreva uma mensagem a um amigo sobre o tema «a roupa»»?"
+  ],
+  "pt:writing:b2g34": [
+    "Qual é a tua tese principal sobre «Escreva uma mensagem formal sobre o tema «as compras»»?",
+    "Que provas usas sobre «Escreva uma mensagem formal sobre o tema «as compras»»?",
+    "Que objeção antecipas sobre «Escreva uma mensagem formal sobre o tema «as compras»»?"
+  ],
+  "pt:writing:b2g35": [
+    "Qual é a tua tese principal sobre «Escreva uma cena sobre o tema «o tempo livre» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido»?",
+    "Que provas usas sobre «Escreva uma cena sobre o tema «o tempo livre» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido»?",
+    "Que objeção antecipas sobre «Escreva uma cena sobre o tema «o tempo livre» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido»?"
+  ],
+  "pt:writing:b2g36": [
+    "Qual é a tua tese principal sobre «Escreva uma entrada de diário sobre o tema «o exercício»»?",
+    "Que provas usas sobre «Escreva uma entrada de diário sobre o tema «o exercício»»?",
+    "Que objeção antecipas sobre «Escreva uma entrada de diário sobre o tema «o exercício»»?"
+  ],
+  "pt:writing:b2g37": [
+    "Qual é a tua tese principal sobre «Descreva a evolução do tema «o sono» e explique que fatores a influenciaram»?",
+    "Que provas usas sobre «Descreva a evolução do tema «o sono» e explique que fatores a influenciaram»?",
+    "Que objeção antecipas sobre «Descreva a evolução do tema «o sono» e explique que fatores a influenciaram»?"
+  ],
+  "pt:writing:b2g38": [
+    "Qual é a tua tese principal sobre «Conte uma experiência sobre o tema «o stress» que mudou a sua atitude»?",
+    "Que provas usas sobre «Conte uma experiência sobre o tema «o stress» que mudou a sua atitude»?",
+    "Que objeção antecipas sobre «Conte uma experiência sobre o tema «o stress» que mudou a sua atitude»?"
+  ],
+  "pt:writing:b2g39": [
+    "Qual é a tua tese principal sobre «Escreva um texto analítico sobre o tema «a amizade»»?",
+    "Que provas usas sobre «Escreva um texto analítico sobre o tema «a amizade»»?",
+    "Que objeção antecipas sobre «Escreva um texto analítico sobre o tema «a amizade»»?"
+  ],
+  "pt:writing:b2g40": [
+    "Qual é a tua tese principal sobre «Escreva um texto persuasivo sobre o tema «o bairro»»?",
+    "Que provas usas sobre «Escreva um texto persuasivo sobre o tema «o bairro»»?",
+    "Que objeção antecipas sobre «Escreva um texto persuasivo sobre o tema «o bairro»»?"
+  ],
+  "pt:writing:b2g41": [
+    "Qual é a tua tese principal sobre «Explique os mecanismos do tema «o voluntariado» e as suas consequências»?",
+    "Que provas usas sobre «Explique os mecanismos do tema «o voluntariado» e as suas consequências»?",
+    "Que objeção antecipas sobre «Explique os mecanismos do tema «o voluntariado» e as suas consequências»?"
+  ],
+  "pt:writing:b2g42": [
+    "Qual é a tua tese principal sobre «Escreva um guia sobre o tema «a política»»?",
+    "Que provas usas sobre «Escreva um guia sobre o tema «a política»»?",
+    "Que objeção antecipas sobre «Escreva um guia sobre o tema «a política»»?"
+  ],
+  "pt:writing:b2g43": [
+    "Qual é a tua tese principal sobre «Resuma um debate sobre o tema «a educação» e mostre o núcleo do conflito»?",
+    "Que provas usas sobre «Resuma um debate sobre o tema «a educação» e mostre o núcleo do conflito»?",
+    "Que objeção antecipas sobre «Resuma um debate sobre o tema «a educação» e mostre o núcleo do conflito»?"
+  ],
+  "pt:writing:b2g44": [
+    "Qual é a tua tese principal sobre «Escreva uma avaliação crítica sobre o tema «a língua»»?",
+    "Que provas usas sobre «Escreva uma avaliação crítica sobre o tema «a língua»»?",
+    "Que objeção antecipas sobre «Escreva uma avaliação crítica sobre o tema «a língua»»?"
+  ],
+  "pt:writing:b2g45": [
+    "Qual é a tua tese principal sobre «Escreva uma mensagem a um amigo sobre o tema «a migração»»?",
+    "Que provas usas sobre «Escreva uma mensagem a um amigo sobre o tema «a migração»»?",
+    "Que objeção antecipas sobre «Escreva uma mensagem a um amigo sobre o tema «a migração»»?"
+  ],
+  "pt:writing:b2g46": [
+    "Qual é a tua tese principal sobre «Escreva uma mensagem formal sobre o tema «a diversidade»»?",
+    "Que provas usas sobre «Escreva uma mensagem formal sobre o tema «a diversidade»»?",
+    "Que objeção antecipas sobre «Escreva uma mensagem formal sobre o tema «a diversidade»»?"
+  ],
+  "pt:writing:b2g47": [
+    "Qual é a tua tese principal sobre «Escreva uma cena sobre o tema «a tradição» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido»?",
+    "Que provas usas sobre «Escreva uma cena sobre o tema «a tradição» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido»?",
+    "Que objeção antecipas sobre «Escreva uma cena sobre o tema «a tradição» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido»?"
+  ]
+}

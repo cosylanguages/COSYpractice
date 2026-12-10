@@ -1,0 +1,502 @@
+{
+  "de:speaking:c1": [
+    "Was sagst du zu „Stellen Sie sich vor: Ihren Namen, Ihren Wohnort, Ihren Beruf und eine Sache, die Sie gern machen“?",
+    "Welches Beispiel gibst du zu „Stellen Sie sich vor: Ihren Namen, Ihren Wohnort, Ihren Beruf und eine Sache, die Sie gern machen“?",
+    "Warum ist „Stellen Sie sich vor: Ihren Namen, Ihren Wohnort, Ihren Beruf und eine Sache, die Sie gern machen“ wichtig für dich?"
+  ],
+  "de:speaking:c2": [
+    "Was sagst du zu „Nennen Sie fünf Dinge in Ihrem Zimmer und sagen Sie, welche Farbe sie haben“?",
+    "Welches Beispiel gibst du zu „Nennen Sie fünf Dinge in Ihrem Zimmer und sagen Sie, welche Farbe sie haben“?",
+    "Warum ist „Nennen Sie fünf Dinge in Ihrem Zimmer und sagen Sie, welche Farbe sie haben“ wichtig für dich?"
+  ],
+  "de:speaking:c3": [
+    "Was sagst du zu „Erzählen Sie von Ihrer Familie: Wie viele Personen sind es, wer sind sie und was machen sie“?",
+    "Welches Beispiel gibst du zu „Erzählen Sie von Ihrer Familie: Wie viele Personen sind es, wer sind sie und was machen sie“?",
+    "Warum ist „Erzählen Sie von Ihrer Familie: Wie viele Personen sind es, wer sind sie und was machen sie“ wichtig für dich?"
+  ],
+  "de:speaking:c4": [
+    "Was sagst du zu „Was essen und trinken Sie zum Frühstück“?",
+    "Welches Beispiel gibst du zu „Was essen und trinken Sie zum Frühstück“?",
+    "Warum ist „Was essen und trinken Sie zum Frühstück“ wichtig für dich?"
+  ],
+  "de:speaking:c5": [
+    "Was sagst du zu „Wann stehen Sie auf, wann beginnen Sie zu arbeiten oder zu lernen und wann gehen Sie ins Bett“?",
+    "Welches Beispiel gibst du zu „Wann stehen Sie auf, wann beginnen Sie zu arbeiten oder zu lernen und wann gehen Sie ins Bett“?",
+    "Warum ist „Wann stehen Sie auf, wann beginnen Sie zu arbeiten oder zu lernen und wann gehen Sie ins Bett“ wichtig für dich?"
+  ],
+  "de:speaking:c6": [
+    "Was sagst du zu „Sie sind im Café“?",
+    "Welches Beispiel gibst du zu „Sie sind im Café“?",
+    "Warum ist „Sie sind im Café“ wichtig für dich?"
+  ],
+  "de:speaking:c7": [
+    "Was sagst du zu „Wie ist das Wetter heute und was tragen Sie“?",
+    "Welches Beispiel gibst du zu „Wie ist das Wetter heute und was tragen Sie“?",
+    "Warum ist „Wie ist das Wetter heute und was tragen Sie“ wichtig für dich?"
+  ],
+  "de:speaking:c8": [
+    "Was sagst du zu „Sagen Sie die Zahlen von 1 bis 10 und dann den Preis von drei Dingen, die Sie diese Woche gekauft haben“?",
+    "Welches Beispiel gibst du zu „Sagen Sie die Zahlen von 1 bis 10 und dann den Preis von drei Dingen, die Sie diese Woche gekauft haben“?",
+    "Warum ist „Sagen Sie die Zahlen von 1 bis 10 und dann den Preis von drei Dingen, die Sie diese Woche gekauft haben“ wichtig für dich?"
+  ],
+  "de:speaking:g1": [
+    "Was sagst du zu „Schauen Sie sich in dem Raum um, in dem Sie sind“?",
+    "Welches Beispiel gibst du zu „Schauen Sie sich in dem Raum um, in dem Sie sind“?",
+    "Warum ist „Schauen Sie sich in dem Raum um, in dem Sie sind“ wichtig für dich?"
+  ],
+  "de:speaking:g2": [
+    "Was sagst du zu „Beschreiben Sie Ihren Lieblingsort zu Hause“?",
+    "Welches Beispiel gibst du zu „Beschreiben Sie Ihren Lieblingsort zu Hause“?",
+    "Warum ist „Beschreiben Sie Ihren Lieblingsort zu Hause“ wichtig für dich?"
+  ],
+  "de:speaking:g3": [
+    "Was sagst du zu „Nennen Sie so viele Dinge wie möglich, die es in einer Küche gibt“?",
+    "Welches Beispiel gibst du zu „Nennen Sie so viele Dinge wie möglich, die es in einer Küche gibt“?",
+    "Warum ist „Nennen Sie so viele Dinge wie möglich, die es in einer Küche gibt“ wichtig für dich?"
+  ],
+  "de:speaking:gx1": [
+    "Was sagst du zu „Schauen Sie sich zwei Wege zur Arbeit an: den Bus und das Fahrrad“?",
+    "Welches Beispiel gibst du zu „Schauen Sie sich zwei Wege zur Arbeit an: den Bus und das Fahrrad“?",
+    "Warum ist „Schauen Sie sich zwei Wege zur Arbeit an: den Bus und das Fahrrad“ wichtig für dich?"
+  ],
+  "de:speaking:c33": [
+    "Was sagst du zu „Wo wohnen Sie“?",
+    "Welches Beispiel gibst du zu „Wo wohnen Sie“?",
+    "Warum ist „Wo wohnen Sie“ wichtig für dich?"
+  ],
+  "de:speaking:c34": [
+    "Was sagst du zu „Sie sind im Supermarkt“?",
+    "Welches Beispiel gibst du zu „Sie sind im Supermarkt“?",
+    "Warum ist „Sie sind im Supermarkt“ wichtig für dich?"
+  ],
+  "de:speaking:g15": [
+    "Was sagst du zu „Erzählen Sie von Ihrem Morgen“?",
+    "Welches Beispiel gibst du zu „Erzählen Sie von Ihrem Morgen“?",
+    "Warum ist „Erzählen Sie von Ihrem Morgen“ wichtig für dich?"
+  ],
+  "de:speaking:c37": [
+    "Was sagst du zu „Beschreib dein Zimmer: Nenne fünf Dinge und sag, wo sie stehen“?",
+    "Welches Beispiel gibst du zu „Beschreib dein Zimmer: Nenne fünf Dinge und sag, wo sie stehen“?",
+    "Warum ist „Beschreib dein Zimmer: Nenne fünf Dinge und sag, wo sie stehen“ wichtig für dich?"
+  ],
+  "de:speaking:c38": [
+    "Was sagst du zu „Erzähl mir von deinem besten Freund“?",
+    "Welches Beispiel gibst du zu „Erzähl mir von deinem besten Freund“?",
+    "Warum ist „Erzähl mir von deinem besten Freund“ wichtig für dich?"
+  ],
+  "de:speaking:c39": [
+    "Was sagst du zu „Du bist in der Apotheke“?",
+    "Welches Beispiel gibst du zu „Du bist in der Apotheke“?",
+    "Warum ist „Du bist in der Apotheke“ wichtig für dich?"
+  ],
+  "de:speaking:y0": [
+    "Was sagst du zu „Beschreib deinen Morgen“?",
+    "Welches Beispiel gibst du zu „Beschreib deinen Morgen“?",
+    "Warum ist „Beschreib deinen Morgen“ wichtig für dich?"
+  ],
+  "de:speaking:a1g1": [
+    "Was sagst du zu „Nennen Sie fünf Ideen zum Thema „die Gesundheit““?",
+    "Welches Beispiel gibst du zu „Nennen Sie fünf Ideen zum Thema „die Gesundheit““?",
+    "Warum ist „Nennen Sie fünf Ideen zum Thema „die Gesundheit““ wichtig für dich?"
+  ],
+  "de:speaking:a1g2": [
+    "Was sagst du zu „Was sind die wichtigsten Gründe zum Thema „die Ernährung““?",
+    "Welches Beispiel gibst du zu „Was sind die wichtigsten Gründe zum Thema „die Ernährung““?",
+    "Warum ist „Was sind die wichtigsten Gründe zum Thema „die Ernährung““ wichtig für dich?"
+  ],
+  "de:speaking:a1g3": [
+    "Was sagst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „der Sport““?",
+    "Welches Beispiel gibst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „der Sport““?",
+    "Warum ist „Beschreiben Sie Ihre Erfahrung zum Thema „der Sport““ wichtig für dich?"
+  ],
+  "de:speaking:a1g4": [
+    "Was sagst du zu „Vergleichen Sie zwei Beispiele zum Thema „die Familie““?",
+    "Welches Beispiel gibst du zu „Vergleichen Sie zwei Beispiele zum Thema „die Familie““?",
+    "Warum ist „Vergleichen Sie zwei Beispiele zum Thema „die Familie““ wichtig für dich?"
+  ],
+  "de:speaking:a1g5": [
+    "Was sagst du zu „Was denken Sie zum Thema „die Freunde““?",
+    "Welches Beispiel gibst du zu „Was denken Sie zum Thema „die Freunde““?",
+    "Warum ist „Was denken Sie zum Thema „die Freunde““ wichtig für dich?"
+  ],
+  "de:speaking:a1g6": [
+    "Was sagst du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Arbeit““?",
+    "Welches Beispiel gibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Arbeit““?",
+    "Warum ist „Erzählen Sie eine kurze Geschichte zum Thema „die Arbeit““ wichtig für dich?"
+  ],
+  "de:speaking:a1g7": [
+    "Was sagst du zu „Sie möchten etwas zum Thema „die Schule“ vorschlagen“?",
+    "Welches Beispiel gibst du zu „Sie möchten etwas zum Thema „die Schule“ vorschlagen“?",
+    "Warum ist „Sie möchten etwas zum Thema „die Schule“ vorschlagen“ wichtig für dich?"
+  ],
+  "de:speaking:a1g8": [
+    "Was sagst du zu „Sie haben ein Problem zum Thema „die Ausbildung““?",
+    "Welches Beispiel gibst du zu „Sie haben ein Problem zum Thema „die Ausbildung““?",
+    "Warum ist „Sie haben ein Problem zum Thema „die Ausbildung““ wichtig für dich?"
+  ],
+  "de:speaking:a1g9": [
+    "Was sagst du zu „Stellen Sie drei Fragen zum Thema „das Studium““?",
+    "Welches Beispiel gibst du zu „Stellen Sie drei Fragen zum Thema „das Studium““?",
+    "Warum ist „Stellen Sie drei Fragen zum Thema „das Studium““ wichtig für dich?"
+  ],
+  "de:speaking:a1g10": [
+    "Was sagst du zu „Planen Sie etwas zum Thema „das Geld““?",
+    "Welches Beispiel gibst du zu „Planen Sie etwas zum Thema „das Geld““?",
+    "Warum ist „Planen Sie etwas zum Thema „das Geld““ wichtig für dich?"
+  ],
+  "de:speaking:a1g11": [
+    "Was sagst du zu „Präsentieren Sie Ihre Meinung zum Thema „die Wohnung““?",
+    "Welches Beispiel gibst du zu „Präsentieren Sie Ihre Meinung zum Thema „die Wohnung““?",
+    "Warum ist „Präsentieren Sie Ihre Meinung zum Thema „die Wohnung““ wichtig für dich?"
+  ],
+  "de:speaking:a1g12": [
+    "Was sagst du zu „Nennen Sie drei Dinge zum Thema „die Stadt““?",
+    "Welches Beispiel gibst du zu „Nennen Sie drei Dinge zum Thema „die Stadt““?",
+    "Warum ist „Nennen Sie drei Dinge zum Thema „die Stadt““ wichtig für dich?"
+  ],
+  "de:speaking:a1g13": [
+    "Was sagst du zu „Nennen Sie fünf Ideen zum Thema „das Dorf““?",
+    "Welches Beispiel gibst du zu „Nennen Sie fünf Ideen zum Thema „das Dorf““?",
+    "Warum ist „Nennen Sie fünf Ideen zum Thema „das Dorf““ wichtig für dich?"
+  ],
+  "de:speaking:a1g14": [
+    "Was sagst du zu „Was sind die wichtigsten Gründe zum Thema „die Umwelt““?",
+    "Welches Beispiel gibst du zu „Was sind die wichtigsten Gründe zum Thema „die Umwelt““?",
+    "Warum ist „Was sind die wichtigsten Gründe zum Thema „die Umwelt““ wichtig für dich?"
+  ],
+  "de:speaking:a1g15": [
+    "Was sagst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „das Wetter““?",
+    "Welches Beispiel gibst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „das Wetter““?",
+    "Warum ist „Beschreiben Sie Ihre Erfahrung zum Thema „das Wetter““ wichtig für dich?"
+  ],
+  "de:speaking:a1g16": [
+    "Was sagst du zu „Vergleichen Sie zwei Beispiele zum Thema „das Klima““?",
+    "Welches Beispiel gibst du zu „Vergleichen Sie zwei Beispiele zum Thema „das Klima““?",
+    "Warum ist „Vergleichen Sie zwei Beispiele zum Thema „das Klima““ wichtig für dich?"
+  ],
+  "de:speaking:a1g17": [
+    "Was sagst du zu „Was denken Sie zum Thema „die Reise““?",
+    "Welches Beispiel gibst du zu „Was denken Sie zum Thema „die Reise““?",
+    "Warum ist „Was denken Sie zum Thema „die Reise““ wichtig für dich?"
+  ],
+  "de:speaking:a1g18": [
+    "Was sagst du zu „Erzählen Sie eine kurze Geschichte zum Thema „der Urlaub““?",
+    "Welches Beispiel gibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „der Urlaub““?",
+    "Warum ist „Erzählen Sie eine kurze Geschichte zum Thema „der Urlaub““ wichtig für dich?"
+  ],
+  "de:speaking:a1g19": [
+    "Was sagst du zu „Sie möchten etwas zum Thema „das Hotel“ vorschlagen“?",
+    "Welches Beispiel gibst du zu „Sie möchten etwas zum Thema „das Hotel“ vorschlagen“?",
+    "Warum ist „Sie möchten etwas zum Thema „das Hotel“ vorschlagen“ wichtig für dich?"
+  ],
+  "de:speaking:a1g20": [
+    "Was sagst du zu „Sie haben ein Problem zum Thema „der Verkehr““?",
+    "Welches Beispiel gibst du zu „Sie haben ein Problem zum Thema „der Verkehr““?",
+    "Warum ist „Sie haben ein Problem zum Thema „der Verkehr““ wichtig für dich?"
+  ],
+  "de:speaking:a1g21": [
+    "Was sagst du zu „Stellen Sie drei Fragen zum Thema „die Technik““?",
+    "Welches Beispiel gibst du zu „Stellen Sie drei Fragen zum Thema „die Technik““?",
+    "Warum ist „Stellen Sie drei Fragen zum Thema „die Technik““ wichtig für dich?"
+  ],
+  "de:speaking:a1g22": [
+    "Was sagst du zu „Planen Sie etwas zum Thema „das Internet““?",
+    "Welches Beispiel gibst du zu „Planen Sie etwas zum Thema „das Internet““?",
+    "Warum ist „Planen Sie etwas zum Thema „das Internet““ wichtig für dich?"
+  ],
+  "de:speaking:a1g23": [
+    "Was sagst du zu „Präsentieren Sie Ihre Meinung zum Thema „die sozialen Medien““?",
+    "Welches Beispiel gibst du zu „Präsentieren Sie Ihre Meinung zum Thema „die sozialen Medien““?",
+    "Warum ist „Präsentieren Sie Ihre Meinung zum Thema „die sozialen Medien““ wichtig für dich?"
+  ],
+  "de:speaking:a1g24": [
+    "Was sagst du zu „Nennen Sie drei Dinge zum Thema „das Handy““?",
+    "Welches Beispiel gibst du zu „Nennen Sie drei Dinge zum Thema „das Handy““?",
+    "Warum ist „Nennen Sie drei Dinge zum Thema „das Handy““ wichtig für dich?"
+  ],
+  "de:speaking:a1g25": [
+    "Was sagst du zu „Nennen Sie fünf Ideen zum Thema „die Musik““?",
+    "Welches Beispiel gibst du zu „Nennen Sie fünf Ideen zum Thema „die Musik““?",
+    "Warum ist „Nennen Sie fünf Ideen zum Thema „die Musik““ wichtig für dich?"
+  ],
+  "de:speaking:a1g26": [
+    "Was sagst du zu „Was sind die wichtigsten Gründe zum Thema „das Kino““?",
+    "Welches Beispiel gibst du zu „Was sind die wichtigsten Gründe zum Thema „das Kino““?",
+    "Warum ist „Was sind die wichtigsten Gründe zum Thema „das Kino““ wichtig für dich?"
+  ],
+  "de:speaking:a1g27": [
+    "Was sagst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „das Fernsehen““?",
+    "Welches Beispiel gibst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „das Fernsehen““?",
+    "Warum ist „Beschreiben Sie Ihre Erfahrung zum Thema „das Fernsehen““ wichtig für dich?"
+  ],
+  "de:speaking:a1g28": [
+    "Was sagst du zu „Vergleichen Sie zwei Beispiele zum Thema „das Lesen““?",
+    "Welches Beispiel gibst du zu „Vergleichen Sie zwei Beispiele zum Thema „das Lesen““?",
+    "Warum ist „Vergleichen Sie zwei Beispiele zum Thema „das Lesen““ wichtig für dich?"
+  ],
+  "de:speaking:a1g29": [
+    "Was sagst du zu „Was denken Sie zum Thema „die Kultur““?",
+    "Welches Beispiel gibst du zu „Was denken Sie zum Thema „die Kultur““?",
+    "Warum ist „Was denken Sie zum Thema „die Kultur““ wichtig für dich?"
+  ],
+  "de:speaking:a1g30": [
+    "Was sagst du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Feste““?",
+    "Welches Beispiel gibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Feste““?",
+    "Warum ist „Erzählen Sie eine kurze Geschichte zum Thema „die Feste““ wichtig für dich?"
+  ],
+  "de:speaking:a1g31": [
+    "Was sagst du zu „Sie möchten etwas zum Thema „das Essen“ vorschlagen“?",
+    "Welches Beispiel gibst du zu „Sie möchten etwas zum Thema „das Essen“ vorschlagen“?",
+    "Warum ist „Sie möchten etwas zum Thema „das Essen“ vorschlagen“ wichtig für dich?"
+  ],
+  "de:speaking:a1g32": [
+    "Was sagst du zu „Sie haben ein Problem zum Thema „das Kochen““?",
+    "Welches Beispiel gibst du zu „Sie haben ein Problem zum Thema „das Kochen““?",
+    "Warum ist „Sie haben ein Problem zum Thema „das Kochen““ wichtig für dich?"
+  ],
+  "de:speaking:a1g33": [
+    "Was sagst du zu „Stellen Sie drei Fragen zum Thema „die Kleidung““?",
+    "Welches Beispiel gibst du zu „Stellen Sie drei Fragen zum Thema „die Kleidung““?",
+    "Warum ist „Stellen Sie drei Fragen zum Thema „die Kleidung““ wichtig für dich?"
+  ],
+  "de:speaking:a1g34": [
+    "Was sagst du zu „Planen Sie etwas zum Thema „das Einkaufen““?",
+    "Welches Beispiel gibst du zu „Planen Sie etwas zum Thema „das Einkaufen““?",
+    "Warum ist „Planen Sie etwas zum Thema „das Einkaufen““ wichtig für dich?"
+  ],
+  "de:speaking:a1g35": [
+    "Was sagst du zu „Präsentieren Sie Ihre Meinung zum Thema „die Freizeit““?",
+    "Welches Beispiel gibst du zu „Präsentieren Sie Ihre Meinung zum Thema „die Freizeit““?",
+    "Warum ist „Präsentieren Sie Ihre Meinung zum Thema „die Freizeit““ wichtig für dich?"
+  ],
+  "de:speaking:a1g36": [
+    "Was sagst du zu „Nennen Sie drei Dinge zum Thema „die Bewegung““?",
+    "Welches Beispiel gibst du zu „Nennen Sie drei Dinge zum Thema „die Bewegung““?",
+    "Warum ist „Nennen Sie drei Dinge zum Thema „die Bewegung““ wichtig für dich?"
+  ],
+  "de:speaking:a1g37": [
+    "Was sagst du zu „Nennen Sie fünf Ideen zum Thema „der Schlaf““?",
+    "Welches Beispiel gibst du zu „Nennen Sie fünf Ideen zum Thema „der Schlaf““?",
+    "Warum ist „Nennen Sie fünf Ideen zum Thema „der Schlaf““ wichtig für dich?"
+  ],
+  "de:speaking:a1g38": [
+    "Was sagst du zu „Was sind die wichtigsten Gründe zum Thema „der Stress““?",
+    "Welches Beispiel gibst du zu „Was sind die wichtigsten Gründe zum Thema „der Stress““?",
+    "Warum ist „Was sind die wichtigsten Gründe zum Thema „der Stress““ wichtig für dich?"
+  ],
+  "de:speaking:a1g39": [
+    "Was sagst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „die Freundschaft““?",
+    "Welches Beispiel gibst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „die Freundschaft““?",
+    "Warum ist „Beschreiben Sie Ihre Erfahrung zum Thema „die Freundschaft““ wichtig für dich?"
+  ],
+  "de:speaking:a1g40": [
+    "Was sagst du zu „Vergleichen Sie zwei Beispiele zum Thema „die Nachbarschaft““?",
+    "Welches Beispiel gibst du zu „Vergleichen Sie zwei Beispiele zum Thema „die Nachbarschaft““?",
+    "Warum ist „Vergleichen Sie zwei Beispiele zum Thema „die Nachbarschaft““ wichtig für dich?"
+  ],
+  "de:speaking:a1g41": [
+    "Was sagst du zu „Was denken Sie zum Thema „das Ehrenamt““?",
+    "Welches Beispiel gibst du zu „Was denken Sie zum Thema „das Ehrenamt““?",
+    "Warum ist „Was denken Sie zum Thema „das Ehrenamt““ wichtig für dich?"
+  ],
+  "de:speaking:a1g42": [
+    "Was sagst du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Politik““?",
+    "Welches Beispiel gibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Politik““?",
+    "Warum ist „Erzählen Sie eine kurze Geschichte zum Thema „die Politik““ wichtig für dich?"
+  ],
+  "de:speaking:a1g43": [
+    "Was sagst du zu „Sie möchten etwas zum Thema „die Bildung“ vorschlagen“?",
+    "Welches Beispiel gibst du zu „Sie möchten etwas zum Thema „die Bildung“ vorschlagen“?",
+    "Warum ist „Sie möchten etwas zum Thema „die Bildung“ vorschlagen“ wichtig für dich?"
+  ],
+  "de:speaking:a1g44": [
+    "Was sagst du zu „Sie haben ein Problem zum Thema „die Sprache““?",
+    "Welches Beispiel gibst du zu „Sie haben ein Problem zum Thema „die Sprache““?",
+    "Warum ist „Sie haben ein Problem zum Thema „die Sprache““ wichtig für dich?"
+  ],
+  "de:speaking:a1g45": [
+    "Was sagst du zu „Stellen Sie drei Fragen zum Thema „die Migration““?",
+    "Welches Beispiel gibst du zu „Stellen Sie drei Fragen zum Thema „die Migration““?",
+    "Warum ist „Stellen Sie drei Fragen zum Thema „die Migration““ wichtig für dich?"
+  ],
+  "de:speaking:a1g46": [
+    "Was sagst du zu „Planen Sie etwas zum Thema „die Vielfalt““?",
+    "Welches Beispiel gibst du zu „Planen Sie etwas zum Thema „die Vielfalt““?",
+    "Warum ist „Planen Sie etwas zum Thema „die Vielfalt““ wichtig für dich?"
+  ],
+  "de:speaking:a1g47": [
+    "Was sagst du zu „Präsentieren Sie Ihre Meinung zum Thema „die Tradition““?",
+    "Welches Beispiel gibst du zu „Präsentieren Sie Ihre Meinung zum Thema „die Tradition““?",
+    "Warum ist „Präsentieren Sie Ihre Meinung zum Thema „die Tradition““ wichtig für dich?"
+  ],
+  "de:speaking:a1g48": [
+    "Was sagst du zu „Nennen Sie drei Dinge zum Thema „die Work-Life-Balance““?",
+    "Welches Beispiel gibst du zu „Nennen Sie drei Dinge zum Thema „die Work-Life-Balance““?",
+    "Warum ist „Nennen Sie drei Dinge zum Thema „die Work-Life-Balance““ wichtig für dich?"
+  ],
+  "de:speaking:a1g49": [
+    "Was sagst du zu „Nennen Sie fünf Ideen zum Thema „die Zukunft““?",
+    "Welches Beispiel gibst du zu „Nennen Sie fünf Ideen zum Thema „die Zukunft““?",
+    "Warum ist „Nennen Sie fünf Ideen zum Thema „die Zukunft““ wichtig für dich?"
+  ],
+  "de:speaking:a1g50": [
+    "Was sagst du zu „Was sind die wichtigsten Gründe zum Thema „das Glück““?",
+    "Welches Beispiel gibst du zu „Was sind die wichtigsten Gründe zum Thema „das Glück““?",
+    "Warum ist „Was sind die wichtigsten Gründe zum Thema „das Glück““ wichtig für dich?"
+  ],
+  "de:speaking:a1g51": [
+    "Was sagst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „die Gesundheit““?",
+    "Welches Beispiel gibst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „die Gesundheit““?",
+    "Warum ist „Beschreiben Sie Ihre Erfahrung zum Thema „die Gesundheit““ wichtig für dich?"
+  ],
+  "de:speaking:a1g52": [
+    "Was sagst du zu „Vergleichen Sie zwei Beispiele zum Thema „die Ernährung““?",
+    "Welches Beispiel gibst du zu „Vergleichen Sie zwei Beispiele zum Thema „die Ernährung““?",
+    "Warum ist „Vergleichen Sie zwei Beispiele zum Thema „die Ernährung““ wichtig für dich?"
+  ],
+  "de:speaking:a1g53": [
+    "Was sagst du zu „Was denken Sie zum Thema „der Sport““?",
+    "Welches Beispiel gibst du zu „Was denken Sie zum Thema „der Sport““?",
+    "Warum ist „Was denken Sie zum Thema „der Sport““ wichtig für dich?"
+  ],
+  "de:speaking:a1g54": [
+    "Was sagst du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Familie““?",
+    "Welches Beispiel gibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „die Familie““?",
+    "Warum ist „Erzählen Sie eine kurze Geschichte zum Thema „die Familie““ wichtig für dich?"
+  ],
+  "de:speaking:a1g55": [
+    "Was sagst du zu „Sie möchten etwas zum Thema „die Freunde“ vorschlagen“?",
+    "Welches Beispiel gibst du zu „Sie möchten etwas zum Thema „die Freunde“ vorschlagen“?",
+    "Warum ist „Sie möchten etwas zum Thema „die Freunde“ vorschlagen“ wichtig für dich?"
+  ],
+  "de:speaking:a1g56": [
+    "Was sagst du zu „Sie haben ein Problem zum Thema „die Arbeit““?",
+    "Welches Beispiel gibst du zu „Sie haben ein Problem zum Thema „die Arbeit““?",
+    "Warum ist „Sie haben ein Problem zum Thema „die Arbeit““ wichtig für dich?"
+  ],
+  "de:speaking:a1g57": [
+    "Was sagst du zu „Stellen Sie drei Fragen zum Thema „die Schule““?",
+    "Welches Beispiel gibst du zu „Stellen Sie drei Fragen zum Thema „die Schule““?",
+    "Warum ist „Stellen Sie drei Fragen zum Thema „die Schule““ wichtig für dich?"
+  ],
+  "de:speaking:a1g58": [
+    "Was sagst du zu „Planen Sie etwas zum Thema „die Ausbildung““?",
+    "Welches Beispiel gibst du zu „Planen Sie etwas zum Thema „die Ausbildung““?",
+    "Warum ist „Planen Sie etwas zum Thema „die Ausbildung““ wichtig für dich?"
+  ],
+  "de:speaking:a1g59": [
+    "Was sagst du zu „Präsentieren Sie Ihre Meinung zum Thema „das Studium““?",
+    "Welches Beispiel gibst du zu „Präsentieren Sie Ihre Meinung zum Thema „das Studium““?",
+    "Warum ist „Präsentieren Sie Ihre Meinung zum Thema „das Studium““ wichtig für dich?"
+  ],
+  "de:speaking:a1g60": [
+    "Was sagst du zu „Nennen Sie drei Dinge zum Thema „das Geld““?",
+    "Welches Beispiel gibst du zu „Nennen Sie drei Dinge zum Thema „das Geld““?",
+    "Warum ist „Nennen Sie drei Dinge zum Thema „das Geld““ wichtig für dich?"
+  ],
+  "de:speaking:a1g61": [
+    "Was sagst du zu „Nennen Sie fünf Ideen zum Thema „die Wohnung““?",
+    "Welches Beispiel gibst du zu „Nennen Sie fünf Ideen zum Thema „die Wohnung““?",
+    "Warum ist „Nennen Sie fünf Ideen zum Thema „die Wohnung““ wichtig für dich?"
+  ],
+  "de:speaking:a1g62": [
+    "Was sagst du zu „Was sind die wichtigsten Gründe zum Thema „die Stadt““?",
+    "Welches Beispiel gibst du zu „Was sind die wichtigsten Gründe zum Thema „die Stadt““?",
+    "Warum ist „Was sind die wichtigsten Gründe zum Thema „die Stadt““ wichtig für dich?"
+  ],
+  "de:speaking:a1g63": [
+    "Was sagst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „das Dorf““?",
+    "Welches Beispiel gibst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „das Dorf““?",
+    "Warum ist „Beschreiben Sie Ihre Erfahrung zum Thema „das Dorf““ wichtig für dich?"
+  ],
+  "de:speaking:a1g64": [
+    "Was sagst du zu „Vergleichen Sie zwei Beispiele zum Thema „die Umwelt““?",
+    "Welches Beispiel gibst du zu „Vergleichen Sie zwei Beispiele zum Thema „die Umwelt““?",
+    "Warum ist „Vergleichen Sie zwei Beispiele zum Thema „die Umwelt““ wichtig für dich?"
+  ],
+  "de:speaking:a1g65": [
+    "Was sagst du zu „Was denken Sie zum Thema „das Wetter““?",
+    "Welches Beispiel gibst du zu „Was denken Sie zum Thema „das Wetter““?",
+    "Warum ist „Was denken Sie zum Thema „das Wetter““ wichtig für dich?"
+  ],
+  "de:speaking:a1g66": [
+    "Was sagst du zu „Erzählen Sie eine kurze Geschichte zum Thema „das Klima““?",
+    "Welches Beispiel gibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „das Klima““?",
+    "Warum ist „Erzählen Sie eine kurze Geschichte zum Thema „das Klima““ wichtig für dich?"
+  ],
+  "de:speaking:a1g67": [
+    "Was sagst du zu „Sie möchten etwas zum Thema „die Reise“ vorschlagen“?",
+    "Welches Beispiel gibst du zu „Sie möchten etwas zum Thema „die Reise“ vorschlagen“?",
+    "Warum ist „Sie möchten etwas zum Thema „die Reise“ vorschlagen“ wichtig für dich?"
+  ],
+  "de:speaking:a1g68": [
+    "Was sagst du zu „Sie haben ein Problem zum Thema „der Urlaub““?",
+    "Welches Beispiel gibst du zu „Sie haben ein Problem zum Thema „der Urlaub““?",
+    "Warum ist „Sie haben ein Problem zum Thema „der Urlaub““ wichtig für dich?"
+  ],
+  "de:speaking:a1g69": [
+    "Was sagst du zu „Stellen Sie drei Fragen zum Thema „das Hotel““?",
+    "Welches Beispiel gibst du zu „Stellen Sie drei Fragen zum Thema „das Hotel““?",
+    "Warum ist „Stellen Sie drei Fragen zum Thema „das Hotel““ wichtig für dich?"
+  ],
+  "de:speaking:a1g70": [
+    "Was sagst du zu „Planen Sie etwas zum Thema „der Verkehr““?",
+    "Welches Beispiel gibst du zu „Planen Sie etwas zum Thema „der Verkehr““?",
+    "Warum ist „Planen Sie etwas zum Thema „der Verkehr““ wichtig für dich?"
+  ],
+  "de:speaking:a1g71": [
+    "Was sagst du zu „Präsentieren Sie Ihre Meinung zum Thema „die Technik““?",
+    "Welches Beispiel gibst du zu „Präsentieren Sie Ihre Meinung zum Thema „die Technik““?",
+    "Warum ist „Präsentieren Sie Ihre Meinung zum Thema „die Technik““ wichtig für dich?"
+  ],
+  "de:speaking:a1g72": [
+    "Was sagst du zu „Nennen Sie drei Dinge zum Thema „das Internet““?",
+    "Welches Beispiel gibst du zu „Nennen Sie drei Dinge zum Thema „das Internet““?",
+    "Warum ist „Nennen Sie drei Dinge zum Thema „das Internet““ wichtig für dich?"
+  ],
+  "de:speaking:a1g73": [
+    "Was sagst du zu „Nennen Sie fünf Ideen zum Thema „die sozialen Medien““?",
+    "Welches Beispiel gibst du zu „Nennen Sie fünf Ideen zum Thema „die sozialen Medien““?",
+    "Warum ist „Nennen Sie fünf Ideen zum Thema „die sozialen Medien““ wichtig für dich?"
+  ],
+  "de:speaking:a1g74": [
+    "Was sagst du zu „Was sind die wichtigsten Gründe zum Thema „das Handy““?",
+    "Welches Beispiel gibst du zu „Was sind die wichtigsten Gründe zum Thema „das Handy““?",
+    "Warum ist „Was sind die wichtigsten Gründe zum Thema „das Handy““ wichtig für dich?"
+  ],
+  "de:speaking:a1g75": [
+    "Was sagst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „die Musik““?",
+    "Welches Beispiel gibst du zu „Beschreiben Sie Ihre Erfahrung zum Thema „die Musik““?",
+    "Warum ist „Beschreiben Sie Ihre Erfahrung zum Thema „die Musik““ wichtig für dich?"
+  ],
+  "de:speaking:a1g76": [
+    "Was sagst du zu „Vergleichen Sie zwei Beispiele zum Thema „das Kino““?",
+    "Welches Beispiel gibst du zu „Vergleichen Sie zwei Beispiele zum Thema „das Kino““?",
+    "Warum ist „Vergleichen Sie zwei Beispiele zum Thema „das Kino““ wichtig für dich?"
+  ],
+  "de:speaking:a1g77": [
+    "Was sagst du zu „Was denken Sie zum Thema „das Fernsehen““?",
+    "Welches Beispiel gibst du zu „Was denken Sie zum Thema „das Fernsehen““?",
+    "Warum ist „Was denken Sie zum Thema „das Fernsehen““ wichtig für dich?"
+  ],
+  "de:speaking:a1g78": [
+    "Was sagst du zu „Erzählen Sie eine kurze Geschichte zum Thema „das Lesen““?",
+    "Welches Beispiel gibst du zu „Erzählen Sie eine kurze Geschichte zum Thema „das Lesen““?",
+    "Warum ist „Erzählen Sie eine kurze Geschichte zum Thema „das Lesen““ wichtig für dich?"
+  ],
+  "de:speaking:a1g79": [
+    "Was sagst du zu „Sie möchten etwas zum Thema „die Kultur“ vorschlagen“?",
+    "Welches Beispiel gibst du zu „Sie möchten etwas zum Thema „die Kultur“ vorschlagen“?",
+    "Warum ist „Sie möchten etwas zum Thema „die Kultur“ vorschlagen“ wichtig für dich?"
+  ],
+  "de:speaking:a1g80": [
+    "Was sagst du zu „Sie haben ein Problem zum Thema „die Feste““?",
+    "Welches Beispiel gibst du zu „Sie haben ein Problem zum Thema „die Feste““?",
+    "Warum ist „Sie haben ein Problem zum Thema „die Feste““ wichtig für dich?"
+  ],
+  "de:speaking:a1g81": [
+    "Was sagst du zu „Stellen Sie drei Fragen zum Thema „das Essen““?",
+    "Welches Beispiel gibst du zu „Stellen Sie drei Fragen zum Thema „das Essen““?",
+    "Warum ist „Stellen Sie drei Fragen zum Thema „das Essen““ wichtig für dich?"
+  ]
+}

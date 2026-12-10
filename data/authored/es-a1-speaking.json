@@ -1,0 +1,502 @@
+{
+  "es:speaking:c1": [
+    "¿Qué dices sobre «Preséntate: di tu nombre, dónde vives, a qué te dedicas y algo que te gusta hacer»?",
+    "¿Qué ejemplo das sobre «Preséntate: di tu nombre, dónde vives, a qué te dedicas y algo que te gusta hacer»?",
+    "¿Por qué es importante para ti «Preséntate: di tu nombre, dónde vives, a qué te dedicas y algo que te gusta hacer»?"
+  ],
+  "es:speaking:c2": [
+    "¿Qué dices sobre «Nombra cinco objetos de tu salón y di de qué color son»?",
+    "¿Qué ejemplo das sobre «Nombra cinco objetos de tu salón y di de qué color son»?",
+    "¿Por qué es importante para ti «Nombra cinco objetos de tu salón y di de qué color son»?"
+  ],
+  "es:speaking:c3": [
+    "¿Qué dices sobre «Habla de tu familia: ¿cuántas personas son, quiénes son y a qué se dedican»?",
+    "¿Qué ejemplo das sobre «Habla de tu familia: ¿cuántas personas son, quiénes son y a qué se dedican»?",
+    "¿Por qué es importante para ti «Habla de tu familia: ¿cuántas personas son, quiénes son y a qué se dedican»?"
+  ],
+  "es:speaking:c4": [
+    "¿Qué dices sobre «¿Qué comes y qué bebes en el desayuno»?",
+    "¿Qué ejemplo das sobre «¿Qué comes y qué bebes en el desayuno»?",
+    "¿Por qué es importante para ti «¿Qué comes y qué bebes en el desayuno»?"
+  ],
+  "es:speaking:c5": [
+    "¿Qué dices sobre «¿A qué hora te levantas, cuándo empiezas a trabajar o a estudiar y cuándo te acuestas»?",
+    "¿Qué ejemplo das sobre «¿A qué hora te levantas, cuándo empiezas a trabajar o a estudiar y cuándo te acuestas»?",
+    "¿Por qué es importante para ti «¿A qué hora te levantas, cuándo empiezas a trabajar o a estudiar y cuándo te acuestas»?"
+  ],
+  "es:speaking:c6": [
+    "¿Qué dices sobre «Estás en una cafetería»?",
+    "¿Qué ejemplo das sobre «Estás en una cafetería»?",
+    "¿Por qué es importante para ti «Estás en una cafetería»?"
+  ],
+  "es:speaking:c7": [
+    "¿Qué dices sobre «¿Qué tiempo hace hoy y qué ropa llevas»?",
+    "¿Qué ejemplo das sobre «¿Qué tiempo hace hoy y qué ropa llevas»?",
+    "¿Por qué es importante para ti «¿Qué tiempo hace hoy y qué ropa llevas»?"
+  ],
+  "es:speaking:c8": [
+    "¿Qué dices sobre «Di los números del 1 al 10 y después el precio de tres cosas que compraste esta semana»?",
+    "¿Qué ejemplo das sobre «Di los números del 1 al 10 y después el precio de tres cosas que compraste esta semana»?",
+    "¿Por qué es importante para ti «Di los números del 1 al 10 y después el precio de tres cosas que compraste esta semana»?"
+  ],
+  "es:speaking:g1": [
+    "¿Qué dices sobre «Mira a tu alrededor en la habitación donde estás»?",
+    "¿Qué ejemplo das sobre «Mira a tu alrededor en la habitación donde estás»?",
+    "¿Por qué es importante para ti «Mira a tu alrededor en la habitación donde estás»?"
+  ],
+  "es:speaking:g2": [
+    "¿Qué dices sobre «Describe tu lugar favorito de tu casa»?",
+    "¿Qué ejemplo das sobre «Describe tu lugar favorito de tu casa»?",
+    "¿Por qué es importante para ti «Describe tu lugar favorito de tu casa»?"
+  ],
+  "es:speaking:g3": [
+    "¿Qué dices sobre «Nombra todas las cosas que puedas que hay en una cocina»?",
+    "¿Qué ejemplo das sobre «Nombra todas las cosas que puedas que hay en una cocina»?",
+    "¿Por qué es importante para ti «Nombra todas las cosas que puedas que hay en una cocina»?"
+  ],
+  "es:speaking:gx1": [
+    "¿Qué dices sobre «Mira dos formas de ir al trabajo: el autobús y la bicicleta»?",
+    "¿Qué ejemplo das sobre «Mira dos formas de ir al trabajo: el autobús y la bicicleta»?",
+    "¿Por qué es importante para ti «Mira dos formas de ir al trabajo: el autobús y la bicicleta»?"
+  ],
+  "es:speaking:c33": [
+    "¿Qué dices sobre «¿Dónde vive»?",
+    "¿Qué ejemplo das sobre «¿Dónde vive»?",
+    "¿Por qué es importante para ti «¿Dónde vive»?"
+  ],
+  "es:speaking:c34": [
+    "¿Qué dices sobre «Está en una tienda»?",
+    "¿Qué ejemplo das sobre «Está en una tienda»?",
+    "¿Por qué es importante para ti «Está en una tienda»?"
+  ],
+  "es:speaking:g15": [
+    "¿Qué dices sobre «Cuente cómo es su mañana»?",
+    "¿Qué ejemplo das sobre «Cuente cómo es su mañana»?",
+    "¿Por qué es importante para ti «Cuente cómo es su mañana»?"
+  ],
+  "es:speaking:c39": [
+    "¿Qué dices sobre «Describe tu habitación: nombra cinco cosas y di dónde están»?",
+    "¿Qué ejemplo das sobre «Describe tu habitación: nombra cinco cosas y di dónde están»?",
+    "¿Por qué es importante para ti «Describe tu habitación: nombra cinco cosas y di dónde están»?"
+  ],
+  "es:speaking:c40": [
+    "¿Qué dices sobre «Háblame de tu mejor amigo»?",
+    "¿Qué ejemplo das sobre «Háblame de tu mejor amigo»?",
+    "¿Por qué es importante para ti «Háblame de tu mejor amigo»?"
+  ],
+  "es:speaking:c41": [
+    "¿Qué dices sobre «Estás en una tienda de ropa»?",
+    "¿Qué ejemplo das sobre «Estás en una tienda de ropa»?",
+    "¿Por qué es importante para ti «Estás en una tienda de ropa»?"
+  ],
+  "es:speaking:g18": [
+    "¿Qué dices sobre «Cuéntame tu último cumpleaños»?",
+    "¿Qué ejemplo das sobre «Cuéntame tu último cumpleaños»?",
+    "¿Por qué es importante para ti «Cuéntame tu último cumpleaños»?"
+  ],
+  "es:speaking:a1g1": [
+    "¿Qué dices sobre «Diga cinco ideas sobre el tema «la salud»»?",
+    "¿Qué ejemplo das sobre «Diga cinco ideas sobre el tema «la salud»»?",
+    "¿Por qué es importante para ti «Diga cinco ideas sobre el tema «la salud»»?"
+  ],
+  "es:speaking:a1g2": [
+    "¿Qué dices sobre «¿Cuáles son las razones más importantes sobre el tema «la alimentación»»?",
+    "¿Qué ejemplo das sobre «¿Cuáles son las razones más importantes sobre el tema «la alimentación»»?",
+    "¿Por qué es importante para ti «¿Cuáles son las razones más importantes sobre el tema «la alimentación»»?"
+  ],
+  "es:speaking:a1g3": [
+    "¿Qué dices sobre «Describa su experiencia sobre el tema «el deporte»»?",
+    "¿Qué ejemplo das sobre «Describa su experiencia sobre el tema «el deporte»»?",
+    "¿Por qué es importante para ti «Describa su experiencia sobre el tema «el deporte»»?"
+  ],
+  "es:speaking:a1g4": [
+    "¿Qué dices sobre «Compare dos ejemplos sobre el tema «la familia»»?",
+    "¿Qué ejemplo das sobre «Compare dos ejemplos sobre el tema «la familia»»?",
+    "¿Por qué es importante para ti «Compare dos ejemplos sobre el tema «la familia»»?"
+  ],
+  "es:speaking:a1g5": [
+    "¿Qué dices sobre «¿Qué piensa sobre el tema «los amigos»»?",
+    "¿Qué ejemplo das sobre «¿Qué piensa sobre el tema «los amigos»»?",
+    "¿Por qué es importante para ti «¿Qué piensa sobre el tema «los amigos»»?"
+  ],
+  "es:speaking:a1g6": [
+    "¿Qué dices sobre «Cuente una historia corta sobre el tema «el trabajo»»?",
+    "¿Qué ejemplo das sobre «Cuente una historia corta sobre el tema «el trabajo»»?",
+    "¿Por qué es importante para ti «Cuente una historia corta sobre el tema «el trabajo»»?"
+  ],
+  "es:speaking:a1g7": [
+    "¿Qué dices sobre «Quiere proponer algo sobre el tema «la escuela»»?",
+    "¿Qué ejemplo das sobre «Quiere proponer algo sobre el tema «la escuela»»?",
+    "¿Por qué es importante para ti «Quiere proponer algo sobre el tema «la escuela»»?"
+  ],
+  "es:speaking:a1g8": [
+    "¿Qué dices sobre «Tiene un problema sobre el tema «la formación»»?",
+    "¿Qué ejemplo das sobre «Tiene un problema sobre el tema «la formación»»?",
+    "¿Por qué es importante para ti «Tiene un problema sobre el tema «la formación»»?"
+  ],
+  "es:speaking:a1g9": [
+    "¿Qué dices sobre «Haga tres preguntas sobre el tema «los estudios»»?",
+    "¿Qué ejemplo das sobre «Haga tres preguntas sobre el tema «los estudios»»?",
+    "¿Por qué es importante para ti «Haga tres preguntas sobre el tema «los estudios»»?"
+  ],
+  "es:speaking:a1g10": [
+    "¿Qué dices sobre «Planee algo sobre el tema «el dinero»»?",
+    "¿Qué ejemplo das sobre «Planee algo sobre el tema «el dinero»»?",
+    "¿Por qué es importante para ti «Planee algo sobre el tema «el dinero»»?"
+  ],
+  "es:speaking:a1g11": [
+    "¿Qué dices sobre «Presente su opinión sobre el tema «la vivienda»»?",
+    "¿Qué ejemplo das sobre «Presente su opinión sobre el tema «la vivienda»»?",
+    "¿Por qué es importante para ti «Presente su opinión sobre el tema «la vivienda»»?"
+  ],
+  "es:speaking:a1g12": [
+    "¿Qué dices sobre «Diga tres cosas sobre el tema «la ciudad»»?",
+    "¿Qué ejemplo das sobre «Diga tres cosas sobre el tema «la ciudad»»?",
+    "¿Por qué es importante para ti «Diga tres cosas sobre el tema «la ciudad»»?"
+  ],
+  "es:speaking:a1g13": [
+    "¿Qué dices sobre «Diga cinco ideas sobre el tema «el pueblo»»?",
+    "¿Qué ejemplo das sobre «Diga cinco ideas sobre el tema «el pueblo»»?",
+    "¿Por qué es importante para ti «Diga cinco ideas sobre el tema «el pueblo»»?"
+  ],
+  "es:speaking:a1g14": [
+    "¿Qué dices sobre «¿Cuáles son las razones más importantes sobre el tema «el medio ambiente»»?",
+    "¿Qué ejemplo das sobre «¿Cuáles son las razones más importantes sobre el tema «el medio ambiente»»?",
+    "¿Por qué es importante para ti «¿Cuáles son las razones más importantes sobre el tema «el medio ambiente»»?"
+  ],
+  "es:speaking:a1g15": [
+    "¿Qué dices sobre «Describa su experiencia sobre el tema «el tiempo»»?",
+    "¿Qué ejemplo das sobre «Describa su experiencia sobre el tema «el tiempo»»?",
+    "¿Por qué es importante para ti «Describa su experiencia sobre el tema «el tiempo»»?"
+  ],
+  "es:speaking:a1g16": [
+    "¿Qué dices sobre «Compare dos ejemplos sobre el tema «el clima»»?",
+    "¿Qué ejemplo das sobre «Compare dos ejemplos sobre el tema «el clima»»?",
+    "¿Por qué es importante para ti «Compare dos ejemplos sobre el tema «el clima»»?"
+  ],
+  "es:speaking:a1g17": [
+    "¿Qué dices sobre «¿Qué piensa sobre el tema «los viajes»»?",
+    "¿Qué ejemplo das sobre «¿Qué piensa sobre el tema «los viajes»»?",
+    "¿Por qué es importante para ti «¿Qué piensa sobre el tema «los viajes»»?"
+  ],
+  "es:speaking:a1g18": [
+    "¿Qué dices sobre «Cuente una historia corta sobre el tema «las vacaciones»»?",
+    "¿Qué ejemplo das sobre «Cuente una historia corta sobre el tema «las vacaciones»»?",
+    "¿Por qué es importante para ti «Cuente una historia corta sobre el tema «las vacaciones»»?"
+  ],
+  "es:speaking:a1g19": [
+    "¿Qué dices sobre «Quiere proponer algo sobre el tema «el hotel»»?",
+    "¿Qué ejemplo das sobre «Quiere proponer algo sobre el tema «el hotel»»?",
+    "¿Por qué es importante para ti «Quiere proponer algo sobre el tema «el hotel»»?"
+  ],
+  "es:speaking:a1g20": [
+    "¿Qué dices sobre «Tiene un problema sobre el tema «el transporte»»?",
+    "¿Qué ejemplo das sobre «Tiene un problema sobre el tema «el transporte»»?",
+    "¿Por qué es importante para ti «Tiene un problema sobre el tema «el transporte»»?"
+  ],
+  "es:speaking:a1g21": [
+    "¿Qué dices sobre «Haga tres preguntas sobre el tema «la tecnología»»?",
+    "¿Qué ejemplo das sobre «Haga tres preguntas sobre el tema «la tecnología»»?",
+    "¿Por qué es importante para ti «Haga tres preguntas sobre el tema «la tecnología»»?"
+  ],
+  "es:speaking:a1g22": [
+    "¿Qué dices sobre «Planee algo sobre el tema «internet»»?",
+    "¿Qué ejemplo das sobre «Planee algo sobre el tema «internet»»?",
+    "¿Por qué es importante para ti «Planee algo sobre el tema «internet»»?"
+  ],
+  "es:speaking:a1g23": [
+    "¿Qué dices sobre «Presente su opinión sobre el tema «las redes sociales»»?",
+    "¿Qué ejemplo das sobre «Presente su opinión sobre el tema «las redes sociales»»?",
+    "¿Por qué es importante para ti «Presente su opinión sobre el tema «las redes sociales»»?"
+  ],
+  "es:speaking:a1g24": [
+    "¿Qué dices sobre «Diga tres cosas sobre el tema «el móvil»»?",
+    "¿Qué ejemplo das sobre «Diga tres cosas sobre el tema «el móvil»»?",
+    "¿Por qué es importante para ti «Diga tres cosas sobre el tema «el móvil»»?"
+  ],
+  "es:speaking:a1g25": [
+    "¿Qué dices sobre «Diga cinco ideas sobre el tema «la música»»?",
+    "¿Qué ejemplo das sobre «Diga cinco ideas sobre el tema «la música»»?",
+    "¿Por qué es importante para ti «Diga cinco ideas sobre el tema «la música»»?"
+  ],
+  "es:speaking:a1g26": [
+    "¿Qué dices sobre «¿Cuáles son las razones más importantes sobre el tema «el cine»»?",
+    "¿Qué ejemplo das sobre «¿Cuáles son las razones más importantes sobre el tema «el cine»»?",
+    "¿Por qué es importante para ti «¿Cuáles son las razones más importantes sobre el tema «el cine»»?"
+  ],
+  "es:speaking:a1g27": [
+    "¿Qué dices sobre «Describa su experiencia sobre el tema «la televisión»»?",
+    "¿Qué ejemplo das sobre «Describa su experiencia sobre el tema «la televisión»»?",
+    "¿Por qué es importante para ti «Describa su experiencia sobre el tema «la televisión»»?"
+  ],
+  "es:speaking:a1g28": [
+    "¿Qué dices sobre «Compare dos ejemplos sobre el tema «la lectura»»?",
+    "¿Qué ejemplo das sobre «Compare dos ejemplos sobre el tema «la lectura»»?",
+    "¿Por qué es importante para ti «Compare dos ejemplos sobre el tema «la lectura»»?"
+  ],
+  "es:speaking:a1g29": [
+    "¿Qué dices sobre «¿Qué piensa sobre el tema «la cultura»»?",
+    "¿Qué ejemplo das sobre «¿Qué piensa sobre el tema «la cultura»»?",
+    "¿Por qué es importante para ti «¿Qué piensa sobre el tema «la cultura»»?"
+  ],
+  "es:speaking:a1g30": [
+    "¿Qué dices sobre «Cuente una historia corta sobre el tema «las fiestas»»?",
+    "¿Qué ejemplo das sobre «Cuente una historia corta sobre el tema «las fiestas»»?",
+    "¿Por qué es importante para ti «Cuente una historia corta sobre el tema «las fiestas»»?"
+  ],
+  "es:speaking:a1g31": [
+    "¿Qué dices sobre «Quiere proponer algo sobre el tema «la comida»»?",
+    "¿Qué ejemplo das sobre «Quiere proponer algo sobre el tema «la comida»»?",
+    "¿Por qué es importante para ti «Quiere proponer algo sobre el tema «la comida»»?"
+  ],
+  "es:speaking:a1g32": [
+    "¿Qué dices sobre «Tiene un problema sobre el tema «la cocina»»?",
+    "¿Qué ejemplo das sobre «Tiene un problema sobre el tema «la cocina»»?",
+    "¿Por qué es importante para ti «Tiene un problema sobre el tema «la cocina»»?"
+  ],
+  "es:speaking:a1g33": [
+    "¿Qué dices sobre «Haga tres preguntas sobre el tema «la ropa»»?",
+    "¿Qué ejemplo das sobre «Haga tres preguntas sobre el tema «la ropa»»?",
+    "¿Por qué es importante para ti «Haga tres preguntas sobre el tema «la ropa»»?"
+  ],
+  "es:speaking:a1g34": [
+    "¿Qué dices sobre «Planee algo sobre el tema «las compras»»?",
+    "¿Qué ejemplo das sobre «Planee algo sobre el tema «las compras»»?",
+    "¿Por qué es importante para ti «Planee algo sobre el tema «las compras»»?"
+  ],
+  "es:speaking:a1g35": [
+    "¿Qué dices sobre «Presente su opinión sobre el tema «el tiempo libre»»?",
+    "¿Qué ejemplo das sobre «Presente su opinión sobre el tema «el tiempo libre»»?",
+    "¿Por qué es importante para ti «Presente su opinión sobre el tema «el tiempo libre»»?"
+  ],
+  "es:speaking:a1g36": [
+    "¿Qué dices sobre «Diga tres cosas sobre el tema «el ejercicio»»?",
+    "¿Qué ejemplo das sobre «Diga tres cosas sobre el tema «el ejercicio»»?",
+    "¿Por qué es importante para ti «Diga tres cosas sobre el tema «el ejercicio»»?"
+  ],
+  "es:speaking:a1g37": [
+    "¿Qué dices sobre «Diga cinco ideas sobre el tema «el sueño»»?",
+    "¿Qué ejemplo das sobre «Diga cinco ideas sobre el tema «el sueño»»?",
+    "¿Por qué es importante para ti «Diga cinco ideas sobre el tema «el sueño»»?"
+  ],
+  "es:speaking:a1g38": [
+    "¿Qué dices sobre «¿Cuáles son las razones más importantes sobre el tema «el estrés»»?",
+    "¿Qué ejemplo das sobre «¿Cuáles son las razones más importantes sobre el tema «el estrés»»?",
+    "¿Por qué es importante para ti «¿Cuáles son las razones más importantes sobre el tema «el estrés»»?"
+  ],
+  "es:speaking:a1g39": [
+    "¿Qué dices sobre «Describa su experiencia sobre el tema «la amistad»»?",
+    "¿Qué ejemplo das sobre «Describa su experiencia sobre el tema «la amistad»»?",
+    "¿Por qué es importante para ti «Describa su experiencia sobre el tema «la amistad»»?"
+  ],
+  "es:speaking:a1g40": [
+    "¿Qué dices sobre «Compare dos ejemplos sobre el tema «el barrio»»?",
+    "¿Qué ejemplo das sobre «Compare dos ejemplos sobre el tema «el barrio»»?",
+    "¿Por qué es importante para ti «Compare dos ejemplos sobre el tema «el barrio»»?"
+  ],
+  "es:speaking:a1g41": [
+    "¿Qué dices sobre «¿Qué piensa sobre el tema «el voluntariado»»?",
+    "¿Qué ejemplo das sobre «¿Qué piensa sobre el tema «el voluntariado»»?",
+    "¿Por qué es importante para ti «¿Qué piensa sobre el tema «el voluntariado»»?"
+  ],
+  "es:speaking:a1g42": [
+    "¿Qué dices sobre «Cuente una historia corta sobre el tema «la política»»?",
+    "¿Qué ejemplo das sobre «Cuente una historia corta sobre el tema «la política»»?",
+    "¿Por qué es importante para ti «Cuente una historia corta sobre el tema «la política»»?"
+  ],
+  "es:speaking:a1g43": [
+    "¿Qué dices sobre «Quiere proponer algo sobre el tema «la educación»»?",
+    "¿Qué ejemplo das sobre «Quiere proponer algo sobre el tema «la educación»»?",
+    "¿Por qué es importante para ti «Quiere proponer algo sobre el tema «la educación»»?"
+  ],
+  "es:speaking:a1g44": [
+    "¿Qué dices sobre «Tiene un problema sobre el tema «la lengua»»?",
+    "¿Qué ejemplo das sobre «Tiene un problema sobre el tema «la lengua»»?",
+    "¿Por qué es importante para ti «Tiene un problema sobre el tema «la lengua»»?"
+  ],
+  "es:speaking:a1g45": [
+    "¿Qué dices sobre «Haga tres preguntas sobre el tema «la migración»»?",
+    "¿Qué ejemplo das sobre «Haga tres preguntas sobre el tema «la migración»»?",
+    "¿Por qué es importante para ti «Haga tres preguntas sobre el tema «la migración»»?"
+  ],
+  "es:speaking:a1g46": [
+    "¿Qué dices sobre «Planee algo sobre el tema «la diversidad»»?",
+    "¿Qué ejemplo das sobre «Planee algo sobre el tema «la diversidad»»?",
+    "¿Por qué es importante para ti «Planee algo sobre el tema «la diversidad»»?"
+  ],
+  "es:speaking:a1g47": [
+    "¿Qué dices sobre «Presente su opinión sobre el tema «la tradición»»?",
+    "¿Qué ejemplo das sobre «Presente su opinión sobre el tema «la tradición»»?",
+    "¿Por qué es importante para ti «Presente su opinión sobre el tema «la tradición»»?"
+  ],
+  "es:speaking:a1g48": [
+    "¿Qué dices sobre «Diga tres cosas sobre el tema «el equilibrio vida-trabajo»»?",
+    "¿Qué ejemplo das sobre «Diga tres cosas sobre el tema «el equilibrio vida-trabajo»»?",
+    "¿Por qué es importante para ti «Diga tres cosas sobre el tema «el equilibrio vida-trabajo»»?"
+  ],
+  "es:speaking:a1g49": [
+    "¿Qué dices sobre «Diga cinco ideas sobre el tema «el futuro»»?",
+    "¿Qué ejemplo das sobre «Diga cinco ideas sobre el tema «el futuro»»?",
+    "¿Por qué es importante para ti «Diga cinco ideas sobre el tema «el futuro»»?"
+  ],
+  "es:speaking:a1g50": [
+    "¿Qué dices sobre «¿Cuáles son las razones más importantes sobre el tema «la felicidad»»?",
+    "¿Qué ejemplo das sobre «¿Cuáles son las razones más importantes sobre el tema «la felicidad»»?",
+    "¿Por qué es importante para ti «¿Cuáles son las razones más importantes sobre el tema «la felicidad»»?"
+  ],
+  "es:speaking:a1g51": [
+    "¿Qué dices sobre «Describa su experiencia sobre el tema «la salud»»?",
+    "¿Qué ejemplo das sobre «Describa su experiencia sobre el tema «la salud»»?",
+    "¿Por qué es importante para ti «Describa su experiencia sobre el tema «la salud»»?"
+  ],
+  "es:speaking:a1g52": [
+    "¿Qué dices sobre «Compare dos ejemplos sobre el tema «la alimentación»»?",
+    "¿Qué ejemplo das sobre «Compare dos ejemplos sobre el tema «la alimentación»»?",
+    "¿Por qué es importante para ti «Compare dos ejemplos sobre el tema «la alimentación»»?"
+  ],
+  "es:speaking:a1g53": [
+    "¿Qué dices sobre «¿Qué piensa sobre el tema «el deporte»»?",
+    "¿Qué ejemplo das sobre «¿Qué piensa sobre el tema «el deporte»»?",
+    "¿Por qué es importante para ti «¿Qué piensa sobre el tema «el deporte»»?"
+  ],
+  "es:speaking:a1g54": [
+    "¿Qué dices sobre «Cuente una historia corta sobre el tema «la familia»»?",
+    "¿Qué ejemplo das sobre «Cuente una historia corta sobre el tema «la familia»»?",
+    "¿Por qué es importante para ti «Cuente una historia corta sobre el tema «la familia»»?"
+  ],
+  "es:speaking:a1g55": [
+    "¿Qué dices sobre «Quiere proponer algo sobre el tema «los amigos»»?",
+    "¿Qué ejemplo das sobre «Quiere proponer algo sobre el tema «los amigos»»?",
+    "¿Por qué es importante para ti «Quiere proponer algo sobre el tema «los amigos»»?"
+  ],
+  "es:speaking:a1g56": [
+    "¿Qué dices sobre «Tiene un problema sobre el tema «el trabajo»»?",
+    "¿Qué ejemplo das sobre «Tiene un problema sobre el tema «el trabajo»»?",
+    "¿Por qué es importante para ti «Tiene un problema sobre el tema «el trabajo»»?"
+  ],
+  "es:speaking:a1g57": [
+    "¿Qué dices sobre «Haga tres preguntas sobre el tema «la escuela»»?",
+    "¿Qué ejemplo das sobre «Haga tres preguntas sobre el tema «la escuela»»?",
+    "¿Por qué es importante para ti «Haga tres preguntas sobre el tema «la escuela»»?"
+  ],
+  "es:speaking:a1g58": [
+    "¿Qué dices sobre «Planee algo sobre el tema «la formación»»?",
+    "¿Qué ejemplo das sobre «Planee algo sobre el tema «la formación»»?",
+    "¿Por qué es importante para ti «Planee algo sobre el tema «la formación»»?"
+  ],
+  "es:speaking:a1g59": [
+    "¿Qué dices sobre «Presente su opinión sobre el tema «los estudios»»?",
+    "¿Qué ejemplo das sobre «Presente su opinión sobre el tema «los estudios»»?",
+    "¿Por qué es importante para ti «Presente su opinión sobre el tema «los estudios»»?"
+  ],
+  "es:speaking:a1g60": [
+    "¿Qué dices sobre «Diga tres cosas sobre el tema «el dinero»»?",
+    "¿Qué ejemplo das sobre «Diga tres cosas sobre el tema «el dinero»»?",
+    "¿Por qué es importante para ti «Diga tres cosas sobre el tema «el dinero»»?"
+  ],
+  "es:speaking:a1g61": [
+    "¿Qué dices sobre «Diga cinco ideas sobre el tema «la vivienda»»?",
+    "¿Qué ejemplo das sobre «Diga cinco ideas sobre el tema «la vivienda»»?",
+    "¿Por qué es importante para ti «Diga cinco ideas sobre el tema «la vivienda»»?"
+  ],
+  "es:speaking:a1g62": [
+    "¿Qué dices sobre «¿Cuáles son las razones más importantes sobre el tema «la ciudad»»?",
+    "¿Qué ejemplo das sobre «¿Cuáles son las razones más importantes sobre el tema «la ciudad»»?",
+    "¿Por qué es importante para ti «¿Cuáles son las razones más importantes sobre el tema «la ciudad»»?"
+  ],
+  "es:speaking:a1g63": [
+    "¿Qué dices sobre «Describa su experiencia sobre el tema «el pueblo»»?",
+    "¿Qué ejemplo das sobre «Describa su experiencia sobre el tema «el pueblo»»?",
+    "¿Por qué es importante para ti «Describa su experiencia sobre el tema «el pueblo»»?"
+  ],
+  "es:speaking:a1g64": [
+    "¿Qué dices sobre «Compare dos ejemplos sobre el tema «el medio ambiente»»?",
+    "¿Qué ejemplo das sobre «Compare dos ejemplos sobre el tema «el medio ambiente»»?",
+    "¿Por qué es importante para ti «Compare dos ejemplos sobre el tema «el medio ambiente»»?"
+  ],
+  "es:speaking:a1g65": [
+    "¿Qué dices sobre «¿Qué piensa sobre el tema «el tiempo»»?",
+    "¿Qué ejemplo das sobre «¿Qué piensa sobre el tema «el tiempo»»?",
+    "¿Por qué es importante para ti «¿Qué piensa sobre el tema «el tiempo»»?"
+  ],
+  "es:speaking:a1g66": [
+    "¿Qué dices sobre «Cuente una historia corta sobre el tema «el clima»»?",
+    "¿Qué ejemplo das sobre «Cuente una historia corta sobre el tema «el clima»»?",
+    "¿Por qué es importante para ti «Cuente una historia corta sobre el tema «el clima»»?"
+  ],
+  "es:speaking:a1g67": [
+    "¿Qué dices sobre «Quiere proponer algo sobre el tema «los viajes»»?",
+    "¿Qué ejemplo das sobre «Quiere proponer algo sobre el tema «los viajes»»?",
+    "¿Por qué es importante para ti «Quiere proponer algo sobre el tema «los viajes»»?"
+  ],
+  "es:speaking:a1g68": [
+    "¿Qué dices sobre «Tiene un problema sobre el tema «las vacaciones»»?",
+    "¿Qué ejemplo das sobre «Tiene un problema sobre el tema «las vacaciones»»?",
+    "¿Por qué es importante para ti «Tiene un problema sobre el tema «las vacaciones»»?"
+  ],
+  "es:speaking:a1g69": [
+    "¿Qué dices sobre «Haga tres preguntas sobre el tema «el hotel»»?",
+    "¿Qué ejemplo das sobre «Haga tres preguntas sobre el tema «el hotel»»?",
+    "¿Por qué es importante para ti «Haga tres preguntas sobre el tema «el hotel»»?"
+  ],
+  "es:speaking:a1g70": [
+    "¿Qué dices sobre «Planee algo sobre el tema «el transporte»»?",
+    "¿Qué ejemplo das sobre «Planee algo sobre el tema «el transporte»»?",
+    "¿Por qué es importante para ti «Planee algo sobre el tema «el transporte»»?"
+  ],
+  "es:speaking:a1g71": [
+    "¿Qué dices sobre «Presente su opinión sobre el tema «la tecnología»»?",
+    "¿Qué ejemplo das sobre «Presente su opinión sobre el tema «la tecnología»»?",
+    "¿Por qué es importante para ti «Presente su opinión sobre el tema «la tecnología»»?"
+  ],
+  "es:speaking:a1g72": [
+    "¿Qué dices sobre «Diga tres cosas sobre el tema «internet»»?",
+    "¿Qué ejemplo das sobre «Diga tres cosas sobre el tema «internet»»?",
+    "¿Por qué es importante para ti «Diga tres cosas sobre el tema «internet»»?"
+  ],
+  "es:speaking:a1g73": [
+    "¿Qué dices sobre «Diga cinco ideas sobre el tema «las redes sociales»»?",
+    "¿Qué ejemplo das sobre «Diga cinco ideas sobre el tema «las redes sociales»»?",
+    "¿Por qué es importante para ti «Diga cinco ideas sobre el tema «las redes sociales»»?"
+  ],
+  "es:speaking:a1g74": [
+    "¿Qué dices sobre «¿Cuáles son las razones más importantes sobre el tema «el móvil»»?",
+    "¿Qué ejemplo das sobre «¿Cuáles son las razones más importantes sobre el tema «el móvil»»?",
+    "¿Por qué es importante para ti «¿Cuáles son las razones más importantes sobre el tema «el móvil»»?"
+  ],
+  "es:speaking:a1g75": [
+    "¿Qué dices sobre «Describa su experiencia sobre el tema «la música»»?",
+    "¿Qué ejemplo das sobre «Describa su experiencia sobre el tema «la música»»?",
+    "¿Por qué es importante para ti «Describa su experiencia sobre el tema «la música»»?"
+  ],
+  "es:speaking:a1g76": [
+    "¿Qué dices sobre «Compare dos ejemplos sobre el tema «el cine»»?",
+    "¿Qué ejemplo das sobre «Compare dos ejemplos sobre el tema «el cine»»?",
+    "¿Por qué es importante para ti «Compare dos ejemplos sobre el tema «el cine»»?"
+  ],
+  "es:speaking:a1g77": [
+    "¿Qué dices sobre «¿Qué piensa sobre el tema «la televisión»»?",
+    "¿Qué ejemplo das sobre «¿Qué piensa sobre el tema «la televisión»»?",
+    "¿Por qué es importante para ti «¿Qué piensa sobre el tema «la televisión»»?"
+  ],
+  "es:speaking:a1g78": [
+    "¿Qué dices sobre «Cuente una historia corta sobre el tema «la lectura»»?",
+    "¿Qué ejemplo das sobre «Cuente una historia corta sobre el tema «la lectura»»?",
+    "¿Por qué es importante para ti «Cuente una historia corta sobre el tema «la lectura»»?"
+  ],
+  "es:speaking:a1g79": [
+    "¿Qué dices sobre «Quiere proponer algo sobre el tema «la cultura»»?",
+    "¿Qué ejemplo das sobre «Quiere proponer algo sobre el tema «la cultura»»?",
+    "¿Por qué es importante para ti «Quiere proponer algo sobre el tema «la cultura»»?"
+  ],
+  "es:speaking:a1g80": [
+    "¿Qué dices sobre «Tiene un problema sobre el tema «las fiestas»»?",
+    "¿Qué ejemplo das sobre «Tiene un problema sobre el tema «las fiestas»»?",
+    "¿Por qué es importante para ti «Tiene un problema sobre el tema «las fiestas»»?"
+  ],
+  "es:speaking:a1g81": [
+    "¿Qué dices sobre «Haga tres preguntas sobre el tema «la comida»»?",
+    "¿Qué ejemplo das sobre «Haga tres preguntas sobre el tema «la comida»»?",
+    "¿Por qué es importante para ti «Haga tres preguntas sobre el tema «la comida»»?"
+  ]
+}

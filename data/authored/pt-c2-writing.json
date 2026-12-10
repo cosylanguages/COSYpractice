@@ -1,0 +1,502 @@
+{
+  "pt:writing:wx19": [
+    "Que lógica profunda desenvolves sobre «Escreve um ensaio sobre se a ligação permanente torna o pensamento profundo mais difícil na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreve um ensaio sobre se a ligação permanente torna o pensamento profundo mais difícil na prova escrita»?",
+    "Que prova consideras decisiva em «Escreve um ensaio sobre se a ligação permanente torna o pensamento profundo mais difícil na prova escrita»?"
+  ],
+  "pt:writing:wx20": [
+    "Que lógica profunda desenvolves sobre «Escreve à tua empresa a propor uma semana de trabalho de quatro dias na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreve à tua empresa a propor uma semana de trabalho de quatro dias na prova escrita»?",
+    "Que prova consideras decisiva em «Escreve à tua empresa a propor uma semana de trabalho de quatro dias na prova escrita»?"
+  ],
+  "pt:writing:wx21": [
+    "Que lógica profunda desenvolves sobre «Sintetiza duas posições opostas sobre o uso de ecrãs na infância, sem tomares partido na prova escrita»?",
+    "Que ligações ocultas mostras em «Sintetiza duas posições opostas sobre o uso de ecrãs na infância, sem tomares partido na prova escrita»?",
+    "Que prova consideras decisiva em «Sintetiza duas posições opostas sobre o uso de ecrãs na infância, sem tomares partido na prova escrita»?"
+  ],
+  "pt:writing:wx24": [
+    "Que lógica profunda desenvolves sobre «Escreve um artigo de fundo sobre a proteção da diversidade linguística na era digital, confrontando dois pontos de vista na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreve um artigo de fundo sobre a proteção da diversidade linguística na era digital, confrontando dois pontos de vista na prova escrita»?",
+    "Que prova consideras decisiva em «Escreve um artigo de fundo sobre a proteção da diversidade linguística na era digital, confrontando dois pontos de vista na prova escrita»?"
+  ],
+  "pt:writing:wgx14": [
+    "Que lógica profunda desenvolves sobre «Resume os principais argumentos a favor e contra o teletrabalho em cerca de duzentas e vinte palavras: mantém o argumento e as provas, elimi»?",
+    "Que ligações ocultas mostras em «Resume os principais argumentos a favor e contra o teletrabalho em cerca de duzentas e vinte palavras: mantém o argumento e as provas, elimi»?",
+    "Que prova consideras decisiva em «Resume os principais argumentos a favor e contra o teletrabalho em cerca de duzentas e vinte palavras: mantém o argumento e as provas, elimi»?"
+  ],
+  "pt:writing:wgx16": [
+    "Que lógica profunda desenvolves sobre «Escreve uma crítica a um documentário, avaliando a argumentação, as provas e o enviesamento»?",
+    "Que ligações ocultas mostras em «Escreve uma crítica a um documentário, avaliando a argumentação, as provas e o enviesamento»?",
+    "Que prova consideras decisiva em «Escreve uma crítica a um documentário, avaliando a argumentação, as provas e o enviesamento»?"
+  ],
+  "pt:writing:c2e1": [
+    "Que lógica profunda desenvolves sobre «Escreva um ensaio sobre o tema «a saúde» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um ensaio sobre o tema «a saúde» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um ensaio sobre o tema «a saúde» na prova escrita»?"
+  ],
+  "pt:writing:c2e2": [
+    "Que lógica profunda desenvolves sobre «Escreva uma carta aberta sobre o tema «a alimentação» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma carta aberta sobre o tema «a alimentação» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma carta aberta sobre o tema «a alimentação» na prova escrita»?"
+  ],
+  "pt:writing:c2e3": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica substantiva sobre o tema «o desporto» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica substantiva sobre o tema «o desporto» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma crítica substantiva sobre o tema «o desporto» na prova escrita»?"
+  ],
+  "pt:writing:c2e4": [
+    "Que lógica profunda desenvolves sobre «Escreva um parecer sobre o tema «a família» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um parecer sobre o tema «a família» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um parecer sobre o tema «a família» na prova escrita»?"
+  ],
+  "pt:writing:c2e5": [
+    "Que lógica profunda desenvolves sobre «Escreva um ensaio sobre o tema «os amigos» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um ensaio sobre o tema «os amigos» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um ensaio sobre o tema «os amigos» na prova escrita»?"
+  ],
+  "pt:writing:c2e6": [
+    "Que lógica profunda desenvolves sobre «Escreva uma carta aberta sobre o tema «o trabalho» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma carta aberta sobre o tema «o trabalho» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma carta aberta sobre o tema «o trabalho» na prova escrita»?"
+  ],
+  "pt:writing:c2e7": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica substantiva sobre o tema «a escola» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica substantiva sobre o tema «a escola» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma crítica substantiva sobre o tema «a escola» na prova escrita»?"
+  ],
+  "pt:writing:c2e8": [
+    "Que lógica profunda desenvolves sobre «Escreva um parecer sobre o tema «a formação» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um parecer sobre o tema «a formação» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um parecer sobre o tema «a formação» na prova escrita»?"
+  ],
+  "pt:writing:c2e9": [
+    "Que lógica profunda desenvolves sobre «Escreva um ensaio sobre o tema «os estudos» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um ensaio sobre o tema «os estudos» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um ensaio sobre o tema «os estudos» na prova escrita»?"
+  ],
+  "pt:writing:c2e10": [
+    "Que lógica profunda desenvolves sobre «Escreva uma carta aberta sobre o tema «o dinheiro» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma carta aberta sobre o tema «o dinheiro» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma carta aberta sobre o tema «o dinheiro» na prova escrita»?"
+  ],
+  "pt:writing:c2e11": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica substantiva sobre o tema «a habitação» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica substantiva sobre o tema «a habitação» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma crítica substantiva sobre o tema «a habitação» na prova escrita»?"
+  ],
+  "pt:writing:c2e12": [
+    "Que lógica profunda desenvolves sobre «Escreva um parecer sobre o tema «a cidade» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um parecer sobre o tema «a cidade» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um parecer sobre o tema «a cidade» na prova escrita»?"
+  ],
+  "pt:writing:c2e13": [
+    "Que lógica profunda desenvolves sobre «Escreva um ensaio sobre o tema «a aldeia» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um ensaio sobre o tema «a aldeia» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um ensaio sobre o tema «a aldeia» na prova escrita»?"
+  ],
+  "pt:writing:c2e14": [
+    "Que lógica profunda desenvolves sobre «Escreva uma carta aberta sobre o tema «o ambiente» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma carta aberta sobre o tema «o ambiente» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma carta aberta sobre o tema «o ambiente» na prova escrita»?"
+  ],
+  "pt:writing:c2e15": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica substantiva sobre o tema «o tempo» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica substantiva sobre o tema «o tempo» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma crítica substantiva sobre o tema «o tempo» na prova escrita»?"
+  ],
+  "pt:writing:c2e16": [
+    "Que lógica profunda desenvolves sobre «Escreva um parecer sobre o tema «o clima» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um parecer sobre o tema «o clima» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um parecer sobre o tema «o clima» na prova escrita»?"
+  ],
+  "pt:writing:c2e17": [
+    "Que lógica profunda desenvolves sobre «Escreva um ensaio sobre o tema «as viagens» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um ensaio sobre o tema «as viagens» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um ensaio sobre o tema «as viagens» na prova escrita»?"
+  ],
+  "pt:writing:c2e18": [
+    "Que lógica profunda desenvolves sobre «Escreva uma carta aberta sobre o tema «as férias» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma carta aberta sobre o tema «as férias» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma carta aberta sobre o tema «as férias» na prova escrita»?"
+  ],
+  "pt:writing:c2e19": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica substantiva sobre o tema «o hotel» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica substantiva sobre o tema «o hotel» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma crítica substantiva sobre o tema «o hotel» na prova escrita»?"
+  ],
+  "pt:writing:c2e20": [
+    "Que lógica profunda desenvolves sobre «Escreva um parecer sobre o tema «os transportes» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um parecer sobre o tema «os transportes» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um parecer sobre o tema «os transportes» na prova escrita»?"
+  ],
+  "pt:writing:c2e21": [
+    "Que lógica profunda desenvolves sobre «Escreva um ensaio sobre o tema «a tecnologia» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um ensaio sobre o tema «a tecnologia» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um ensaio sobre o tema «a tecnologia» na prova escrita»?"
+  ],
+  "pt:writing:c2e22": [
+    "Que lógica profunda desenvolves sobre «Escreva uma carta aberta sobre o tema «a internet» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma carta aberta sobre o tema «a internet» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma carta aberta sobre o tema «a internet» na prova escrita»?"
+  ],
+  "pt:writing:c2e23": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica substantiva sobre o tema «as redes sociais» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica substantiva sobre o tema «as redes sociais» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma crítica substantiva sobre o tema «as redes sociais» na prova escrita»?"
+  ],
+  "pt:writing:c2e24": [
+    "Que lógica profunda desenvolves sobre «Escreva um parecer sobre o tema «o telemóvel» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um parecer sobre o tema «o telemóvel» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um parecer sobre o tema «o telemóvel» na prova escrita»?"
+  ],
+  "pt:writing:c2e25": [
+    "Que lógica profunda desenvolves sobre «Escreva um ensaio sobre o tema «a música» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um ensaio sobre o tema «a música» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um ensaio sobre o tema «a música» na prova escrita»?"
+  ],
+  "pt:writing:c2e26": [
+    "Que lógica profunda desenvolves sobre «Escreva uma carta aberta sobre o tema «o cinema» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma carta aberta sobre o tema «o cinema» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma carta aberta sobre o tema «o cinema» na prova escrita»?"
+  ],
+  "pt:writing:c2e27": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica substantiva sobre o tema «a televisão» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica substantiva sobre o tema «a televisão» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma crítica substantiva sobre o tema «a televisão» na prova escrita»?"
+  ],
+  "pt:writing:c2e28": [
+    "Que lógica profunda desenvolves sobre «Escreva um parecer sobre o tema «a leitura» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um parecer sobre o tema «a leitura» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um parecer sobre o tema «a leitura» na prova escrita»?"
+  ],
+  "pt:writing:c2e29": [
+    "Que lógica profunda desenvolves sobre «Escreva um ensaio sobre o tema «a cultura» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um ensaio sobre o tema «a cultura» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um ensaio sobre o tema «a cultura» na prova escrita»?"
+  ],
+  "pt:writing:c2e30": [
+    "Que lógica profunda desenvolves sobre «Escreva uma carta aberta sobre o tema «as festas» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma carta aberta sobre o tema «as festas» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma carta aberta sobre o tema «as festas» na prova escrita»?"
+  ],
+  "pt:writing:c2e31": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica substantiva sobre o tema «a comida» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica substantiva sobre o tema «a comida» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma crítica substantiva sobre o tema «a comida» na prova escrita»?"
+  ],
+  "pt:writing:c2e32": [
+    "Que lógica profunda desenvolves sobre «Escreva um parecer sobre o tema «a cozinha» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um parecer sobre o tema «a cozinha» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um parecer sobre o tema «a cozinha» na prova escrita»?"
+  ],
+  "pt:writing:c2e33": [
+    "Que lógica profunda desenvolves sobre «Escreva um ensaio sobre o tema «a roupa» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um ensaio sobre o tema «a roupa» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um ensaio sobre o tema «a roupa» na prova escrita»?"
+  ],
+  "pt:writing:c2e34": [
+    "Que lógica profunda desenvolves sobre «Escreva uma carta aberta sobre o tema «as compras» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma carta aberta sobre o tema «as compras» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma carta aberta sobre o tema «as compras» na prova escrita»?"
+  ],
+  "pt:writing:c2e35": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica substantiva sobre o tema «o tempo livre» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica substantiva sobre o tema «o tempo livre» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma crítica substantiva sobre o tema «o tempo livre» na prova escrita»?"
+  ],
+  "pt:writing:c2e36": [
+    "Que lógica profunda desenvolves sobre «Escreva um parecer sobre o tema «o exercício» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um parecer sobre o tema «o exercício» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um parecer sobre o tema «o exercício» na prova escrita»?"
+  ],
+  "pt:writing:c2e37": [
+    "Que lógica profunda desenvolves sobre «Escreva um ensaio sobre o tema «o sono» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um ensaio sobre o tema «o sono» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um ensaio sobre o tema «o sono» na prova escrita»?"
+  ],
+  "pt:writing:c2e38": [
+    "Que lógica profunda desenvolves sobre «Escreva uma carta aberta sobre o tema «o stress» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma carta aberta sobre o tema «o stress» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma carta aberta sobre o tema «o stress» na prova escrita»?"
+  ],
+  "pt:writing:c2e39": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica substantiva sobre o tema «a amizade» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica substantiva sobre o tema «a amizade» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma crítica substantiva sobre o tema «a amizade» na prova escrita»?"
+  ],
+  "pt:writing:c2e40": [
+    "Que lógica profunda desenvolves sobre «Escreva um parecer sobre o tema «o bairro» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um parecer sobre o tema «o bairro» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um parecer sobre o tema «o bairro» na prova escrita»?"
+  ],
+  "pt:writing:c2e41": [
+    "Que lógica profunda desenvolves sobre «Escreva um ensaio sobre o tema «o voluntariado» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um ensaio sobre o tema «o voluntariado» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um ensaio sobre o tema «o voluntariado» na prova escrita»?"
+  ],
+  "pt:writing:c2e42": [
+    "Que lógica profunda desenvolves sobre «Escreva uma carta aberta sobre o tema «a política» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma carta aberta sobre o tema «a política» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma carta aberta sobre o tema «a política» na prova escrita»?"
+  ],
+  "pt:writing:c2e43": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica substantiva sobre o tema «a educação» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica substantiva sobre o tema «a educação» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma crítica substantiva sobre o tema «a educação» na prova escrita»?"
+  ],
+  "pt:writing:c2e44": [
+    "Que lógica profunda desenvolves sobre «Escreva um parecer sobre o tema «a língua» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um parecer sobre o tema «a língua» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um parecer sobre o tema «a língua» na prova escrita»?"
+  ],
+  "pt:writing:c2e45": [
+    "Que lógica profunda desenvolves sobre «Escreva um ensaio sobre o tema «a migração» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva um ensaio sobre o tema «a migração» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva um ensaio sobre o tema «a migração» na prova escrita»?"
+  ],
+  "pt:writing:c2e46": [
+    "Que lógica profunda desenvolves sobre «Escreva uma carta aberta sobre o tema «a diversidade» na prova escrita»?",
+    "Que ligações ocultas mostras em «Escreva uma carta aberta sobre o tema «a diversidade» na prova escrita»?",
+    "Que prova consideras decisiva em «Escreva uma carta aberta sobre o tema «a diversidade» na prova escrita»?"
+  ],
+  "pt:writing:c2g1": [
+    "Que lógica profunda desenvolves sobre «Analise a transformação do tema «a saúde» e mostre que fenómenos ficam invisíveis para as categorias disponíveis»?",
+    "Que ligações ocultas mostras em «Analise a transformação do tema «a saúde» e mostre que fenómenos ficam invisíveis para as categorias disponíveis»?",
+    "Que prova consideras decisiva em «Analise a transformação do tema «a saúde» e mostre que fenómenos ficam invisíveis para as categorias disponíveis»?"
+  ],
+  "pt:writing:c2g2": [
+    "Que lógica profunda desenvolves sobre «Conte uma experiência sobre o tema «a alimentação» em que o seu juízo dependia de um ponto cego»?",
+    "Que ligações ocultas mostras em «Conte uma experiência sobre o tema «a alimentação» em que o seu juízo dependia de um ponto cego»?",
+    "Que prova consideras decisiva em «Conte uma experiência sobre o tema «a alimentação» em que o seu juízo dependia de um ponto cego»?"
+  ],
+  "pt:writing:c2g3": [
+    "Que lógica profunda desenvolves sobre «Redija uma nota crítica sobre o tema «o desporto»»?",
+    "Que ligações ocultas mostras em «Redija uma nota crítica sobre o tema «o desporto»»?",
+    "Que prova consideras decisiva em «Redija uma nota crítica sobre o tema «o desporto»»?"
+  ],
+  "pt:writing:c2g4": [
+    "Que lógica profunda desenvolves sobre «Redija um ensaio argumentativo sobre o tema «a família»»?",
+    "Que ligações ocultas mostras em «Redija um ensaio argumentativo sobre o tema «a família»»?",
+    "Que prova consideras decisiva em «Redija um ensaio argumentativo sobre o tema «a família»»?"
+  ],
+  "pt:writing:c2g5": [
+    "Que lógica profunda desenvolves sobre «Explique os mecanismos do tema «os amigos» e os seus efeitos de retroação»?",
+    "Que ligações ocultas mostras em «Explique os mecanismos do tema «os amigos» e os seus efeitos de retroação»?",
+    "Que prova consideras decisiva em «Explique os mecanismos do tema «os amigos» e os seus efeitos de retroação»?"
+  ],
+  "pt:writing:c2g6": [
+    "Que lógica profunda desenvolves sobre «Desenhe um quadro de avaliação sobre o tema «o trabalho»»?",
+    "Que ligações ocultas mostras em «Desenhe um quadro de avaliação sobre o tema «o trabalho»»?",
+    "Que prova consideras decisiva em «Desenhe um quadro de avaliação sobre o tema «o trabalho»»?"
+  ],
+  "pt:writing:c2g7": [
+    "Que lógica profunda desenvolves sobre «Sintetize uma controvérsia sobre o tema «a escola» e mostre o que separa os campos para além dos desacordos factuais»?",
+    "Que ligações ocultas mostras em «Sintetize uma controvérsia sobre o tema «a escola» e mostre o que separa os campos para além dos desacordos factuais»?",
+    "Que prova consideras decisiva em «Sintetize uma controvérsia sobre o tema «a escola» e mostre o que separa os campos para além dos desacordos factuais»?"
+  ],
+  "pt:writing:c2g8": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica profunda sobre o tema «a formação»»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica profunda sobre o tema «a formação»»?",
+    "Que prova consideras decisiva em «Escreva uma crítica profunda sobre o tema «a formação»»?"
+  ],
+  "pt:writing:c2g9": [
+    "Que lógica profunda desenvolves sobre «Escreva a um amigo sobre o tema «os estudos»»?",
+    "Que ligações ocultas mostras em «Escreva a um amigo sobre o tema «os estudos»»?",
+    "Que prova consideras decisiva em «Escreva a um amigo sobre o tema «os estudos»»?"
+  ],
+  "pt:writing:c2g10": [
+    "Que lógica profunda desenvolves sobre «Dirija uma mensagem formal sobre o tema «o dinheiro» a uma instituição»?",
+    "Que ligações ocultas mostras em «Dirija uma mensagem formal sobre o tema «o dinheiro» a uma instituição»?",
+    "Que prova consideras decisiva em «Dirija uma mensagem formal sobre o tema «o dinheiro» a uma instituição»?"
+  ],
+  "pt:writing:c2g11": [
+    "Que lógica profunda desenvolves sobre «Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «a habitação» oculta um conflito de valores irreconciliáve»?",
+    "Que ligações ocultas mostras em «Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «a habitação» oculta um conflito de valores irreconciliáve»?",
+    "Que prova consideras decisiva em «Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «a habitação» oculta um conflito de valores irreconciliáve»?"
+  ],
+  "pt:writing:c2g12": [
+    "Que lógica profunda desenvolves sobre «Escreva uma página de diário sobre o tema «a cidade»»?",
+    "Que ligações ocultas mostras em «Escreva uma página de diário sobre o tema «a cidade»»?",
+    "Que prova consideras decisiva em «Escreva uma página de diário sobre o tema «a cidade»»?"
+  ],
+  "pt:writing:c2g13": [
+    "Que lógica profunda desenvolves sobre «Analise a transformação do tema «a aldeia» e mostre que fenómenos ficam invisíveis para as categorias disponíveis»?",
+    "Que ligações ocultas mostras em «Analise a transformação do tema «a aldeia» e mostre que fenómenos ficam invisíveis para as categorias disponíveis»?",
+    "Que prova consideras decisiva em «Analise a transformação do tema «a aldeia» e mostre que fenómenos ficam invisíveis para as categorias disponíveis»?"
+  ],
+  "pt:writing:c2g14": [
+    "Que lógica profunda desenvolves sobre «Conte uma experiência sobre o tema «o ambiente» em que o seu juízo dependia de um ponto cego»?",
+    "Que ligações ocultas mostras em «Conte uma experiência sobre o tema «o ambiente» em que o seu juízo dependia de um ponto cego»?",
+    "Que prova consideras decisiva em «Conte uma experiência sobre o tema «o ambiente» em que o seu juízo dependia de um ponto cego»?"
+  ],
+  "pt:writing:c2g15": [
+    "Que lógica profunda desenvolves sobre «Redija uma nota crítica sobre o tema «o tempo»»?",
+    "Que ligações ocultas mostras em «Redija uma nota crítica sobre o tema «o tempo»»?",
+    "Que prova consideras decisiva em «Redija uma nota crítica sobre o tema «o tempo»»?"
+  ],
+  "pt:writing:c2g16": [
+    "Que lógica profunda desenvolves sobre «Redija um ensaio argumentativo sobre o tema «o clima»»?",
+    "Que ligações ocultas mostras em «Redija um ensaio argumentativo sobre o tema «o clima»»?",
+    "Que prova consideras decisiva em «Redija um ensaio argumentativo sobre o tema «o clima»»?"
+  ],
+  "pt:writing:c2g17": [
+    "Que lógica profunda desenvolves sobre «Explique os mecanismos do tema «as viagens» e os seus efeitos de retroação»?",
+    "Que ligações ocultas mostras em «Explique os mecanismos do tema «as viagens» e os seus efeitos de retroação»?",
+    "Que prova consideras decisiva em «Explique os mecanismos do tema «as viagens» e os seus efeitos de retroação»?"
+  ],
+  "pt:writing:c2g18": [
+    "Que lógica profunda desenvolves sobre «Desenhe um quadro de avaliação sobre o tema «as férias»»?",
+    "Que ligações ocultas mostras em «Desenhe um quadro de avaliação sobre o tema «as férias»»?",
+    "Que prova consideras decisiva em «Desenhe um quadro de avaliação sobre o tema «as férias»»?"
+  ],
+  "pt:writing:c2g19": [
+    "Que lógica profunda desenvolves sobre «Sintetize uma controvérsia sobre o tema «o hotel» e mostre o que separa os campos para além dos desacordos factuais»?",
+    "Que ligações ocultas mostras em «Sintetize uma controvérsia sobre o tema «o hotel» e mostre o que separa os campos para além dos desacordos factuais»?",
+    "Que prova consideras decisiva em «Sintetize uma controvérsia sobre o tema «o hotel» e mostre o que separa os campos para além dos desacordos factuais»?"
+  ],
+  "pt:writing:c2g20": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica profunda sobre o tema «os transportes»»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica profunda sobre o tema «os transportes»»?",
+    "Que prova consideras decisiva em «Escreva uma crítica profunda sobre o tema «os transportes»»?"
+  ],
+  "pt:writing:c2g21": [
+    "Que lógica profunda desenvolves sobre «Escreva a um amigo sobre o tema «a tecnologia»»?",
+    "Que ligações ocultas mostras em «Escreva a um amigo sobre o tema «a tecnologia»»?",
+    "Que prova consideras decisiva em «Escreva a um amigo sobre o tema «a tecnologia»»?"
+  ],
+  "pt:writing:c2g22": [
+    "Que lógica profunda desenvolves sobre «Dirija uma mensagem formal sobre o tema «a internet» a uma instituição»?",
+    "Que ligações ocultas mostras em «Dirija uma mensagem formal sobre o tema «a internet» a uma instituição»?",
+    "Que prova consideras decisiva em «Dirija uma mensagem formal sobre o tema «a internet» a uma instituição»?"
+  ],
+  "pt:writing:c2g23": [
+    "Que lógica profunda desenvolves sobre «Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «as redes sociais» oculta um conflito de valores irreconci»?",
+    "Que ligações ocultas mostras em «Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «as redes sociais» oculta um conflito de valores irreconci»?",
+    "Que prova consideras decisiva em «Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «as redes sociais» oculta um conflito de valores irreconci»?"
+  ],
+  "pt:writing:c2g24": [
+    "Que lógica profunda desenvolves sobre «Escreva uma página de diário sobre o tema «o telemóvel»»?",
+    "Que ligações ocultas mostras em «Escreva uma página de diário sobre o tema «o telemóvel»»?",
+    "Que prova consideras decisiva em «Escreva uma página de diário sobre o tema «o telemóvel»»?"
+  ],
+  "pt:writing:c2g25": [
+    "Que lógica profunda desenvolves sobre «Analise a transformação do tema «a música» e mostre que fenómenos ficam invisíveis para as categorias disponíveis»?",
+    "Que ligações ocultas mostras em «Analise a transformação do tema «a música» e mostre que fenómenos ficam invisíveis para as categorias disponíveis»?",
+    "Que prova consideras decisiva em «Analise a transformação do tema «a música» e mostre que fenómenos ficam invisíveis para as categorias disponíveis»?"
+  ],
+  "pt:writing:c2g26": [
+    "Que lógica profunda desenvolves sobre «Conte uma experiência sobre o tema «o cinema» em que o seu juízo dependia de um ponto cego»?",
+    "Que ligações ocultas mostras em «Conte uma experiência sobre o tema «o cinema» em que o seu juízo dependia de um ponto cego»?",
+    "Que prova consideras decisiva em «Conte uma experiência sobre o tema «o cinema» em que o seu juízo dependia de um ponto cego»?"
+  ],
+  "pt:writing:c2g27": [
+    "Que lógica profunda desenvolves sobre «Redija uma nota crítica sobre o tema «a televisão»»?",
+    "Que ligações ocultas mostras em «Redija uma nota crítica sobre o tema «a televisão»»?",
+    "Que prova consideras decisiva em «Redija uma nota crítica sobre o tema «a televisão»»?"
+  ],
+  "pt:writing:c2g28": [
+    "Que lógica profunda desenvolves sobre «Redija um ensaio argumentativo sobre o tema «a leitura»»?",
+    "Que ligações ocultas mostras em «Redija um ensaio argumentativo sobre o tema «a leitura»»?",
+    "Que prova consideras decisiva em «Redija um ensaio argumentativo sobre o tema «a leitura»»?"
+  ],
+  "pt:writing:c2g29": [
+    "Que lógica profunda desenvolves sobre «Explique os mecanismos do tema «a cultura» e os seus efeitos de retroação»?",
+    "Que ligações ocultas mostras em «Explique os mecanismos do tema «a cultura» e os seus efeitos de retroação»?",
+    "Que prova consideras decisiva em «Explique os mecanismos do tema «a cultura» e os seus efeitos de retroação»?"
+  ],
+  "pt:writing:c2g30": [
+    "Que lógica profunda desenvolves sobre «Desenhe um quadro de avaliação sobre o tema «as festas»»?",
+    "Que ligações ocultas mostras em «Desenhe um quadro de avaliação sobre o tema «as festas»»?",
+    "Que prova consideras decisiva em «Desenhe um quadro de avaliação sobre o tema «as festas»»?"
+  ],
+  "pt:writing:c2g31": [
+    "Que lógica profunda desenvolves sobre «Sintetize uma controvérsia sobre o tema «a comida» e mostre o que separa os campos para além dos desacordos factuais»?",
+    "Que ligações ocultas mostras em «Sintetize uma controvérsia sobre o tema «a comida» e mostre o que separa os campos para além dos desacordos factuais»?",
+    "Que prova consideras decisiva em «Sintetize uma controvérsia sobre o tema «a comida» e mostre o que separa os campos para além dos desacordos factuais»?"
+  ],
+  "pt:writing:c2g32": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica profunda sobre o tema «a cozinha»»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica profunda sobre o tema «a cozinha»»?",
+    "Que prova consideras decisiva em «Escreva uma crítica profunda sobre o tema «a cozinha»»?"
+  ],
+  "pt:writing:c2g33": [
+    "Que lógica profunda desenvolves sobre «Escreva a um amigo sobre o tema «a roupa»»?",
+    "Que ligações ocultas mostras em «Escreva a um amigo sobre o tema «a roupa»»?",
+    "Que prova consideras decisiva em «Escreva a um amigo sobre o tema «a roupa»»?"
+  ],
+  "pt:writing:c2g34": [
+    "Que lógica profunda desenvolves sobre «Dirija uma mensagem formal sobre o tema «as compras» a uma instituição»?",
+    "Que ligações ocultas mostras em «Dirija uma mensagem formal sobre o tema «as compras» a uma instituição»?",
+    "Que prova consideras decisiva em «Dirija uma mensagem formal sobre o tema «as compras» a uma instituição»?"
+  ],
+  "pt:writing:c2g35": [
+    "Que lógica profunda desenvolves sobre «Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «o tempo livre» oculta um conflito de valores irreconciliá»?",
+    "Que ligações ocultas mostras em «Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «o tempo livre» oculta um conflito de valores irreconciliá»?",
+    "Que prova consideras decisiva em «Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «o tempo livre» oculta um conflito de valores irreconciliá»?"
+  ],
+  "pt:writing:c2g36": [
+    "Que lógica profunda desenvolves sobre «Escreva uma página de diário sobre o tema «o exercício»»?",
+    "Que ligações ocultas mostras em «Escreva uma página de diário sobre o tema «o exercício»»?",
+    "Que prova consideras decisiva em «Escreva uma página de diário sobre o tema «o exercício»»?"
+  ],
+  "pt:writing:c2g37": [
+    "Que lógica profunda desenvolves sobre «Analise a transformação do tema «o sono» e mostre que fenómenos ficam invisíveis para as categorias disponíveis»?",
+    "Que ligações ocultas mostras em «Analise a transformação do tema «o sono» e mostre que fenómenos ficam invisíveis para as categorias disponíveis»?",
+    "Que prova consideras decisiva em «Analise a transformação do tema «o sono» e mostre que fenómenos ficam invisíveis para as categorias disponíveis»?"
+  ],
+  "pt:writing:c2g38": [
+    "Que lógica profunda desenvolves sobre «Conte uma experiência sobre o tema «o stress» em que o seu juízo dependia de um ponto cego»?",
+    "Que ligações ocultas mostras em «Conte uma experiência sobre o tema «o stress» em que o seu juízo dependia de um ponto cego»?",
+    "Que prova consideras decisiva em «Conte uma experiência sobre o tema «o stress» em que o seu juízo dependia de um ponto cego»?"
+  ],
+  "pt:writing:c2g39": [
+    "Que lógica profunda desenvolves sobre «Redija uma nota crítica sobre o tema «a amizade»»?",
+    "Que ligações ocultas mostras em «Redija uma nota crítica sobre o tema «a amizade»»?",
+    "Que prova consideras decisiva em «Redija uma nota crítica sobre o tema «a amizade»»?"
+  ],
+  "pt:writing:c2g40": [
+    "Que lógica profunda desenvolves sobre «Redija um ensaio argumentativo sobre o tema «o bairro»»?",
+    "Que ligações ocultas mostras em «Redija um ensaio argumentativo sobre o tema «o bairro»»?",
+    "Que prova consideras decisiva em «Redija um ensaio argumentativo sobre o tema «o bairro»»?"
+  ],
+  "pt:writing:c2g41": [
+    "Que lógica profunda desenvolves sobre «Explique os mecanismos do tema «o voluntariado» e os seus efeitos de retroação»?",
+    "Que ligações ocultas mostras em «Explique os mecanismos do tema «o voluntariado» e os seus efeitos de retroação»?",
+    "Que prova consideras decisiva em «Explique os mecanismos do tema «o voluntariado» e os seus efeitos de retroação»?"
+  ],
+  "pt:writing:c2g42": [
+    "Que lógica profunda desenvolves sobre «Desenhe um quadro de avaliação sobre o tema «a política»»?",
+    "Que ligações ocultas mostras em «Desenhe um quadro de avaliação sobre o tema «a política»»?",
+    "Que prova consideras decisiva em «Desenhe um quadro de avaliação sobre o tema «a política»»?"
+  ],
+  "pt:writing:c2g43": [
+    "Que lógica profunda desenvolves sobre «Sintetize uma controvérsia sobre o tema «a educação» e mostre o que separa os campos para além dos desacordos factuais»?",
+    "Que ligações ocultas mostras em «Sintetize uma controvérsia sobre o tema «a educação» e mostre o que separa os campos para além dos desacordos factuais»?",
+    "Que prova consideras decisiva em «Sintetize uma controvérsia sobre o tema «a educação» e mostre o que separa os campos para além dos desacordos factuais»?"
+  ],
+  "pt:writing:c2g44": [
+    "Que lógica profunda desenvolves sobre «Escreva uma crítica profunda sobre o tema «a língua»»?",
+    "Que ligações ocultas mostras em «Escreva uma crítica profunda sobre o tema «a língua»»?",
+    "Que prova consideras decisiva em «Escreva uma crítica profunda sobre o tema «a língua»»?"
+  ],
+  "pt:writing:c2g45": [
+    "Que lógica profunda desenvolves sobre «Escreva a um amigo sobre o tema «a migração»»?",
+    "Que ligações ocultas mostras em «Escreva a um amigo sobre o tema «a migração»»?",
+    "Que prova consideras decisiva em «Escreva a um amigo sobre o tema «a migração»»?"
+  ],
+  "pt:writing:c2g46": [
+    "Que lógica profunda desenvolves sobre «Dirija uma mensagem formal sobre o tema «a diversidade» a uma instituição»?",
+    "Que ligações ocultas mostras em «Dirija uma mensagem formal sobre o tema «a diversidade» a uma instituição»?",
+    "Que prova consideras decisiva em «Dirija uma mensagem formal sobre o tema «a diversidade» a uma instituição»?"
+  ],
+  "pt:writing:c2g47": [
+    "Que lógica profunda desenvolves sobre «Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «a tradição» oculta um conflito de valores irreconciliável»?",
+    "Que ligações ocultas mostras em «Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «a tradição» oculta um conflito de valores irreconciliável»?",
+    "Que prova consideras decisiva em «Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «a tradição» oculta um conflito de valores irreconciliável»?"
+  ],
+  "pt:writing:c2g48": [
+    "Que lógica profunda desenvolves sobre «Escreva uma página de diário sobre o tema «o equilíbrio trabalho-vida»»?",
+    "Que ligações ocultas mostras em «Escreva uma página de diário sobre o tema «o equilíbrio trabalho-vida»»?",
+    "Que prova consideras decisiva em «Escreva uma página de diário sobre o tema «o equilíbrio trabalho-vida»»?"
+  ]
+}
