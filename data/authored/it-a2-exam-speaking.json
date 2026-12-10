@@ -1,252 +1,167 @@
 {
-  "it:speaking:c3": [
-    "Ci vai da solo o in compagnia?",
-    "Qual è il periodo migliore per visitarla?",
-    "Perché preferisci questa città?"
-  ],
-  "it:speaking:c4": [
-    "Cosa fai di solito la domenica?",
-    "Preferisci restare a casa o uscire?",
-    "Cosa fai dopo un fine settimana così?"
-  ],
-  "it:speaking:c17": [
-    "Cosa cambieresti del tuo quartiere?",
-    "È facile conoscere persone lì?",
-    "Cosa diresti a un amico del tuo quartiere?"
-  ],
-  "it:speaking:c18": [
-    "È stato un weekend normale per te?",
-    "Cosa farai il prossimo weekend?",
-    "Cosa hai fatto per prima cosa sabato?"
-  ],
-  "it:speaking:c19": [
-    "Perché hai scelto quel posto?",
-    "Ci torneresti?",
-    "Perché quella giornata è importante per te?"
-  ],
-  "it:speaking:c20": [
-    "Il commesso ti propone una taglia più grande. Cosa rispondi?",
-    "Come resti gentile quando non sei contento?",
-    "Cosa fai se il negozio non accetta il reso?"
-  ],
-  "it:speaking:c21": [
-    "Quante volte al mese mangi fuori?",
-    "Che piatto sai cucinare bene?",
-    "Quale dettaglio aggiungi sulla tua scelta?"
-  ],
-  "it:speaking:c22": [
-    "Con chi passerai l'estate?",
-    "Hai già pensato a quanto costerà?",
-    "Quale esempio di progetto estivo puoi fare?"
-  ],
-  "it:speaking:c23": [
-    "I mezzi pubblici nella tua zona sono buoni?",
-    "Cosa renderebbe il tuo tragitto più facile?",
-    "Cosa diresti a un amico del tuo tragitto?"
-  ],
-  "it:speaking:c24": [
-    "Preferisci uscire di sera o di giorno?",
-    "Quanto hai speso?",
-    "Quale dettaglio aggiungi su quella serata?"
-  ],
-  "it:speaking:p1": [
-    "Da quanto tempo sei in Italia?",
-    "Cosa ti piace di questa città?",
-    "Cosa succede quando chiedi informazioni sui trasporti?"
-  ],
-  "it:speaking:c44": [
-    "Cosa non ti è piaciuto?",
-    "Dove vuoi andare l'anno prossimo?",
-    "Cosa fai se il viaggio non va come previsto?"
-  ],
-  "it:speaking:c45": [
-    "A che ora vi incontrate sabato?",
-    "Chi paga i biglietti?",
-    "Cosa dici per prima cosa all’amico?"
-  ],
-  "it:speaking:c46": [
-    "Cosa fai se il cameriere rifiuta?",
-    "Cosa succede quando parli con il cameriere?",
-    "Cosa fai se il ristorante non risolve il problema?"
-  ],
-  "it:speaking:c56": [
-    "Con chi l'hai visto?",
-    "Lo guarderesti di nuovo?",
-    "Cosa diresti a un amico di questo film?"
-  ],
-  "it:speaking:c57": [
-    "Come ci andate?",
-    "Cosa portate con voi?",
-    "Cosa dici per prima cosa all’amico sulla gita?"
-  ],
-  "it:speaking:c58": [
-    "Ci vai spesso?",
-    "Qual è il periodo migliore per visitarlo?",
-    "Quale esempio rende speciale questo posto?"
-  ],
   "it:speaking:a2e1": [
-    "Che cosa fai per primo con routine del mattino?",
-    "Perché routine del mattino è importante per te?",
-    "Che cosa cambieresti in routine del mattino?"
+    "Che cosa fai per primo con la routine del mattino?",
+    "Perché è importante per te parlare di questo tema: la routine del mattino?",
+    "Che cosa cambieresti parlando della routine del mattino?"
   ],
   "it:speaking:a2e2": [
-    "Che cosa ti piace di vacanze?",
-    "Che cosa cambieresti di vacanze?",
-    "Quale ricordo hai di vacanze?"
+    "Che cosa ti piace quando pensi alle vacanze?",
+    "Che cosa cambieresti parlando delle vacanze?",
+    "Quale ricordo hai legato alle vacanze?"
   ],
   "it:speaking:a2e3": [
-    "Che cosa pensi di città?",
-    "Quale esempio di città fai?",
-    "Che cosa cambieresti in città?"
+    "Che cosa pensi parlando della città?",
+    "Quale esempio fai parlando della città?",
+    "Che cosa cambieresti parlando della città?"
   ],
   "it:speaking:a2e4": [
-    "Cosa è successo con piatto preferito?",
-    "Come ti sei sentito con piatto preferito?",
-    "Perché piatto preferito è importante per te?"
+    "Cosa è successo con il piatto preferito?",
+    "Come ti sei sentito con il piatto preferito?",
+    "Perché è importante per te parlare di questo tema: il piatto preferito?"
   ],
   "it:speaking:a2e5": [
-    "Quale consiglio daresti su film?",
-    "Perché questo consiglio su film è utile?",
-    "Quale esempio di film consiglieresti?"
+    "Quale consiglio daresti parlando del film?",
+    "Perché questo consiglio è utile quando parli del film?",
+    "Quale esempio consiglieresti parlando del film?"
   ],
   "it:speaking:a2e6": [
-    "Che cosa fai per primo con posto da visitare?",
-    "Perché posto da visitare è importante per te?",
-    "Che cosa cambieresti in posto da visitare?"
+    "Che cosa fai per primo con un posto da visitare?",
+    "Perché è importante per te parlare di questo tema: un posto da visitare?",
+    "Che cosa cambieresti parlando di un posto da visitare?"
   ],
   "it:speaking:a2e7": [
-    "Che cosa ti piace di quartiere?",
-    "Che cosa cambieresti di quartiere?",
-    "Quale ricordo hai di quartiere?"
+    "Che cosa ti piace quando pensi al quartiere?",
+    "Che cosa cambieresti parlando del quartiere?",
+    "Quale ricordo hai legato al quartiere?"
   ],
   "it:speaking:a2e8": [
-    "Che cosa pensi di giornata tipica?",
-    "Quale esempio di giornata tipica fai?",
-    "Che cosa cambieresti in giornata tipica?"
+    "Che cosa pensi parlando della giornata tipica?",
+    "Quale esempio fai parlando della giornata tipica?",
+    "Che cosa cambieresti parlando della giornata tipica?"
   ],
   "it:speaking:a2e9": [
-    "Cosa è successo con amici?",
-    "Come ti sei sentito con amici?",
-    "Perché amici è importante per te?"
+    "Cosa è successo con gli amici?",
+    "Come ti sei sentito con gli amici?",
+    "Perché è importante per te parlare di questo tema: gli amici?"
   ],
   "it:speaking:a2e10": [
-    "Quale consiglio daresti su festa di famiglia?",
-    "Perché questo consiglio su festa di famiglia è utile?",
-    "Quale esempio di festa di famiglia consiglieresti?"
+    "Quale consiglio daresti parlando della festa di famiglia?",
+    "Perché questo consiglio è utile quando parli della festa di famiglia?",
+    "Quale esempio consiglieresti parlando della festa di famiglia?"
   ],
   "it:speaking:a2e11": [
-    "Che cosa fai per primo con spesa?",
-    "Perché spesa è importante per te?",
-    "Che cosa cambieresti in spesa?"
+    "Che cosa fai per primo con la spesa?",
+    "Perché è importante per te parlare di questo tema: la spesa?",
+    "Che cosa cambieresti parlando della spesa?"
   ],
   "it:speaking:a2e12": [
-    "Che cosa ti piace di tempo?",
-    "Che cosa cambieresti di tempo?",
-    "Quale ricordo hai di tempo?"
+    "Che cosa ti piace quando pensi al tempo?",
+    "Che cosa cambieresti parlando del tempo?",
+    "Quale ricordo hai legato al tempo?"
   ],
   "it:speaking:a2e13": [
-    "Che cosa pensi di sport?",
-    "Quale esempio di sport fai?",
-    "Che cosa cambieresti in sport?"
+    "Che cosa pensi parlando dello sport?",
+    "Quale esempio fai parlando dello sport?",
+    "Che cosa cambieresti parlando dello sport?"
   ],
   "it:speaking:a2e14": [
-    "Cosa è successo con musica?",
-    "Come ti sei sentito con musica?",
-    "Perché musica è importante per te?"
+    "Cosa è successo con la musica?",
+    "Come ti sei sentito con la musica?",
+    "Perché è importante per te parlare di questo tema: la musica?"
   ],
   "it:speaking:a2e15": [
-    "Quale consiglio daresti su lettura?",
-    "Perché questo consiglio su lettura è utile?",
-    "Quale esempio di lettura consiglieresti?"
+    "Quale consiglio daresti parlando della lettura?",
+    "Perché questo consiglio è utile quando parli della lettura?",
+    "Quale esempio consiglieresti parlando della lettura?"
   ],
   "it:speaking:a2e16": [
-    "Che cosa fai per primo con volontariato?",
-    "Perché volontariato è importante per te?",
-    "Che cosa cambieresti in volontariato?"
+    "Che cosa fai per primo con il volontariato?",
+    "Perché è importante per te parlare di questo tema: il volontariato?",
+    "Che cosa cambieresti parlando del volontariato?"
   ],
   "it:speaking:a2e17": [
-    "Che cosa ti piace di mezzi pubblici?",
-    "Che cosa cambieresti di mezzi pubblici?",
-    "Quale ricordo hai di mezzi pubblici?"
+    "Che cosa ti piace quando pensi ai mezzi pubblici?",
+    "Che cosa cambieresti parlando dei mezzi pubblici?",
+    "Quale ricordo hai legato ai mezzi pubblici?"
   ],
   "it:speaking:a2e18": [
-    "Che cosa pensi di abitudini sane?",
-    "Quale esempio di abitudini sane fai?",
-    "Che cosa cambieresti in abitudini sane?"
+    "Che cosa pensi parlando delle abitudini sane?",
+    "Quale esempio fai parlando delle abitudini sane?",
+    "Che cosa cambieresti parlando delle abitudini sane?"
   ],
   "it:speaking:a2e19": [
-    "Cosa è successo con raccolta differenziata?",
-    "Come ti sei sentito con raccolta differenziata?",
-    "Perché raccolta differenziata è importante per te?"
+    "Cosa è successo con la raccolta differenziata?",
+    "Come ti sei sentito con la raccolta differenziata?",
+    "Perché è importante per te parlare di questo tema: la raccolta differenziata?"
   ],
   "it:speaking:a2e20": [
-    "Quale consiglio daresti su internet?",
-    "Perché questo consiglio su internet è utile?",
-    "Quale esempio di internet consiglieresti?"
+    "Quale consiglio daresti parlando di internet?",
+    "Perché questo consiglio è utile quando parli di internet?",
+    "Quale esempio consiglieresti parlando di internet?"
   ],
   "it:speaking:a2e21": [
-    "Che cosa fai per primo con soldi per le piccole spese?",
-    "Perché soldi per le piccole spese è importante per te?",
-    "Che cosa cambieresti in soldi per le piccole spese?"
+    "Che cosa fai per primo con i soldi per le piccole spese?",
+    "Perché è importante per te parlare di questo tema: i soldi per le piccole spese?",
+    "Che cosa cambieresti parlando dei soldi per le piccole spese?"
   ],
   "it:speaking:a2e22": [
-    "Che cosa ti piace di casa?",
-    "Che cosa cambieresti di casa?",
-    "Quale ricordo hai di casa?"
+    "Che cosa ti piace quando pensi alla casa?",
+    "Che cosa cambieresti parlando della casa?",
+    "Quale ricordo hai legato alla casa?"
   ],
   "it:speaking:a2e23": [
-    "Che cosa pensi di vicini?",
-    "Quale esempio di vicini fai?",
-    "Che cosa cambieresti in vicini?"
+    "Che cosa pensi parlando dei vicini?",
+    "Quale esempio fai parlando dei vicini?",
+    "Che cosa cambieresti parlando dei vicini?"
   ],
   "it:speaking:a2e24": [
-    "Cosa è successo con ricordo d’infanzia?",
-    "Come ti sei sentito con ricordo d’infanzia?",
-    "Perché ricordo d’infanzia è importante per te?"
+    "Cosa è successo con un ricordo d’infanzia?",
+    "Come ti sei sentito con un ricordo d’infanzia?",
+    "Perché è importante per te parlare di questo tema: un ricordo d’infanzia?"
   ],
   "it:speaking:a2e25": [
-    "Quale consiglio daresti su progetti futuri?",
-    "Perché questo consiglio su progetti futuri è utile?",
-    "Quale esempio di progetti futuri consiglieresti?"
+    "Quale consiglio daresti parlando dei progetti futuri?",
+    "Perché questo consiglio è utile quando parli dei progetti futuri?",
+    "Quale esempio consiglieresti parlando dei progetti futuri?"
   ],
   "it:speaking:a2e26": [
-    "Che cosa fai per primo con regole a scuola?",
-    "Perché regole a scuola è importante per te?",
-    "Che cosa cambieresti in regole a scuola?"
+    "Che cosa fai per primo con le regole a scuola?",
+    "Perché è importante per te parlare di questo tema: le regole a scuola?",
+    "Che cosa cambieresti parlando delle regole a scuola?"
   ],
   "it:speaking:a2e27": [
-    "Che cosa ti piace di celebrazione?",
-    "Che cosa cambieresti di celebrazione?",
-    "Quale ricordo hai di celebrazione?"
+    "Che cosa ti piace quando pensi alla celebrazione?",
+    "Che cosa cambieresti parlando della celebrazione?",
+    "Quale ricordo hai legato alla celebrazione?"
   ],
   "it:speaking:a2e28": [
-    "Che cosa pensi di cucina?",
-    "Quale esempio di cucina fai?",
-    "Che cosa cambieresti in cucina?"
+    "Che cosa pensi parlando della cucina?",
+    "Quale esempio fai parlando della cucina?",
+    "Che cosa cambieresti parlando della cucina?"
   ],
   "it:speaking:a2e29": [
-    "Cosa è successo con esercizio fisico?",
-    "Come ti sei sentito con esercizio fisico?",
-    "Perché esercizio fisico è importante per te?"
+    "Cosa è successo con l’esercizio fisico?",
+    "Come ti sei sentito con l’esercizio fisico?",
+    "Perché è importante per te parlare di questo tema: l’esercizio fisico?"
   ],
   "it:speaking:a2e30": [
-    "Quale consiglio daresti su passatempo?",
-    "Perché questo consiglio su passatempo è utile?",
-    "Quale esempio di passatempo consiglieresti?"
+    "Quale consiglio daresti parlando del passatempo?",
+    "Perché questo consiglio è utile quando parli del passatempo?",
+    "Quale esempio consiglieresti parlando del passatempo?"
   ],
   "it:speaking:a2e31": [
     "Che cosa fai per primo con aiutare gli altri?",
-    "Perché aiutare gli altri è importante per te?",
-    "Che cosa cambieresti in aiutare gli altri?"
+    "Perché è importante per te parlare di questo tema: aiutare gli altri?",
+    "Che cosa cambieresti parlando di aiutare gli altri?"
   ],
   "it:speaking:a2e32": [
-    "Che cosa ti piace di scelta difficile?",
-    "Che cosa cambieresti di scelta difficile?",
-    "Quale ricordo hai di scelta difficile?"
+    "Che cosa ti piace quando pensi alla scelta difficile?",
+    "Che cosa cambieresti parlando della scelta difficile?",
+    "Quale ricordo hai legato alla scelta difficile?"
   ],
   "it:speaking:a2e33": [
-    "Che cosa pensi di tecnologia?",
-    "Quale esempio di tecnologia fai?",
-    "Che cosa cambieresti in tecnologia?"
+    "Che cosa pensi parlando della tecnologia?",
+    "Quale esempio fai parlando della tecnologia?",
+    "Che cosa cambieresti parlando della tecnologia?"
   ]
 }

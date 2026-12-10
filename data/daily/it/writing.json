@@ -126,7 +126,7 @@
     "follow_ups": [
       "Chi è con te quel giorno?",
       "Cosa fai la sera?",
-      "Quale frase è la più importante?"
+      "Quale frase del testo sulla giornata ideale è più importante?"
     ]
   },
   {
@@ -150,7 +150,7 @@
     "follow_ups": [
       "Quale giorno proponi?",
       "A che ora vi incontrate?",
-      "Cosa cambieresti?"
+      "Cosa cambieresti nell’invito al caffè?"
     ]
   },
   {
@@ -316,7 +316,7 @@
     "follow_ups": [
       "Quanto tempo stai via?",
       "Dove è la chiave?",
-      "Cosa cambieresti?"
+      "Cosa cambieresti nella cartolina?"
     ]
   },
   {
@@ -409,7 +409,7 @@
     "follow_ups": [
       "Cosa bisogna portare?",
       "Cosa farete insieme?",
-      "Cos'altro potresti aggiungere?"
+      "Quale altra cosa aggiungi al messaggio?"
     ]
   },
   {
@@ -433,7 +433,7 @@
     "follow_ups": [
       "Con chi sei andato?",
       "Cosa è successo?",
-      "Quale frase è la più importante?"
+      "Quale frase del racconto è più importante?"
     ]
   },
   {
@@ -457,7 +457,7 @@
     "follow_ups": [
       "Quale trasporto consigli?",
       "Quale quartiere è più pratico?",
-      "Cosa cambieresti?"
+      "Cosa cambieresti nei consigli?"
     ]
   },
   {
@@ -481,7 +481,7 @@
     "follow_ups": [
       "Qual è il problema esatto?",
       "Quale cambio chiedi?",
-      "Cos'altro potresti aggiungere?"
+      "Quale altra informazione aggiungi al negozio?"
     ]
   },
   {
@@ -505,7 +505,7 @@
     "follow_ups": [
       "Cosa c'è la sera?",
       "Perché ti piace questo quartiere?",
-      "Quale frase è la più importante?"
+      "Quale frase della descrizione è più importante?"
     ]
   },
   {
@@ -529,7 +529,7 @@
     "follow_ups": [
       "Qual era il regalo?",
       "Come lo userai?",
-      "Cosa cambieresti?"
+      "Cosa cambieresti nel ringraziamento?"
     ]
   },
   {
@@ -3188,9 +3188,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai dato tutte le informazioni?",
-      "Quale tempo hai usato?"
+      "Quale dettaglio scegli per aprire il testo parlando della routine del mattino?",
+      "Che cosa vuoi far capire al lettore parlando della routine del mattino?",
+      "Perché hai scelto questo dettaglio parlando della routine del mattino?"
     ]
   },
   {
@@ -3212,9 +3212,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai dato tutte le informazioni?",
-      "Come hai iniziato?"
+      "Cosa è successo nella tua esperienza con le vacanze?",
+      "Come ti sei sentito in questa esperienza con le vacanze?",
+      "Come è finita la tua storia su questo tema: le vacanze?"
     ]
   },
   {
@@ -3236,9 +3236,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai dato tutte le informazioni?",
-      "Come hai concluso?"
+      "Perché scrivi l’email parlando della città?",
+      "Quale prima domanda fai parlando della città?",
+      "Quale seconda domanda aggiungi parlando della città?"
     ]
   },
   {
@@ -3260,9 +3260,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai dato tutte le informazioni?",
-      "Quale dettaglio potresti aggiungere?"
+      "Quale prima informazione dai parlando del piatto preferito?",
+      "Quale seconda informazione aggiungi parlando del piatto preferito?",
+      "Dove proponi di incontrarvi per parlare del piatto preferito?"
     ]
   },
   {
@@ -3284,9 +3284,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai dato tutte le informazioni?",
-      "Hai fatto una domanda?"
+      "Quale dettaglio scegli per aprire il testo parlando del film?",
+      "Che cosa vuoi far capire al lettore parlando del film?",
+      "Perché hai scelto questo dettaglio parlando del film?"
     ]
   },
   {
@@ -3308,9 +3308,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai dato tutte le informazioni?",
-      "Hai usato perché, e, ma o quindi?"
+      "Cosa è successo nella tua esperienza con un posto da visitare?",
+      "Come ti sei sentito in questa esperienza con un posto da visitare?",
+      "Come è finita la tua storia su questo tema: un posto da visitare?"
     ]
   },
   {
@@ -3332,9 +3332,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai dato tutte le informazioni?",
-      "Chi leggerà questo testo?"
+      "Perché scrivi l’email parlando del quartiere?",
+      "Quale prima domanda fai parlando del quartiere?",
+      "Quale seconda domanda aggiungi parlando del quartiere?"
     ]
   },
   {
@@ -3356,9 +3356,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai dato tutte le informazioni?",
-      "Che cosa cambieresti?"
+      "Quale prima informazione dai parlando della giornata tipica?",
+      "Quale seconda informazione aggiungi parlando della giornata tipica?",
+      "Dove proponi di incontrarvi per parlare della giornata tipica?"
     ]
   },
   {
@@ -3380,9 +3380,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Quale tempo hai usato?",
-      "Come hai iniziato?"
+      "Quale dettaglio scegli per aprire il testo parlando degli amici?",
+      "Che cosa vuoi far capire al lettore parlando degli amici?",
+      "Perché hai scelto questo dettaglio parlando degli amici?"
     ]
   },
   {
@@ -3404,9 +3404,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Quale tempo hai usato?",
-      "Come hai concluso?"
+      "Cosa è successo nella tua esperienza con la festa di famiglia?",
+      "Come ti sei sentito in questa esperienza con la festa di famiglia?",
+      "Come è finita la tua storia su questo tema: la festa di famiglia?"
     ]
   },
   {
@@ -3428,9 +3428,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Quale tempo hai usato?",
-      "Quale dettaglio potresti aggiungere?"
+      "Perché scrivi l’email parlando della spesa?",
+      "Quale prima domanda fai parlando della spesa?",
+      "Quale seconda domanda aggiungi parlando della spesa?"
     ]
   },
   {
@@ -3452,9 +3452,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Quale tempo hai usato?",
-      "Hai fatto una domanda?"
+      "Quale prima informazione dai parlando del tempo?",
+      "Quale seconda informazione aggiungi parlando del tempo?",
+      "Dove proponi di incontrarvi per parlare del tempo?"
     ]
   },
   {
@@ -3476,9 +3476,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Quale tempo hai usato?",
-      "Hai usato perché, e, ma o quindi?"
+      "Quale dettaglio scegli per aprire il testo parlando dello sport?",
+      "Che cosa vuoi far capire al lettore parlando dello sport?",
+      "Perché hai scelto questo dettaglio parlando dello sport?"
     ]
   },
   {
@@ -3500,9 +3500,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Quale tempo hai usato?",
-      "Chi leggerà questo testo?"
+      "Cosa è successo nella tua esperienza con la musica?",
+      "Come ti sei sentito in questa esperienza con la musica?",
+      "Come è finita la tua storia su questo tema: la musica?"
     ]
   },
   {
@@ -3524,9 +3524,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Quale tempo hai usato?",
-      "Che cosa cambieresti?"
+      "Perché scrivi l’email parlando della lettura?",
+      "Quale prima domanda fai parlando della lettura?",
+      "Quale seconda domanda aggiungi parlando della lettura?"
     ]
   },
   {
@@ -3548,9 +3548,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Come hai iniziato?",
-      "Come hai concluso?"
+      "Quale prima informazione dai parlando del volontariato?",
+      "Quale seconda informazione aggiungi parlando del volontariato?",
+      "Dove proponi di incontrarvi per parlare del volontariato?"
     ]
   },
   {
@@ -3572,9 +3572,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Come hai iniziato?",
-      "Quale dettaglio potresti aggiungere?"
+      "Quale dettaglio scegli per aprire il testo parlando dei mezzi pubblici?",
+      "Che cosa vuoi far capire al lettore parlando dei mezzi pubblici?",
+      "Perché hai scelto questo dettaglio parlando dei mezzi pubblici?"
     ]
   },
   {
@@ -3596,9 +3596,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Come hai iniziato?",
-      "Hai fatto una domanda?"
+      "Cosa è successo nella tua esperienza con le abitudini sane?",
+      "Come ti sei sentito in questa esperienza con le abitudini sane?",
+      "Come è finita la tua storia su questo tema: le abitudini sane?"
     ]
   },
   {
@@ -3620,9 +3620,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Come hai iniziato?",
-      "Hai usato perché, e, ma o quindi?"
+      "Perché scrivi l’email parlando della raccolta differenziata?",
+      "Quale prima domanda fai parlando della raccolta differenziata?",
+      "Quale seconda domanda aggiungi parlando della raccolta differenziata?"
     ]
   },
   {
@@ -3644,9 +3644,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Come hai iniziato?",
-      "Chi leggerà questo testo?"
+      "Quale prima informazione dai parlando di internet?",
+      "Quale seconda informazione aggiungi parlando di internet?",
+      "Dove proponi di incontrarvi per parlare di internet?"
     ]
   },
   {
@@ -3668,9 +3668,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Come hai iniziato?",
-      "Che cosa cambieresti?"
+      "Quale dettaglio scegli per aprire il testo parlando dei soldi per le piccole spese?",
+      "Che cosa vuoi far capire al lettore parlando dei soldi per le piccole spese?",
+      "Perché hai scelto questo dettaglio parlando dei soldi per le piccole spese?"
     ]
   },
   {
@@ -3692,9 +3692,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Come hai concluso?",
-      "Quale dettaglio potresti aggiungere?"
+      "Cosa è successo nella tua esperienza con la casa?",
+      "Come ti sei sentito in questa esperienza con la casa?",
+      "Come è finita la tua storia su questo tema: la casa?"
     ]
   },
   {
@@ -3716,9 +3716,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Come hai concluso?",
-      "Hai fatto una domanda?"
+      "Perché scrivi l’email parlando dei vicini?",
+      "Quale prima domanda fai parlando dei vicini?",
+      "Quale seconda domanda aggiungi parlando dei vicini?"
     ]
   },
   {
@@ -3740,9 +3740,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Come hai concluso?",
-      "Hai usato perché, e, ma o quindi?"
+      "Quale prima informazione dai parlando di un ricordo d’infanzia?",
+      "Quale seconda informazione aggiungi parlando di un ricordo d’infanzia?",
+      "Dove proponi di incontrarvi per parlare di un ricordo d’infanzia?"
     ]
   },
   {
@@ -3764,9 +3764,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Come hai concluso?",
-      "Chi leggerà questo testo?"
+      "Quale dettaglio scegli per aprire il testo parlando dei progetti futuri?",
+      "Che cosa vuoi far capire al lettore parlando dei progetti futuri?",
+      "Perché hai scelto questo dettaglio parlando dei progetti futuri?"
     ]
   },
   {
@@ -3788,9 +3788,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Come hai concluso?",
-      "Che cosa cambieresti?"
+      "Cosa è successo nella tua esperienza con le regole a scuola?",
+      "Come ti sei sentito in questa esperienza con le regole a scuola?",
+      "Come è finita la tua storia su questo tema: le regole a scuola?"
     ]
   },
   {
@@ -3812,9 +3812,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Quale dettaglio potresti aggiungere?",
-      "Hai fatto una domanda?"
+      "Perché scrivi l’email parlando della celebrazione?",
+      "Quale prima domanda fai parlando della celebrazione?",
+      "Quale seconda domanda aggiungi parlando della celebrazione?"
     ]
   },
   {
@@ -3836,9 +3836,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Quale dettaglio potresti aggiungere?",
-      "Hai usato perché, e, ma o quindi?"
+      "Quale prima informazione dai parlando della cucina?",
+      "Quale seconda informazione aggiungi parlando della cucina?",
+      "Dove proponi di incontrarvi per parlare della cucina?"
     ]
   },
   {
@@ -3860,9 +3860,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Quale dettaglio potresti aggiungere?",
-      "Chi leggerà questo testo?"
+      "Quale dettaglio scegli per aprire il testo parlando dell’esercizio fisico?",
+      "Che cosa vuoi far capire al lettore parlando dell’esercizio fisico?",
+      "Perché hai scelto questo dettaglio parlando dell’esercizio fisico?"
     ]
   },
   {
@@ -3884,9 +3884,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Quale dettaglio potresti aggiungere?",
-      "Che cosa cambieresti?"
+      "Cosa è successo nella tua esperienza con il passatempo?",
+      "Come ti sei sentito in questa esperienza con il passatempo?",
+      "Come è finita la tua storia su questo tema: il passatempo?"
     ]
   },
   {
@@ -3908,9 +3908,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai fatto una domanda?",
-      "Hai usato perché, e, ma o quindi?"
+      "Perché scrivi l’email parlando di aiutare gli altri?",
+      "Quale prima domanda fai parlando di aiutare gli altri?",
+      "Quale seconda domanda aggiungi parlando di aiutare gli altri?"
     ]
   },
   {
@@ -3932,9 +3932,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai fatto una domanda?",
-      "Chi leggerà questo testo?"
+      "Quale prima informazione dai parlando della scelta difficile?",
+      "Quale seconda informazione aggiungi parlando della scelta difficile?",
+      "Dove proponi di incontrarvi per parlare della scelta difficile?"
     ]
   },
   {
@@ -3956,9 +3956,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai fatto una domanda?",
-      "Che cosa cambieresti?"
+      "Quale dettaglio scegli per aprire il testo parlando della tecnologia?",
+      "Che cosa vuoi far capire al lettore parlando della tecnologia?",
+      "Perché hai scelto questo dettaglio parlando della tecnologia?"
     ]
   },
   {
@@ -3980,9 +3980,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai usato perché, e, ma o quindi?",
-      "Chi leggerà questo testo?"
+      "Cosa è successo nella tua esperienza con la festa locale?",
+      "Come ti sei sentito in questa esperienza con la festa locale?",
+      "Come è finita la tua storia su questo tema: la festa locale?"
     ]
   },
   {
@@ -4004,9 +4004,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Hai usato perché, e, ma o quindi?",
-      "Che cosa cambieresti?"
+      "Perché scrivi l’email parlando dei viaggi?",
+      "Quale prima domanda fai parlando dei viaggi?",
+      "Quale seconda domanda aggiungi parlando dei viaggi?"
     ]
   },
   {
@@ -4028,9 +4028,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale frase è la più importante?",
-      "Chi leggerà questo testo?",
-      "Che cosa cambieresti?"
+      "Quale prima informazione dai parlando del cibo di strada?",
+      "Quale seconda informazione aggiungi parlando del cibo di strada?",
+      "Dove proponi di incontrarvi per parlare del cibo di strada?"
     ]
   },
   {
@@ -4052,9 +4052,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Hai dato tutte le informazioni?",
-      "Quale tempo hai usato?",
-      "Come hai iniziato?"
+      "Quale dettaglio scegli per aprire il testo parlando degli animali?",
+      "Che cosa vuoi far capire al lettore parlando degli animali?",
+      "Perché hai scelto questo dettaglio parlando degli animali?"
     ]
   },
   {
@@ -4076,9 +4076,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Hai dato tutte le informazioni?",
-      "Quale tempo hai usato?",
-      "Come hai concluso?"
+      "Cosa è successo nella tua esperienza con le stagioni?",
+      "Come ti sei sentito in questa esperienza con le stagioni?",
+      "Come è finita la tua storia su questo tema: le stagioni?"
     ]
   },
   {
@@ -4100,9 +4100,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Hai dato tutte le informazioni?",
-      "Quale tempo hai usato?",
-      "Quale dettaglio potresti aggiungere?"
+      "Perché scrivi l’email parlando degli studi?",
+      "Quale prima domanda fai parlando degli studi?",
+      "Quale seconda domanda aggiungi parlando degli studi?"
     ]
   },
   {
@@ -4124,9 +4124,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Hai dato tutte le informazioni?",
-      "Quale tempo hai usato?",
-      "Hai fatto una domanda?"
+      "Quale prima informazione dai parlando del lavoro?",
+      "Quale seconda informazione aggiungi parlando del lavoro?",
+      "Dove proponi di incontrarvi per parlare del lavoro?"
     ]
   },
   {
@@ -4148,9 +4148,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Hai dato tutte le informazioni?",
-      "Quale tempo hai usato?",
-      "Hai usato perché, e, ma o quindi?"
+      "Quale dettaglio scegli per aprire il testo parlando del tempo libero?",
+      "Che cosa vuoi far capire al lettore parlando del tempo libero?",
+      "Perché hai scelto questo dettaglio parlando del tempo libero?"
     ]
   },
   {
@@ -4171,9 +4171,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale dettaglio di la routine del mattino descrivi per primo?",
-      "Perché la routine del mattino è importante per te?",
-      "Quale esempio di la routine del mattino aggiungi?"
+      "Quale dettaglio descrivi per primo parlando della routine del mattino?",
+      "Perché è importante per te parlare della routine del mattino?",
+      "Quale esempio aggiungi parlando della routine del mattino?"
     ]
   },
   {
@@ -4195,8 +4195,8 @@
     ],
     "follow_ups": [
       "Cosa è successo durante la tua esperienza con le vacanze?",
-      "Come ti sei sentito in quella esperienza di le vacanze?",
-      "Quale espressione di tempo usi per le vacanze?"
+      "Come ti sei sentito in quella esperienza con le vacanze?",
+      "Quale espressione di tempo usi parlando delle vacanze?"
     ]
   },
   {
@@ -4217,9 +4217,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quali informazioni essenziali dai su la città?",
-      "Chi deve leggere il testo su la città?",
-      "Quale dettaglio su la città aiuta i vicini?"
+      "Quali informazioni essenziali dai parlando della città?",
+      "Chi deve leggere il testo parlando della città?",
+      "Quale dettaglio aiuta i vicini parlando della città?"
     ]
   },
   {
@@ -4242,7 +4242,7 @@
     "follow_ups": [
       "Qual è il primo motivo per scoprire il piatto preferito?",
       "Qual è il secondo motivo per il piatto preferito?",
-      "Come chiudi il messaggio su il piatto preferito?"
+      "Come chiudi il messaggio parlando del piatto preferito?"
     ]
   },
   {
@@ -4264,7 +4264,7 @@
     ],
     "follow_ups": [
       "Che cosa significa il film per te?",
-      "Quale esempio di il film fai?",
+      "Quale esempio fai parlando del film?",
       "Come spieghi il film a un amico?"
     ]
   },
@@ -4309,9 +4309,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa hai imparato su il quartiere?",
-      "Quale idea su il quartiere riassumi per prima?",
-      "Come concludi il riassunto su il quartiere?"
+      "Che cosa hai imparato parlando del quartiere?",
+      "Quale idea riassumi per prima parlando del quartiere?",
+      "Come concludi il riassunto parlando del quartiere?"
     ]
   },
   {
@@ -4332,8 +4332,8 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa ti è piaciuto di la giornata tipica?",
-      "Che cosa non ti è piaciuto di la giornata tipica?",
+      "Che cosa ti è piaciuto parlando della giornata tipica?",
+      "Che cosa non ti è piaciuto parlando della giornata tipica?",
       "Ci torneresti o lo consiglieresti per la giornata tipica?"
     ]
   },
@@ -4355,9 +4355,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale domanda fai all’amico su gli amici?",
-      "Quale seconda domanda su gli amici aggiungi?",
-      "Come chiudi il messaggio su gli amici?"
+      "Quale domanda fai all’amico parlando degli amici?",
+      "Quale seconda domanda aggiungi parlando degli amici?",
+      "Come chiudi il messaggio parlando degli amici?"
     ]
   },
   {
@@ -4378,8 +4378,8 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale richiesta fai su la festa di famiglia?",
-      "Come spieghi la richiesta su la festa di famiglia con cortesia?",
+      "Quale richiesta fai parlando della festa di famiglia?",
+      "Come spieghi la richiesta con cortesia parlando della festa di famiglia?",
       "Quale formula di chiusura usi per la festa di famiglia?"
     ]
   },
@@ -4401,9 +4401,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale luogo descrivi nella scena su la spesa?",
-      "Quale persona descrivi nella scena su la spesa?",
-      "Che cosa succede nella scena su la spesa?"
+      "Quale luogo descrivi nella scena parlando della spesa?",
+      "Quale persona descrivi nella scena parlando della spesa?",
+      "Che cosa succede nella scena parlando della spesa?"
     ]
   },
   {
@@ -4424,9 +4424,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa pensi di il tempo?",
-      "Come ti senti parlando di il tempo?",
-      "Quale dettaglio di il tempo scrivi nel diario?"
+      "Che cosa pensi parlando del tempo?",
+      "Come ti senti parlando del tempo?",
+      "Quale dettaglio scrivi nel diario parlando del tempo?"
     ]
   },
   {
@@ -4447,9 +4447,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale dettaglio di lo sport descrivi per primo?",
-      "Perché lo sport è importante per te?",
-      "Quale esempio di lo sport aggiungi?"
+      "Quale dettaglio descrivi per primo parlando dello sport?",
+      "Perché è importante per te parlare dello sport?",
+      "Quale esempio aggiungi parlando dello sport?"
     ]
   },
   {
@@ -4471,8 +4471,8 @@
     ],
     "follow_ups": [
       "Cosa è successo durante la tua esperienza con la musica?",
-      "Come ti sei sentito in quella esperienza di la musica?",
-      "Quale espressione di tempo usi per la musica?"
+      "Come ti sei sentito in quella esperienza con la musica?",
+      "Quale espressione di tempo usi parlando della musica?"
     ]
   },
   {
@@ -4493,9 +4493,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quali informazioni essenziali dai su la lettura?",
-      "Chi deve leggere il testo su la lettura?",
-      "Quale dettaglio su la lettura aiuta i vicini?"
+      "Quali informazioni essenziali dai parlando della lettura?",
+      "Chi deve leggere il testo parlando della lettura?",
+      "Quale dettaglio aiuta i vicini parlando della lettura?"
     ]
   },
   {
@@ -4518,7 +4518,7 @@
     "follow_ups": [
       "Qual è il primo motivo per scoprire il volontariato?",
       "Qual è il secondo motivo per il volontariato?",
-      "Come chiudi il messaggio su il volontariato?"
+      "Come chiudi il messaggio parlando del volontariato?"
     ]
   },
   {
@@ -4540,7 +4540,7 @@
     ],
     "follow_ups": [
       "Che cosa significa i mezzi pubblici per te?",
-      "Quale esempio di i mezzi pubblici fai?",
+      "Quale esempio fai parlando dei mezzi pubblici?",
       "Come spieghi i mezzi pubblici a un amico?"
     ]
   },
@@ -4585,9 +4585,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa hai imparato su la raccolta differenziata?",
-      "Quale idea su la raccolta differenziata riassumi per prima?",
-      "Come concludi il riassunto su la raccolta differenziata?"
+      "Che cosa hai imparato parlando della raccolta differenziata?",
+      "Quale idea riassumi per prima parlando della raccolta differenziata?",
+      "Come concludi il riassunto parlando della raccolta differenziata?"
     ]
   },
   {
@@ -4608,8 +4608,8 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa ti è piaciuto di internet?",
-      "Che cosa non ti è piaciuto di internet?",
+      "Che cosa ti è piaciuto parlando di internet?",
+      "Che cosa non ti è piaciuto parlando di internet?",
       "Ci torneresti o lo consiglieresti per internet?"
     ]
   },
@@ -4631,9 +4631,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale domanda fai all’amico su i soldi per le piccole spese?",
-      "Quale seconda domanda su i soldi per le piccole spese aggiungi?",
-      "Come chiudi il messaggio su i soldi per le piccole spese?"
+      "Quale domanda fai all’amico parlando dei soldi per le piccole spese?",
+      "Quale seconda domanda aggiungi parlando dei soldi per le piccole spese?",
+      "Come chiudi il messaggio parlando dei soldi per le piccole spese?"
     ]
   },
   {
@@ -4654,8 +4654,8 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale richiesta fai su la casa?",
-      "Come spieghi la richiesta su la casa con cortesia?",
+      "Quale richiesta fai parlando della casa?",
+      "Come spieghi la richiesta con cortesia parlando della casa?",
       "Quale formula di chiusura usi per la casa?"
     ]
   },
@@ -4677,9 +4677,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale luogo descrivi nella scena su i vicini?",
-      "Quale persona descrivi nella scena su i vicini?",
-      "Che cosa succede nella scena su i vicini?"
+      "Quale luogo descrivi nella scena parlando dei vicini?",
+      "Quale persona descrivi nella scena parlando dei vicini?",
+      "Che cosa succede nella scena parlando dei vicini?"
     ]
   },
   {
@@ -4700,9 +4700,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa pensi di un ricordo d’infanzia?",
+      "Che cosa pensi parlando di un ricordo d’infanzia?",
       "Come ti senti parlando di un ricordo d’infanzia?",
-      "Quale dettaglio di un ricordo d’infanzia scrivi nel diario?"
+      "Quale dettaglio scrivi nel diario parlando di un ricordo d’infanzia?"
     ]
   },
   {
@@ -4723,9 +4723,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale dettaglio di i progetti futuri descrivi per primo?",
-      "Perché i progetti futuri è importante per te?",
-      "Quale esempio di i progetti futuri aggiungi?"
+      "Quale dettaglio descrivi per primo parlando dei progetti futuri?",
+      "Perché è importante per te parlare dei progetti futuri?",
+      "Quale esempio aggiungi parlando dei progetti futuri?"
     ]
   },
   {
@@ -4747,8 +4747,8 @@
     ],
     "follow_ups": [
       "Cosa è successo durante la tua esperienza con le regole a scuola?",
-      "Come ti sei sentito in quella esperienza di le regole a scuola?",
-      "Quale espressione di tempo usi per le regole a scuola?"
+      "Come ti sei sentito in quella esperienza con le regole a scuola?",
+      "Quale espressione di tempo usi parlando delle regole a scuola?"
     ]
   },
   {
@@ -4769,9 +4769,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quali informazioni essenziali dai su la celebrazione?",
-      "Chi deve leggere il testo su la celebrazione?",
-      "Quale dettaglio su la celebrazione aiuta i vicini?"
+      "Quali informazioni essenziali dai parlando della celebrazione?",
+      "Chi deve leggere il testo parlando della celebrazione?",
+      "Quale dettaglio aiuta i vicini parlando della celebrazione?"
     ]
   },
   {
@@ -4794,7 +4794,7 @@
     "follow_ups": [
       "Qual è il primo motivo per scoprire la cucina?",
       "Qual è il secondo motivo per la cucina?",
-      "Come chiudi il messaggio su la cucina?"
+      "Come chiudi il messaggio parlando della cucina?"
     ]
   },
   {
@@ -4816,7 +4816,7 @@
     ],
     "follow_ups": [
       "Che cosa significa l’esercizio fisico per te?",
-      "Quale esempio di l’esercizio fisico fai?",
+      "Quale esempio fai parlando dell’esercizio fisico?",
       "Come spieghi l’esercizio fisico a un amico?"
     ]
   },
@@ -4861,9 +4861,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa hai imparato su aiutare gli altri?",
-      "Quale idea su aiutare gli altri riassumi per prima?",
-      "Come concludi il riassunto su aiutare gli altri?"
+      "Che cosa hai imparato parlando di aiutare gli altri?",
+      "Quale idea riassumi per prima parlando di aiutare gli altri?",
+      "Come concludi il riassunto parlando di aiutare gli altri?"
     ]
   },
   {
@@ -4884,8 +4884,8 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa ti è piaciuto di la scelta difficile?",
-      "Che cosa non ti è piaciuto di la scelta difficile?",
+      "Che cosa ti è piaciuto parlando della scelta difficile?",
+      "Che cosa non ti è piaciuto parlando della scelta difficile?",
       "Ci torneresti o lo consiglieresti per la scelta difficile?"
     ]
   },
@@ -4907,9 +4907,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale domanda fai all’amico su la tecnologia?",
-      "Quale seconda domanda su la tecnologia aggiungi?",
-      "Come chiudi il messaggio su la tecnologia?"
+      "Quale domanda fai all’amico parlando della tecnologia?",
+      "Quale seconda domanda aggiungi parlando della tecnologia?",
+      "Come chiudi il messaggio parlando della tecnologia?"
     ]
   },
   {
@@ -4930,8 +4930,8 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale richiesta fai su la festa locale?",
-      "Come spieghi la richiesta su la festa locale con cortesia?",
+      "Quale richiesta fai parlando della festa locale?",
+      "Come spieghi la richiesta con cortesia parlando della festa locale?",
       "Quale formula di chiusura usi per la festa locale?"
     ]
   },
@@ -4953,9 +4953,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale luogo descrivi nella scena su i viaggi?",
-      "Quale persona descrivi nella scena su i viaggi?",
-      "Che cosa succede nella scena su i viaggi?"
+      "Quale luogo descrivi nella scena parlando dei viaggi?",
+      "Quale persona descrivi nella scena parlando dei viaggi?",
+      "Che cosa succede nella scena parlando dei viaggi?"
     ]
   },
   {
@@ -4976,9 +4976,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa pensi di il cibo di strada?",
-      "Come ti senti parlando di il cibo di strada?",
-      "Quale dettaglio di il cibo di strada scrivi nel diario?"
+      "Che cosa pensi parlando del cibo di strada?",
+      "Come ti senti parlando del cibo di strada?",
+      "Quale dettaglio scrivi nel diario parlando del cibo di strada?"
     ]
   },
   {
@@ -4999,9 +4999,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale dettaglio di gli animali descrivi per primo?",
-      "Perché gli animali è importante per te?",
-      "Quale esempio di gli animali aggiungi?"
+      "Quale dettaglio descrivi per primo parlando degli animali?",
+      "Perché è importante per te parlare degli animali?",
+      "Quale esempio aggiungi parlando degli animali?"
     ]
   },
   {
@@ -5023,8 +5023,8 @@
     ],
     "follow_ups": [
       "Cosa è successo durante la tua esperienza con le stagioni?",
-      "Come ti sei sentito in quella esperienza di le stagioni?",
-      "Quale espressione di tempo usi per le stagioni?"
+      "Come ti sei sentito in quella esperienza con le stagioni?",
+      "Quale espressione di tempo usi parlando delle stagioni?"
     ]
   },
   {
@@ -5045,9 +5045,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quali informazioni essenziali dai su gli studi?",
-      "Chi deve leggere il testo su gli studi?",
-      "Quale dettaglio su gli studi aiuta i vicini?"
+      "Quali informazioni essenziali dai parlando degli studi?",
+      "Chi deve leggere il testo parlando degli studi?",
+      "Quale dettaglio aiuta i vicini parlando degli studi?"
     ]
   },
   {
@@ -5070,7 +5070,7 @@
     "follow_ups": [
       "Qual è il primo motivo per scoprire il lavoro?",
       "Qual è il secondo motivo per il lavoro?",
-      "Come chiudi il messaggio su il lavoro?"
+      "Come chiudi il messaggio parlando del lavoro?"
     ]
   },
   {
@@ -5092,7 +5092,7 @@
     ],
     "follow_ups": [
       "Che cosa significa il tempo libero per te?",
-      "Quale esempio di il tempo libero fai?",
+      "Quale esempio fai parlando del tempo libero?",
       "Come spieghi il tempo libero a un amico?"
     ]
   },
@@ -5137,9 +5137,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa hai imparato su i giochi?",
-      "Quale idea su i giochi riassumi per prima?",
-      "Come concludi il riassunto su i giochi?"
+      "Che cosa hai imparato parlando dei giochi?",
+      "Quale idea riassumi per prima parlando dei giochi?",
+      "Come concludi il riassunto parlando dei giochi?"
     ]
   },
   {
@@ -5160,8 +5160,8 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa ti è piaciuto di la famiglia?",
-      "Che cosa non ti è piaciuto di la famiglia?",
+      "Che cosa ti è piaciuto parlando della famiglia?",
+      "Che cosa non ti è piaciuto parlando della famiglia?",
       "Ci torneresti o lo consiglieresti per la famiglia?"
     ]
   },
@@ -5183,9 +5183,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale domanda fai all’amico su gli amici d’infanzia?",
-      "Quale seconda domanda su gli amici d’infanzia aggiungi?",
-      "Come chiudi il messaggio su gli amici d’infanzia?"
+      "Quale domanda fai all’amico parlando degli amici d’infanzia?",
+      "Quale seconda domanda aggiungi parlando degli amici d’infanzia?",
+      "Come chiudi il messaggio parlando degli amici d’infanzia?"
     ]
   },
   {
@@ -5206,8 +5206,8 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale richiesta fai su le vacanze al mare?",
-      "Come spieghi la richiesta su le vacanze al mare con cortesia?",
+      "Quale richiesta fai parlando delle vacanze al mare?",
+      "Come spieghi la richiesta con cortesia parlando delle vacanze al mare?",
       "Quale formula di chiusura usi per le vacanze al mare?"
     ]
   },
