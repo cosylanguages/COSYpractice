@@ -198,7 +198,7 @@
     "follow_ups": [
       "What time do you get up?",
       "What do you eat for breakfast?",
-      "What would you change?"
+      "What do you do before work or school?"
     ],
     "activity": "describe"
   },
@@ -221,7 +221,7 @@
     "follow_ups": [
       "Which shop do you go to?",
       "Which of these things matters most?",
-      "Which sentence is the most important?"
+      "How much will the shopping cost?"
     ],
     "activity": "inform"
   },
@@ -388,7 +388,7 @@
     "follow_ups": [
       "What are they eating?",
       "Where are the plates?",
-      "Which sentence is the most important?"
+      "What are the people eating?"
     ],
     "activity": "describe"
   },
@@ -411,7 +411,7 @@
     "follow_ups": [
       "What is your favourite food?",
       "Who is your best friend?",
-      "What would you change?"
+      "What do you do at the weekend?"
     ],
     "activity": "describe"
   },
@@ -455,9 +455,9 @@
       "Check the spelling of everyday words."
     ],
     "follow_ups": [
-      "What is the weather like?",
+      "What can you see in the park?",
       "What are the two people doing?",
-      "Which sentence is the most important?"
+      "Who do you go to the park with?"
     ],
     "activity": "describe"
   },
@@ -480,7 +480,7 @@
     "follow_ups": [
       "Which word was hardest?",
       "Can you use one of the words in a new sentence?",
-      "What would you change?"
+      "Which room is your favourite?"
     ],
     "activity": "describe"
   },
@@ -503,7 +503,7 @@
     "follow_ups": [
       "Which word is hard to spell?",
       "What else is in your classroom?",
-      "What else could you add?"
+      "What is your favourite thing in the kitchen?"
     ],
     "activity": "inform"
   },
@@ -550,7 +550,7 @@
     "follow_ups": [
       "What time does the party start?",
       "What should your friend bring?",
-      "What would you change?"
+      "What will you wear to the party?"
     ],
     "activity": "personal-message"
   },
@@ -573,7 +573,7 @@
     "follow_ups": [
       "Who looks most like you?",
       "What does your family like doing together?",
-      "What else could you add?"
+      "What do you like doing together?"
     ],
     "activity": "describe"
   },
@@ -594,9 +594,9 @@
       "Check the spelling of everyday words."
     ],
     "follow_ups": [
-      "When did you get it?",
+      "How often do you play it?",
       "Where do you keep it?",
-      "What would you change?"
+      "Who do you play it with?"
     ],
     "activity": "describe"
   },
@@ -1340,7 +1340,7 @@
     "follow_ups": [
       "Which thing do you like best?",
       "What colour are the walls?",
-      "What else could you add?"
+      "What is on the floor?"
     ]
   },
   {
@@ -1363,7 +1363,7 @@
     "follow_ups": [
       "Where will you meet?",
       "What will you do together?",
-      "Which sentence is the most important?"
+      "What time should your friend arrive?"
     ]
   },
   {
@@ -1407,9 +1407,9 @@
       "Check the spelling of everyday words."
     ],
     "follow_ups": [
-      "What do you need first?",
-      "How long does it take?",
-      "What else could you add?"
+      "What do you need to make tea?",
+      "How long does the tea take?",
+      "What do you add to the tea?"
     ]
   },
   {
@@ -1730,7 +1730,7 @@
     ],
     "follow_ups": [
       "What did you do this morning?",
-      "What did you eat today?",
+      "What did you do in the morning?",
       "How do you feel now, and why?"
     ]
   },
@@ -1792,9 +1792,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "How late are you?",
-      "What will you eat?",
-      "How will you say sorry?"
+      "How late will you be?",
+      "What will you eat when you arrive?",
+      "What will you say when you arrive?"
     ],
     "checklist": [
       "You said why you are late.",
@@ -1839,7 +1839,7 @@
     "write_minutes": 8,
     "follow_ups": [
       "Who will cook?",
-      "How many people will come?",
+      "What will you cook?",
       "What will you drink?"
     ],
     "checklist": [
@@ -1909,7 +1909,7 @@
     "follow_ups": [
       "What do you buy there?",
       "Is it cheap?",
-      "Who do you go with?"
+      "What time does the shop close?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -1930,8 +1930,8 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "How many people will come?",
-      "What will you cook?",
+      "What will you serve with the meal?",
+      "What will you buy at the shop?",
       "How should they reply?"
     ],
     "checklist": [
@@ -1953,8 +1953,8 @@
     "word_max": 40,
     "write_minutes": 12,
     "follow_ups": [
-      "When did you meet them?",
-      "What do they like?",
+      "How long have you known them?",
+      "What do they do at the weekend?",
       "Where do you meet?"
     ],
     "checklist": [
@@ -1999,9 +1999,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "What is the weather like?",
-      "Who is with you?",
-      "What can you hear?"
+      "What is the weather like in the park?",
+      "Who is at the park?",
+      "What can you see?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -2023,8 +2023,8 @@
     "write_minutes": 10,
     "follow_ups": [
       "Who will you send it to?",
-      "What did you eat?",
-      "What will you do tomorrow?"
+      "What did you visit today?",
+      "What will you do on your last day?"
     ],
     "checklist": [
       "You said where you are.",
@@ -2046,8 +2046,8 @@
     "write_minutes": 12,
     "follow_ups": [
       "Are you busy in the morning?",
-      "What do you drink?",
-      "What would you change?"
+      "What do you have with your breakfast?",
+      "What time do you leave home?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -2068,7 +2068,7 @@
     "word_max": 30,
     "write_minutes": 10,
     "follow_ups": [
-      "Why is that your favourite day?",
+      "What do you do on your favourite day?",
       "Where is your favourite place?",
       "What food do you not like?"
     ],
@@ -2093,7 +2093,7 @@
     "follow_ups": [
       "Who will do your work?",
       "Do you need to see a doctor?",
-      "How will you say sorry?"
+      "When will you return to work?"
     ],
     "checklist": [
       "You said why you cannot come.",
@@ -2115,8 +2115,8 @@
     "write_minutes": 10,
     "follow_ups": [
       "Which room is busiest?",
-      "What would you change?",
-      "What can you see from your window?"
+      "Which room do you use most?",
+      "What is outside your home?"
     ],
     "checklist": [
       "You completed all five sentences.",
@@ -2207,8 +2207,8 @@
     "write_minutes": 10,
     "follow_ups": [
       "How old is the person?",
-      "Who else will come?",
-      "What will you order?"
+      "What time is the coffee?",
+      "What should they bring?"
     ],
     "checklist": [
       "You gave the day and time.",
@@ -2230,7 +2230,7 @@
     "write_minutes": 12,
     "follow_ups": [
       "How often do you see them?",
-      "What do they like?",
+      "What do they do at work?",
       "What do you talk about?"
     ],
     "checklist": [
@@ -2276,8 +2276,8 @@
     "write_minutes": 10,
     "follow_ups": [
       "Is the café noisy?",
-      "What do you drink?",
-      "Who is with you?"
+      "What do you ask the waiter for?",
+      "Who is sitting with you?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -2298,9 +2298,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "Who are you with?",
-      "What did you eat?",
-      "Would you go again?"
+      "Who are you travelling with?",
+      "What did you see yesterday?",
+      "What will you do tomorrow?"
     ],
     "checklist": [
       "You said where you are.",
@@ -2345,8 +2345,8 @@
     "write_minutes": 10,
     "follow_ups": [
       "Do you live in a house or a flat?",
-      "What can you see from your window?",
-      "What would you change?"
+      "What is in your favourite room?",
+      "What would you add to your home?"
     ],
     "checklist": [
       "You answered all five questions.",
@@ -2369,7 +2369,7 @@
     "follow_ups": [
       "What will you do instead?",
       "Where will you meet next time?",
-      "How will you say sorry?"
+      "What will you say when you meet next?"
     ],
     "checklist": [
       "You said why you cannot meet.",
@@ -2459,8 +2459,8 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "How often do you use it?",
-      "Is it free?",
+      "What is the app's main purpose?",
+      "How much did it cost?",
       "What app would you like?"
     ],
     "checklist": [
@@ -2483,8 +2483,8 @@
     "write_minutes": 10,
     "follow_ups": [
       "What film will you watch?",
-      "Who else will come?",
-      "What will you eat?"
+      "Who will you invite?",
+      "What time will the film start?"
     ],
     "checklist": [
       "You gave the day and time.",
@@ -2505,7 +2505,7 @@
     "word_max": 40,
     "write_minutes": 12,
     "follow_ups": [
-      "When did you meet them?",
+      "How long have you known your neighbour?",
       "Do you help each other?",
       "What makes a good neighbour?"
     ],
@@ -2553,7 +2553,7 @@
     "follow_ups": [
       "Where are you going?",
       "Is the station busy?",
-      "What can you hear?"
+      "What time does the train leave?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -2574,9 +2574,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "Who are you with?",
-      "What did you eat?",
-      "What can you see?"
+      "Who is with you on the trip?",
+      "What did you visit yesterday?",
+      "What is the view like?"
     ],
     "checklist": [
       "You said where you are.",
@@ -2599,7 +2599,7 @@
     "follow_ups": [
       "Do you go out in the evening?",
       "What do you do before bed?",
-      "What would you change?"
+      "What time do you sleep?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -2620,9 +2620,9 @@
     "word_max": 30,
     "write_minutes": 10,
     "follow_ups": [
-      "Why is that your favourite day?",
+      "Why do you like that day?",
       "What do you do on Sunday evening?",
-      "What will you do next week?"
+      "What will you do at the weekend?"
     ],
     "checklist": [
       "You answered all five questions.",
@@ -2644,8 +2644,8 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "Which room do you use most?",
-      "What can you see from your window?",
+      "What is your favourite room?",
+      "How many rooms are there?",
       "What would you change first?"
     ],
     "checklist": [
@@ -2713,7 +2713,7 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "When did you get it?",
+      "Where did you find it?",
       "Do you use it every day?",
       "Would you buy it again?"
     ],
@@ -2736,7 +2736,7 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "Who do you go with?",
+      "What time of day do you go there?",
       "Is it busy?",
       "What makes it calm?"
     ],
@@ -2759,8 +2759,8 @@
     "word_max": 45,
     "write_minutes": 12,
     "follow_ups": [
-      "What was the best part?",
-      "What was difficult?",
+      "What did you do first?",
+      "Where did you go first?",
       "What will you do today?"
     ],
     "checklist": [
@@ -2829,7 +2829,7 @@
     "write_minutes": 12,
     "follow_ups": [
       "Who were you with?",
-      "What did you eat?",
+      "Who did you travel with?",
       "What will you do next weekend?"
     ],
     "checklist": [
@@ -2851,8 +2851,8 @@
     "word_max": 45,
     "write_minutes": 12,
     "follow_ups": [
-      "Who helped you?",
-      "What did you learn?",
+      "What did you do to solve it?",
+      "What did you say to the person who helped?",
       "What will you do next time?"
     ],
     "checklist": [
@@ -2989,7 +2989,7 @@
     "word_max": 45,
     "write_minutes": 12,
     "follow_ups": [
-      "What did you order?",
+      "What did you eat?",
       "Was it expensive?",
       "Who should go there?"
     ],
@@ -3059,7 +3059,7 @@
     "write_minutes": 10,
     "follow_ups": [
       "What is the app for?",
-      "What can go wrong?",
+      "What should you do first?",
       "What should a new user do first?"
     ],
     "checklist": [
@@ -3081,7 +3081,7 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "How long does it take?",
+      "How far is the station?",
       "Is there a bus?",
       "What should they look for?"
     ],
@@ -3104,9 +3104,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "How late are you?",
-      "What should they do?",
-      "How will you say sorry?"
+      "How late will you arrive?",
+      "What should your friend do?",
+      "What will you say to your friend first?"
     ],
     "checklist": [
       "You explained the reason.",
@@ -3150,7 +3150,7 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "What do you need?",
+      "What do you need to cook it?",
       "How long does it take?",
       "What can you add?"
     ],
@@ -3173,7 +3173,7 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "How far is it?",
+      "How far is the shop?",
       "What do you pass?",
       "Is it open today?"
     ],
@@ -3196,8 +3196,8 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "What do you need first?",
-      "What can go wrong?",
+      "What do you need to set it up?",
+      "What should you do if it does not turn on?",
       "What should you do last?"
     ],
     "checklist": [
@@ -3244,7 +3244,7 @@
     "follow_ups": [
       "What is the main information?",
       "Who is the message for?",
-      "What should they do?"
+      "Where should passengers wait?"
     ],
     "checklist": [
       "You gave the main information.",
@@ -3288,8 +3288,8 @@
     "word_max": 30,
     "write_minutes": 8,
     "follow_ups": [
-      "What was the best part?",
-      "What was difficult?",
+      "What did you do that was new?",
+      "Which part of the week was hardest?",
       "What will you do next week?"
     ],
     "checklist": [
@@ -3334,9 +3334,9 @@
     "word_max": 45,
     "write_minutes": 12,
     "follow_ups": [
-      "How often do you use it?",
-      "Is it free?",
-      "What would you change?"
+      "What can you do with the app?",
+      "Was the app free?",
+      "Which feature would you improve?"
     ],
     "checklist": [
       "You said what the app does.",
@@ -3382,7 +3382,7 @@
     "follow_ups": [
       "Who did you go with?",
       "Was the service good?",
-      "Would you go again?"
+      "What would you recommend to a friend?"
     ],
     "checklist": [
       "You said what you ate.",
@@ -3404,7 +3404,7 @@
     "write_minutes": 10,
     "follow_ups": [
       "How long is the walk?",
-      "What is the weather like?",
+      "What should your friend wear?",
       "How will you get there?"
     ],
     "checklist": [
@@ -3520,7 +3520,7 @@
     "follow_ups": [
       "Why are you cancelling?",
       "When does it end?",
-      "What should they confirm?"
+      "What should the gym confirm?"
     ],
     "checklist": [
       "You gave your name.",
@@ -3543,7 +3543,7 @@
     "follow_ups": [
       "What is your booking number?",
       "How many nights?",
-      "What should they confirm?"
+      "What should the hotel confirm?"
     ],
     "checklist": [
       "You gave the booking details.",
@@ -3634,7 +3634,7 @@
     "write_minutes": 12,
     "follow_ups": [
       "Who are you writing to?",
-      "What is the weather like?",
+      "What is the weather like on the island?",
       "What will you do next?"
     ],
     "checklist": [
@@ -3657,8 +3657,8 @@
     "write_minutes": 8,
     "follow_ups": [
       "What time did you get up?",
-      "What was the best part?",
-      "What will you do tomorrow?"
+      "What did you do after breakfast?",
+      "What will you do tomorrow morning?"
     ],
     "checklist": [
       "You wrote three sentences.",
@@ -3681,7 +3681,7 @@
     "follow_ups": [
       "Why is the plan important?",
       "Who will you go with?",
-      "What do you need?"
+      "What do you need to do first?"
     ],
     "checklist": [
       "You wrote three sentences.",
