@@ -1,0 +1,307 @@
+{
+  "en:writing:c1": [
+    "What time do you get up?",
+    "What do you eat for breakfast?",
+    "What do you do before work or school?"
+  ],
+  "en:writing:c2": [
+    "Which shop do you go to?",
+    "Which of these things matters most?",
+    "How much will the shopping cost?"
+  ],
+  "en:writing:wx1": [
+    "What are they eating?",
+    "Where are the plates?",
+    "What are the people eating?"
+  ],
+  "en:writing:wx2": [
+    "What is your favourite food?",
+    "Who is your best friend?",
+    "What do you do at the weekend?"
+  ],
+  "en:writing:wx4": [
+    "What can you see in the park?",
+    "What are the two people doing?",
+    "Who do you go to the park with?"
+  ],
+  "en:writing:wx5": [
+    "Which word was hardest?",
+    "Can you use one of the words in a new sentence?",
+    "Which room is your favourite?"
+  ],
+  "en:writing:wx6": [
+    "Which word is hard to spell?",
+    "What else is in your classroom?",
+    "What is your favourite thing in the kitchen?"
+  ],
+  "en:writing:wx8": [
+    "What time does the party start?",
+    "What should your friend bring?",
+    "What will you wear to the party?"
+  ],
+  "en:writing:wx9": [
+    "Who looks most like you?",
+    "What does your family like doing together?",
+    "What do you like doing together?"
+  ],
+  "en:writing:wx10": [
+    "How often do you play it?",
+    "Where do you keep it?",
+    "Who do you play it with?"
+  ],
+  "en:writing:wgx1": [
+    "Which thing do you like best?",
+    "What colour are the walls?",
+    "What is on the floor?"
+  ],
+  "en:writing:wgx2": [
+    "Where will you meet?",
+    "What will you do together?",
+    "What time should your friend arrive?"
+  ],
+  "en:writing:wgx4": [
+    "What do you need to make tea?",
+    "How long does the tea take?",
+    "What do you add to the tea?"
+  ],
+  "en:writing:wy0": [
+    "What did you do this morning?",
+    "What did you do in the morning?",
+    "How do you feel now, and why?"
+  ],
+  "en:writing:wx43": [
+    "How late will you be?",
+    "What will you eat when you arrive?",
+    "What will you say when you arrive?"
+  ],
+  "en:writing:wx45": [
+    "Who will cook?",
+    "What will you cook?",
+    "What will you drink?"
+  ],
+  "en:writing:wx48": [
+    "What do you buy there?",
+    "Is it cheap?",
+    "What time does the shop close?"
+  ],
+  "en:writing:wx49": [
+    "What will you serve with the meal?",
+    "What will you buy at the shop?",
+    "How should they reply?"
+  ],
+  "en:writing:wx50": [
+    "How long have you known them?",
+    "What do they do at the weekend?",
+    "Where do you meet?"
+  ],
+  "en:writing:wx52": [
+    "What is the weather like in the park?",
+    "Who is at the park?",
+    "What can you see?"
+  ],
+  "en:writing:wx53": [
+    "Who will you send it to?",
+    "What did you visit today?",
+    "What will you do on your last day?"
+  ],
+  "en:writing:wx54": [
+    "Are you busy in the morning?",
+    "What do you have with your breakfast?",
+    "What time do you leave home?"
+  ],
+  "en:writing:wx55": [
+    "What do you do on your favourite day?",
+    "Where is your favourite place?",
+    "What food do you not like?"
+  ],
+  "en:writing:wx56": [
+    "Who will do your work?",
+    "Do you need to see a doctor?",
+    "When will you return to work?"
+  ],
+  "en:writing:wx57": [
+    "Which room is busiest?",
+    "Which room do you use most?",
+    "What is outside your home?"
+  ],
+  "en:writing:wx61": [
+    "How old is the person?",
+    "What time is the coffee?",
+    "What should they bring?"
+  ],
+  "en:writing:wx62": [
+    "How often do you see them?",
+    "What do they do at work?",
+    "What do you talk about?"
+  ],
+  "en:writing:wx64": [
+    "Is the café noisy?",
+    "What do you ask the waiter for?",
+    "Who is sitting with you?"
+  ],
+  "en:writing:wx65": [
+    "Who are you travelling with?",
+    "What did you see yesterday?",
+    "What will you do tomorrow?"
+  ],
+  "en:writing:wx67": [
+    "Do you live in a house or a flat?",
+    "What is in your favourite room?",
+    "What would you add to your home?"
+  ],
+  "en:writing:wx68": [
+    "What will you do instead?",
+    "Where will you meet next time?",
+    "What will you say when you meet next?"
+  ],
+  "en:writing:wx72": [
+    "What is the app's main purpose?",
+    "How much did it cost?",
+    "What app would you like?"
+  ],
+  "en:writing:wx73": [
+    "What film will you watch?",
+    "Who will you invite?",
+    "What time will the film start?"
+  ],
+  "en:writing:wx74": [
+    "How long have you known your neighbour?",
+    "Do you help each other?",
+    "What makes a good neighbour?"
+  ],
+  "en:writing:wx76": [
+    "Where are you going?",
+    "Is the station busy?",
+    "What time does the train leave?"
+  ],
+  "en:writing:wx77": [
+    "Who is with you on the trip?",
+    "What did you visit yesterday?",
+    "What is the view like?"
+  ],
+  "en:writing:wx78": [
+    "Do you go out in the evening?",
+    "What do you do before bed?",
+    "What time do you sleep?"
+  ],
+  "en:writing:wx79": [
+    "Why do you like that day?",
+    "What do you do on Sunday evening?",
+    "What will you do at the weekend?"
+  ],
+  "en:writing:gx1": [
+    "What is your favourite room?",
+    "How many rooms are there?",
+    "What would you change first?"
+  ],
+  "en:writing:gx4": [
+    "Where did you find it?",
+    "Do you use it every day?",
+    "Would you buy it again?"
+  ],
+  "en:writing:gx5": [
+    "What time of day do you go there?",
+    "Is it busy?",
+    "What makes it calm?"
+  ],
+  "en:writing:gx6": [
+    "What did you do first?",
+    "Where did you go first?",
+    "What will you do today?"
+  ],
+  "en:writing:gx9": [
+    "Who were you with?",
+    "Who did you travel with?",
+    "What will you do next weekend?"
+  ],
+  "en:writing:gx10": [
+    "What did you do to solve it?",
+    "What did you say to the person who helped?",
+    "What will you do next time?"
+  ],
+  "en:writing:gx16": [
+    "What did you eat?",
+    "Was it expensive?",
+    "Who should go there?"
+  ],
+  "en:writing:gx19": [
+    "What is the app for?",
+    "What should you do first?",
+    "What should a new user do first?"
+  ],
+  "en:writing:gx20": [
+    "How far is the station?",
+    "Is there a bus?",
+    "What should they look for?"
+  ],
+  "en:writing:gx21": [
+    "How late will you arrive?",
+    "What should your friend do?",
+    "What will you say to your friend first?"
+  ],
+  "en:writing:gx23": [
+    "What do you need to cook it?",
+    "How long does it take?",
+    "What can you add?"
+  ],
+  "en:writing:gx24": [
+    "How far is the shop?",
+    "What do you pass?",
+    "Is it open today?"
+  ],
+  "en:writing:gx25": [
+    "What do you need to set it up?",
+    "What should you do if it does not turn on?",
+    "What should you do last?"
+  ],
+  "en:writing:gx27": [
+    "What is the main information?",
+    "Who is the message for?",
+    "Where should passengers wait?"
+  ],
+  "en:writing:gx29": [
+    "What did you do that was new?",
+    "Which part of the week was hardest?",
+    "What will you do next week?"
+  ],
+  "en:writing:gx31": [
+    "What can you do with the app?",
+    "Was the app free?",
+    "Which feature would you improve?"
+  ],
+  "en:writing:gx33": [
+    "Who did you go with?",
+    "Was the service good?",
+    "What would you recommend to a friend?"
+  ],
+  "en:writing:gx34": [
+    "How long is the walk?",
+    "What should your friend wear?",
+    "How will you get there?"
+  ],
+  "en:writing:gx39": [
+    "Why are you cancelling?",
+    "When does it end?",
+    "What should the gym confirm?"
+  ],
+  "en:writing:gx40": [
+    "What is your booking number?",
+    "How many nights?",
+    "What should the hotel confirm?"
+  ],
+  "en:writing:gx44": [
+    "Who are you writing to?",
+    "What is the weather like on the island?",
+    "What will you do next?"
+  ],
+  "en:writing:gx45": [
+    "What time did you get up?",
+    "What did you do after breakfast?",
+    "What will you do tomorrow morning?"
+  ],
+  "en:writing:gx46": [
+    "Why is the plan important?",
+    "Who will you go with?",
+    "What do you need to do first?"
+  ]
+}

@@ -23,6 +23,9 @@ jobs:
       - name: Validate the daily speaking and writing prompts
         run: node scripts/validate-daily-prompts.js
 
+      - name: Audit English follow-up uniqueness (strict)
+        run: node scripts/audit-followup-quality.js --strict --lang=en
+
       - name: Check for CEFR A0 references
         run: node scripts/check-no-a0.js
 

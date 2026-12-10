@@ -78,7 +78,7 @@
     "follow_ups": [
       "À quelle heure vous levez-vous ?",
       "Que mangez-vous au petit-déjeuner ?",
-      "Que pouvez-vous ajouter d'autre ?"
+      "Que faites-vous avant de vous coucher ?"
     ],
     "activity": "personal-message"
   },
@@ -101,7 +101,7 @@
     "follow_ups": [
       "Quelle activité préférez-vous ?",
       "Avec qui la partagez-vous ?",
-      "Qu’est-ce que vous voulez changer ?"
+      "Qu’est-ce que vous allez apporter ?"
     ],
     "activity": "personal-message"
   },
@@ -273,7 +273,7 @@
     "follow_ups": [
       "Quelle est votre langue maternelle ?",
       "Depuis combien de temps apprenez-vous ?",
-      "Que pouvez-vous ajouter d'autre ?"
+      "Depuis combien de temps apprenez-vous le français ?"
     ],
     "activity": "inform"
   },
@@ -295,8 +295,8 @@
     ],
     "follow_ups": [
       "Avec qui êtes-vous en vacances ?",
-      "Quel temps fait-il ?",
-      "Qu’est-ce que vous voulez changer ?"
+      "Qu’avez-vous préféré pendant le séjour ?",
+      "Quand rentrez-vous ?"
     ],
     "activity": "personal-message"
   },
@@ -319,7 +319,7 @@
     "follow_ups": [
       "Combien de temps partez-vous ?",
       "Où est la clé ?",
-      "Quelle phrase est la plus importante ?"
+      "Où laissez-vous la clé ?"
     ],
     "activity": "personal-message"
   },
@@ -342,7 +342,7 @@
     "follow_ups": [
       "Qui sont les personnes ?",
       "Où sont-ils ?",
-      "Que pouvez-vous ajouter d'autre ?"
+      "Qui habite le plus près de chez vous ?"
     ],
     "activity": "personal-message"
   },
@@ -365,7 +365,7 @@
     "follow_ups": [
       "Quel âge avez-vous ?",
       "Que faites-vous dans la vie ?",
-      "Qu’est-ce que vous voulez changer ?"
+      "Quel loisir vous détend le plus ?"
     ],
     "activity": "personal-message"
   },
@@ -388,7 +388,7 @@
     "follow_ups": [
       "À quelle heure commence la fête ?",
       "Que doivent apporter vos amis ?",
-      "Quelle phrase est la plus importante ?"
+      "Qu’est-ce que vous allez servir ?"
     ],
     "activity": "personal-message"
   },
@@ -859,7 +859,7 @@
     "follow_ups": [
       "Quel objet préférez-vous ?",
       "De quelle couleur sont les murs ?",
-      "Que pouvez-vous ajouter d'autre ?"
+      "Quel objet préférez-vous dans votre chambre ?"
     ]
   },
   {
@@ -880,9 +880,9 @@
       "Vérifiez l'orthographe des mots du quotidien."
     ],
     "follow_ups": [
-      "Où vous retrouvez-vous ?",
+      "À quelle heure commencez-vous la soirée ?",
       "Qu’allez-vous faire ensemble ?",
-      "Quelle phrase est la plus importante ?"
+      "Qu’est-ce que vous allez manger ?"
     ]
   },
   {
@@ -904,8 +904,8 @@
     ],
     "follow_ups": [
       "Qu'avez-vous mangé ?",
-      "Comment vous sentez-vous ?",
-      "Qu’est-ce que vous voulez changer ?"
+      "Qu’avez-vous bu aujourd’hui ?",
+      "Que ferez-vous demain ?"
     ]
   },
   {
@@ -927,8 +927,8 @@
     ],
     "follow_ups": [
       "De quoi avez-vous besoin d'abord ?",
-      "Combien de temps faut-il ?",
-      "Que pouvez-vous ajouter d'autre ?"
+      "Que faut-il pour préparer le thé ?",
+      "Que peut-on ajouter au thé ?"
     ]
   },
   {
@@ -2763,7 +2763,7 @@
     "follow_ups": [
       "Depuis quand avez-vous ce problème ?",
       "Prenez-vous des médicaments ?",
-      "Quand pouvez-vous venir ?"
+      "Quel médecin vous suit habituellement ?"
     ],
     "activity": "inform"
   },
@@ -2784,7 +2784,7 @@
       "Vous avez choisi un type de chambre."
     ],
     "follow_ups": [
-      "Combien de nuits restez-vous ?",
+      "Avez-vous une préférence pour l’étage ?",
       "Voulez-vous une chambre calme ?",
       "Avez-vous besoin d’un parking ?"
     ],
@@ -2992,7 +2992,7 @@
     ],
     "follow_ups": [
       "Cherchez-vous un appartement meublé ?",
-      "Quel est votre budget ?",
+      "À quelle heure pouvez-vous visiter ?",
       "Quand pouvez-vous visiter ?"
     ],
     "activity": "inform"
@@ -3015,8 +3015,8 @@
     ],
     "follow_ups": [
       "Pourquoi êtes-vous en retard ?",
-      "Que doit faire la personne ?",
-      "Comment allez-vous vous excuser ?"
+      "Qu’est-ce que vous allez commander ?",
+      "Quel est le motif de votre retard ?"
     ],
     "activity": "personal-message"
   },
@@ -3038,8 +3038,8 @@
     ],
     "follow_ups": [
       "Combien de plantes avez-vous ?",
-      "Quand rentrez-vous ?",
-      "Comment allez-vous la remercier ?"
+      "Quelles plantes faut-il arroser ?",
+      "Combien de jours partez-vous ?"
     ],
     "activity": "personal-message"
   },
@@ -3084,7 +3084,7 @@
     ],
     "follow_ups": [
       "Qu’est-ce que vous voulez faire ?",
-      "Comment allez-vous y aller ?",
+      "Qu’est-ce que vous allez faire ensemble ?",
       "Et si la personne ne peut pas venir ?"
     ],
     "activity": "personal-message"
@@ -3221,7 +3221,7 @@
       "Vous avez remercié la personne."
     ],
     "follow_ups": [
-      "Quel est votre budget ?",
+      "Pour quel usage avez-vous besoin de l’ordinateur ?",
       "Pourquoi voulez-vous un ordinateur portable ?",
       "Quelle marque préférez-vous ?"
     ],
@@ -3245,8 +3245,8 @@
     ],
     "follow_ups": [
       "À quelle heure arrivez-vous ?",
-      "Où vous retrouvez-vous ?",
-      "Qu’allez-vous faire ensuite ?"
+      "Combien de temps restez-vous ?",
+      "Qui vient avec vous ?"
     ],
     "activity": "personal-message"
   },
@@ -3267,7 +3267,7 @@
       "Vous avez demandé une nouvelle date."
     ],
     "follow_ups": [
-      "Quand pouvez-vous venir ?",
+      "Quel jour préférez-vous pour le nouveau rendez-vous ?",
       "Le rendez-vous est-il urgent ?",
       "Faut-il rappeler le cabinet ?"
     ],
@@ -3290,8 +3290,8 @@
       "Vous avez remercié la personne."
     ],
     "follow_ups": [
-      "Pourquoi avez-vous besoin d’aide ?",
-      "Combien de temps faut-il ?",
+      "Quelle tâche est la plus urgente ?",
+      "À quelle heure pouvez-vous aider ?",
       "Pouvez-vous faire une autre partie sans aide ?"
     ],
     "activity": "personal-message"
@@ -3313,8 +3313,8 @@
       "Vous avez fait une invitation."
     ],
     "follow_ups": [
-      "Quand la personne peut-elle venir ?",
-      "Qu’est-ce qu’il y a près de chez vous ?",
+      "Quel étage habitez-vous ?",
+      "Qu’est-ce qui est proche de votre nouveau logement ?",
       "Avez-vous besoin d’aide pour le déménagement ?"
     ],
     "activity": "personal-message"
@@ -3338,7 +3338,7 @@
     "follow_ups": [
       "Vous nagez bien ?",
       "Qu’est-ce que vous mangez au bord de la mer ?",
-      "Quand rentrez-vous ?"
+      "Qu’avez-vous visité aujourd’hui ?"
     ],
     "activity": "personal-message"
   },
@@ -3429,7 +3429,7 @@
     ],
     "follow_ups": [
       "Y a-t-il du réseau ?",
-      "Qu’est-ce que vous mangez ?",
+      "Qu’est-ce que vous faites le matin ?",
       "Vous vous reposez bien ?"
     ],
     "activity": "personal-message"
@@ -3475,7 +3475,7 @@
     ],
     "follow_ups": [
       "Avez-vous une tente ou un mobil-home ?",
-      "Quel temps fait-il ?",
+      "Qu’est-ce que vous faites le soir ?",
       "Y a-t-il beaucoup de monde ?"
     ],
     "activity": "personal-message"
@@ -3545,7 +3545,7 @@
     "follow_ups": [
       "Comment sont les amis ?",
       "Qu’est-ce que vous visitez ?",
-      "Quand rentrez-vous ?"
+      "Qu’est-ce que vous avez visité ?"
     ],
     "activity": "personal-message"
   },
@@ -3636,8 +3636,8 @@
     ],
     "follow_ups": [
       "Vous vous reposez ?",
-      "Qu’est-ce que vous mangez ?",
-      "Quand rentrez-vous ?"
+      "Qu’est-ce que vous faites le soir ensemble ?",
+      "Quand repartez-vous ?"
     ],
     "activity": "personal-message"
   },
@@ -3774,8 +3774,8 @@
       "Vous avez décrit vos sentiments."
     ],
     "follow_ups": [
-      "Quel a été le meilleur moment ?",
-      "Qu’est-ce qui a été difficile ?",
+      "Où êtes-vous allé hier ?",
+      "Qu’avez-vous mangé hier ?",
       "Qu’allez-vous faire aujourd’hui ?"
     ]
   },
@@ -3798,7 +3798,7 @@
     ],
     "follow_ups": [
       "Comment avez-vous voyagé ?",
-      "Qui est venu avec vous ?",
+      "Où êtes-vous allé ?",
       "Vous en riez encore ?"
     ]
   },
@@ -3843,7 +3843,7 @@
       "Vous avez dit ce que vous avez préféré."
     ],
     "follow_ups": [
-      "Qui est venu avec vous ?",
+      "Où êtes-vous allé ce week-end ?",
       "Qu’avez-vous mangé ?",
       "Qu’allez-vous faire le week-end prochain ?"
     ]
@@ -3890,7 +3890,7 @@
     ],
     "follow_ups": [
       "Combien de temps l’eau va-t-elle être coupée ?",
-      "Qui faut-il appeler ?",
+      "À quelle heure l’eau sera coupée ?",
       "Que doivent faire les personnes d’abord ?"
     ]
   },
@@ -3912,8 +3912,8 @@
       "Vous avez expliqué comment venir."
     ],
     "follow_ups": [
-      "Qu’est-ce qu’il y a près de chez vous ?",
-      "Quand la personne peut-elle venir ?",
+      "Quel est le nom de votre rue ?",
+      "Quand avez-vous déménagé ?",
       "Comment vient-elle chez vous ?"
     ]
   },
@@ -4074,7 +4074,7 @@
     ],
     "follow_ups": [
       "À quoi sert l’application ?",
-      "Qu’est-ce qui peut mal se passer ?",
+      "Quel est le premier bouton à toucher ?",
       "Que doit faire une personne qui débute ?"
     ]
   },
@@ -4096,7 +4096,7 @@
       "L’itinéraire est facile à suivre."
     ],
     "follow_ups": [
-      "Combien de temps faut-il ?",
+      "Quel repère faut-il chercher d’abord ?",
       "Y a-t-il un bus ?",
       "Que faut-il chercher ?"
     ]
@@ -4120,8 +4120,8 @@
     ],
     "follow_ups": [
       "Combien de retard avez-vous ?",
-      "Que doit faire la personne ?",
-      "Comment allez-vous vous excuser ?"
+      "Qu’est-ce qui vous a retardé ?",
+      "À quelle heure pensez-vous arriver ?"
     ]
   },
   {
@@ -4142,7 +4142,7 @@
       "Vous avez utilisé des verbes clairs."
     ],
     "follow_ups": [
-      "Qui faut-il appeler ?",
+      "Où cherche-t-on d’abord ?",
       "Où peut-elle attendre ?",
       "Comment éviter cela la prochaine fois ?"
     ]
@@ -4165,8 +4165,8 @@
       "L’ordre est clair."
     ],
     "follow_ups": [
-      "De quoi avez-vous besoin ?",
-      "Combien de temps faut-il ?",
+      "Quel est le premier geste à faire ?",
+      "Combien de temps faut-il pour cuire ?",
       "Qu’est-ce que vous pouvez ajouter ?"
     ]
   },
@@ -4212,7 +4212,7 @@
     ],
     "follow_ups": [
       "De quoi avez-vous besoin d’abord ?",
-      "Qu’est-ce qui peut mal se passer ?",
+      "Que faut-il faire après l’allumage ?",
       "Que faut-il faire en dernier ?"
     ]
   },
@@ -4303,8 +4303,8 @@
       "Vous avez dit comment vous vous sentez."
     ],
     "follow_ups": [
-      "Quel a été le meilleur moment ?",
-      "Qu’est-ce qui a été difficile ?",
+      "Qu’avez-vous fait de nouveau cette semaine ?",
+      "Quel jour a été le plus chargé ?",
       "Qu’allez-vous faire la semaine prochaine ?"
     ]
   },
@@ -4351,7 +4351,7 @@
     "follow_ups": [
       "Vous l’utilisez souvent ?",
       "Est-elle gratuite ?",
-      "Qu’est-ce que vous voulez changer ?"
+      "Quelle fonction amélioreriez-vous ?"
     ]
   },
   {
@@ -4395,7 +4395,7 @@
       "Vous avez fait une recommandation."
     ],
     "follow_ups": [
-      "Qui est venu avec vous ?",
+      "Quel plat avez-vous commandé ?",
       "Vous avez aimé le service ?",
       "Voulez-vous y retourner ?"
     ]
@@ -4420,7 +4420,7 @@
     "follow_ups": [
       "Combien de temps dure la promenade ?",
       "Quel temps va-t-il faire ?",
-      "Comment allez-vous y aller ?"
+      "Qu’est-ce qu’il faut apporter ?"
     ]
   },
   {
@@ -4465,7 +4465,7 @@
     ],
     "follow_ups": [
       "À quoi ressemble le colis ?",
-      "Quand la personne peut-elle venir ?",
+      "À quelle heure êtes-vous chez vous ?",
       "La personne a-t-elle besoin d’aide ?"
     ]
   },
@@ -4488,8 +4488,8 @@
     ],
     "follow_ups": [
       "Quelle est la tâche ?",
-      "Pourquoi avez-vous besoin d’aide ?",
-      "Comment allez-vous la remercier ?"
+      "Quelle tâche vous bloque le plus ?",
+      "Quand avez-vous besoin de cette aide ?"
     ]
   },
   {
@@ -4535,7 +4535,7 @@
     "follow_ups": [
       "Pourquoi annulez-vous ?",
       "Quand se termine l’abonnement ?",
-      "Que doivent-ils confirmer ?"
+      "Quel est votre numéro d’abonné ?"
     ]
   },
   {
@@ -4557,8 +4557,8 @@
     ],
     "follow_ups": [
       "Quel est votre numéro de réservation ?",
-      "Combien de nuits restez-vous ?",
-      "Que doivent-ils confirmer ?"
+      "À quelle date arrivez-vous ?",
+      "Quel type de chambre avez-vous réservé ?"
     ]
   },
   {
@@ -4649,8 +4649,8 @@
     ],
     "follow_ups": [
       "À qui écrivez-vous ?",
-      "Quel temps fait-il ?",
-      "Qu’allez-vous faire ensuite ?"
+      "Qu’est-ce que vous voyez autour de vous ?",
+      "Qui est avec vous sur l’île ?"
     ]
   },
   {
@@ -4672,7 +4672,7 @@
     ],
     "follow_ups": [
       "À quelle heure avez-vous commencé la journée ?",
-      "Quel a été le meilleur moment ?",
+      "Qu’avez-vous bu ce matin ?",
       "Qu’allez-vous faire demain ?"
     ]
   },
@@ -4696,7 +4696,7 @@
     "follow_ups": [
       "Pourquoi ce projet est-il important ?",
       "Avec qui voulez-vous aller ?",
-      "De quoi avez-vous besoin ?"
+      "Qui voulez-vous voir ?"
     ]
   },
   {

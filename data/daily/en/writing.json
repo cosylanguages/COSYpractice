@@ -198,7 +198,7 @@
     "follow_ups": [
       "What time do you get up?",
       "What do you eat for breakfast?",
-      "What would you change?"
+      "What do you do before work or school?"
     ],
     "activity": "describe"
   },
@@ -221,7 +221,7 @@
     "follow_ups": [
       "Which shop do you go to?",
       "Which of these things matters most?",
-      "Which sentence is the most important?"
+      "How much will the shopping cost?"
     ],
     "activity": "inform"
   },
@@ -388,7 +388,7 @@
     "follow_ups": [
       "What are they eating?",
       "Where are the plates?",
-      "Which sentence is the most important?"
+      "What are the people eating?"
     ],
     "activity": "describe"
   },
@@ -411,7 +411,7 @@
     "follow_ups": [
       "What is your favourite food?",
       "Who is your best friend?",
-      "What would you change?"
+      "What do you do at the weekend?"
     ],
     "activity": "describe"
   },
@@ -455,9 +455,9 @@
       "Check the spelling of everyday words."
     ],
     "follow_ups": [
-      "What is the weather like?",
+      "What can you see in the park?",
       "What are the two people doing?",
-      "Which sentence is the most important?"
+      "Who do you go to the park with?"
     ],
     "activity": "describe"
   },
@@ -480,7 +480,7 @@
     "follow_ups": [
       "Which word was hardest?",
       "Can you use one of the words in a new sentence?",
-      "What would you change?"
+      "Which room is your favourite?"
     ],
     "activity": "describe"
   },
@@ -503,7 +503,7 @@
     "follow_ups": [
       "Which word is hard to spell?",
       "What else is in your classroom?",
-      "What else could you add?"
+      "What is your favourite thing in the kitchen?"
     ],
     "activity": "inform"
   },
@@ -550,7 +550,7 @@
     "follow_ups": [
       "What time does the party start?",
       "What should your friend bring?",
-      "What would you change?"
+      "What will you wear to the party?"
     ],
     "activity": "personal-message"
   },
@@ -573,7 +573,7 @@
     "follow_ups": [
       "Who looks most like you?",
       "What does your family like doing together?",
-      "What else could you add?"
+      "What do you like doing together?"
     ],
     "activity": "describe"
   },
@@ -594,9 +594,9 @@
       "Check the spelling of everyday words."
     ],
     "follow_ups": [
-      "When did you get it?",
+      "How often do you play it?",
       "Where do you keep it?",
-      "What would you change?"
+      "Who do you play it with?"
     ],
     "activity": "describe"
   },
@@ -1340,7 +1340,7 @@
     "follow_ups": [
       "Which thing do you like best?",
       "What colour are the walls?",
-      "What else could you add?"
+      "What is on the floor?"
     ]
   },
   {
@@ -1363,7 +1363,7 @@
     "follow_ups": [
       "Where will you meet?",
       "What will you do together?",
-      "Which sentence is the most important?"
+      "What time should your friend arrive?"
     ]
   },
   {
@@ -1386,7 +1386,7 @@
     "follow_ups": [
       "What did you eat today?",
       "How do you feel now?",
-      "What would you change?"
+      "What will you do after dinner?"
     ]
   },
   {
@@ -1407,9 +1407,9 @@
       "Check the spelling of everyday words."
     ],
     "follow_ups": [
-      "What do you need first?",
-      "How long does it take?",
-      "What else could you add?"
+      "What do you need to make tea?",
+      "How long does the tea take?",
+      "What do you add to the tea?"
     ]
   },
   {
@@ -1432,7 +1432,7 @@
     "follow_ups": [
       "What went wrong first?",
       "How did the day end?",
-      "Which sentence is the most important?"
+      "Which part of the day was the worst?"
     ]
   },
   {
@@ -1455,7 +1455,7 @@
     "follow_ups": [
       "Which dates do you need?",
       "Is breakfast included?",
-      "What would you change?"
+      "What would you ask about breakfast?"
     ]
   },
   {
@@ -1501,7 +1501,7 @@
     "follow_ups": [
       "How long does the walk take?",
       "What is next to the station?",
-      "Which sentence is the most important?"
+      "Which landmark will you mention first?"
     ]
   },
   {
@@ -1545,9 +1545,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "Which point matters most?",
-      "What did you leave out?",
-      "What would a reader ask you?"
+      "What is the first main point about sleep, and why does it matter?",
+      "Which point would change a reader's habits most?",
+      "What evidence would make the summary convincing?"
     ]
   },
   {
@@ -1568,9 +1568,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "What outcome do you want?",
-      "How has the delay affected you?",
-      "Have you given enough detail or evidence?"
+      "What exactly was delayed, and for how long?",
+      "Which inconvenience affected you most?",
+      "What outcome would you ask the company for?"
     ]
   },
   {
@@ -1591,9 +1591,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "Which sense brings it back?",
-      "When were you last there?",
-      "Is your main idea clear in the first paragraph?"
+      "Which sound or smell makes the place memorable?",
+      "What can you see there that a photograph would miss?",
+      "Why does the place matter to you personally?"
     ]
   },
   {
@@ -1637,9 +1637,9 @@
       "The summary stays within the word limit."
     ],
     "follow_ups": [
-      "What did you cut first?",
-      "Which evidence must stay?",
-      "What evidence or example would strengthen it?"
+      "What is the strongest argument for remote work?",
+      "What is the strongest argument against remote work?",
+      "Which remote work evidence is weakest?"
     ]
   },
   {
@@ -1660,9 +1660,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "What is the argument really about?",
-      "How does the scene end?",
-      "What is the strongest objection to your main point?"
+      "What are the two people arguing about without naming it?",
+      "Which line shows the disagreement most clearly?",
+      "What does each person avoid saying?"
     ]
   },
   {
@@ -1683,9 +1683,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Where is the bias clearest?",
-      "What evidence is missing?",
-      "What have you left unexplored?"
+      "What is the documentary's main argument?",
+      "How does its use of evidence support or weaken that argument?",
+      "Where does its bias show most clearly?"
     ]
   },
   {
@@ -1730,7 +1730,7 @@
     ],
     "follow_ups": [
       "What did you do this morning?",
-      "What did you eat today?",
+      "What did you do in the morning?",
       "How do you feel now, and why?"
     ]
   },
@@ -1792,9 +1792,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "How late are you?",
-      "What will you eat?",
-      "How will you say sorry?"
+      "How late will you be?",
+      "What will you eat when you arrive?",
+      "What will you say when you arrive?"
     ],
     "checklist": [
       "You said why you are late.",
@@ -1839,7 +1839,7 @@
     "write_minutes": 8,
     "follow_ups": [
       "Who will cook?",
-      "How many people will come?",
+      "What will you cook?",
       "What will you drink?"
     ],
     "checklist": [
@@ -1909,7 +1909,7 @@
     "follow_ups": [
       "What do you buy there?",
       "Is it cheap?",
-      "Who do you go with?"
+      "What time does the shop close?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -1930,8 +1930,8 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "How many people will come?",
-      "What will you cook?",
+      "What will you serve with the meal?",
+      "What will you buy at the shop?",
       "How should they reply?"
     ],
     "checklist": [
@@ -1953,8 +1953,8 @@
     "word_max": 40,
     "write_minutes": 12,
     "follow_ups": [
-      "When did you meet them?",
-      "What do they like?",
+      "How long have you known them?",
+      "What do they do at the weekend?",
       "Where do you meet?"
     ],
     "checklist": [
@@ -1999,9 +1999,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "What is the weather like?",
-      "Who is with you?",
-      "What can you hear?"
+      "What is the weather like in the park?",
+      "Who is at the park?",
+      "What can you see?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -2023,8 +2023,8 @@
     "write_minutes": 10,
     "follow_ups": [
       "Who will you send it to?",
-      "What did you eat?",
-      "What will you do tomorrow?"
+      "What did you visit today?",
+      "What will you do on your last day?"
     ],
     "checklist": [
       "You said where you are.",
@@ -2046,8 +2046,8 @@
     "write_minutes": 12,
     "follow_ups": [
       "Are you busy in the morning?",
-      "What do you drink?",
-      "What would you change?"
+      "What do you have with your breakfast?",
+      "What time do you leave home?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -2068,7 +2068,7 @@
     "word_max": 30,
     "write_minutes": 10,
     "follow_ups": [
-      "Why is that your favourite day?",
+      "What do you do on your favourite day?",
       "Where is your favourite place?",
       "What food do you not like?"
     ],
@@ -2093,7 +2093,7 @@
     "follow_ups": [
       "Who will do your work?",
       "Do you need to see a doctor?",
-      "How will you say sorry?"
+      "When will you return to work?"
     ],
     "checklist": [
       "You said why you cannot come.",
@@ -2115,8 +2115,8 @@
     "write_minutes": 10,
     "follow_ups": [
       "Which room is busiest?",
-      "What would you change?",
-      "What can you see from your window?"
+      "Which room do you use most?",
+      "What is outside your home?"
     ],
     "checklist": [
       "You completed all five sentences.",
@@ -2207,8 +2207,8 @@
     "write_minutes": 10,
     "follow_ups": [
       "How old is the person?",
-      "Who else will come?",
-      "What will you order?"
+      "What time is the coffee?",
+      "What should they bring?"
     ],
     "checklist": [
       "You gave the day and time.",
@@ -2230,7 +2230,7 @@
     "write_minutes": 12,
     "follow_ups": [
       "How often do you see them?",
-      "What do they like?",
+      "What do they do at work?",
       "What do you talk about?"
     ],
     "checklist": [
@@ -2276,8 +2276,8 @@
     "write_minutes": 10,
     "follow_ups": [
       "Is the café noisy?",
-      "What do you drink?",
-      "Who is with you?"
+      "What do you ask the waiter for?",
+      "Who is sitting with you?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -2298,9 +2298,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "Who are you with?",
-      "What did you eat?",
-      "Would you go again?"
+      "Who are you travelling with?",
+      "What did you see yesterday?",
+      "What will you do tomorrow?"
     ],
     "checklist": [
       "You said where you are.",
@@ -2345,8 +2345,8 @@
     "write_minutes": 10,
     "follow_ups": [
       "Do you live in a house or a flat?",
-      "What can you see from your window?",
-      "What would you change?"
+      "What is in your favourite room?",
+      "What would you add to your home?"
     ],
     "checklist": [
       "You answered all five questions.",
@@ -2369,7 +2369,7 @@
     "follow_ups": [
       "What will you do instead?",
       "Where will you meet next time?",
-      "How will you say sorry?"
+      "What will you say when you meet next?"
     ],
     "checklist": [
       "You said why you cannot meet.",
@@ -2459,8 +2459,8 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "How often do you use it?",
-      "Is it free?",
+      "What is the app's main purpose?",
+      "How much did it cost?",
       "What app would you like?"
     ],
     "checklist": [
@@ -2483,8 +2483,8 @@
     "write_minutes": 10,
     "follow_ups": [
       "What film will you watch?",
-      "Who else will come?",
-      "What will you eat?"
+      "Who will you invite?",
+      "What time will the film start?"
     ],
     "checklist": [
       "You gave the day and time.",
@@ -2505,7 +2505,7 @@
     "word_max": 40,
     "write_minutes": 12,
     "follow_ups": [
-      "When did you meet them?",
+      "How long have you known your neighbour?",
       "Do you help each other?",
       "What makes a good neighbour?"
     ],
@@ -2553,7 +2553,7 @@
     "follow_ups": [
       "Where are you going?",
       "Is the station busy?",
-      "What can you hear?"
+      "What time does the train leave?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -2574,9 +2574,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "Who are you with?",
-      "What did you eat?",
-      "What can you see?"
+      "Who is with you on the trip?",
+      "What did you visit yesterday?",
+      "What is the view like?"
     ],
     "checklist": [
       "You said where you are.",
@@ -2599,7 +2599,7 @@
     "follow_ups": [
       "Do you go out in the evening?",
       "What do you do before bed?",
-      "What would you change?"
+      "What time do you sleep?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -2620,9 +2620,9 @@
     "word_max": 30,
     "write_minutes": 10,
     "follow_ups": [
-      "Why is that your favourite day?",
+      "Why do you like that day?",
       "What do you do on Sunday evening?",
-      "What will you do next week?"
+      "What will you do at the weekend?"
     ],
     "checklist": [
       "You answered all five questions.",
@@ -2644,8 +2644,8 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "Which room do you use most?",
-      "What can you see from your window?",
+      "What is your favourite room?",
+      "How many rooms are there?",
       "What would you change first?"
     ],
     "checklist": [
@@ -2713,7 +2713,7 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "When did you get it?",
+      "Where did you find it?",
       "Do you use it every day?",
       "Would you buy it again?"
     ],
@@ -2736,7 +2736,7 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "Who do you go with?",
+      "What time of day do you go there?",
       "Is it busy?",
       "What makes it calm?"
     ],
@@ -2759,8 +2759,8 @@
     "word_max": 45,
     "write_minutes": 12,
     "follow_ups": [
-      "What was the best part?",
-      "What was difficult?",
+      "What did you do first?",
+      "Where did you go first?",
       "What will you do today?"
     ],
     "checklist": [
@@ -2829,7 +2829,7 @@
     "write_minutes": 12,
     "follow_ups": [
       "Who were you with?",
-      "What did you eat?",
+      "Who did you travel with?",
       "What will you do next weekend?"
     ],
     "checklist": [
@@ -2851,8 +2851,8 @@
     "word_max": 45,
     "write_minutes": 12,
     "follow_ups": [
-      "Who helped you?",
-      "What did you learn?",
+      "What did you do to solve it?",
+      "What did you say to the person who helped?",
       "What will you do next time?"
     ],
     "checklist": [
@@ -2989,7 +2989,7 @@
     "word_max": 45,
     "write_minutes": 12,
     "follow_ups": [
-      "What did you order?",
+      "What did you eat?",
       "Was it expensive?",
       "Who should go there?"
     ],
@@ -3059,7 +3059,7 @@
     "write_minutes": 10,
     "follow_ups": [
       "What is the app for?",
-      "What can go wrong?",
+      "What should you do first?",
       "What should a new user do first?"
     ],
     "checklist": [
@@ -3081,7 +3081,7 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "How long does it take?",
+      "How far is the station?",
       "Is there a bus?",
       "What should they look for?"
     ],
@@ -3104,9 +3104,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "How late are you?",
-      "What should they do?",
-      "How will you say sorry?"
+      "How late will you arrive?",
+      "What should your friend do?",
+      "What will you say to your friend first?"
     ],
     "checklist": [
       "You explained the reason.",
@@ -3150,7 +3150,7 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "What do you need?",
+      "What do you need to cook it?",
       "How long does it take?",
       "What can you add?"
     ],
@@ -3173,7 +3173,7 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "How far is it?",
+      "How far is the shop?",
       "What do you pass?",
       "Is it open today?"
     ],
@@ -3196,8 +3196,8 @@
     "word_max": 40,
     "write_minutes": 10,
     "follow_ups": [
-      "What do you need first?",
-      "What can go wrong?",
+      "What do you need to set it up?",
+      "What should you do if it does not turn on?",
       "What should you do last?"
     ],
     "checklist": [
@@ -3244,7 +3244,7 @@
     "follow_ups": [
       "What is the main information?",
       "Who is the message for?",
-      "What should they do?"
+      "Where should passengers wait?"
     ],
     "checklist": [
       "You gave the main information.",
@@ -3288,8 +3288,8 @@
     "word_max": 30,
     "write_minutes": 8,
     "follow_ups": [
-      "What was the best part?",
-      "What was difficult?",
+      "What did you do that was new?",
+      "Which part of the week was hardest?",
       "What will you do next week?"
     ],
     "checklist": [
@@ -3334,9 +3334,9 @@
     "word_max": 45,
     "write_minutes": 12,
     "follow_ups": [
-      "How often do you use it?",
-      "Is it free?",
-      "What would you change?"
+      "What can you do with the app?",
+      "Was the app free?",
+      "Which feature would you improve?"
     ],
     "checklist": [
       "You said what the app does.",
@@ -3382,7 +3382,7 @@
     "follow_ups": [
       "Who did you go with?",
       "Was the service good?",
-      "Would you go again?"
+      "What would you recommend to a friend?"
     ],
     "checklist": [
       "You said what you ate.",
@@ -3404,7 +3404,7 @@
     "write_minutes": 10,
     "follow_ups": [
       "How long is the walk?",
-      "What is the weather like?",
+      "What should your friend wear?",
       "How will you get there?"
     ],
     "checklist": [
@@ -3520,7 +3520,7 @@
     "follow_ups": [
       "Why are you cancelling?",
       "When does it end?",
-      "What should they confirm?"
+      "What should the gym confirm?"
     ],
     "checklist": [
       "You gave your name.",
@@ -3543,7 +3543,7 @@
     "follow_ups": [
       "What is your booking number?",
       "How many nights?",
-      "What should they confirm?"
+      "What should the hotel confirm?"
     ],
     "checklist": [
       "You gave the booking details.",
@@ -3634,7 +3634,7 @@
     "write_minutes": 12,
     "follow_ups": [
       "Who are you writing to?",
-      "What is the weather like?",
+      "What is the weather like on the island?",
       "What will you do next?"
     ],
     "checklist": [
@@ -3657,8 +3657,8 @@
     "write_minutes": 8,
     "follow_ups": [
       "What time did you get up?",
-      "What was the best part?",
-      "What will you do tomorrow?"
+      "What did you do after breakfast?",
+      "What will you do tomorrow morning?"
     ],
     "checklist": [
       "You wrote three sentences.",
@@ -3681,7 +3681,7 @@
     "follow_ups": [
       "Why is the plan important?",
       "Who will you go with?",
-      "What do you need?"
+      "What do you need to do first?"
     ],
     "checklist": [
       "You wrote three sentences.",
@@ -7434,9 +7434,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "How did you organise your ideas?",
-      "Which linking word did you use, and why?",
-      "How does your opening prepare the reader?"
+      "Which item in your workspace helps you most, and why?",
+      "What would you change about the light or noise?",
+      "How would you describe the workspace to a reader who works from home?"
     ]
   },
   {
@@ -7457,9 +7457,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "How did you keep the tone right for your reader?",
-      "What would a reader ask you next?",
-      "What is the strongest sentence in your draft?"
+      "Which part of the day went wrong first?",
+      "How did you react at the time?",
+      "What did you learn from the day?"
     ]
   },
   {
@@ -7480,9 +7480,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
-      "Which sentence would you rewrite, and how?",
-      "Which paragraph carries your main idea?"
+      "What is changing, and from which date?",
+      "What exactly must residents do?",
+      "How will residents who miss the notice find out?"
     ]
   },
   {
@@ -7503,9 +7503,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
-      "How did you keep the tone right for the reader?",
-      "What example supports your opinion?"
+      "Why does the clean-up matter for the neighbourhood?",
+      "Which concern might neighbours have, and how do you answer it?",
+      "What should neighbours bring or do?"
     ]
   },
   {
@@ -7526,9 +7526,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
-      "What detail could you add without going over the word limit?",
-      "Which linking word did you use, and why?"
+      "What is the first step a new user should take?",
+      "Which search mistake should the guide warn about?",
+      "What should a user do if the book is not available?"
     ]
   },
   {
@@ -7549,9 +7549,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
-      "Which point did you leave out, and why?",
-      "What would a reader ask you next?"
+      "Which landmark should the visitor look for first?",
+      "Where should they turn after leaving the station?",
+      "How will they know they have arrived?"
     ]
   },
   {
@@ -7572,9 +7572,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "How did you keep the tone right for your reader?",
-      "Which sentence would you rewrite, and how?",
-      "How does your opening prepare the reader?"
+      "What were the main decisions from the meeting?",
+      "What should members do before the next meeting?",
+      "Which point needs more explanation for absent members?"
     ]
   },
   {
@@ -7595,9 +7595,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "What would someone who disagrees say?",
-      "How did you keep the tone right for the reader?",
-      "What is the strongest sentence in your draft?"
+      "What did the service do well?",
+      "What problem did you have, and how was it handled?",
+      "Who would benefit most from using the service?"
     ]
   },
   {
@@ -7618,9 +7618,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "How did you organise your ideas?",
-      "What detail could you add without going over the word limit?",
-      "Which paragraph carries your main idea?"
+      "What has made your friend's week difficult?",
+      "What support would help most right now?",
+      "What could you do together at the weekend?"
     ]
   },
   {
@@ -7641,9 +7641,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Have you given enough detail or evidence?",
-      "Which point did you leave out, and why?",
-      "What example supports your opinion?"
+      "What needs repairing, and where is it?",
+      "How long has the problem lasted?",
+      "What would you like the landlord to do first?"
     ]
   },
   {
@@ -7664,9 +7664,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "How did you keep the tone right for your reader?",
-      "Which sentence would you rewrite, and how?",
-      "What example supports your opinion?"
+      "Who wrote the letter, and who was it for?",
+      "Why was it never sent?",
+      "What does the character do after finding it?"
     ]
   },
   {
@@ -7687,9 +7687,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "How did you organise your ideas?",
-      "How did you keep the tone right for the reader?",
-      "Which linking word did you use, and why?"
+      "What decision are you thinking about?",
+      "What are the two main options?",
+      "Which option feels right, and why?"
     ]
   },
   {
@@ -7710,9 +7710,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "Is your main idea clear in the first paragraph?",
-      "What detail could you add without going over the word limit?",
-      "What would a reader ask you next?"
+      "What is the tradition, and when does it happen?",
+      "Who takes part, and what do they do?",
+      "Why does the tradition matter to your family?"
     ]
   },
   {
@@ -7733,9 +7733,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "What would a reader ask you?",
-      "Which point did you leave out, and why?",
-      "Which sentence would you rewrite, and how?"
+      "Where were you going, and what changed?",
+      "How did you change your plans?",
+      "What happened next that surprised you?"
     ]
   },
   {
@@ -7756,9 +7756,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Have you given enough detail or evidence?",
-      "How does your opening prepare the reader?",
-      "How did you keep the tone right for the reader?"
+      "What time should new employees arrive?",
+      "Who should they ask for when they arrive?",
+      "What should they bring on the first day?"
     ]
   },
   {
@@ -7779,9 +7779,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "How did you organise your ideas?",
-      "What is the strongest sentence in your draft?",
-      "What detail could you add without going over the word limit?"
+      "What is the hobby, and how much does it cost to start?",
+      "Which benefit of the hobby would persuade a busy reader?",
+      "What is one practical tip for a beginner?"
     ]
   },
   {
@@ -7802,9 +7802,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "Which paragraph needs one more example?",
-      "How does your opening prepare the reader?",
-      "Which sentence would you rewrite, and how?"
+      "What should a candidate research before the interview?",
+      "How should they answer a question about a weakness?",
+      "What should they do at the end of the interview?"
     ]
   },
   {
@@ -7825,9 +7825,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which paragraph needs one more example?",
-      "What is the strongest sentence in your draft?",
-      "How did you keep the tone right for the reader?"
+      "What ingredients does the cook need?",
+      "What is the first step, and how long does it take?",
+      "How can the cook tell the meal is ready?"
     ]
   },
   {
@@ -7848,9 +7848,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Have you given enough detail or evidence?",
-      "Which paragraph carries your main idea?",
-      "What detail could you add without going over the word limit?"
+      "What are the main sleep habits the article recommends?",
+      "Which habit is hardest for busy people, and why?",
+      "What is one change your friend could try tonight?"
     ]
   },
   {
@@ -7871,9 +7871,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "How did you organise your ideas?",
-      "What example supports your opinion?",
-      "Which point did you leave out, and why?"
+      "What is the book about, and who is it for?",
+      "Which part would make a reader want to continue?",
+      "What is the book's main weakness?"
     ]
   },
   {
@@ -7894,9 +7894,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Is your main idea clear in the first paragraph?",
-      "What detail could you add without going over the word limit?",
-      "Which sentence would you rewrite, and how?"
+      "Why are you late?",
+      "What has made you late?",
+      "What would you like your family to do?"
     ]
   },
   {
@@ -7917,9 +7917,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What would a reader ask you?",
-      "Which point did you leave out, and why?",
-      "How did you keep the tone right for the reader?"
+      "Which course are you enrolled in, and what change do you need?",
+      "Why do you need the change?",
+      "What information should the provider confirm?"
     ]
   },
   {
@@ -7940,9 +7940,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "How did you keep the tone right for your reader?",
-      "How does your opening prepare the reader?",
-      "What detail could you add without going over the word limit?"
+      "What does the first stranger notice first?",
+      "What does the second stranger notice?",
+      "What connects the two strangers in the scene?"
     ]
   },
   {
@@ -7963,9 +7963,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which sentence is too long, and how would you split it?",
-      "What is the strongest sentence in your draft?",
-      "Which point did you leave out, and why?"
+      "What habit do you want to change?",
+      "Why does the habit matter to you?",
+      "What is the first step you will take?"
     ]
   },
   {
@@ -7986,9 +7986,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "What would a reader ask you?",
-      "Which paragraph carries your main idea?",
-      "How does your opening prepare the reader?"
+      "Which season did you choose, and why?",
+      "What sounds and sights make the season memorable?",
+      "What activity would you recommend to a reader?"
     ]
   },
   {
@@ -8009,9 +8009,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "How did you keep the tone right for your reader?",
-      "What example supports your opinion?",
-      "What is the strongest sentence in your draft?"
+      "What difficult time was the neighbour facing?",
+      "How did the neighbour help?",
+      "What did the help change for the person?"
     ]
   },
   {
@@ -8032,9 +8032,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Have you given enough detail or evidence?",
-      "Which paragraph carries your main idea?",
-      "Which point did you leave out, and why?"
+      "Which activity was most successful this month, and why?",
+      "What is planned for next month?",
+      "What help does the club need from members?"
     ]
   },
   {
@@ -8055,9 +8055,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which paragraph needs one more example?",
-      "What example supports your opinion?",
-      "How does your opening prepare the reader?"
+      "What product do you want the shop to stock?",
+      "Who else would buy it, and why?",
+      "What would make the shop owner willing to try it?"
     ]
   },
   {
@@ -8078,9 +8078,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "Is your main idea clear in the first paragraph?",
-      "Which linking word did you use, and why?",
-      "What is the strongest sentence in your draft?"
+      "Which food is wasted most often at home, and why?",
+      "What is the easiest change a household can make?",
+      "How can a reader tell the change is working?"
     ]
   },
   {
@@ -8101,9 +8101,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "How did you organise your ideas?",
-      "What would a reader ask you next?",
-      "Which paragraph carries your main idea?"
+      "What should the user do before turning the phone on?",
+      "How should they connect to Wi-Fi?",
+      "What should they do if they forget their password?"
     ]
   },
   {
@@ -8124,9 +8124,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "How did you keep the tone right for your reader?",
-      "How does your opening prepare the reader?",
-      "Which point did you leave out, and why?"
+      "What were the talk's main points about saving energy?",
+      "Which tip would save the most energy?",
+      "What should the audience do next?"
     ]
   },
   {
@@ -8147,9 +8147,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "What would a reader ask you?",
-      "What is the strongest sentence in your draft?",
-      "How does your opening prepare the reader?"
+      "Which dish would you order again?",
+      "How was the service for a group?",
+      "Would you recommend it to friends, and why?"
     ]
   },
   {
@@ -8170,9 +8170,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which paragraph needs one more example?",
-      "Which paragraph carries your main idea?",
-      "What is the strongest sentence in your draft?"
+      "What is the film's story?",
+      "Why would your friend like it?",
+      "What should your friend know before watching it?"
     ]
   },
   {
@@ -8193,9 +8193,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What would a reader ask you?",
-      "What example supports your opinion?",
-      "Which paragraph carries your main idea?"
+      "What accessibility facilities does your family need?",
+      "Which room or entrance details matter most?",
+      "What would you ask the hotel to confirm in writing?"
     ]
   },
   {
@@ -8216,9 +8216,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "Which paragraph needs one more example?",
-      "Which linking word did you use, and why?",
-      "What example supports your opinion?"
+      "Why did the character miss the bus?",
+      "What did the character do next?",
+      "How did the night end?"
     ]
   },
   {
@@ -8239,9 +8239,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which linking word shows your main contrast?",
-      "What would a reader ask you next?",
-      "Which linking word did you use, and why?"
+      "What are you looking forward to next month?",
+      "Why does it matter to you?",
+      "What do you need to prepare?"
     ]
   },
   {
@@ -8262,9 +8262,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "Have you given enough detail or evidence?",
-      "Which linking word did you use, and why?",
-      "Which paragraph carries your main idea?"
+      "Who taught you, and what did they teach?",
+      "How did they teach it?",
+      "What have you done differently because of them?"
     ]
   },
   {
@@ -9053,9 +9053,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which sentence is too long, and how would you split it?",
-      "Which linking word did you use, and why?",
-      "How does your opening prepare the reader?"
+      "What was your role, and what did you personally deliver?",
+      "Which decision made the project successful?",
+      "What evidence shows the result was good?"
     ]
   },
   {
@@ -9076,9 +9076,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which paragraph needs one more example?",
-      "What would a reader ask you next?",
-      "What is the strongest sentence in your draft?"
+      "What was the problem, and who was affected?",
+      "What steps did you take to solve it?",
+      "What was the result, and what did you learn?"
     ]
   },
   {
@@ -9099,9 +9099,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which paragraph needs one more example?",
-      "Which paragraph carries your main idea?",
-      "Which sentence would you rewrite, and how?"
+      "What exactly is changing in the procedure?",
+      "Why is the change necessary?",
+      "What should colleagues do differently from now on?"
     ]
   },
   {
@@ -9122,9 +9122,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "How did you keep the tone right for your reader?",
-      "What example supports your opinion?",
-      "How did you keep the tone right for the reader?"
+      "Which benefit of the training is strongest?",
+      "What would the training cost, and how would it pay back?",
+      "Which risk would a manager worry about most?"
     ]
   },
   {
@@ -9145,9 +9145,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "Which linking word shows your main contrast?",
-      "Which linking word did you use, and why?",
-      "What detail could you add without going over the word limit?"
+      "Which part of the idea is hardest for a general reader?",
+      "What comparison would make it clearer?",
+      "Which detail could you leave out without losing the point?"
     ]
   },
   {
@@ -9168,9 +9168,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "How did you keep the tone right for your reader?",
-      "What would a reader ask you next?",
-      "Which point did you leave out, and why?"
+      "What should the volunteer check before opening?",
+      "Which step is easiest to forget?",
+      "What should they do if something is broken?"
     ]
   },
   {
@@ -9191,9 +9191,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Is your main idea clear in the first paragraph?",
-      "Which sentence would you rewrite, and how?",
-      "How does your opening prepare the reader?"
+      "What are the report's main findings?",
+      "Which recommendation matters most, and why?",
+      "What should the manager do first?"
     ]
   },
   {
@@ -9214,9 +9214,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "Have you given enough detail or evidence?",
-      "How did you keep the tone right for the reader?",
-      "What is the strongest sentence in your draft?"
+      "Which strength of the service mattered most?",
+      "What weakness affected your organisation most?",
+      "Would you use the service again, and why?"
     ]
   },
   {
@@ -9237,9 +9237,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What would a reader ask you?",
-      "What detail could you add without going over the word limit?",
-      "Which paragraph carries your main idea?"
+      "What is the most useful advice for the first week?",
+      "Which mistake should they avoid?",
+      "How can they ask for help without feeling lost?"
     ]
   },
   {
@@ -9260,9 +9260,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What would a reader ask you?",
-      "Which point did you leave out, and why?",
-      "What example supports your opinion?"
+      "What was ordered, and how late is it?",
+      "How has the delay affected your work?",
+      "What new delivery date do you need?"
     ]
   },
   {
@@ -9283,9 +9283,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which sentence is too long, and how would you split it?",
-      "Which sentence would you rewrite, and how?",
-      "What example supports your opinion?"
+      "What news does the character receive?",
+      "How does the character react at first?",
+      "What does the character decide to do?"
     ]
   },
   {
@@ -9306,9 +9306,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What would someone who disagrees say?",
-      "How did you keep the tone right for the reader?",
-      "Which linking word did you use, and why?"
+      "What was the leadership challenge?",
+      "What did you try first, and how did it go?",
+      "What would you change about your approach now?"
     ]
   },
   {
@@ -9329,9 +9329,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which sentence is too long, and how would you split it?",
-      "Which sentence would you rewrite, and how?",
-      "Which paragraph carries your main idea?"
+      "Where do you do your best work, and why?",
+      "What distracts you in other places?",
+      "How could someone recreate that place at home?"
     ]
   },
   {
@@ -9352,9 +9352,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Have you given enough detail or evidence?",
-      "How did you keep the tone right for the reader?",
-      "What example supports your opinion?"
+      "Why did the project change direction?",
+      "Who made the decision, and how did the team react?",
+      "What was the result of the change?"
     ]
   },
   {
@@ -9375,9 +9375,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which paragraph needs one more example?",
-      "What detail could you add without going over the word limit?",
-      "Which linking word did you use, and why?"
+      "What can residents recycle, and what cannot?",
+      "When is waste collected?",
+      "What should residents do with large items?"
     ]
   },
   {
@@ -9398,9 +9398,9 @@
       "You matched the tone to the reader."
     ],
     "follow_ups": [
-      "Which paragraph needs one more example?",
-      "Which point did you leave out, and why?",
-      "What would a reader ask you next?"
+      "What is the event, and who does it help?",
+      "What would you ask each business to give?",
+      "How would the business benefit from supporting it?"
     ]
   },
   {
@@ -9421,9 +9421,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which linking word shows your main contrast?",
-      "How does your opening prepare the reader?",
-      "Which sentence would you rewrite, and how?"
+      "What is the first rule of useful feedback?",
+      "How should a team leader give criticism without discouraging?",
+      "What should happen after feedback is given?"
     ]
   },
   {
@@ -9444,9 +9444,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "How did you keep the tone right for your reader?",
-      "What is the strongest sentence in your draft?",
-      "How did you keep the tone right for the reader?"
+      "What should the team agree before creating the folder?",
+      "How should folders and files be named?",
+      "What should team members do if they cannot access it?"
     ]
   },
   {
@@ -9467,9 +9467,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which linking word shows your main contrast?",
-      "Which paragraph carries your main idea?",
-      "What detail could you add without going over the word limit?"
+      "What were the main concerns in the consultation?",
+      "Which concern appeared most often?",
+      "What should the community newsletter highlight?"
     ]
   },
   {
@@ -9490,9 +9490,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "Is your main idea clear in the first paragraph?",
-      "What example supports your opinion?",
-      "Which point did you leave out, and why?"
+      "Which session was most useful, and why?",
+      "What could the organisers improve?",
+      "Who would benefit most from attending next year?"
     ]
   },
   {
@@ -9513,9 +9513,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which sentence is too long, and how would you split it?",
-      "What detail could you add without going over the word limit?",
-      "Which sentence would you rewrite, and how?"
+      "What piece of work do you want feedback on?",
+      "Which part worries you most?",
+      "What kind of feedback would help most?"
     ]
   },
   {
@@ -9536,9 +9536,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which sentence is too long, and how would you split it?",
-      "Which point did you leave out, and why?",
-      "How did you keep the tone right for the reader?"
+      "Which qualification or experience are you asking them to recognise?",
+      "How does it relate to the course you want to join?",
+      "What evidence can you provide?"
     ]
   },
   {
@@ -9559,9 +9559,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "How did you organise your ideas?",
-      "What detail could you add without going over the word limit?",
-      "What would a reader ask you next?"
+      "What does the first person notice in the waiting room?",
+      "How does the second person react differently?",
+      "What small detail shows their different feelings?"
     ]
   },
   {
@@ -9582,9 +9582,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which sentence is too long, and how would you split it?",
-      "Which point did you leave out, and why?",
-      "Which sentence would you rewrite, and how?"
+      "What went wrong in the situation?",
+      "What effect did it have?",
+      "What would you change if it happened again?"
     ]
   },
   {
@@ -9605,9 +9605,9 @@
       "You made practical recommendations."
     ],
     "follow_ups": [
-      "Which linking word shows your main contrast?",
-      "How does your opening prepare the reader?",
-      "How did you keep the tone right for the reader?"
+      "What did the initiative do, and who benefited?",
+      "Which evidence shows it improved life?",
+      "What would the council need to continue it?"
     ]
   },
   {
@@ -9628,9 +9628,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What would a reader ask you?",
-      "What is the strongest sentence in your draft?",
-      "What detail could you add without going over the word limit?"
+      "What was the customer's complaint?",
+      "What did the team do first?",
+      "Why did the resolution work?"
     ]
   },
   {
@@ -9651,9 +9651,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "How did you organise your ideas?",
-      "Which paragraph carries your main idea?",
-      "Which point did you leave out, and why?"
+      "What is the new approach to flexible working?",
+      "Who does it apply to, and from when?",
+      "What should staff do if they have questions?"
     ]
   },
   {
@@ -9674,9 +9674,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "Which sentence is too long, and how would you split it?",
-      "What example supports your opinion?",
-      "How does your opening prepare the reader?"
+      "What does the advice service do?",
+      "Which volunteer role needs people most?",
+      "What would a new volunteer gain from joining?"
     ]
   },
   {
@@ -9697,9 +9697,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "How did you keep the tone right for your reader?",
-      "Which linking word did you use, and why?",
-      "What is the strongest sentence in your draft?"
+      "What are the two services, and who are they for?",
+      "Which service is better for a simple problem?",
+      "Which service is better for a complex problem?"
     ]
   },
   {
@@ -9720,9 +9720,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which paragraph needs one more example?",
-      "What would a reader ask you next?",
-      "Which paragraph carries your main idea?"
+      "What should the host do before the meeting starts?",
+      "How should they help a guest who cannot hear?",
+      "What should they do at the end of the meeting?"
     ]
   },
   {
@@ -9743,9 +9743,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What would a reader ask you?",
-      "How does your opening prepare the reader?",
-      "Which point did you leave out, and why?"
+      "What were the main points of the training?",
+      "Which action should colleagues take first?",
+      "What should they do if they missed a step?"
     ]
   },
   {
@@ -9766,9 +9766,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "What would someone who disagrees say?",
-      "What is the strongest sentence in your draft?",
-      "How does your opening prepare the reader?"
+      "What does the tool do well for a small organisation?",
+      "Which feature caused problems?",
+      "Which organisation would benefit most from the tool?"
     ]
   },
   {
@@ -9789,9 +9789,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which sentence is too long, and how would you split it?",
-      "How does your opening prepare the reader?",
-      "What detail could you add without going over the word limit?"
+      "How would you introduce yourself?",
+      "What help could you offer?",
+      "What would you ask your neighbour?"
     ]
   },
   {
@@ -9812,9 +9812,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What would a reader ask you?",
-      "What is the strongest sentence in your draft?",
-      "Which point did you leave out, and why?"
+      "Which presentation are you giving, and when is it now?",
+      "Why do you need a different time?",
+      "What alternative times could you offer?"
     ]
   },
   {
@@ -9835,9 +9835,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Is your main idea clear in the first paragraph?",
-      "Which paragraph carries your main idea?",
-      "How does your opening prepare the reader?"
+      "Why is the character unprepared?",
+      "How does the character begin the speech?",
+      "How does the audience react?"
     ]
   },
   {
@@ -9858,9 +9858,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Is your main idea clear in the first paragraph?",
-      "What example supports your opinion?",
-      "What is the strongest sentence in your draft?"
+      "What goal are you working towards?",
+      "Which obstacle do you expect first?",
+      "What will you do when you meet it?"
     ]
   },
   {
@@ -9881,9 +9881,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "What would someone who disagrees say?",
-      "Which linking word did you use, and why?",
-      "Which paragraph carries your main idea?"
+      "What skill did the mentor help you develop?",
+      "How did they teach you?",
+      "What advice from them do you still use?"
     ]
   },
   {
@@ -9904,9 +9904,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "How did you organise your ideas?",
-      "What would a reader ask you next?",
-      "What example supports your opinion?"
+      "What situation brings the strangers together?",
+      "What does each person contribute?",
+      "What changes because they worked together?"
     ]
   },
   {
@@ -10935,9 +10935,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
-      "Which link between evidence and conclusion is weakest?",
-      "Where have you relied on assertion rather than reasoning?"
+      "What has remote work gained for your community?",
+      "What has it cost local businesses or workers?",
+      "Which group has benefited least, and why?"
     ]
   },
   {
@@ -10958,9 +10958,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
-      "What would a sceptical reader challenge first?",
-      "How does your conclusion follow from the body?"
+      "What decision about social media are you describing?",
+      "What did the decision reveal about the people involved?",
+      "What would a sceptical reader question about your account?"
     ]
   },
   {
@@ -10981,9 +10981,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What evidence or example would strengthen it?",
-      "Which link between evidence and conclusion is weakest?",
-      "What evidence would strengthen your position?"
+      "What should readers know first about tourism?",
+      "Which group carries the hidden cost of tourism?",
+      "What evidence would show tourism is being managed well?"
     ]
   },
   {
@@ -11004,9 +11004,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "What would a sceptical reader challenge first?",
-      "Where have you relied on assertion rather than reasoning?"
+      "What urbanisation action are you asking them to take?",
+      "What is the strongest objection to your proposal?",
+      "How would you answer the objection to urbanisation?"
     ]
   },
   {
@@ -11027,9 +11027,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What is the strongest objection to your main point?",
-      "How did you control register and tone?",
-      "How does your conclusion follow from the body?"
+      "Which trade-off in automation matters most, and why?",
+      "Who gains and who loses from automation?",
+      "What would a reader who fears automation say?"
     ]
   },
   {
@@ -11050,9 +11050,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What is the strongest objection to your main point?",
-      "Which paragraph could be tightened without losing argument?",
-      "Which assumption underpins your argument?"
+      "What does fair handling of higher education require?",
+      "Which group is most often treated unfairly?",
+      "What would a sceptical manager say about your guidance?"
     ]
   },
   {
@@ -11073,9 +11073,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "What evidence would strengthen your position?",
-      "What would a reader from a different background notice?"
+      "What is the strongest argument for public health policy?",
+      "What is the strongest argument against public health policy?",
+      "Does your public health summary favour one side?"
     ]
   },
   {
@@ -11096,9 +11096,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "Where have you relied on assertion rather than reasoning?",
-      "Which distinction would make your argument more precise?"
+      "What is the policy or publication you are reviewing?",
+      "Which advertising claim in it is weakest, and why?",
+      "What would make the advertising review more balanced?"
     ]
   },
   {
@@ -11119,9 +11119,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
-      "What would a reader from a different background notice?",
-      "What would a sceptical reader challenge first?"
+      "What is your view on mass media?",
+      "Which part of your mass media view would a colleague challenge?",
+      "What response do you hope to get about mass media?"
     ]
   },
   {
@@ -11142,9 +11142,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
-      "Which distinction would make your argument more precise?",
-      "How did you control register and tone?"
+      "What is the issue with cultural heritage?",
+      "What impact does the cultural heritage issue have?",
+      "What exactly do you want them to do about cultural heritage?"
     ]
   },
   {
@@ -11165,9 +11165,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
-      "Which sentence carries your central claim?",
-      "Which paragraph could be tightened without losing argument?"
+      "What volunteering issue are the two people disagreeing about?",
+      "Which character makes the better volunteering case?",
+      "What does the volunteering scene leave unresolved?"
     ]
   },
   {
@@ -11188,9 +11188,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "What evidence would strengthen your position?"
+      "How has your view on lifelong learning changed?",
+      "What experience changed your view on lifelong learning?",
+      "What do you still doubt about lifelong learning?"
     ]
   },
   {
@@ -11211,9 +11211,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
-      "What evidence would strengthen your position?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "What has digital privacy gained in your community?",
+      "What has it lost?",
+      "Which change matters most to ordinary people?"
     ]
   },
   {
@@ -11234,9 +11234,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
-      "Where have you relied on assertion rather than reasoning?",
-      "Which link between evidence and conclusion is weakest?"
+      "What decision about consumer culture are you describing?",
+      "What did the decision reveal about values?",
+      "What would a sceptical reader question about consumer culture?"
     ]
   },
   {
@@ -11257,9 +11257,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
-      "How did you control register and tone?",
-      "Which assumption underpins your argument?"
+      "What should readers know first about immigration?",
+      "Which concern is most often exaggerated?",
+      "What evidence would show integration is working?"
     ]
   },
   {
@@ -11280,9 +11280,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
-      "Which paragraph could be tightened without losing argument?",
-      "What would a reader from a different background notice?"
+      "What energy action are you asking them to take?",
+      "What is the strongest objection to renewable energy?",
+      "How would you answer the objection to renewable energy?"
     ]
   },
   {
@@ -11303,9 +11303,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "What evidence would strengthen your position?",
-      "Which distinction would make your argument more precise?"
+      "Which trade-off in public transport matters most?",
+      "Who gains and who loses from better transport?",
+      "What would a car user say about your argument?"
     ]
   },
   {
@@ -11326,9 +11326,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which assumption holds your argument together?",
-      "Where have you relied on assertion rather than reasoning?",
-      "Which sentence carries your central claim?"
+      "What does fair handling of online education require?",
+      "Which student group is most often left out?",
+      "What would a sceptical teacher say about your guidance?"
     ]
   },
   {
@@ -11349,9 +11349,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
-      "How does your conclusion follow from the body?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "What is the strongest argument for standardised testing?",
+      "What is the strongest argument against standardised testing?",
+      "Which side does your testing summary leave better supported?"
     ]
   },
   {
@@ -11372,9 +11372,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
-      "Which assumption underpins your argument?",
-      "Which link between evidence and conclusion is weakest?"
+      "What policy or publication are you reviewing?",
+      "Which surveillance claim in it is weakest, and why?",
+      "What would make the surveillance review more balanced?"
     ]
   },
   {
@@ -11395,9 +11395,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What evidence would a sceptical reader demand?",
-      "Which link between evidence and conclusion is weakest?",
-      "Which assumption underpins your argument?"
+      "What is your view on fast fashion?",
+      "Which part of your fast fashion view would a colleague challenge?",
+      "What response do you hope to get about fast fashion?"
     ]
   },
   {
@@ -11418,9 +11418,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What is the strongest objection to your main point?",
-      "What would a sceptical reader challenge first?",
-      "What would a reader from a different background notice?"
+      "What is the issue with food waste?",
+      "What impact does food waste have?",
+      "What exactly do you want them to do about food waste?"
     ]
   },
   {
@@ -11441,9 +11441,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What have you left unexplored?",
-      "How did you control register and tone?",
-      "Which distinction would make your argument more precise?"
+      "What social housing issue are they disagreeing about?",
+      "Which character makes the better housing case?",
+      "What does the housing scene leave unresolved?"
     ]
   },
   {
@@ -11464,9 +11464,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What evidence would a sceptical reader demand?",
-      "Which paragraph could be tightened without losing argument?",
-      "Which sentence carries your central claim?"
+      "How has your view on youth unemployment changed?",
+      "What experience changed your view on youth unemployment?",
+      "What do you still doubt about youth unemployment?"
     ]
   },
   {
@@ -11487,9 +11487,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What evidence would a sceptical reader demand?",
-      "How does your conclusion follow from the body?",
-      "How did you control register and tone?"
+      "What has ageing gained your community?",
+      "What has it cost?",
+      "Which group carries the heaviest burden?"
     ]
   },
   {
@@ -11510,9 +11510,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which assumption holds your argument together?",
-      "Which assumption underpins your argument?",
-      "Which paragraph could be tightened without losing argument?"
+      "What decision about climate policy are you describing?",
+      "What did the decision reveal about priorities?",
+      "What would a sceptical reader question about climate policy?"
     ]
   },
   {
@@ -11533,9 +11533,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What are the wider implications of your point?",
-      "How does your conclusion follow from the body?",
-      "What would a sceptical reader challenge first?"
+      "What should readers know first about gene editing?",
+      "Which ethical concern is most often underestimated?",
+      "What evidence would show regulation is working?"
     ]
   },
   {
@@ -11556,9 +11556,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "Which assumption underpins your argument?",
-      "How did you control register and tone?"
+      "What AI action are you asking them to take?",
+      "What is the strongest objection to AI regulation?",
+      "How would you answer the objection to AI regulation?"
     ]
   },
   {
@@ -11579,9 +11579,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "What would a reader from a different background notice?",
-      "Which paragraph could be tightened without losing argument?"
+      "Which trade-off in platform economies matters most?",
+      "Who gains and who loses from platform work?",
+      "What would a platform owner say about your argument?"
     ]
   },
   {
@@ -11602,9 +11602,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "Which distinction would make your argument more precise?",
-      "What evidence would strengthen your position?"
+      "What does fair handling of public broadcasting require?",
+      "Which audience is most often left out of public broadcasting?",
+      "What would a sceptical editor say about your guidance?"
     ]
   },
   {
@@ -11625,9 +11625,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What evidence would a sceptical reader demand?",
-      "Which sentence carries your central claim?",
-      "Where have you relied on assertion rather than reasoning?"
+      "What is the strongest argument for local journalism?",
+      "What is the strongest argument against supporting local journalism?",
+      "Which side does your journalism summary leave better supported?"
     ]
   },
   {
@@ -11648,9 +11648,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What are the wider implications of your point?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "How does your conclusion follow from the body?"
+      "Which sports funding policy or publication are you reviewing?",
+      "Which sports funding claim in it is weakest?",
+      "What would make the sports review more balanced?"
     ]
   },
   {
@@ -11671,9 +11671,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What evidence would a sceptical reader demand?",
-      "How did you control register and tone?",
-      "Which sentence carries your central claim?"
+      "What is your view on cultural funding?",
+      "Which part of your cultural funding view would a colleague challenge?",
+      "What response do you hope to get about cultural funding?"
     ]
   },
   {
@@ -11694,9 +11694,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What is the strongest objection to your main point?",
-      "Which paragraph could be tightened without losing argument?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "What is the issue with freedom of expression?",
+      "What impact does the free expression issue have?",
+      "What exactly do you want them to do about free expression?"
     ]
   },
   {
@@ -11717,9 +11717,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What are the wider implications of your point?",
-      "What evidence would strengthen your position?",
-      "Which link between evidence and conclusion is weakest?"
+      "What press regulation issue are they disagreeing about?",
+      "Which character makes the better press case?",
+      "What does the press scene leave unresolved?"
     ]
   },
   {
@@ -11740,9 +11740,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What have you left unexplored?",
-      "Where have you relied on assertion rather than reasoning?",
-      "What would a sceptical reader challenge first?"
+      "How has your view on data harvesting changed?",
+      "What experience changed your view on data harvesting?",
+      "What do you still doubt about data harvesting?"
     ]
   },
   {
@@ -11763,9 +11763,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What evidence or example would strengthen it?",
-      "What would a reader from a different background notice?",
-      "Where have you relied on assertion rather than reasoning?"
+      "What has gig work gained your community?",
+      "What has it cost workers?",
+      "Which group is most exposed to gig work?"
     ]
   },
   {
@@ -11786,9 +11786,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "Which distinction would make your argument more precise?",
-      "How does your conclusion follow from the body?"
+      "What decision about universal basic income are you describing?",
+      "What did the decision reveal about work and security?",
+      "What would a sceptical reader question about basic income?"
     ]
   },
   {
@@ -11809,9 +11809,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How would you adapt this for a different audience?",
-      "What would a reader from a different background notice?",
-      "What evidence would strengthen your position?"
+      "What should readers know first about prison reform?",
+      "Which group is most affected by reform?",
+      "What evidence would show reform is working?"
     ]
   },
   {
@@ -11832,9 +11832,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How would you adapt this for a different audience?",
-      "Which distinction would make your argument more precise?",
-      "Where have you relied on assertion rather than reasoning?"
+      "What civic education action are you asking them to take?",
+      "What is the strongest objection to civic education?",
+      "How would you answer the objection to civic education?"
     ]
   },
   {
@@ -11855,9 +11855,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What evidence or example would strengthen it?",
-      "Which sentence carries your central claim?",
-      "How does your conclusion follow from the body?"
+      "Which trade-off in heritage tourism matters most?",
+      "Who gains and who loses from tourism?",
+      "What would a resident say about your argument?"
     ]
   },
   {
@@ -11878,9 +11878,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "Which assumption underpins your argument?"
+      "What does fair handling of antibiotic resistance require?",
+      "Which patient group is most often left out of antibiotic guidance?",
+      "What would a sceptical doctor say about your guidance?"
     ]
   },
   {
@@ -11901,9 +11901,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How would you adapt this for a different audience?",
-      "Which link between evidence and conclusion is weakest?",
-      "What would a reader from a different background notice?"
+      "What is the strongest argument for space exploration?",
+      "What is the strongest argument against space exploration?",
+      "Which side does your space summary leave better supported?"
     ]
   },
   {
@@ -11924,9 +11924,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What are the wider implications of your point?",
-      "What would a sceptical reader challenge first?",
-      "Which distinction would make your argument more precise?"
+      "Which intellectual property policy or publication are you reviewing?",
+      "Which property claim in it is weakest?",
+      "What would make the property review more balanced?"
     ]
   },
   {
@@ -11947,9 +11947,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What have you left unexplored?",
-      "What evidence would strengthen your position?",
-      "What would a sceptical reader challenge first?"
+      "What is your view on remote healthcare?",
+      "Which part of your remote healthcare view would a colleague challenge?",
+      "What response do you hope to get about remote healthcare?"
     ]
   },
   {
@@ -11970,9 +11970,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "Where have you relied on assertion rather than reasoning?",
-      "How did you control register and tone?"
+      "What is the issue with algorithmic curation?",
+      "What impact does algorithmic curation have?",
+      "What exactly do you want them to do about curation?"
     ]
   },
   {
@@ -11993,9 +11993,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "How does your conclusion follow from the body?",
-      "Which paragraph could be tightened without losing argument?"
+      "What language policy issue are they disagreeing about?",
+      "Which character makes the better language case?",
+      "What does the language scene leave unresolved?"
     ]
   },
   {
@@ -12016,9 +12016,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "Which assumption underpins your argument?",
-      "What evidence would strengthen your position?"
+      "How has your view on reparations changed?",
+      "What experience changed your view on reparations?",
+      "What do you still doubt about reparations?"
     ]
   },
   {
@@ -13143,9 +13143,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How would you adapt this for a different audience?",
-      "What would a reader from a different background notice?",
-      "What would a sceptical reader challenge first?"
+      "What has moral luck gained your community?",
+      "What has it cost, and who decides blame?",
+      "What would a sceptical reader challenge about your account?"
     ]
   },
   {
@@ -13166,9 +13166,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is the strongest objection to your main point?",
-      "Which distinction would make your argument more precise?",
-      "How did you control register and tone?"
+      "What decision about algorithmic governance are you describing?",
+      "What does it reveal about responsibility in algorithmic governance?",
+      "Which distinction would sharpen your governance case?"
     ]
   },
   {
@@ -13189,9 +13189,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "Which sentence carries your central claim?",
-      "Which paragraph could be tightened without losing argument?"
+      "What should readers understand first about the attention economy?",
+      "Which attention economy tension is hardest to explain?",
+      "Which concession would make your briefing stronger?"
     ]
   },
   {
@@ -13212,9 +13212,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "What evidence would strengthen your position?"
+      "What action are you asking the decision-maker to take on epistemic trust?",
+      "What is the strongest objection to your epistemic trust proposal?",
+      "Where do you acknowledge complexity in it?"
     ]
   },
   {
@@ -13235,9 +13235,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How would you adapt this for a different audience?",
-      "Which link between evidence and conclusion is weakest?",
-      "Where have you relied on assertion rather than reasoning?"
+      "Which trade-off in cultural appropriation matters most?",
+      "Who gains and who loses from current norms?",
+      "Which link in your appropriation argument is weakest?"
     ]
   },
   {
@@ -13258,9 +13258,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which assumption holds your argument together?",
-      "What would a sceptical reader challenge first?",
-      "How does your conclusion follow from the body?"
+      "What does fair handling of restorative justice require?",
+      "Which assumption holds your restorative justice guidance together?",
+      "What would a sceptical reader challenge in your justice guidance?"
     ]
   },
   {
@@ -13281,9 +13281,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What have you left unexplored?",
-      "Which link between evidence and conclusion is weakest?",
-      "What evidence would strengthen your position?"
+      "What is the strongest argument for intergenerational fairness?",
+      "What is the strongest argument against intergenerational fairness?",
+      "Which fairness evidence is weakest?"
     ]
   },
   {
@@ -13304,9 +13304,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What evidence or example would strengthen it?",
-      "What would a sceptical reader challenge first?",
-      "Where have you relied on assertion rather than reasoning?"
+      "Which right-to-be-forgotten policy or publication are you reviewing?",
+      "Which claim in it is weakest, and why?",
+      "Where does your right-to-be-forgotten review rely on assertion?"
     ]
   },
   {
@@ -13327,9 +13327,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What evidence or example would strengthen it?",
-      "What evidence would strengthen your position?",
-      "Which distinction would make your argument more precise?"
+      "What is your view on universal basic services?",
+      "Which part of your basic services view would a colleague challenge?",
+      "Which distinction would make your message more precise?"
     ]
   },
   {
@@ -13350,9 +13350,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "Where have you relied on assertion rather than reasoning?",
-      "Which sentence carries your central claim?"
+      "What is the issue with neurotechnology?",
+      "What impact does neurotechnology have?",
+      "What exactly do you want them to do about neurotechnology?"
     ]
   },
   {
@@ -13373,9 +13373,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "How does your conclusion follow from the body?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "What synthetic media issue are they disagreeing about?",
+      "Which character makes the better synthetic media case?",
+      "What does the synthetic media scene leave unresolved?"
     ]
   },
   {
@@ -13396,9 +13396,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What evidence or example would strengthen it?",
-      "Which assumption underpins your argument?",
-      "Which link between evidence and conclusion is weakest?"
+      "How has your view on climate reparations changed?",
+      "What experience changed your view on climate reparations?",
+      "Which assumption underpins your current view?"
     ]
   },
   {
@@ -13419,9 +13419,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What have you left unexplored?",
-      "Which link between evidence and conclusion is weakest?",
-      "Which assumption underpins your argument?"
+      "What have platform monopolies gained your community?",
+      "What have they cost, and who decides?",
+      "Which assumption underpins your monopoly argument?"
     ]
   },
   {
@@ -13442,9 +13442,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What evidence would a sceptical reader demand?",
-      "What would a sceptical reader challenge first?",
-      "What would a reader from a different background notice?"
+      "What decision about civic virtue are you describing?",
+      "What does it reveal about responsibility in civic life?",
+      "What evidence would a sceptical reader demand about civic virtue?"
     ]
   },
   {
@@ -13465,9 +13465,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "How did you control register and tone?",
-      "Which distinction would make your argument more precise?"
+      "What should readers understand first about the meaning of work?",
+      "Which work-meaning tension is hardest to explain?",
+      "Which distinction would sharpen your work briefing?"
     ]
   },
   {
@@ -13488,8 +13488,8 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How would you adapt this for a different audience?",
-      "Which paragraph could be tightened without losing argument?",
+      "What action are you asking the decision-maker to take on deliberation?",
+      "What is the strongest objection to your deliberation proposal?",
       "Which sentence carries your central claim?"
     ]
   },
@@ -13511,9 +13511,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What evidence or example would strengthen it?",
-      "What evidence would strengthen your position?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "Which trade-off in genetic privacy matters most?",
+      "Who gains and who loses from genetic data?",
+      "Where do you acknowledge complexity in genetic privacy?"
     ]
   },
   {
@@ -13534,9 +13534,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "Where have you relied on assertion rather than reasoning?",
-      "Which link between evidence and conclusion is weakest?"
+      "What does fair handling of autonomous weapons require?",
+      "Which assumption holds your weapons guidance together?",
+      "Where does your weapons guidance rely on assertion?"
     ]
   },
   {
@@ -13557,9 +13557,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "How did you control register and tone?",
-      "Which assumption underpins your argument?"
+      "What is the strongest argument for the ethics of care?",
+      "What is the strongest argument against the ethics of care?",
+      "Which assumption underpins your care summary?"
     ]
   },
   {
@@ -13580,9 +13580,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What are the wider implications of your point?",
-      "Which paragraph could be tightened without losing argument?",
-      "What would a reader from a different background notice?"
+      "Which public reason policy or publication are you reviewing?",
+      "Which public reason claim in it is weakest?",
+      "What are the wider implications of your public reason judgement?"
     ]
   },
   {
@@ -13603,9 +13603,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which assumption holds your argument together?",
-      "What would a reader from a different background notice?",
-      "Which paragraph could be tightened without losing argument?"
+      "What is your view on historical memory?",
+      "Which part of your historical memory view would a colleague challenge?",
+      "Which paragraph of your memory message could be tightened?"
     ]
   },
   {
@@ -13626,9 +13626,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What have you left unexplored?",
-      "Which distinction would make your argument more precise?",
-      "What evidence would strengthen your position?"
+      "What is the issue with language extinction?",
+      "What impact does language extinction have?",
+      "What exactly do you want them to do about language extinction?"
     ]
   },
   {
@@ -13649,9 +13649,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What are the wider implications of your point?",
-      "Which sentence carries your central claim?",
-      "Where have you relied on assertion rather than reasoning?"
+      "What aesthetic value issue are they disagreeing about?",
+      "Which character makes the better aesthetic case?",
+      "What does the aesthetic scene leave unresolved?"
     ]
   },
   {
@@ -13672,9 +13672,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How would you adapt this for a different audience?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "How does your conclusion follow from the body?"
+      "How has your view on institutional trust changed?",
+      "What experience changed your view on institutional trust?",
+      "Where do you acknowledge complexity in your trust view?"
     ]
   },
   {
@@ -13695,9 +13695,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How would you adapt this for a different audience?",
-      "How did you control register and tone?",
-      "Which sentence carries your central claim?"
+      "What has the limits of expertise gained your community?",
+      "What has it cost, and who decides?",
+      "Which sentence carries your expertise claim?"
     ]
   },
   {
@@ -13718,9 +13718,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which assumption holds your argument together?",
-      "Which paragraph could be tightened without losing argument?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "What decision about campus free speech are you describing?",
+      "What does it reveal about responsibility on campus?",
+      "Where do you acknowledge complexity in the campus case?"
     ]
   },
   {
@@ -13741,9 +13741,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How would you adapt this for a different audience?",
-      "What evidence would strengthen your position?",
-      "Which link between evidence and conclusion is weakest?"
+      "What should readers understand first about the future of intimacy?",
+      "Which intimacy tension is hardest to explain?",
+      "Which link in your intimacy briefing is weakest?"
     ]
   },
   {
@@ -13764,8 +13764,8 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "Where have you relied on assertion rather than reasoning?",
+      "What action are you asking the decision-maker to take on consumer sovereignty?",
+      "What is the strongest objection to your consumer sovereignty proposal?",
       "What would a sceptical reader challenge first?"
     ]
   },
@@ -13787,9 +13787,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "How does your conclusion follow from the body?",
-      "How did you control register and tone?"
+      "Which trade-off in the tragedy of the commons matters most?",
+      "Who gains and who loses from collective action?",
+      "How does your commons conclusion follow from the body?"
     ]
   },
   {
@@ -13810,9 +13810,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What are the wider implications of your point?",
-      "Which assumption underpins your argument?",
-      "Which paragraph could be tightened without losing argument?"
+      "What does fair handling of identity and citizenship require?",
+      "Which assumption holds your citizenship guidance together?",
+      "Which paragraph of your citizenship guidance could be tightened?"
     ]
   },
   {
@@ -13833,9 +13833,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is the strongest objection to your main point?",
-      "How does your conclusion follow from the body?",
-      "What would a sceptical reader challenge first?"
+      "What is the strongest argument for the politics of nostalgia?",
+      "What is the strongest argument against nostalgia politics?",
+      "What would a sceptical reader challenge in your nostalgia summary?"
     ]
   },
   {
@@ -13856,9 +13856,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What have you left unexplored?",
-      "Which assumption underpins your argument?",
-      "How did you control register and tone?"
+      "Which storytelling policy or publication are you reviewing?",
+      "Which storytelling claim in it is weakest?",
+      "How did you control tone in the storytelling review?"
     ]
   },
   {
@@ -13879,9 +13879,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is the strongest objection to your main point?",
-      "Which sentence carries your central claim?",
-      "How does your conclusion follow from the body?"
+      "What is your view on digital sovereignty?",
+      "Which part of your digital sovereignty view would a colleague challenge?",
+      "Which sentence carries your sovereignty claim?"
     ]
   },
   {
@@ -13902,9 +13902,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What have you left unexplored?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "Which assumption underpins your argument?"
+      "What is the issue with the purpose of education?",
+      "What impact does the education issue have?",
+      "What exactly do you want them to do about education?"
     ]
   },
   {
@@ -13925,9 +13925,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "Which link between evidence and conclusion is weakest?",
-      "What would a reader from a different background notice?"
+      "What animal welfare issue are they disagreeing about?",
+      "Which character makes the better animal case?",
+      "What does the animal scene leave unresolved?"
     ]
   },
   {
@@ -13948,9 +13948,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What evidence or example would strengthen it?",
-      "What would a sceptical reader challenge first?",
-      "Which distinction would make your argument more precise?"
+      "How has your view on the distribution of attention changed?",
+      "What experience changed your view on attention?",
+      "Which distinction would sharpen your attention view?"
     ]
   },
   {
@@ -13971,9 +13971,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "What evidence would strengthen your position?",
-      "What would a sceptical reader challenge first?"
+      "What has the future of friendship gained your community?",
+      "What has the change in friendship cost, and who decides?",
+      "What would a sceptical reader challenge about friendship?"
     ]
   },
   {
@@ -13994,9 +13994,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What have you left unexplored?",
-      "Where have you relied on assertion rather than reasoning?",
-      "How did you control register and tone?"
+      "What decision about the authority of science are you describing?",
+      "What does it reveal about responsibility in science?",
+      "Where does your science case rely on assertion?"
     ]
   },
   {
@@ -14017,9 +14017,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What evidence or example would strengthen it?",
-      "How does your conclusion follow from the body?",
-      "Which paragraph could be tightened without losing argument?"
+      "What should readers understand first about the ethics of prediction?",
+      "Which prediction tension is hardest to explain?",
+      "Which paragraph of your prediction briefing could be tightened?"
     ]
   },
   {
@@ -14040,9 +14040,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which assumption holds your argument together?",
-      "Which assumption underpins your argument?",
-      "What evidence would strengthen your position?"
+      "What action are you asking the decision-maker to take on data ownership?",
+      "What is the strongest objection to your data ownership proposal?",
+      "Which assumption holds your proposal together?"
     ]
   },
   {
@@ -14063,9 +14063,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which concession would make your case stronger?",
-      "What would a reader from a different background notice?",
-      "Where have you relied on assertion rather than reasoning?"
+      "Which trade-off in the meaning of merit matters most?",
+      "Who gains and who loses from current ideas of merit?",
+      "Where does your merit article rely on assertion?"
     ]
   },
   {
@@ -14086,9 +14086,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What evidence or example would strengthen it?",
-      "Which distinction would make your argument more precise?",
-      "How does your conclusion follow from the body?"
+      "What does fair handling of the limits of empathy require?",
+      "Which assumption holds your empathy guidance together?",
+      "How does your empathy guidance conclusion follow?"
     ]
   },
   {
@@ -14109,9 +14109,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What are the wider implications of your point?",
-      "What would a reader from a different background notice?",
-      "What evidence would strengthen your position?"
+      "What is the strongest argument for the ethics of humour?",
+      "What is the strongest argument against the ethics of humour?",
+      "What evidence would strengthen your humour summary?"
     ]
   },
   {
@@ -14132,9 +14132,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which assumption holds your argument together?",
-      "Which distinction would make your argument more precise?",
-      "Where have you relied on assertion rather than reasoning?"
+      "Which memory policy or publication are you reviewing?",
+      "Which memory claim in it is weakest?",
+      "Which distinction would sharpen your memory review?"
     ]
   },
   {
@@ -14155,9 +14155,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What have you left unexplored?",
-      "Which link between evidence and conclusion is weakest?",
-      "Which distinction would make your argument more precise?"
+      "What is your view on the idea of progress?",
+      "Which part of your progress view would a colleague challenge?",
+      "Which link in your progress argument is weakest?"
     ]
   },
   {
@@ -14178,9 +14178,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "What would a sceptical reader challenge first?",
-      "Which sentence carries your central claim?"
+      "What is the issue with the common good?",
+      "What impact does the common good issue have?",
+      "What exactly do you want them to do about the common good?"
     ]
   },
   {
@@ -14201,9 +14201,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "How did you control register and tone?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "What risk issue are they disagreeing about?",
+      "Which character makes the better risk case?",
+      "What does the risk scene leave unresolved?"
     ]
   },
   {
@@ -14224,9 +14224,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How does your conclusion answer the question?",
-      "Which paragraph could be tightened without losing argument?",
-      "Which link between evidence and conclusion is weakest?"
+      "How has your view on uncertainty changed?",
+      "What experience changed your view on uncertainty?",
+      "Which paragraph of your uncertainty entry could be tightened?"
     ]
   }
 ]

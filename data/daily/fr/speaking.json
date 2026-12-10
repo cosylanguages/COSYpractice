@@ -71,7 +71,7 @@
     "follow_ups": [
       "Comment épelez-vous votre prénom ?",
       "Quel passe-temps voulez-vous essayer ?",
-      "Pouvez-vous ajouter un détail ?"
+      "Quel loisir préférez-vous, et pourquoi ?"
     ],
     "activity": "present"
   },
@@ -87,7 +87,7 @@
     "follow_ups": [
       "Quel objet utilisez-vous le plus ?",
       "Y a-t-il quelque chose d'inutile sur votre table ?",
-      "Pourquoi est-ce important pour vous ?"
+      "Quel objet jetez-vous le plus souvent ?"
     ],
     "activity": "describe"
   },
@@ -209,8 +209,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Comment épelez-vous votre nom ?",
-      "Que faites-vous le week-end ?",
-      "Que dites-vous ensuite ?"
+      "Quel loisir pratiquez-vous le plus souvent ?",
+      "Depuis combien de temps habitez-vous dans votre ville ?"
     ],
     "activity": "interview"
   },
@@ -227,7 +227,7 @@
     "follow_ups": [
       "Lequel utilisez-vous tous les jours ?",
       "Votre logement est-il grand ou petit ?",
-      "Pouvez-vous ajouter un détail ?"
+      "Quel objet de votre salon préférez-vous ?"
     ],
     "activity": "describe"
   },
@@ -244,7 +244,7 @@
     "follow_ups": [
       "De qui êtes-vous le plus proche ?",
       "Avez-vous des frères et sœurs ?",
-      "Pourquoi est-ce important pour vous ?"
+      "Qui vous ressemble le plus dans votre famille ?"
     ],
     "activity": "describe"
   },
@@ -260,8 +260,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Cuisinez-vous le matin ?",
-      "Quelle est votre boisson préférée ?",
-      "Que dites-vous ensuite ?"
+      "Que buvez-vous avec votre petit-déjeuner ?",
+      "Où prenez-vous votre petit-déjeuner ?"
     ],
     "activity": "describe"
   },
@@ -278,7 +278,7 @@
     "follow_ups": [
       "Êtes-vous du matin ?",
       "Que faites-vous avant de dormir ?",
-      "Pouvez-vous ajouter un détail ?"
+      "Que faites-vous en premier le matin ?"
     ],
     "activity": "describe"
   },
@@ -295,7 +295,7 @@
     "follow_ups": [
       "Demandez l'addition poliment.",
       "Que dites-vous si vous voulez de l'eau ?",
-      "Que se passe-t-il ensuite ?"
+      "Comment demandez-vous l’addition ?"
     ],
     "activity": "describe"
   },
@@ -311,8 +311,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Que mettez-vous quand il pleut ?",
-      "Quelle saison préférez-vous ?",
-      "Que dites-vous ensuite ?"
+      "Que portez-vous quand il fait froid ?",
+      "Quel temps préférez-vous ?"
     ],
     "activity": "describe"
   },
@@ -329,7 +329,7 @@
     "follow_ups": [
       "Combien coûte un café dans votre ville ?",
       "Trouvez-vous la vie chère ?",
-      "Pouvez-vous ajouter un détail ?"
+      "Laquelle des trois choses coûte le plus cher ?"
     ],
     "activity": "describe"
   },
@@ -811,7 +811,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Vous y allez pour vous reposer ou pour travailler ?",
-      "Qu’est-ce que vous voulez changer ?",
+      "Quel objet rend cette pièce agréable ?",
       "Qui d'autre utilise cet endroit ?"
     ]
   },
@@ -861,9 +861,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Qu'est-ce qui pourrait mal se passer, et comment le répareriez-vous ?",
-      "Qui fera quoi ?",
-      "Combien cela coûtera-t-il ?"
+      "Quel jour choisissez-vous pour la fête ?",
+      "Qu’est-ce que vous allez préparer à manger ?",
+      "Qui allez-vous inviter en premier ?"
     ]
   },
   {
@@ -1177,7 +1177,7 @@
     "follow_ups": [
       "Que faites-vous après le petit-déjeuner ?",
       "Votre matinée est-elle calme ou chargée ?",
-      "Qu’est-ce que vous voulez changer ?"
+      "Que faites-vous avant de partir de chez vous ?"
     ]
   },
   {
@@ -1209,9 +1209,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Et s'il pleut ?",
-      "Quel moment attendez-vous le plus ?",
-      "Combien cela coûtera-t-il ?"
+      "Que ferez-vous le matin ?",
+      "Où irez-vous l’après-midi ?",
+      "Qui apporte le déjeuner ?"
     ]
   },
   {
@@ -1258,9 +1258,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Quel est votre budget ?",
+      "Quel type de cadeau cherchez-vous ?",
       "Quel cadeau choisissez-vous ?",
-      "Que se passe-t-il ensuite ?"
+      "Comment demandez-vous à voir un autre modèle ?"
     ],
     "activity": "role-play"
   },
@@ -1275,8 +1275,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Qu'est-ce que vous aimez le plus dans votre journée ?",
-      "Que faites-vous le week-end ?",
-      "Que dites-vous ensuite ?"
+      "Que faites-vous après le dîner ?",
+      "À quelle heure finissez-vous le travail ?"
     ],
     "activity": "describe"
   },
@@ -1292,7 +1292,7 @@
     "follow_ups": [
       "Quel est votre endroit préféré dans votre ville ?",
       "Comment allez-vous au travail ou à l'école ?",
-      "Pouvez-vous ajouter un détail ?"
+      "Quel est le meilleur moment pour visiter votre ville ?"
     ],
     "activity": "interview"
   },
@@ -1469,7 +1469,7 @@
     "follow_ups": [
       "Que portez-vous en hiver ?",
       "Qui a choisi ces vêtements ?",
-      "Que dites-vous ensuite ?"
+      "Quel vêtement portez-vous le plus souvent ?"
     ]
   },
   {
@@ -1484,9 +1484,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Cuisinez-vous à la maison ?",
-      "Quelle est votre boisson préférée ?",
-      "Pouvez-vous ajouter un détail ?"
+      "Qu’avez-vous mangé au petit-déjeuner ?",
+      "Quel plat était le meilleur ?",
+      "Qui a cuisiné le repas ?"
     ]
   },
   {
@@ -1501,9 +1501,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Qu'est-ce que vous changeriez ?",
-      "Aimeriez-vous habiter ailleurs ?",
-      "Pouvez-vous donner un exemple ?"
+      "Qu’est-ce qui a le plus changé dans votre ville ?",
+      "Qu’est-ce qui est resté pareil ?",
+      "Quel changement appréciez-vous le plus ?"
     ]
   },
   {
@@ -1518,9 +1518,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Comment organisez-vous votre temps ?",
-      "Que faites-vous quand vous êtes en retard ?",
-      "Que feriez-vous si cela se passait mal ?"
+      "Comment prévenez-vous votre ami ?",
+      "Que dites-vous quand vous arrivez ?",
+      "Que ferez-vous la prochaine fois pour éviter cela ?"
     ]
   },
   {
@@ -1603,7 +1603,7 @@
     "follow_ups": [
       "De quelle couleur est le lit ?",
       "Y a-t-il une fenêtre dans la chambre ?",
-      "Pourquoi est-ce important pour vous ?"
+      "Quel objet est sur votre table de chevet ?"
     ],
     "activity": "describe"
   },
@@ -1635,7 +1635,7 @@
     "follow_ups": [
       "Vous payez comment, en espèces ou par carte ?",
       "Vous voulez un aller simple ou un aller-retour ?",
-      "Que dites-vous d'abord ?"
+      "Comment demandez-vous un billet aller-retour ?"
     ],
     "activity": "role-play"
   },
@@ -2961,7 +2961,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Où habitez-vous ?",
-      "Qu’est-ce que vous aimez dans votre ville ?",
+      "Quel lieu conseillez-vous à un visiteur ?",
       "Quel est votre loisir préféré ?"
     ],
     "activity": "interview"
@@ -2996,7 +2996,7 @@
     "follow_ups": [
       "Vous habitez dans une maison ou un appartement ?",
       "Qu’est-ce qu’on voit de votre fenêtre ?",
-      "Qu’est-ce que vous voulez changer ?"
+      "Quelle pièce est la plus calme ?"
     ],
     "activity": "interview"
   },
@@ -3045,8 +3045,8 @@
     "prep_seconds": 10,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quel est le meilleur moment pour visiter ?",
-      "Qu’est-ce que vous aimez dans votre ville ?",
+      "Combien de temps faut-il pour visiter votre ville ?",
+      "Quel quartier est le plus animé ?",
       "Qu’est-ce qui manque dans votre ville ?"
     ],
     "activity": "interview"
@@ -3113,7 +3113,7 @@
     "prep_seconds": 10,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quelle saison préférez-vous ?",
+      "Que faites-vous quand il fait chaud ?",
       "Qu’est-ce que vous portez quand il fait froid ?",
       "Il pleut beaucoup dans votre ville ?"
     ],
@@ -3182,7 +3182,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Où les avez-vous achetées ?",
-      "Vous avez payé cher ?",
+      "Quel achat vous a le plus surpris ?",
       "Qu’est-ce que vous allez acheter la semaine prochaine ?"
     ],
     "activity": "describe"
@@ -3215,8 +3215,8 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "C’est loin ?",
-      "Combien de temps faut-il ?",
+      "Quel repère faut-il chercher en premier ?",
+      "Combien de minutes faut-il à pied ?",
       "Il y a un bus ?"
     ],
     "activity": "describe"
@@ -3268,7 +3268,7 @@
     "follow_ups": [
       "Vous voulez essayer le vêtement ?",
       "Vous prenez le vêtement ?",
-      "Comment payez-vous ?"
+      "Demandez-vous un autre coloris ?"
     ],
     "activity": "describe"
   },
@@ -3317,9 +3317,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Vous voulez autre chose ?",
+      "Combien coûte un kilo de pommes ?",
       "Combien coûtent les tomates ?",
-      "Vous payez par carte ?"
+      "Demandez-vous un sac ?"
     ],
     "activity": "describe"
   },
@@ -3370,7 +3370,7 @@
     "follow_ups": [
       "Vous voulez de l’eau ?",
       "Le café est chaud ?",
-      "Vous laissez un pourboire ?"
+      "Où voulez-vous vous asseoir ?"
     ],
     "activity": "role-play"
   },
@@ -3387,7 +3387,7 @@
     "follow_ups": [
       "Qu’est-ce que vous prenez comme dessert ?",
       "Le plat est bon ?",
-      "Comment payez-vous ?"
+      "Quel plat recommandez-vous ?"
     ],
     "activity": "role-play"
   },
@@ -3404,7 +3404,7 @@
     "follow_ups": [
       "Le train part de quel quai ?",
       "Le billet est aller-retour ?",
-      "À quelle heure arrivez-vous ?"
+      "Voulez-vous une place près de la fenêtre ?"
     ],
     "activity": "role-play"
   },
@@ -3436,9 +3436,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Vous voulez autre chose ?",
+      "Combien coûtent les deux croissants ?",
       "La baguette est fraîche ?",
-      "Vous payez par carte ?"
+      "Demandez-vous un reçu ?"
     ],
     "activity": "role-play"
   },
@@ -3521,7 +3521,7 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qu’est-ce que vous voulez faire ?",
+      "À quelle heure voulez-vous vous retrouver ?",
       "Vous venez avec quelqu’un ?",
       "Comment allez-vous au rendez-vous ?"
     ],
@@ -3558,7 +3558,7 @@
     "follow_ups": [
       "Quel est votre objet préféré chez vous ?",
       "Votre logement est calme ou bruyant ?",
-      "Qu’est-ce que vous voulez changer ?"
+      "Quelle pièce est la plus lumineuse ?"
     ]
   },
   {
@@ -3573,9 +3573,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Est-ce facile de marcher dans votre quartier ?",
+      "Quel magasin est le plus proche de chez vous ?",
       "Qu’est-ce que vous faites dans votre quartier ?",
-      "Voulez-vous déménager ?"
+      "Qu’est-ce qui manque dans votre quartier ?"
     ]
   },
   {
@@ -3591,7 +3591,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Vous y allez avec d’autres personnes ?",
-      "Vous y allez souvent ?",
+      "Qu’est-ce que vous buvez dans ce café ?",
       "Quel est le meilleur moment pour y aller ?"
     ]
   },
@@ -3608,7 +3608,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Est-il bon marché ou cher ?",
-      "Qui travaille dans ce magasin ?",
+      "À quelle heure ouvre ce magasin ?",
       "Vous le recommandez ?"
     ]
   },
@@ -3626,7 +3626,7 @@
     "follow_ups": [
       "Il y a beaucoup de monde au café ?",
       "Qu’est-ce que vous avez commandé ?",
-      "Vous laissez un pourboire ?"
+      "Demandez-vous l’addition tout de suite ?"
     ]
   },
   {
@@ -3659,7 +3659,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "La gare est loin ?",
-      "Comment allez-vous y aller ?",
+      "Que dites-vous si vous ne comprenez pas ?",
       "Qu’est-ce que vous allez faire si vous ne trouvez pas la gare ?"
     ]
   },
@@ -3760,7 +3760,7 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Combien cela coûte ?",
+      "À quelle heure voulez-vous commencer ?",
       "À quelle heure allez-vous commencer ?",
       "Qu’est-ce que vous allez faire après ?"
     ]
@@ -3828,8 +3828,8 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Qui est venu avec vous ?",
-      "Vous avez payé cher ?",
+      "Quel était le nom du restaurant ?",
+      "Qu’avez-vous bu avec le repas ?",
       "Qu’avez-vous bu ?"
     ]
   },
@@ -3845,7 +3845,7 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Il y a beaucoup de monde ?",
+      "Qu’est-ce qu’on y vend de meilleur ?",
       "Qu’est-ce qu’il faut acheter là-bas ?",
       "Vous préférez le marché ou le supermarché ?"
     ]
@@ -3931,8 +3931,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Pourquoi l’avez-vous acheté ?",
-      "Vous l’utilisez souvent ?",
-      "Voulez-vous l’acheter encore ?"
+      "Combien a-t-il coûté ?",
+      "Est-il encore en bon état ?"
     ]
   },
   {
@@ -3999,7 +3999,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Depuis quand attendez-vous ?",
-      "Qu’avez-vous commandé ?",
+      "Quand avez-vous passé la commande ?",
       "Quelle solution voulez-vous ?"
     ]
   },
@@ -4016,7 +4016,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Que portez-vous pendant cette saison ?",
-      "Qu’est-ce que vous mangez ?",
+      "Quelle activité faites-vous pendant cette saison ?",
       "Y a-t-il une saison que vous n’aimez pas ?"
     ]
   },
@@ -4032,9 +4032,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Quelle est la température ?",
+      "Que voyez-vous par la fenêtre ?",
       "Vous aimez ce temps ?",
-      "Quel temps préférez-vous ?"
+      "Quel temps vous déplaît le plus ?"
     ]
   },
   {
@@ -4050,7 +4050,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Est-il propre et sûr ?",
-      "Avec qui y allez-vous ?",
+      "Quel jour y a-t-il le plus de monde ?",
       "Qu’est-ce qui peut améliorer le parc ?"
     ]
   },
@@ -4083,7 +4083,7 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Vous y allez souvent ?",
+      "Quel équipement utilisez-vous ?",
       "Quel sport aimez-vous ?",
       "Est-ce cher ?"
     ]
@@ -4100,7 +4100,7 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Qui est venu avec vous ?",
+      "Quel est le nom du musée ?",
       "Il y a eu beaucoup de monde ?",
       "Quel musée voulez-vous visiter ?"
     ]
@@ -4219,7 +4219,7 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui voulez-vous aller ?",
+      "Pourquoi voulez-vous visiter cet endroit ?",
       "Quand voulez-vous y aller ?",
       "Qu’est-ce que vous allez emporter ?"
     ]
@@ -4237,7 +4237,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Restez-vous à la maison ou sortez-vous ?",
-      "Qu’est-ce que vous mangez ?",
+      "Où voulez-vous aller en premier ?",
       "Qu’est-ce qui rend ce week-end parfait ?"
     ]
   },
@@ -4271,7 +4271,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Comment peut-elle y aller ?",
-      "Quel est le meilleur moment pour visiter ?",
+      "Qu’est-ce qu’on peut faire à proximité ?",
       "Qu’est-ce qu’elle doit emporter ?"
     ]
   },
@@ -4881,9 +4881,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Où cela se passe-t-il ?",
-      "Quand cela arrive-t-il ?"
+      "À quelle heure commencez votre routine ?",
+      "Quelle habitude voulez-vous changer ?",
+      "Qu’est-ce qui rend votre matin plus facile ?"
     ]
   },
   {
@@ -4898,9 +4898,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Où cela se passe-t-il ?",
-      "Comment vous sentez-vous ?"
+      "Pourquoi les gens partent-ils en vacances ?",
+      "Quelle raison compte le plus pour vous ?",
+      "Où aimeriez-vous partir l’année prochaine ?"
     ]
   },
   {
@@ -4915,9 +4915,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Où cela se passe-t-il ?",
-      "Qu'est-ce qui est le plus important pour vous ?"
+      "Quel endroit de votre ville aimez-vous le plus ?",
+      "Quel service manque dans votre ville ?",
+      "Comment votre ville a-t-elle changé ?"
     ]
   },
   {
@@ -4932,9 +4932,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Où cela se passe-t-il ?",
-      "Que changeriez-vous ?"
+      "Comment préparez-vous votre plat préféré ?",
+      "Quelle version préférez-vous, et pourquoi ?",
+      "Qu’est-ce que vous changeriez dans la recette ?"
     ]
   },
   {
@@ -4949,9 +4949,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Où cela se passe-t-il ?",
-      "Pouvez-vous donner un autre détail ?"
+      "Quel film a marqué votre enfance ?",
+      "Pourquoi certaines personnes parlent-elles trop d’un film ?",
+      "Quel film conseilleriez-vous à un ami ?"
     ]
   },
   {
@@ -4966,9 +4966,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Où cela se passe-t-il ?",
-      "Que diriez-vous à un ami ?"
+      "Quel lieu avez-vous visité récemment ?",
+      "Qu’est-ce qui s’est passé pendant la visite ?",
+      "Que diriez-vous à un ami qui veut y aller ?"
     ]
   },
   {
@@ -4983,9 +4983,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Où cela se passe-t-il ?",
-      "Avez-vous un exemple précis ?"
+      "Qu’est-ce que vous aimez dans votre quartier ?",
+      "Qu’est-ce qui pourrait être amélioré ?",
+      "Comment décririez-vous votre quartier à un nouvel habitant ?"
     ]
   },
   {
@@ -5000,9 +5000,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Où cela se passe-t-il ?",
-      "Qu'est-ce qui est difficile ?"
+      "Quel problème rencontrez-vous dans une journée typique ?",
+      "Qu’est-ce que vous faites pour le résoudre ?",
+      "Qui pourrait vous aider ?"
     ]
   },
   {
@@ -5017,9 +5017,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Quand cela arrive-t-il ?",
-      "Comment vous sentez-vous ?"
+      "Comment avez-vous rencontré vos meilleurs amis ?",
+      "Qu’est-ce que vous faites ensemble le week-end ?",
+      "Quelle qualité appréciez-vous chez un ami ?"
     ]
   },
   {
@@ -5034,9 +5034,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Quand cela arrive-t-il ?",
-      "Qu'est-ce qui est le plus important pour vous ?"
+      "Quelle fête de famille préférez-vous ?",
+      "Qui organise la fête ?",
+      "Qu’est-ce que vous apportez à la fête ?"
     ]
   },
   {
@@ -5051,9 +5051,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Quand cela arrive-t-il ?",
-      "Que changeriez-vous ?"
+      "Où faites-vous vos courses habituellement ?",
+      "Qu’est-ce que vous achetez chaque semaine ?",
+      "Comment pourriez-vous dépenser moins ?"
     ]
   },
   {
@@ -5068,9 +5068,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Quand cela arrive-t-il ?",
-      "Pouvez-vous donner un autre détail ?"
+      "Quelle activité vous fait perdre la notion du temps ?",
+      "Quand avez-vous le plus de temps libre ?",
+      "Comment organisez-vous votre temps ?"
     ]
   },
   {
@@ -5085,9 +5085,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Quand cela arrive-t-il ?",
-      "Que diriez-vous à un ami ?"
+      "Quel sport pratiquez-vous, ou aimeriez-vous pratiquer ?",
+      "Où faites-vous du sport ?",
+      "Quel sport conseilleriez-vous à un débutant ?"
     ]
   },
   {
@@ -5102,9 +5102,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Quand cela arrive-t-il ?",
-      "Avez-vous un exemple précis ?"
+      "Quel style de musique écoutez-vous le plus ?",
+      "Quand écoutez-vous de la musique ?",
+      "Quel artiste vous a marqué, et pourquoi ?"
     ]
   },
   {
@@ -5119,9 +5119,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Quand cela arrive-t-il ?",
-      "Qu'est-ce qui est difficile ?"
+      "Quel genre de livres lisez-vous ?",
+      "Où aimez-vous lire ?",
+      "Quel livre conseilleriez-vous à un ami ?"
     ]
   },
   {
@@ -5136,9 +5136,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Comment vous sentez-vous ?",
-      "Qu'est-ce qui est le plus important pour vous ?"
+      "Quel type de bénévolat vous intéresse ?",
+      "Pourquoi les gens font-ils du bénévolat ?",
+      "Comment pourriez-vous aider dans votre quartier ?"
     ]
   },
   {
@@ -5153,9 +5153,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Comment vous sentez-vous ?",
-      "Que changeriez-vous ?"
+      "Quel transport en commun utilisez-vous le plus ?",
+      "Qu’est-ce qui pourrait améliorer les transports dans votre ville ?",
+      "Pourquoi certaines personnes préfèrent-elles la voiture ?"
     ]
   },
   {
@@ -5170,9 +5170,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Comment vous sentez-vous ?",
-      "Pouvez-vous donner un autre détail ?"
+      "Quelle habitude saine avez-vous ?",
+      "Quelle habitude saine voulez-vous commencer ?",
+      "Qu’est-ce qui vous aide à garder une bonne habitude ?"
     ]
   },
   {
@@ -5187,9 +5187,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Comment vous sentez-vous ?",
-      "Que diriez-vous à un ami ?"
+      "Que recyclez-vous à la maison ?",
+      "Qu’est-ce qui est difficile à recycler ?",
+      "Comment pourriez-vous recycler davantage ?"
     ]
   },
   {
@@ -5204,9 +5204,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Comment vous sentez-vous ?",
-      "Avez-vous un exemple précis ?"
+      "Quel problème avez-vous eu avec internet ?",
+      "Qui avez-vous contacté pour le résoudre ?",
+      "Comment évitez-vous ce problème maintenant ?"
     ]
   },
   {
@@ -5221,9 +5221,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Comment vous sentez-vous ?",
-      "Qu'est-ce qui est difficile ?"
+      "Receviez-vous de l’argent de poche quand vous étiez enfant ?",
+      "À quoi servait cet argent ?",
+      "Que feriez-vous avec de l’argent de poche aujourd’hui ?"
     ]
   },
   {
@@ -5238,9 +5238,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Qu'est-ce qui est le plus important pour vous ?",
-      "Que changeriez-vous ?"
+      "Quel problème de logement avez-vous déjà eu ?",
+      "Qui pourrait vous aider à le résoudre ?",
+      "Qu’est-ce qui est le plus important dans un logement ?"
     ]
   },
   {
@@ -5255,9 +5255,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Qu'est-ce qui est le plus important pour vous ?",
-      "Pouvez-vous donner un autre détail ?"
+      "Comment sont vos voisins ?",
+      "Qu’est-ce que vous partagez avec vos voisins ?",
+      "Quelle qualité rend un voisin agréable ?"
     ]
   },
   {
@@ -5272,9 +5272,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Qu'est-ce qui est le plus important pour vous ?",
-      "Que diriez-vous à un ami ?"
+      "Quel souvenir d’enfance aimez-vous raconter ?",
+      "Qui était avec vous dans ce souvenir ?",
+      "Pourquoi ce souvenir compte-t-il pour vous ?"
     ]
   },
   {
@@ -5289,9 +5289,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Qu'est-ce qui est le plus important pour vous ?",
-      "Avez-vous un exemple précis ?"
+      "Quel projet avez-vous pour cette année ?",
+      "Qu’est-ce qui pourrait vous empêcher de le réaliser ?",
+      "Qui peut vous aider à le réaliser ?"
     ]
   },
   {
@@ -5306,9 +5306,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Qu'est-ce qui est le plus important pour vous ?",
-      "Qu'est-ce qui est difficile ?"
+      "Quelle règle de l’école trouviez-vous utile ?",
+      "Quelle règle trouviez-vous injuste ?",
+      "Quelle règle ajouteriez-vous aujourd’hui ?"
     ]
   },
   {
@@ -5323,9 +5323,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Que changeriez-vous ?",
-      "Pouvez-vous donner un autre détail ?"
+      "Quelle célébration préférez-vous, et pourquoi ?",
+      "Qui participe à cette célébration ?",
+      "Qu’est-ce que vous préparez pour cette occasion ?"
     ]
   },
   {
@@ -5340,9 +5340,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Que changeriez-vous ?",
-      "Que diriez-vous à un ami ?"
+      "Quel repas préparez-vous le plus souvent ?",
+      "Quel plat savez-vous préparer ?",
+      "Qu’est-ce que vous aimeriez apprendre à cuisiner ?"
     ]
   },
   {
@@ -5357,9 +5357,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Que changeriez-vous ?",
-      "Avez-vous un exemple précis ?"
+      "Quel exercice physique faites-vous ?",
+      "Pourquoi certaines personnes ne font-elles pas de sport ?",
+      "Quel exercice conseilleriez-vous à un débutant ?"
     ]
   },
   {
@@ -5374,9 +5374,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Que changeriez-vous ?",
-      "Qu'est-ce qui est difficile ?"
+      "Quel passe-temps avez-vous ?",
+      "Quand avez-vous commencé ce passe-temps ?",
+      "Qu’est-ce que ce passe-temps vous apporte ?"
     ]
   },
   {
@@ -5391,9 +5391,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Pouvez-vous donner un autre détail ?",
-      "Que diriez-vous à un ami ?"
+      "Comment aidez-vous les autres ?",
+      "Qui avez-vous aidé récemment ?",
+      "Pourquoi est-il important d’aider les autres ?"
     ]
   },
   {
@@ -5408,9 +5408,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Pouvez-vous donner un autre détail ?",
-      "Avez-vous un exemple précis ?"
+      "Quel choix difficile avez-vous dû faire ?",
+      "Qui vous a conseillé ?",
+      "Comment avez-vous pris votre décision ?"
     ]
   },
   {
@@ -5425,9 +5425,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Pouvez-vous donner un autre détail ?",
-      "Qu'est-ce qui est difficile ?"
+      "Quelle technologie utilisez-vous chaque jour ?",
+      "Qu’est-ce qui est difficile avec cette technologie ?",
+      "Comment la technologie a-t-elle changé votre vie ?"
     ]
   },
   {
@@ -5442,9 +5442,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Que diriez-vous à un ami ?",
-      "Avez-vous un exemple précis ?"
+      "Quelle fête locale existe dans votre région ?",
+      "Quand a-t-elle lieu ?",
+      "Qu’est-ce que les gens font pendant cette fête ?"
     ]
   },
   {
@@ -5459,9 +5459,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Que diriez-vous à un ami ?",
-      "Qu'est-ce qui est difficile ?"
+      "Quel voyage avez-vous aimé ?",
+      "Où aimeriez-vous aller ensuite ?",
+      "Qu’est-ce que vous emportez toujours en voyage ?"
     ]
   },
   {
@@ -5476,9 +5476,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avec qui ?",
-      "Avez-vous un exemple précis ?",
-      "Qu'est-ce qui est difficile ?"
+      "Quelle nourriture de rue aimez-vous ?",
+      "Où en achetez-vous ?",
+      "Pourquoi les gens aiment-ils la nourriture de rue ?"
     ]
   },
   {
@@ -5493,9 +5493,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Où cela se passe-t-il ?",
-      "Quand cela arrive-t-il ?",
-      "Comment vous sentez-vous ?"
+      "Avez-vous un animal ?",
+      "Quel animal aimeriez-vous avoir ?",
+      "Comment les animaux changent-ils la vie des gens ?"
     ]
   },
   {
@@ -5510,9 +5510,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Où cela se passe-t-il ?",
-      "Quand cela arrive-t-il ?",
-      "Qu'est-ce qui est le plus important pour vous ?"
+      "Quelle saison préférez-vous ?",
+      "Qu’est-ce que vous faites pendant cette saison ?",
+      "Comment les saisons changent-elles votre humeur ?"
     ]
   },
   {
@@ -5527,9 +5527,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Où cela se passe-t-il ?",
-      "Quand cela arrive-t-il ?",
-      "Que changeriez-vous ?"
+      "Qu’est-ce que vous étudiez, ou avez-vous étudié ?",
+      "Quelle matière préférez-vous ?",
+      "Comment vos études vous ont-elles aidé ?"
     ]
   },
   {

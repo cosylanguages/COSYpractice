@@ -1,0 +1,252 @@
+{
+  "fr:writing:c1": [
+    "À quelle heure vous levez-vous ?",
+    "Que mangez-vous au petit-déjeuner ?",
+    "Que faites-vous avant de vous coucher ?"
+  ],
+  "fr:writing:c2": [
+    "Quelle activité préférez-vous ?",
+    "Avec qui la partagez-vous ?",
+    "Qu’est-ce que vous allez apporter ?"
+  ],
+  "fr:writing:wx1": [
+    "Quelle est votre langue maternelle ?",
+    "Depuis combien de temps apprenez-vous ?",
+    "Depuis combien de temps apprenez-vous le français ?"
+  ],
+  "fr:writing:wx2": [
+    "Avec qui êtes-vous en vacances ?",
+    "Qu’avez-vous préféré pendant le séjour ?",
+    "Quand rentrez-vous ?"
+  ],
+  "fr:writing:wx3": [
+    "Combien de temps partez-vous ?",
+    "Où est la clé ?",
+    "Où laissez-vous la clé ?"
+  ],
+  "fr:writing:wx4": [
+    "Qui sont les personnes ?",
+    "Où sont-ils ?",
+    "Qui habite le plus près de chez vous ?"
+  ],
+  "fr:writing:wx5": [
+    "Quel âge avez-vous ?",
+    "Que faites-vous dans la vie ?",
+    "Quel loisir vous détend le plus ?"
+  ],
+  "fr:writing:wx6": [
+    "À quelle heure commence la fête ?",
+    "Que doivent apporter vos amis ?",
+    "Qu’est-ce que vous allez servir ?"
+  ],
+  "fr:writing:wgx1": [
+    "Quel objet préférez-vous ?",
+    "De quelle couleur sont les murs ?",
+    "Quel objet préférez-vous dans votre chambre ?"
+  ],
+  "fr:writing:wgx2": [
+    "À quelle heure commencez-vous la soirée ?",
+    "Qu’allez-vous faire ensemble ?",
+    "Qu’est-ce que vous allez manger ?"
+  ],
+  "fr:writing:wgx3": [
+    "Qu'avez-vous mangé ?",
+    "Qu’avez-vous bu aujourd’hui ?",
+    "Que ferez-vous demain ?"
+  ],
+  "fr:writing:wgx4": [
+    "De quoi avez-vous besoin d'abord ?",
+    "Que faut-il pour préparer le thé ?",
+    "Que peut-on ajouter au thé ?"
+  ],
+  "fr:writing:wx28": [
+    "Depuis quand avez-vous ce problème ?",
+    "Prenez-vous des médicaments ?",
+    "Quel médecin vous suit habituellement ?"
+  ],
+  "fr:writing:wx29": [
+    "Avez-vous une préférence pour l’étage ?",
+    "Voulez-vous une chambre calme ?",
+    "Avez-vous besoin d’un parking ?"
+  ],
+  "fr:writing:wx38": [
+    "Cherchez-vous un appartement meublé ?",
+    "À quelle heure pouvez-vous visiter ?",
+    "Quand pouvez-vous visiter ?"
+  ],
+  "fr:writing:wx39": [
+    "Pourquoi êtes-vous en retard ?",
+    "Qu’est-ce que vous allez commander ?",
+    "Quel est le motif de votre retard ?"
+  ],
+  "fr:writing:wx40": [
+    "Combien de plantes avez-vous ?",
+    "Quelles plantes faut-il arroser ?",
+    "Combien de jours partez-vous ?"
+  ],
+  "fr:writing:wx42": [
+    "Qu’est-ce que vous voulez faire ?",
+    "Qu’est-ce que vous allez faire ensemble ?",
+    "Et si la personne ne peut pas venir ?"
+  ],
+  "fr:writing:wx48": [
+    "Pour quel usage avez-vous besoin de l’ordinateur ?",
+    "Pourquoi voulez-vous un ordinateur portable ?",
+    "Quelle marque préférez-vous ?"
+  ],
+  "fr:writing:wx49": [
+    "À quelle heure arrivez-vous ?",
+    "Combien de temps restez-vous ?",
+    "Qui vient avec vous ?"
+  ],
+  "fr:writing:wx50": [
+    "Quel jour préférez-vous pour le nouveau rendez-vous ?",
+    "Le rendez-vous est-il urgent ?",
+    "Faut-il rappeler le cabinet ?"
+  ],
+  "fr:writing:wx51": [
+    "Quelle tâche est la plus urgente ?",
+    "À quelle heure pouvez-vous aider ?",
+    "Pouvez-vous faire une autre partie sans aide ?"
+  ],
+  "fr:writing:wx52": [
+    "Quel étage habitez-vous ?",
+    "Qu’est-ce qui est proche de votre nouveau logement ?",
+    "Avez-vous besoin d’aide pour le déménagement ?"
+  ],
+  "fr:writing:wx53": [
+    "Vous nagez bien ?",
+    "Qu’est-ce que vous mangez au bord de la mer ?",
+    "Qu’avez-vous visité aujourd’hui ?"
+  ],
+  "fr:writing:wx57": [
+    "Y a-t-il du réseau ?",
+    "Qu’est-ce que vous faites le matin ?",
+    "Vous vous reposez bien ?"
+  ],
+  "fr:writing:wx59": [
+    "Avez-vous une tente ou un mobil-home ?",
+    "Qu’est-ce que vous faites le soir ?",
+    "Y a-t-il beaucoup de monde ?"
+  ],
+  "fr:writing:wx62": [
+    "Comment sont les amis ?",
+    "Qu’est-ce que vous visitez ?",
+    "Qu’est-ce que vous avez visité ?"
+  ],
+  "fr:writing:wx66": [
+    "Vous vous reposez ?",
+    "Qu’est-ce que vous faites le soir ensemble ?",
+    "Quand repartez-vous ?"
+  ],
+  "fr:writing:wgx23": [
+    "Où êtes-vous allé hier ?",
+    "Qu’avez-vous mangé hier ?",
+    "Qu’allez-vous faire aujourd’hui ?"
+  ],
+  "fr:writing:wgx24": [
+    "Comment avez-vous voyagé ?",
+    "Où êtes-vous allé ?",
+    "Vous en riez encore ?"
+  ],
+  "fr:writing:wgx26": [
+    "Où êtes-vous allé ce week-end ?",
+    "Qu’avez-vous mangé ?",
+    "Qu’allez-vous faire le week-end prochain ?"
+  ],
+  "fr:writing:wgx28": [
+    "Combien de temps l’eau va-t-elle être coupée ?",
+    "À quelle heure l’eau sera coupée ?",
+    "Que doivent faire les personnes d’abord ?"
+  ],
+  "fr:writing:wgx29": [
+    "Quel est le nom de votre rue ?",
+    "Quand avez-vous déménagé ?",
+    "Comment vient-elle chez vous ?"
+  ],
+  "fr:writing:wgx36": [
+    "À quoi sert l’application ?",
+    "Quel est le premier bouton à toucher ?",
+    "Que doit faire une personne qui débute ?"
+  ],
+  "fr:writing:wgx37": [
+    "Quel repère faut-il chercher d’abord ?",
+    "Y a-t-il un bus ?",
+    "Que faut-il chercher ?"
+  ],
+  "fr:writing:wgx38": [
+    "Combien de retard avez-vous ?",
+    "Qu’est-ce qui vous a retardé ?",
+    "À quelle heure pensez-vous arriver ?"
+  ],
+  "fr:writing:wgx39": [
+    "Où cherche-t-on d’abord ?",
+    "Où peut-elle attendre ?",
+    "Comment éviter cela la prochaine fois ?"
+  ],
+  "fr:writing:wgx40": [
+    "Quel est le premier geste à faire ?",
+    "Combien de temps faut-il pour cuire ?",
+    "Qu’est-ce que vous pouvez ajouter ?"
+  ],
+  "fr:writing:wgx42": [
+    "De quoi avez-vous besoin d’abord ?",
+    "Que faut-il faire après l’allumage ?",
+    "Que faut-il faire en dernier ?"
+  ],
+  "fr:writing:wgx46": [
+    "Qu’avez-vous fait de nouveau cette semaine ?",
+    "Quel jour a été le plus chargé ?",
+    "Qu’allez-vous faire la semaine prochaine ?"
+  ],
+  "fr:writing:wgx48": [
+    "Vous l’utilisez souvent ?",
+    "Est-elle gratuite ?",
+    "Quelle fonction amélioreriez-vous ?"
+  ],
+  "fr:writing:wgx50": [
+    "Quel plat avez-vous commandé ?",
+    "Vous avez aimé le service ?",
+    "Voulez-vous y retourner ?"
+  ],
+  "fr:writing:wgx51": [
+    "Combien de temps dure la promenade ?",
+    "Quel temps va-t-il faire ?",
+    "Qu’est-ce qu’il faut apporter ?"
+  ],
+  "fr:writing:wgx53": [
+    "À quoi ressemble le colis ?",
+    "À quelle heure êtes-vous chez vous ?",
+    "La personne a-t-elle besoin d’aide ?"
+  ],
+  "fr:writing:wgx54": [
+    "Quelle est la tâche ?",
+    "Quelle tâche vous bloque le plus ?",
+    "Quand avez-vous besoin de cette aide ?"
+  ],
+  "fr:writing:wgx56": [
+    "Pourquoi annulez-vous ?",
+    "Quand se termine l’abonnement ?",
+    "Quel est votre numéro d’abonné ?"
+  ],
+  "fr:writing:wgx57": [
+    "Quel est votre numéro de réservation ?",
+    "À quelle date arrivez-vous ?",
+    "Quel type de chambre avez-vous réservé ?"
+  ],
+  "fr:writing:wgx61": [
+    "À qui écrivez-vous ?",
+    "Qu’est-ce que vous voyez autour de vous ?",
+    "Qui est avec vous sur l’île ?"
+  ],
+  "fr:writing:wgx62": [
+    "À quelle heure avez-vous commencé la journée ?",
+    "Qu’avez-vous bu ce matin ?",
+    "Qu’allez-vous faire demain ?"
+  ],
+  "fr:writing:wgx63": [
+    "Pourquoi ce projet est-il important ?",
+    "Avec qui voulez-vous aller ?",
+    "Qui voulez-vous voir ?"
+  ]
+}
