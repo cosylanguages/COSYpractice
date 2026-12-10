@@ -248,9 +248,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelles langues sont les plus menacées ?",
-      "Que peuvent faire les écoles ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quelles langues la protection numérique menace-t-elle ?",
+      "Que peuvent faire les écoles pour la diversité linguistique ?",
+      "Quel point de la diversité linguistique avez-vous laissé inexploré ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -756,9 +756,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Quelle objection à la place du français est la plus forte ?",
+      "Comment répondez-vous à cette objection ?",
+      "Quel exemple de résistance linguistique renforce votre texte ?"
     ],
     "theme": "c1-langues-francophonie"
   },
@@ -782,9 +782,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelles limites relevez-vous ?",
-      "Quelle thèse est la plus faible ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quelles limites des politiques culturelles relevez-vous ?",
+      "Quelle thèse sur la culture à l’école est la plus faible ?",
+      "Quel enjeu culturel avez-vous laissé inexploré ?"
     ],
     "theme": "c1-ecole"
   },
@@ -833,9 +833,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Qu'est-ce qu'une œuvre authentique ?",
-      "Quel rôle pour l'artiste ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Qu’est-ce qu’une œuvre authentique ?",
+      "Quel rôle pour l’artiste face à l’IA ?",
+      "Quelle objection à l’art produit par l’IA est la plus forte ?"
     ],
     "theme": "c1-science"
   },
@@ -2351,9 +2351,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle objection affaiblit le plus votre position ?",
-      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
-      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?"
+      "Quelle objection à la suppression des notes est la plus forte ?",
+      "Quel lien entre notes et égalité des chances faites-vous ?",
+      "Quel contraste avec un autre pays éclaire le débat sur les notes ?"
     ]
   },
   {
@@ -2378,9 +2378,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle objection affaiblit le plus votre position ?",
-      "Quel critère permettrait de juger votre proposition ?",
-      "Quelle conséquence de votre proposition faut-il nuancer ?"
+      "Quelle objection à votre position sur l’animal est la plus forte ?",
+      "Quel critère permet de juger le bien-être animal ?",
+      "Quelle conséquence pour la famille faut-il nuancer ?"
     ]
   },
   {
@@ -2405,9 +2405,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quel exemple concret renforcerait votre thèse ?",
-      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
-      "Quelle nuance ajouteriez-vous à votre conclusion ?"
+      "Quel exemple concret renforce votre thèse sur le revenu universel ?",
+      "Quel lien entre revenu universel et fin du plein emploi faites-vous ?",
+      "Quelle nuance sur le revenu universel ajouteriez-vous ?"
     ]
   },
   {
@@ -2431,9 +2431,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
-      "Quel exemple historique ou actuel rendrait votre argument plus concret ?",
-      "Quelle conséquence de votre proposition faut-il nuancer ?"
+      "Quel lien entre pollution numérique et sobriété faites-vous ?",
+      "Quel exemple de sobriété numérique rend votre argument concret ?",
+      "Quelle conséquence de la sobriété numérique faut-il nuancer ?"
     ]
   },
   {
@@ -2458,8 +2458,8 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle objection affaiblit le plus votre position ?",
-      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
+      "Quelle objection à la responsabilité intergénérationnelle est la plus forte ?",
+      "Quel lien entre déchets radioactifs et justice intergénérationnelle faites-vous ?",
       "Quelle conséquence de votre proposition faut-il nuancer ?"
     ]
   },
@@ -2484,9 +2484,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?",
-      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
-      "Quelle conséquence de votre proposition faut-il nuancer ?"
+      "Quel lien entre confiance dans la science et santé publique faites-vous ?",
+      "Quel contraste historique éclaire le débat sur les antivaccins ?",
+      "Quelle conséquence de votre analyse faut-il nuancer ?"
     ]
   },
   {
@@ -2511,9 +2511,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle nuance ajouteriez-vous à votre conclusion ?",
-      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
-      "Quel critère permettrait de juger votre proposition ?"
+      "Quelle nuance sur l’équité ajouteriez-vous ?",
+      "Quel contraste entre sport et e-sport éclaire ce débat ?",
+      "Quel critère permet de juger le dopage ?"
     ]
   },
   {
@@ -2537,9 +2537,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quel exemple concret renforcerait votre thèse ?",
-      "Quelle objection affaiblit le plus votre position ?",
-      "Quel lien faites-vous entre ce sujet et un enjeu de société plus large ?"
+      "Quel exemple concret renforce votre thèse sur les cryptomonnaies ?",
+      "Quelle objection à votre position sur les cryptomonnaies est la plus forte ?",
+      "Quel lien entre cryptomonnaies et démocratie financière faites-vous ?"
     ]
   },
   {
@@ -2564,9 +2564,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quel exemple concret renforcerait votre thèse ?",
-      "Quel exemple historique ou actuel rendrait votre argument plus concret ?",
-      "Quelle conséquence de votre proposition faut-il nuancer ?"
+      "Quel exemple concret renforce votre thèse sur l’urbanisme durable ?",
+      "Quel exemple de quartier végétalisé rend votre argument concret ?",
+      "Quelle conséquence de la végétalisation faut-il nuancer ?"
     ]
   },
   {
@@ -2591,9 +2591,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle nuance ajouteriez-vous à votre conclusion ?",
-      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
-      "Quel exemple historique ou actuel rendrait votre argument plus concret ?"
+      "Quelle nuance sur l’anthropocène ajouteriez-vous ?",
+      "Quel contraste historique éclaire le débat sur l’anthropocène ?",
+      "Quel exemple d’action humaine rend votre argument concret ?"
     ]
   },
   {
@@ -2617,9 +2617,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quel exemple concret renforcerait votre thèse ?",
-      "Quelle objection affaiblit le plus votre position ?",
-      "Quelle nuance ajouteriez-vous à votre conclusion ?"
+      "Quel exemple concret renforce votre thèse sur les GAFAM ?",
+      "Quelle objection à votre position sur les GAFAM est la plus forte ?",
+      "Quelle nuance sur le financement participatif ajouteriez-vous ?"
     ]
   },
   {
@@ -2644,9 +2644,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle nuance ajouteriez-vous à votre conclusion ?",
-      "Quel contraste avec une autre époque ou un autre pays éclaire le sujet ?",
-      "Quelle conséquence de votre proposition faut-il nuancer ?"
+      "Quelle nuance sur le tourisme de proximité ajouteriez-vous ?",
+      "Quel contraste avec le tourisme de masse éclaire ce débat ?",
+      "Quelle conséquence du tourisme de proximité faut-il nuancer ?"
     ]
   },
   {
@@ -2670,9 +2670,9 @@
       "Mon texte fait au moins 700 mots et suit une progression logique."
     ],
     "follow_ups": [
-      "Quelle nuance ajouteriez-vous à votre conclusion ?",
-      "Quel critère permettrait de juger votre proposition ?",
-      "Quelle conséquence de votre proposition faut-il nuancer ?"
+      "Quelle nuance sur le langage épicène ajouteriez-vous ?",
+      "Quel critère permet de juger l’évolution de la langue ?",
+      "Quelle conséquence de l’usage du langage épicène faut-il nuancer ?"
     ]
   },
   {
@@ -12377,9 +12377,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?"
+      "Quel problème sur la vie professionnelle construisez-vous ?",
+      "Quelle première réponse opposée sur la vie professionnelle examinez-vous ?",
+      "Quel dépassement argumenté sur la vie professionnelle proposez-vous ?"
     ]
   },
   {
@@ -12401,9 +12401,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?"
+      "Quelle position défendez-vous sur les études supérieures devant un public hostile ?",
+      "Quel argument hostile sur les études supérieures refusez-vous de caricaturer ?",
+      "Comment répondez-vous à ce public hostile sur les études supérieures ?"
     ]
   },
   {
@@ -12425,9 +12425,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Vos distinctions conceptuelles sont-elles stables ?"
+      "Quel présupposé de la thèse dominante sur la santé au quotidien évaluez-vous ?",
+      "Quelle reformulation de la santé au quotidien proposez-vous ?",
+      "Quelle limite de votre reformulation de la santé au quotidien reconnaissez-vous ?"
     ]
   },
   {
@@ -12449,9 +12449,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?"
+      "Quel premier scénario pour l’alimentation élaborez-vous ?",
+      "Quelles conditions rendraient ce scénario de l’alimentation possible ?",
+      "Quel risque éthique ce scénario de l’alimentation comporte-t-il ?"
     ]
   },
   {
@@ -12473,9 +12473,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Quel passage repose sur une pétition de principe ?"
+      "Quel problème sur le sport et la santé construisez-vous ?",
+      "Quelle première réponse opposée sur le sport et la santé examinez-vous ?",
+      "Quel dépassement argumenté sur le sport et la santé proposez-vous ?"
     ]
   },
   {
@@ -12497,9 +12497,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Quelle position défendez-vous sur les voyages devant un public hostile ?",
+      "Quel argument hostile sur les voyages refusez-vous de caricaturer ?",
+      "Comment répondez-vous à ce public hostile sur les voyages ?"
     ]
   },
   {
@@ -12521,9 +12521,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quel présupposé de la thèse dominante sur le tourisme évaluez-vous ?",
+      "Quelle reformulation de le tourisme proposez-vous ?",
+      "Quelle limite de votre reformulation de le tourisme reconnaissez-vous ?"
     ]
   },
   {
@@ -12545,9 +12545,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quel premier scénario pour l’environnement élaborez-vous ?",
+      "Quelles conditions rendraient ce scénario de l’environnement possible ?",
+      "Quel risque éthique ce scénario de l’environnement comporte-t-il ?"
     ]
   },
   {
@@ -12569,9 +12569,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?"
+      "Quel problème sur le recyclage construisez-vous ?",
+      "Quelle première réponse opposée sur le recyclage examinez-vous ?",
+      "Quel dépassement argumenté sur le recyclage proposez-vous ?"
     ]
   },
   {
@@ -12593,9 +12593,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Vos distinctions conceptuelles sont-elles stables ?"
+      "Quelle position défendez-vous sur les transports devant un public hostile ?",
+      "Quel argument hostile sur les transports refusez-vous de caricaturer ?",
+      "Comment répondez-vous à ce public hostile sur les transports ?"
     ]
   },
   {
@@ -12617,9 +12617,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?"
+      "Quel présupposé de la thèse dominante sur la technologie évaluez-vous ?",
+      "Quelle reformulation de la technologie proposez-vous ?",
+      "Quelle limite de votre reformulation de la technologie reconnaissez-vous ?"
     ]
   },
   {
@@ -12641,9 +12641,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Quel passage repose sur une pétition de principe ?"
+      "Quel premier scénario pour les réseaux sociaux élaborez-vous ?",
+      "Quelles conditions rendraient ce scénario de les réseaux sociaux possible ?",
+      "Quel risque éthique ce scénario de les réseaux sociaux comporte-t-il ?"
     ]
   },
   {
@@ -12665,9 +12665,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Quel problème sur la vie en ligne construisez-vous ?",
+      "Quelle première réponse opposée sur la vie en ligne examinez-vous ?",
+      "Quel dépassement argumenté sur la vie en ligne proposez-vous ?"
     ]
   },
   {
@@ -12689,9 +12689,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quelle position défendez-vous sur les médias devant un public hostile ?",
+      "Quel argument hostile sur les médias refusez-vous de caricaturer ?",
+      "Comment répondez-vous à ce public hostile sur les médias ?"
     ]
   },
   {
@@ -12713,9 +12713,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quel présupposé de la thèse dominante sur la culture évaluez-vous ?",
+      "Quelle reformulation de la culture proposez-vous ?",
+      "Quelle limite de votre reformulation de la culture reconnaissez-vous ?"
     ]
   },
   {
@@ -12737,9 +12737,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?",
-      "Vos distinctions conceptuelles sont-elles stables ?"
+      "Quel premier scénario pour la musique élaborez-vous ?",
+      "Quelles conditions rendraient ce scénario de la musique possible ?",
+      "Quel risque éthique ce scénario de la musique comporte-t-il ?"
     ]
   },
   {
@@ -12761,9 +12761,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?"
+      "Quel problème sur le cinéma construisez-vous ?",
+      "Quelle première réponse opposée sur le cinéma examinez-vous ?",
+      "Quel dépassement argumenté sur le cinéma proposez-vous ?"
     ]
   },
   {
@@ -12785,9 +12785,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?",
-      "Quel passage repose sur une pétition de principe ?"
+      "Quelle position défendez-vous sur la lecture devant un public hostile ?",
+      "Quel argument hostile sur la lecture refusez-vous de caricaturer ?",
+      "Comment répondez-vous à ce public hostile sur la lecture ?"
     ]
   },
   {
@@ -12809,9 +12809,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Quel présupposé de la thèse dominante sur les loisirs évaluez-vous ?",
+      "Quelle reformulation de les loisirs proposez-vous ?",
+      "Quelle limite de votre reformulation de les loisirs reconnaissez-vous ?"
     ]
   },
   {
@@ -12833,9 +12833,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quel premier scénario pour le bénévolat élaborez-vous ?",
+      "Quelles conditions rendraient ce scénario de le bénévolat possible ?",
+      "Quel risque éthique ce scénario de le bénévolat comporte-t-il ?"
     ]
   },
   {
@@ -12857,9 +12857,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quel problème sur la vie associative construisez-vous ?",
+      "Quelle première réponse opposée sur la vie associative examinez-vous ?",
+      "Quel dépassement argumenté sur la vie associative proposez-vous ?"
     ]
   },
   {
@@ -12881,9 +12881,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?"
+      "Quelle position défendez-vous sur la famille devant un public hostile ?",
+      "Quel argument hostile sur la famille refusez-vous de caricaturer ?",
+      "Comment répondez-vous à ce public hostile sur la famille ?"
     ]
   },
   {
@@ -12905,9 +12905,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Quel passage repose sur une pétition de principe ?"
+      "Quel présupposé de la thèse dominante sur les amis évaluez-vous ?",
+      "Quelle reformulation de les amis proposez-vous ?",
+      "Quelle limite de votre reformulation de les amis reconnaissez-vous ?"
     ]
   },
   {
@@ -12929,9 +12929,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Quel premier scénario pour le logement élaborez-vous ?",
+      "Quelles conditions rendraient ce scénario de le logement possible ?",
+      "Quel risque éthique ce scénario de le logement comporte-t-il ?"
     ]
   },
   {
@@ -12953,9 +12953,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quel problème sur la ville construisez-vous ?",
+      "Quelle première réponse opposée sur la ville examinez-vous ?",
+      "Quel dépassement argumenté sur la ville proposez-vous ?"
     ]
   },
   {
@@ -12977,9 +12977,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quelle position défendez-vous sur la campagne devant un public hostile ?",
+      "Quel argument hostile sur la campagne refusez-vous de caricaturer ?",
+      "Comment répondez-vous à ce public hostile sur la campagne ?"
     ]
   },
   {
@@ -13001,9 +13001,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Quel passage repose sur une pétition de principe ?"
+      "Quel présupposé de la thèse dominante sur l’argent évaluez-vous ?",
+      "Quelle reformulation de l’argent proposez-vous ?",
+      "Quelle limite de votre reformulation de l’argent reconnaissez-vous ?"
     ]
   },
   {
@@ -13025,9 +13025,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Quel premier scénario pour le travail élaborez-vous ?",
+      "Quelles conditions rendraient ce scénario de le travail possible ?",
+      "Quel risque éthique ce scénario de le travail comporte-t-il ?"
     ]
   },
   {
@@ -13049,9 +13049,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quel problème sur le chômage construisez-vous ?",
+      "Quelle première réponse opposée sur le chômage examinez-vous ?",
+      "Quel dépassement argumenté sur le chômage proposez-vous ?"
     ]
   },
   {
@@ -13073,9 +13073,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quelle position défendez-vous sur la formation devant un public hostile ?",
+      "Quel argument hostile sur la formation refusez-vous de caricaturer ?",
+      "Comment répondez-vous à ce public hostile sur la formation ?"
     ]
   },
   {
@@ -13097,9 +13097,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Quel passage repose sur une pétition de principe ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Quel présupposé de la thèse dominante sur l’école évaluez-vous ?",
+      "Quelle reformulation de l’école proposez-vous ?",
+      "Quelle limite de votre reformulation de l’école reconnaissez-vous ?"
     ]
   },
   {
@@ -13121,9 +13121,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Quel passage repose sur une pétition de principe ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quel premier scénario pour les langues élaborez-vous ?",
+      "Quelles conditions rendraient ce scénario de les langues possible ?",
+      "Quel risque éthique ce scénario de les langues comporte-t-il ?"
     ]
   },
   {
@@ -13145,9 +13145,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Quel passage repose sur une pétition de principe ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quel problème sur l’immigration construisez-vous ?",
+      "Quelle première réponse opposée sur l’immigration examinez-vous ?",
+      "Quel dépassement argumenté sur l’immigration proposez-vous ?"
     ]
   },
   {
