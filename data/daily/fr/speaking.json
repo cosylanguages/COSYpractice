@@ -1535,9 +1535,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Combien de temps avez-vous mis pour apprendre ?",
-      "Quel conseil donneriez-vous d'abord ?",
-      "Quel détail compte le plus, et pourquoi ?"
+      "Quelle compétence savez-vous enseigner ?",
+      "Quelle erreur les débutants font-ils souvent ?",
+      "Quel conseil donneriez-vous pour progresser vite ?"
     ]
   },
   {
@@ -6120,9 +6120,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quel serait l'argument contraire ?",
-      "Qui est le plus concerné, et pourquoi ?"
+      "Quel changement professionnel vous semble le plus important ?",
+      "Qui est le plus touché par ce changement ?",
+      "Quel serait l’argument contraire ?"
     ]
   },
   {
@@ -6137,9 +6137,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quel serait l'argument contraire ?",
-      "Que faudrait-il améliorer en priorité ?"
+      "Quelle cause des études supérieures est la plus importante ?",
+      "Qui est le plus concerné par cette cause ?",
+      "Que faudrait-il améliorer dans les études supérieures ?"
     ]
   },
   {
@@ -6154,9 +6154,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quel serait l'argument contraire ?",
-      "Avez-vous observé cela autour de vous ?"
+      "Qu’est-ce qui a changé dans votre santé ces dernières années ?",
+      "Avez-vous observé ce changement autour de vous ?",
+      "Que faudrait-il améliorer dans le système de santé ?"
     ]
   },
   {
@@ -6171,9 +6171,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quel serait l'argument contraire ?",
-      "Comment réagiriez-vous à une opinion différente ?"
+      "Quel point de vue sur l’alimentation vous convainc ?",
+      "Quel serait l’argument contraire sur l’alimentation ?",
+      "Comment répondriez-vous à une opinion différente sur l’alimentation ?"
     ]
   },
   {
@@ -6188,9 +6188,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quel serait l'argument contraire ?",
-      "Quelle conséquence cela peut-il avoir ?"
+      "Accorde-t-on trop d’importance au sport aujourd’hui ?",
+      "Quelle conséquence le sport peut-il avoir sur la santé ?",
+      "Comment répondriez-vous à une critique du sport ?"
     ]
   },
   {
@@ -6205,9 +6205,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quel serait l'argument contraire ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?"
+      "Quel voyage vous a le plus appris ?",
+      "Qu’avez-vous appris de ce voyage ?",
+      "Que diriez-vous à une personne qui n’aime pas voyager ?"
     ]
   },
   {
@@ -6222,9 +6222,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quel serait l'argument contraire ?",
-      "Pouvez-vous préciser votre idée ?"
+      "Quel argument défendriez-vous d’abord sur le tourisme ?",
+      "Quelle objection est la plus difficile à répondre ?",
+      "Comment répondriez-vous à cette objection ?"
     ]
   },
   {
@@ -6239,9 +6239,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quel serait l'argument contraire ?",
-      "Quel est le point le plus difficile à résoudre ?"
+      "Quelle action environnementale feriez-vous d’abord ?",
+      "Comment mesureriez-vous le résultat ?",
+      "Quel problème environnemental est le plus difficile à résoudre ?"
     ]
   },
   {
@@ -6256,9 +6256,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Que faudrait-il améliorer en priorité ?"
+      "Quelle question vous posez sur le recyclage ?",
+      "Quelle réponse vous surprend le plus ?",
+      "Que faudrait-il améliorer dans le recyclage ?"
     ]
   },
   {
@@ -6273,9 +6273,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Avez-vous observé cela autour de vous ?"
+      "Quelle action sur les transports proposez-vous ?",
+      "De quoi auriez-vous besoin pour la réaliser ?",
+      "Qui est le plus concerné par cette action ?"
     ]
   },
   {
@@ -6290,9 +6290,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Comment réagiriez-vous à une opinion différente ?"
+      "Quel est votre premier argument sur la technologie ?",
+      "Qui est le plus concerné par ce point ?",
+      "Comment répondriez-vous à une critique de la technologie ?"
     ]
   },
   {
@@ -6307,9 +6307,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Quelle conséquence cela peut-il avoir ?"
+      "Quel enjeu des réseaux sociaux est le plus important ?",
+      "Qui est le plus concerné par cet enjeu ?",
+      "Quelle conséquence les réseaux sociaux ont-ils sur les jeunes ?"
     ]
   },
   {
@@ -6324,9 +6324,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?"
+      "Quelle idée pour la vie en ligne choisiriez-vous d’abord ?",
+      "Qui est le plus concerné par cette idée ?",
+      "Que diriez-vous à une personne qui n’est pas d’accord ?"
     ]
   },
   {
@@ -6341,9 +6341,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Pouvez-vous préciser votre idée ?"
+      "Quelle cause des médias est la plus importante ?",
+      "Qui est le plus concerné par les médias ?",
+      "Pouvez-vous préciser votre analyse des médias ?"
     ]
   },
   {
@@ -6358,9 +6358,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Quel est le point le plus difficile à résoudre ?"
+      "Qu’est-ce qui a changé dans votre rapport à la culture ?",
+      "Qui est le plus concerné par ce changement ?",
+      "Quel problème culturel est le plus difficile à résoudre ?"
     ]
   },
   {
@@ -6375,9 +6375,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Que faudrait-il améliorer en priorité ?",
-      "Avez-vous observé cela autour de vous ?"
+      "Quel point de vue sur la musique vous convainc ?",
+      "Que faudrait-il améliorer dans l’enseignement musical ?",
+      "Avez-vous observé ce changement musical autour de vous ?"
     ]
   },
   {
@@ -6392,9 +6392,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Que faudrait-il améliorer en priorité ?",
-      "Comment réagiriez-vous à une opinion différente ?"
+      "Accorde-t-on trop d’importance au cinéma ?",
+      "Que faudrait-il améliorer dans l’industrie du cinéma ?",
+      "Comment répondriez-vous à une critique du cinéma ?"
     ]
   },
   {
@@ -6409,9 +6409,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Que faudrait-il améliorer en priorité ?",
-      "Quelle conséquence cela peut-il avoir ?"
+      "Quelle expérience de lecture vous a marqué ?",
+      "Qu’avez-vous appris de cette lecture ?",
+      "Quelle conséquence la lecture peut-elle avoir ?"
     ]
   },
   {
@@ -6426,9 +6426,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Que faudrait-il améliorer en priorité ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?"
+      "Quel argument défendriez-vous d’abord sur les loisirs ?",
+      "Quelle objection sur les loisirs est la plus difficile ?",
+      "Que diriez-vous à quelqu’un qui méprise les loisirs ?"
     ]
   },
   {
@@ -6443,9 +6443,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Que faudrait-il améliorer en priorité ?",
-      "Pouvez-vous préciser votre idée ?"
+      "Quelle action pour le bénévolat feriez-vous d’abord ?",
+      "Comment mesureriez-vous l’impact du bénévolat ?",
+      "Pouvez-vous préciser votre action pour le bénévolat ?"
     ]
   },
   {
@@ -6460,9 +6460,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Que faudrait-il améliorer en priorité ?",
-      "Quel est le point le plus difficile à résoudre ?"
+      "Quelle question vous posez sur la vie associative ?",
+      "Quelle réponse sur la vie associative vous surprend ?",
+      "Quel problème associatif est le plus difficile ?"
     ]
   },
   {
@@ -6477,9 +6477,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Avez-vous observé cela autour de vous ?",
-      "Comment réagiriez-vous à une opinion différente ?"
+      "Quelle action sur la famille proposez-vous ?",
+      "De quoi auriez-vous besoin pour cette action familiale ?",
+      "Comment répondriez-vous à une critique de votre action familiale ?"
     ]
   },
   {
@@ -6494,9 +6494,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Avez-vous observé cela autour de vous ?",
-      "Quelle conséquence cela peut-il avoir ?"
+      "Quel est votre premier argument sur les amis ?",
+      "Avez-vous observé cette évolution des amitiés ?",
+      "Quelle conséquence l’amitié a-t-elle sur la santé ?"
     ]
   },
   {
@@ -6511,9 +6511,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Avez-vous observé cela autour de vous ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?"
+      "Quel enjeu du logement est le plus important ?",
+      "Avez-vous observé la crise du logement autour de vous ?",
+      "Que diriez-vous à quelqu’un qui nie la crise du logement ?"
     ]
   },
   {
@@ -6528,9 +6528,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Avez-vous observé cela autour de vous ?",
-      "Pouvez-vous préciser votre idée ?"
+      "Quelle idée pour la ville choisiriez-vous d’abord ?",
+      "Avez-vous observé ce changement urbain autour de vous ?",
+      "Pouvez-vous préciser votre idée pour la ville ?"
     ]
   },
   {
@@ -6545,9 +6545,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Avez-vous observé cela autour de vous ?",
-      "Quel est le point le plus difficile à résoudre ?"
+      "Quelle cause de la campagne est la plus importante ?",
+      "Avez-vous observé ce changement à la campagne ?",
+      "Quel problème rural est le plus difficile ?"
     ]
   },
   {
@@ -6562,9 +6562,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Comment réagiriez-vous à une opinion différente ?",
-      "Quelle conséquence cela peut-il avoir ?"
+      "Qu’est-ce qui a changé dans votre rapport à l’argent ?",
+      "Comment répondriez-vous à une opinion différente sur l’argent ?",
+      "Quelle conséquence l’argent a-t-il sur les relations ?"
     ]
   },
   {
@@ -6579,9 +6579,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Comment réagiriez-vous à une opinion différente ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?"
+      "Quel point de vue sur le travail vous convainc ?",
+      "Comment répondriez-vous à une critique du travail ?",
+      "Que diriez-vous à quelqu’un qui idéalise le travail ?"
     ]
   },
   {
@@ -6596,9 +6596,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Comment réagiriez-vous à une opinion différente ?",
-      "Pouvez-vous préciser votre idée ?"
+      "Accorde-t-on trop d’importance au chômage ?",
+      "Comment répondriez-vous à une opinion différente sur le chômage ?",
+      "Pouvez-vous préciser votre point de vue sur le chômage ?"
     ]
   },
   {
@@ -6613,9 +6613,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Comment réagiriez-vous à une opinion différente ?",
-      "Quel est le point le plus difficile à résoudre ?"
+      "Quelle expérience de formation vous a marqué ?",
+      "Qu’avez-vous appris de cette formation ?",
+      "Quel problème de formation est le plus difficile ?"
     ]
   },
   {
@@ -6630,9 +6630,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quelle conséquence cela peut-il avoir ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?"
+      "Quel argument défendriez-vous d’abord sur l’école ?",
+      "Quelle conséquence l’école a-t-elle sur l’avenir ?",
+      "Que diriez-vous à quelqu’un qui critique l’école ?"
     ]
   },
   {
@@ -6647,9 +6647,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quelle conséquence cela peut-il avoir ?",
-      "Pouvez-vous préciser votre idée ?"
+      "Quelle action pour les langues feriez-vous d’abord ?",
+      "Comment mesureriez-vous les progrès en langues ?",
+      "Pouvez-vous préciser votre action pour les langues ?"
     ]
   },
   {
@@ -6664,9 +6664,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quelle conséquence cela peut-il avoir ?",
-      "Quel est le point le plus difficile à résoudre ?"
+      "Quelle question vous posez sur l’immigration ?",
+      "Quelle réponse sur l’immigration vous surprend ?",
+      "Quel défi migratoire est le plus difficile ?"
     ]
   },
   {
@@ -6681,9 +6681,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?",
-      "Pouvez-vous préciser votre idée ?"
+      "Quelle action sur la diversité proposez-vous ?",
+      "De quoi auriez-vous besoin pour cette action sur la diversité ?",
+      "Pouvez-vous préciser votre idée sur la diversité ?"
     ]
   },
   {
@@ -6698,9 +6698,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?",
-      "Quel est le point le plus difficile à résoudre ?"
+      "Quel est votre premier argument sur les traditions ?",
+      "Que diriez-vous à quelqu’un qui rejette les traditions ?",
+      "Quel conflit de traditions est le plus difficile ?"
     ]
   },
   {
@@ -6715,9 +6715,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Pouvez-vous préciser votre idée ?",
-      "Quel est le point le plus difficile à résoudre ?"
+      "Quel enjeu des fêtes est le plus important ?",
+      "Pouvez-vous préciser votre idée sur les fêtes ?",
+      "Quel problème de fête est le plus difficile ?"
     ]
   },
   {
@@ -6732,9 +6732,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel serait l'argument contraire ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Que faudrait-il améliorer en priorité ?"
+      "Quelle idée pour la gastronomie choisiriez-vous d’abord ?",
+      "Qui est le plus concerné par la gastronomie ?",
+      "Que faudrait-il améliorer dans la gastronomie ?"
     ]
   },
   {
@@ -6749,9 +6749,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel serait l'argument contraire ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Avez-vous observé cela autour de vous ?"
+      "Quelle cause du climat est la plus importante ?",
+      "Qui est le plus concerné par le climat ?",
+      "Avez-vous observé les effets du climat autour de vous ?"
     ]
   },
   {
@@ -6766,9 +6766,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel serait l'argument contraire ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Comment réagiriez-vous à une opinion différente ?"
+      "Qu’est-ce qui a changé dans votre rapport à l’énergie ?",
+      "Qui est le plus concerné par la transition énergétique ?",
+      "Comment répondriez-vous à une critique de l’énergie ?"
     ]
   },
   {
@@ -6783,9 +6783,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel serait l'argument contraire ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Quelle conséquence cela peut-il avoir ?"
+      "Quel point de vue sur la pollution vous convainc ?",
+      "Qui est le plus concerné par la pollution ?",
+      "Quelle conséquence la pollution a-t-elle sur la santé ?"
     ]
   },
   {
@@ -6800,9 +6800,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel serait l'argument contraire ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?"
+      "Accorde-t-on trop d’importance à la mobilité ?",
+      "Qui est le plus concerné par la mobilité ?",
+      "Que diriez-vous à quelqu’un qui critique la mobilité ?"
     ]
   },
   {
@@ -6817,9 +6817,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel serait l'argument contraire ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Pouvez-vous préciser votre idée ?"
+      "Quelle expérience du numérique vous a marqué ?",
+      "Qu’avez-vous appris de cette expérience ?",
+      "Pouvez-vous préciser votre expérience du numérique ?"
     ]
   },
   {
@@ -6834,9 +6834,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel serait l'argument contraire ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Quel est le point le plus difficile à résoudre ?"
+      "Quel argument défendriez-vous d’abord sur la publicité ?",
+      "Qui est le plus concerné par la publicité ?",
+      "Quel problème de publicité est le plus difficile ?"
     ]
   },
   {
@@ -6851,9 +6851,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel serait l'argument contraire ?",
-      "Que faudrait-il améliorer en priorité ?",
-      "Avez-vous observé cela autour de vous ?"
+      "Quelle action pour la consommation feriez-vous d’abord ?",
+      "Comment mesureriez-vous l’impact de la consommation ?",
+      "Avez-vous observé cette consommation autour de vous ?"
     ]
   },
   {
@@ -6868,9 +6868,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel serait l'argument contraire ?",
-      "Que faudrait-il améliorer en priorité ?",
-      "Comment réagiriez-vous à une opinion différente ?"
+      "Quelle question vous posez sur le temps libre ?",
+      "Quelle réponse sur le temps libre vous surprend ?",
+      "Comment répondriez-vous à une opinion différente sur le temps libre ?"
     ]
   },
   {
