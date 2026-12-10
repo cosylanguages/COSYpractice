@@ -172,9 +172,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu'est-ce qui vous a le plus marqué ?",
-      "Le recommanderiez-vous ?",
-      "Que vous demanderait un lecteur ?"
+      "Quel livre ou film critiquez-vous ?",
+      "Qu’est-ce qui vous a le plus marqué ?",
+      "À qui le recommanderiez-vous ?"
     ],
     "theme": "b1-loisirs-culture"
   },
@@ -197,9 +197,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle habitude voulez-vous garder ?",
+      "Quelle habitude matinale vous fait du bien ?",
       "Combien de temps y consacrez-vous ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?"
+      "Comment cette routine améliore-t-elle votre journée ?"
     ],
     "theme": "b1-sante"
   },
@@ -555,9 +555,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quels exemples donnez-vous ?",
-      "Quel réseau utilisez-vous le plus ?",
-      "Que vous demanderait un lecteur ?"
+      "Les réseaux sociaux rapprochent-ils ou isolent-ils ?",
+      "Quel exemple personnel donnez-vous ?",
+      "Quel réseau utilisez-vous le plus ?"
     ],
     "theme": "b2-medias-internet"
   },
@@ -580,9 +580,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelles dates vous conviennent ?",
+      "Quels cours vous intéressent ?",
       "Quel est votre niveau actuel ?",
-      "Avez-vous donné assez de détails ou de preuves ?"
+      "Quel type de logement cherchez-vous ?"
     ],
     "theme": "b1-apprentissage-francais"
   },
@@ -1259,9 +1259,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Quel est le point le plus important à communiquer ?",
-      "Quelle information pratique devez-vous préciser ?",
-      "Comment allez-vous terminer votre message ?"
+      "Comment se passent les cours ?",
+      "Qu’est-ce que vous aimez dans ce centre ?",
+      "Qu’est-ce qui est difficile pour vous ?"
     ]
   },
   {
@@ -1285,9 +1285,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Qui va lire votre message ?",
-      "Quel est le point le plus important à communiquer ?",
-      "Quel ton allez-vous utiliser ?"
+      "Quand et où a lieu la fête des voisins ?",
+      "Qu’est-ce que les habitants doivent apporter ?",
+      "Pourquoi cette fête est-elle utile ?"
     ]
   },
   {
@@ -1311,9 +1311,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "À qui adressez-vous votre lettre ?",
-      "Quel argument ou détail rend votre demande convaincante ?",
-      "Quelle formule de politesse allez-vous utiliser ?"
+      "Quel stage avez-vous vu ?",
+      "Pourquoi ce stage vous intéresse-t-il ?",
+      "Quelle expérience joignez-vous à votre CV ?"
     ]
   },
   {
@@ -1337,9 +1337,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Quelle objection devez-vous prendre en compte ?",
-      "Quelle conclusion voulez-vous laisser au lecteur ?",
-      "Quel titre donneriez-vous à votre texte ?"
+      "Quel avantage le téléphone apporte-t-il au travail ?",
+      "Quel inconvénient faut-il mentionner ?",
+      "Quelle règle proposez-vous ?"
     ]
   },
   {
@@ -1363,9 +1363,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Qui va lire votre message ?",
-      "Quel est le point le plus important à communiquer ?",
-      "Que doit faire la personne après avoir lu votre message ?"
+      "Quand a lieu le repas de famille ?",
+      "Où se déroule-t-il ?",
+      "Quel plat demandez-vous à votre cousin ?"
     ]
   },
   {
@@ -1389,9 +1389,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Quelle est votre idée principale ?",
-      "Quel exemple concret la soutient ?",
-      "Quel titre donneriez-vous à votre texte ?"
+      "Quel film ou livre critiquez-vous ?",
+      "Quel est le thème principal ?",
+      "Quelle est votre opinion personnelle ?"
     ]
   },
   {
@@ -1415,9 +1415,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Quel argument ou détail rend votre demande convaincante ?",
-      "Quelle information devez-vous absolument inclure ?",
-      "Quel ton convient à votre destinataire ?"
+      "Quel produit avez-vous commandé ?",
+      "Quel dommage le produit a-t-il ?",
+      "Quel remboursement demandez-vous ?"
     ]
   },
   {
@@ -1441,9 +1441,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Qui va lire votre message ?",
-      "Quel est le point le plus important à communiquer ?",
-      "Comment allez-vous terminer votre message ?"
+      "Quelle ville avez-vous visitée ?",
+      "Qu’avez-vous visité pendant le week-end ?",
+      "Quelle impression gardez-vous ?"
     ]
   },
   {
@@ -1467,9 +1467,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Quel exemple concret la soutient ?",
-      "Quel exemple personnel pouvez-vous ajouter ?",
-      "Quel titre donneriez-vous à votre texte ?"
+      "Pourquoi le sommeil est-il important pour les jeunes ?",
+      "Quel conseil pratique donnez-vous ?",
+      "Qu’est-ce qui empêche les jeunes de dormir ?"
     ]
   },
   {
@@ -1493,9 +1493,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Qui va lire votre message ?",
-      "Quelle information pratique devez-vous préciser ?",
-      "Quel ton allez-vous utiliser ?"
+      "Quelles règles de tri faut-il expliquer ?",
+      "Quand la campagne commence-t-elle ?",
+      "Comment motiver les habitants ?"
     ]
   },
   {
@@ -1519,9 +1519,9 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Quelle est votre idée principale ?",
-      "Quelle conclusion voulez-vous laisser au lecteur ?",
-      "Quel exemple personnel pouvez-vous ajouter ?"
+      "Qu’est-ce qui vous plaît dans les trottinettes ?",
+      "Qu’est-ce qui vous inquiète ?",
+      "Quelle règle proposez-vous pour les trottinettes ?"
     ]
   },
   {
@@ -6784,9 +6784,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous donné un exemple pour chaque argument ?",
-      "Quel connecteur logique avez-vous utilisé ?"
+      "Quel est le premier point de vue sur la vie professionnelle ?",
+      "Quel est le second point de vue sur la vie professionnelle ?",
+      "Quelle est votre opinion sur la vie professionnelle ?"
     ]
   },
   {
@@ -6808,9 +6808,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous donné un exemple pour chaque argument ?",
-      "Avez-vous répondu à une objection ?"
+      "Quel est votre point de vue sur les études supérieures ?",
+      "Quelle question posez-vous sur les cours à l’université ?",
+      "Quelle question posez-vous sur le logement étudiant ?"
     ]
   },
   {
@@ -6832,9 +6832,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous donné un exemple pour chaque argument ?",
-      "Quel paragraphe pourrait être plus court ?"
+      "Quel enjeu de santé quotidienne décrivez-vous ?",
+      "Quelle solution proposez-vous pour la santé quotidienne ?",
+      "Qui devrait appliquer cette solution de santé ?"
     ]
   },
   {
@@ -6856,9 +6856,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous donné un exemple pour chaque argument ?",
-      "Le ton convient-il au destinataire ?"
+      "Quel film ou livre sur l’alimentation critiquez-vous ?",
+      "Quel message ce film sur l’alimentation défend-il ?",
+      "Comment ce film présente-t-il l’alimentation ?"
     ]
   },
   {
@@ -6880,9 +6880,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous donné un exemple pour chaque argument ?",
-      "Quelle preuve renforcerait votre opinion ?"
+      "Quel est le premier point de vue sur le sport ?",
+      "Quel est le second point de vue sur le sport ?",
+      "Quelle est votre opinion sur le sport ?"
     ]
   },
   {
@@ -6904,9 +6904,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous donné un exemple pour chaque argument ?",
-      "Avez-vous clairement séparé les idées ?"
+      "Quel est votre point de vue sur les voyages ?",
+      "Quelle question posez-vous sur les destinations ?",
+      "Quelle question posez-vous sur le budget du voyage ?"
     ]
   },
   {
@@ -6928,9 +6928,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous donné un exemple pour chaque argument ?",
-      "Que vous demanderait un lecteur ?"
+      "Quel enjeu du tourisme décrivez-vous ?",
+      "Quelle solution proposez-vous pour le tourisme ?",
+      "Qui devrait appliquer cette solution touristique ?"
     ]
   },
   {
@@ -6952,9 +6952,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous donné un exemple pour chaque argument ?",
-      "Que changeriez-vous dans votre conclusion ?"
+      "Quel film ou livre sur l’environnement critiquez-vous ?",
+      "Quel message ce film sur l’environnement défend-il ?",
+      "Comment ce film présente-t-il l’environnement ?"
     ]
   },
   {
@@ -6976,9 +6976,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quel connecteur logique avez-vous utilisé ?",
-      "Avez-vous répondu à une objection ?"
+      "Quel est le premier point de vue sur le recyclage ?",
+      "Quel est le second point de vue sur le recyclage ?",
+      "Quelle est votre position sur le recyclage ?"
     ]
   },
   {
@@ -7000,9 +7000,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quel connecteur logique avez-vous utilisé ?",
-      "Quel paragraphe pourrait être plus court ?"
+      "Quel est votre point de vue sur les transports ?",
+      "Quelle question posez-vous sur les horaires ?",
+      "Quelle question posez-vous sur les tarifs ?"
     ]
   },
   {
@@ -7024,9 +7024,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quel connecteur logique avez-vous utilisé ?",
-      "Le ton convient-il au destinataire ?"
+      "Quel enjeu de la technologie décrivez-vous ?",
+      "Quelle solution proposez-vous pour la technologie ?",
+      "Qui devrait appliquer cette solution technologique ?"
     ]
   },
   {
@@ -7048,9 +7048,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quel connecteur logique avez-vous utilisé ?",
-      "Quelle preuve renforcerait votre opinion ?"
+      "Quel film ou livre sur les réseaux sociaux critiquez-vous ?",
+      "Quel message ce film sur les réseaux sociaux défend-il ?",
+      "Comment ce film présente-t-il les réseaux sociaux ?"
     ]
   },
   {
@@ -7072,9 +7072,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quel connecteur logique avez-vous utilisé ?",
-      "Avez-vous clairement séparé les idées ?"
+      "Quel est le premier point de vue sur la vie en ligne ?",
+      "Quel est le second point de vue sur la vie en ligne ?",
+      "Quelle est votre opinion sur la vie en ligne ?"
     ]
   },
   {
@@ -7096,9 +7096,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quel connecteur logique avez-vous utilisé ?",
-      "Que vous demanderait un lecteur ?"
+      "Quel est votre point de vue sur les médias ?",
+      "Quelle question posez-vous sur la presse écrite ?",
+      "Quelle question posez-vous sur les réseaux ?"
     ]
   },
   {
@@ -7120,9 +7120,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quel connecteur logique avez-vous utilisé ?",
-      "Que changeriez-vous dans votre conclusion ?"
+      "Quel enjeu culturel décrivez-vous ?",
+      "Quelle solution proposez-vous pour la culture ?",
+      "Qui devrait appliquer cette solution culturelle ?"
     ]
   },
   {
@@ -7144,9 +7144,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous répondu à une objection ?",
-      "Quel paragraphe pourrait être plus court ?"
+      "Quel film ou livre sur la musique critiquez-vous ?",
+      "Quel message ce film sur la musique défend-il ?",
+      "Comment ce film présente-t-il la musique ?"
     ]
   },
   {
@@ -7168,9 +7168,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous répondu à une objection ?",
-      "Le ton convient-il au destinataire ?"
+      "Quel est le premier point de vue sur le cinéma ?",
+      "Quel est le second point de vue sur le cinéma ?",
+      "Quelle est votre opinion sur le cinéma ?"
     ]
   },
   {
@@ -7192,9 +7192,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous répondu à une objection ?",
-      "Quelle preuve renforcerait votre opinion ?"
+      "Quel est votre point de vue sur la lecture ?",
+      "Quelle question posez-vous sur les romans ?",
+      "Quelle question posez-vous sur les bibliothèques ?"
     ]
   },
   {
@@ -7216,9 +7216,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous répondu à une objection ?",
-      "Avez-vous clairement séparé les idées ?"
+      "Quel enjeu des loisirs décrivez-vous ?",
+      "Quelle solution proposez-vous pour les loisirs ?",
+      "Qui devrait appliquer cette solution de loisirs ?"
     ]
   },
   {
@@ -7240,9 +7240,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous répondu à une objection ?",
-      "Que vous demanderait un lecteur ?"
+      "Quel film ou livre sur le bénévolat critiquez-vous ?",
+      "Quel message ce film sur le bénévolat défend-il ?",
+      "Comment ce film présente-t-il le bénévolat ?"
     ]
   },
   {
@@ -7264,9 +7264,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous répondu à une objection ?",
-      "Que changeriez-vous dans votre conclusion ?"
+      "Quel est le premier point de vue sur la vie associative ?",
+      "Quel est le second point de vue sur la vie associative ?",
+      "Quelle est votre position sur la vie associative ?"
     ]
   },
   {
@@ -7288,9 +7288,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quel paragraphe pourrait être plus court ?",
-      "Le ton convient-il au destinataire ?"
+      "Quel est votre point de vue sur la famille ?",
+      "Quelle question posez-vous sur les repas de famille ?",
+      "Quelle question posez-vous sur les vacances en famille ?"
     ]
   },
   {
@@ -7312,9 +7312,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quel paragraphe pourrait être plus court ?",
-      "Quelle preuve renforcerait votre opinion ?"
+      "Quel enjeu de l’amitié décrivez-vous ?",
+      "Quelle solution proposez-vous pour l’amitié ?",
+      "Qui devrait appliquer cette solution amicale ?"
     ]
   },
   {
@@ -7336,9 +7336,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quel paragraphe pourrait être plus court ?",
-      "Avez-vous clairement séparé les idées ?"
+      "Quel film ou livre sur le logement critiquez-vous ?",
+      "Quel message ce film sur le logement défend-il ?",
+      "Comment ce film présente-t-il le logement ?"
     ]
   },
   {
@@ -7360,9 +7360,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quel paragraphe pourrait être plus court ?",
-      "Que vous demanderait un lecteur ?"
+      "Quel est le premier point de vue sur la ville ?",
+      "Quel est le second point de vue sur la ville ?",
+      "Quelle est votre opinion sur la ville ?"
     ]
   },
   {
@@ -7384,9 +7384,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quel paragraphe pourrait être plus court ?",
-      "Que changeriez-vous dans votre conclusion ?"
+      "Quel est votre point de vue sur la campagne ?",
+      "Quelle question posez-vous sur les transports ruraux ?",
+      "Quelle question posez-vous sur les commerces de campagne ?"
     ]
   },
   {
@@ -7408,9 +7408,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Le ton convient-il au destinataire ?",
-      "Quelle preuve renforcerait votre opinion ?"
+      "Quel enjeu de l’argent décrivez-vous ?",
+      "Quelle solution proposez-vous pour l’argent ?",
+      "Qui devrait appliquer cette solution financière ?"
     ]
   },
   {
@@ -7432,9 +7432,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Le ton convient-il au destinataire ?",
-      "Avez-vous clairement séparé les idées ?"
+      "Quel film ou livre sur le travail critiquez-vous ?",
+      "Quel message ce film sur le travail défend-il ?",
+      "Comment ce film présente-t-il le travail ?"
     ]
   },
   {
@@ -7456,9 +7456,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Le ton convient-il au destinataire ?",
-      "Que vous demanderait un lecteur ?"
+      "Quel est le premier point de vue sur le chômage ?",
+      "Quel est le second point de vue sur le chômage ?",
+      "Quelle est votre opinion sur le chômage ?"
     ]
   },
   {
@@ -7480,9 +7480,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Le ton convient-il au destinataire ?",
-      "Que changeriez-vous dans votre conclusion ?"
+      "Quel est votre point de vue sur la formation ?",
+      "Quelle question posez-vous sur les cours de formation ?",
+      "Quelle question posez-vous sur le financement ?"
     ]
   },
   {
@@ -7504,9 +7504,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quelle preuve renforcerait votre opinion ?",
-      "Avez-vous clairement séparé les idées ?"
+      "Quel enjeu de l’école décrivez-vous ?",
+      "Quelle solution proposez-vous pour l’école ?",
+      "Qui devrait appliquer cette solution scolaire ?"
     ]
   },
   {
@@ -7528,9 +7528,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quelle preuve renforcerait votre opinion ?",
-      "Que vous demanderait un lecteur ?"
+      "Quel film ou livre sur les langues critiquez-vous ?",
+      "Quel message ce film sur les langues défend-il ?",
+      "Comment ce film présente-t-il les langues ?"
     ]
   },
   {
@@ -7552,9 +7552,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Quelle preuve renforcerait votre opinion ?",
-      "Que changeriez-vous dans votre conclusion ?"
+      "Quel est le premier point de vue sur l’immigration ?",
+      "Quel est le second point de vue sur l’immigration ?",
+      "Quelle est votre position sur l’immigration ?"
     ]
   },
   {
@@ -7576,9 +7576,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous clairement séparé les idées ?",
-      "Que vous demanderait un lecteur ?"
+      "Quel est votre point de vue sur la diversité ?",
+      "Quelle question posez-vous sur l’école ?",
+      "Quelle question posez-vous sur le quartier ?"
     ]
   },
   {
@@ -7600,9 +7600,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre idée principale est-elle claire dès l'introduction ?",
-      "Avez-vous clairement séparé les idées ?",
-      "Que changeriez-vous dans votre conclusion ?"
+      "Quel enjeu des traditions décrivez-vous ?",
+      "Quelle solution proposez-vous pour les traditions ?",
+      "Qui devrait préserver ces traditions ?"
     ]
   },
   {
