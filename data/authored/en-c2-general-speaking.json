@@ -1,0 +1,232 @@
+{
+  "en:speaking:gx12": [
+    "What does the modern job market reward more, and why?",
+    "Which kind of worker is more exposed to automation?",
+    "What would a specialist say against your position?"
+  ],
+  "en:speaking:c2g1": [
+    "Which response to moral luck would you defend first, and why?",
+    "How should institutions respond to moral luck?",
+    "What would a critic who rejects moral luck say?"
+  ],
+  "en:speaking:c2g2": [
+    "Which hidden assumption behind algorithmic governance is most vulnerable?",
+    "Who benefits from that assumption remaining unexamined?",
+    "What would a critic who trusts technical expertise say?"
+  ],
+  "en:speaking:c2g3": [
+    "What situation made the attention economy visible to you?",
+    "What did it reveal about the people involved?",
+    "What would a critic who sees attention as a private choice say?"
+  ],
+  "en:speaking:c2g4": [
+    "Which response to declining epistemic trust is more defensible, and why?",
+    "What would make the other response work?",
+    "Which institution would resist your preferred response?"
+  ],
+  "en:speaking:c2g5": [
+    "Why can policy alone not resolve cultural appropriation?",
+    "What would a policy solution still need to do?",
+    "What would a critic who says law is the answer say?"
+  ],
+  "en:speaking:c2g6": [
+    "What decision shaped by restorative justice are you describing?",
+    "What did it reveal about responsibility?",
+    "What would a critic who prefers punishment say?"
+  ],
+  "en:speaking:c2g7": [
+    "What is your controversial position on intergenerational fairness?",
+    "Who bears the cost of your position, and who benefits?",
+    "What is the strongest criticism of it?"
+  ],
+  "en:speaking:c2g8": [
+    "What harm from the right to be forgotten would you reduce first?",
+    "Which trade-off does your proposal involve?",
+    "How would you judge whether it succeeded?"
+  ],
+  "en:speaking:c2g9": [
+    "Which question about universal basic services exposes a tension in your view?",
+    "Who bears the cost of universal basic services, and who benefits?",
+    "What would a critic who says basic services cost too much say?"
+  ],
+  "en:speaking:c2g10": [
+    "What would you ask first about neurotechnology?",
+    "How would you avoid drawing premature conclusions?",
+    "Which ethical risk should the inquiry examine most closely?"
+  ],
+  "en:speaking:c2g11": [
+    "What is your strongest point about synthetic media?",
+    "What remains uncertain about its effects?",
+    "What would a critic who fears synthetic media censorship say?"
+  ],
+  "en:speaking:c2g12": [
+    "Which assumption behind climate reparations would you challenge first?",
+    "Who benefits from that assumption?",
+    "What would a critic who rejects climate reparations say?"
+  ],
+  "en:speaking:c2g13": [
+    "Which response to platform monopolies would you defend first, and why?",
+    "Which response would platforms resist most?",
+    "What would a critic who says markets self-correct say?"
+  ],
+  "en:speaking:c2g14": [
+    "Which hidden assumption behind civic virtue is most vulnerable?",
+    "Who is left out by that assumption?",
+    "What would a critic who prioritises private choice over civic virtue say?"
+  ],
+  "en:speaking:c2g15": [
+    "What situation made the meaning of work visible to you?",
+    "What did it reveal about how work is valued?",
+    "What would a critic who sees work as only a contract say?"
+  ],
+  "en:speaking:c2g16": [
+    "Which response to deliberative democracy is more defensible, and why?",
+    "What would make the rival deliberation model work?",
+    "Which group would resist your preferred response?"
+  ],
+  "en:speaking:c2g17": [
+    "Why can policy alone not resolve genetic privacy?",
+    "What would a genetic privacy policy still need to do?",
+    "What would a critic who says consent is enough say?"
+  ],
+  "en:speaking:c2g18": [
+    "What decision shaped by autonomous weapons are you describing?",
+    "What did it reveal about who is responsible in war?",
+    "What would a critic who says automation can reduce harm say?"
+  ],
+  "en:speaking:c2g19": [
+    "What is your controversial position on the ethics of care?",
+    "Who bears the cost of your care ethics position?",
+    "What is the strongest criticism of care ethics?"
+  ],
+  "en:speaking:c2g20": [
+    "What harm from public reason would you reduce first?",
+    "Which trade-off does your public reason proposal involve?",
+    "How would you judge whether public reason improved?"
+  ],
+  "en:speaking:c2g21": [
+    "Which question about historical memory exposes a tension in your view?",
+    "Who bears the cost of public memory, and who benefits?",
+    "What would a historian say about public memory policy?"
+  ],
+  "en:speaking:c2g22": [
+    "What would you ask first about language extinction?",
+    "How would you avoid premature conclusions about language loss?",
+    "Which group's voice should the inquiry centre?"
+  ],
+  "en:speaking:c2g23": [
+    "What is your strongest point about aesthetic value?",
+    "What remains uncertain about public funding for art?",
+    "What would a critic who says beauty is subjective say?"
+  ],
+  "en:speaking:c2g24": [
+    "Which assumption behind institutional trust would you challenge first?",
+    "Who benefits from the assumption behind institutional trust?",
+    "What would a critic who says trust is earned by performance say?"
+  ],
+  "en:speaking:c2g25": [
+    "Which response to the limits of expertise would you defend first, and why?",
+    "Which response would experts resist most?",
+    "What would a critic who distrusts expertise say about limits?"
+  ],
+  "en:speaking:c2g26": [
+    "Which hidden assumption behind campus free speech is most vulnerable?",
+    "Who is left out by the campus speech assumption?",
+    "What would a critic who prioritises a safe campus say?"
+  ],
+  "en:speaking:c2g27": [
+    "What situation made the future of intimacy visible to you?",
+    "What did it reveal about how intimacy is changing?",
+    "What would a critic who says intimacy is private say?"
+  ],
+  "en:speaking:c2g28": [
+    "Which response to consumer sovereignty is more defensible, and why?",
+    "What would make the rival consumer response work?",
+    "Which consumers would resist your preferred response?"
+  ],
+  "en:speaking:c2g29": [
+    "Why can policy alone not resolve the tragedy of the commons?",
+    "What would a commons policy still need to do?",
+    "What would a critic who says communities can self-govern say?"
+  ],
+  "en:speaking:c2g30": [
+    "What decision shaped by identity and citizenship are you describing?",
+    "What did it reveal about belonging and duty?",
+    "What would a critic who prioritises shared citizenship say?"
+  ],
+  "en:speaking:c2g31": [
+    "What is your controversial position on the politics of nostalgia?",
+    "Who bears the cost of your nostalgia position?",
+    "What is the strongest criticism of nostalgia politics?"
+  ],
+  "en:speaking:c2g32": [
+    "What harm from the ethics of storytelling would you reduce first?",
+    "Which trade-off does your storytelling proposal involve?",
+    "How would you judge whether storytelling ethics improved?"
+  ],
+  "en:speaking:c2g33": [
+    "Which question about digital sovereignty exposes a tension in your view?",
+    "Who bears the cost of digital sovereignty, and who benefits?",
+    "What would a critic who favours open data borders say?"
+  ],
+  "en:speaking:c2g34": [
+    "What would you ask first about the purpose of education?",
+    "How would you avoid premature conclusions about education?",
+    "Whose voice should an education inquiry centre?"
+  ],
+  "en:speaking:c2g35": [
+    "What is your strongest point about the moral status of animals?",
+    "What remains uncertain about animal welfare policy?",
+    "What would a critic who prioritises human needs say?"
+  ],
+  "en:speaking:c2g36": [
+    "Which assumption behind the distribution of attention would you challenge first?",
+    "Who benefits from the assumption about attention?",
+    "What would a critic who says attention is a personal matter say?"
+  ],
+  "en:speaking:c2g37": [
+    "Which response to the future of friendship would you defend first, and why?",
+    "Which response would be hardest to put into practice?",
+    "What would a critic who sees no crisis say?"
+  ],
+  "en:speaking:c2g38": [
+    "Which hidden assumption behind the authority of science is most vulnerable?",
+    "Who is left out by the assumption about scientific authority?",
+    "What would a critic who distrusts scientific authority say?"
+  ],
+  "en:speaking:c2g39": [
+    "What situation made the ethics of prediction visible to you?",
+    "What did it reveal about how predictions shape decisions?",
+    "What would a critic who says prediction is too unreliable say?"
+  ],
+  "en:speaking:c2g40": [
+    "Which response to the ownership of data is more defensible, and why?",
+    "What would make the rival data ownership response work?",
+    "Which companies would resist your preferred response?"
+  ],
+  "en:speaking:c2g41": [
+    "Why can policy alone not resolve the meaning of merit?",
+    "What would a merit policy still need to do?",
+    "What would a critic who says merit is mostly inherited say?"
+  ],
+  "en:speaking:c2g42": [
+    "What decision shaped by the limits of empathy are you describing?",
+    "What did it reveal about the limits of empathy?",
+    "What would a critic who says empathy is overrated say?"
+  ],
+  "en:speaking:c2g43": [
+    "What is your controversial position on the ethics of humour?",
+    "Who bears the cost of your humour position?",
+    "What is the strongest criticism of humour ethics?"
+  ],
+  "en:speaking:c2g44": [
+    "What harm from the politics of memory would you reduce first?",
+    "Which trade-off does your memory proposal involve?",
+    "How would you judge whether memory politics improved?"
+  ],
+  "en:speaking:c2g45": [
+    "Which question about the idea of progress exposes a tension in your view?",
+    "Who bears the cost of progress, and who benefits?",
+    "What would a critic who rejects the idea of progress say?"
+  ]
+}

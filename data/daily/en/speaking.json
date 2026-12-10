@@ -1992,9 +1992,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How will automation change the answer?",
-      "Which choice has more risk?",
-      "What is the strongest counterargument to your position?"
+      "What does the modern job market reward more, and why?",
+      "Which kind of worker is more exposed to automation?",
+      "What would a specialist say against your position?"
     ]
   },
   {
@@ -9538,9 +9538,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a different perspective notice?",
-      "What is the strongest counterargument to your position?",
-      "Which consequence of that view matters most, and why?"
+      "Which response to moral luck would you defend first, and why?",
+      "How should institutions respond to moral luck?",
+      "What would a critic who rejects moral luck say?"
     ]
   },
   {
@@ -9554,9 +9554,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out, and why?",
-      "Which assumption in your answer deserves closer scrutiny?",
-      "Where does your argument rely on a value judgement?"
+      "Which hidden assumption behind algorithmic governance is most vulnerable?",
+      "Who benefits from that assumption remaining unexamined?",
+      "What would a critic who trusts technical expertise say?"
     ]
   },
   {
@@ -9570,9 +9570,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the wider implications?",
-      "How would you respond to someone who rejects that premise?",
-      "What would a critic from another tradition say?"
+      "What situation made the attention economy visible to you?",
+      "What did it reveal about the people involved?",
+      "What would a critic who sees attention as a private choice say?"
     ]
   },
   {
@@ -9586,9 +9586,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the wider implications?",
-      "What evidence would change your mind?",
-      "How would you distinguish your position from a weaker version of it?"
+      "Which response to declining epistemic trust is more defensible, and why?",
+      "What would make the other response work?",
+      "Which institution would resist your preferred response?"
     ]
   },
   {
@@ -9602,9 +9602,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a different perspective notice?",
-      "Which consequence of that view matters most, and why?",
-      "Which part of your answer is most vulnerable to criticism?"
+      "Why can policy alone not resolve cultural appropriation?",
+      "What would a policy solution still need to do?",
+      "What would a critic who says law is the answer say?"
     ]
   },
   {
@@ -9618,9 +9618,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "Where does your argument rely on a value judgement?",
-      "What does your view imply for institutions, not just individuals?"
+      "What decision shaped by restorative justice are you describing?",
+      "What did it reveal about responsibility?",
+      "What would a critic who prefers punishment say?"
     ]
   },
   {
@@ -9634,9 +9634,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who bears the cost, and who benefits?",
-      "What would a critic from another tradition say?",
-      "How would you test that claim in practice?"
+      "What is your controversial position on intergenerational fairness?",
+      "Who bears the cost of your position, and who benefits?",
+      "What is the strongest criticism of it?"
     ]
   },
   {
@@ -9650,9 +9650,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What trade-offs does your proposal involve?",
-      "How would you distinguish your position from a weaker version of it?",
-      "What is left out of your account, and why?"
+      "What harm from the right to be forgotten would you reduce first?",
+      "Which trade-off does your proposal involve?",
+      "How would you judge whether it succeeded?"
     ]
   },
   {
@@ -9666,9 +9666,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who bears the cost, and who benefits?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "Which tension in the question have you not resolved?"
+      "Which question about universal basic services exposes a tension in your view?",
+      "Who bears the cost of universal basic services, and who benefits?",
+      "What would a critic who says basic services cost too much say?"
     ]
   },
   {
@@ -9682,9 +9682,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
-      "What does your view imply for institutions, not just individuals?",
-      "What would it mean to take the opposing view seriously?"
+      "What would you ask first about neurotechnology?",
+      "How would you avoid drawing premature conclusions?",
+      "Which ethical risk should the inquiry examine most closely?"
     ]
   },
   {
@@ -9698,9 +9698,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a different perspective notice?",
-      "How would you test that claim in practice?",
-      "What is the strongest counterargument to your position?"
+      "What is your strongest point about synthetic media?",
+      "What remains uncertain about its effects?",
+      "What would a critic who fears synthetic media censorship say?"
     ]
   },
   {
@@ -9714,9 +9714,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a different perspective notice?",
-      "What does your view imply for institutions, not just individuals?",
-      "Which tension in the question have you not resolved?"
+      "Which assumption behind climate reparations would you challenge first?",
+      "Who benefits from that assumption?",
+      "What would a critic who rejects climate reparations say?"
     ]
   },
   {
@@ -9730,9 +9730,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "Which tension in the question have you not resolved?",
-      "How would you respond to someone who rejects that premise?"
+      "Which response to platform monopolies would you defend first, and why?",
+      "Which response would platforms resist most?",
+      "What would a critic who says markets self-correct say?"
     ]
   },
   {
@@ -9746,9 +9746,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out, and why?",
-      "What would it mean to take the opposing view seriously?",
-      "What evidence would change your mind?"
+      "Which hidden assumption behind civic virtue is most vulnerable?",
+      "Who is left out by that assumption?",
+      "What would a critic who prioritises private choice over civic virtue say?"
     ]
   },
   {
@@ -9762,9 +9762,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "How would you respond to someone who rejects that premise?",
-      "How would you distinguish your position from a weaker version of it?"
+      "What situation made the meaning of work visible to you?",
+      "What did it reveal about how work is valued?",
+      "What would a critic who sees work as only a contract say?"
     ]
   },
   {
@@ -9778,9 +9778,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a different perspective notice?",
-      "What evidence would change your mind?",
-      "Which part of your answer is most vulnerable to criticism?"
+      "Which response to deliberative democracy is more defensible, and why?",
+      "What would make the rival deliberation model work?",
+      "Which group would resist your preferred response?"
     ]
   },
   {
@@ -9794,9 +9794,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "Which consequence of that view matters most, and why?",
-      "What does your view imply for institutions, not just individuals?"
+      "Why can policy alone not resolve genetic privacy?",
+      "What would a genetic privacy policy still need to do?",
+      "What would a critic who says consent is enough say?"
     ]
   },
   {
@@ -9810,9 +9810,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "Where does your argument rely on a value judgement?",
-      "How would you test that claim in practice?"
+      "What decision shaped by autonomous weapons are you describing?",
+      "What did it reveal about who is responsible in war?",
+      "What would a critic who says automation can reduce harm say?"
     ]
   },
   {
@@ -9826,9 +9826,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who bears the cost, and who benefits?",
-      "What would a critic from another tradition say?",
-      "What is left out of your account, and why?"
+      "What is your controversial position on the ethics of care?",
+      "Who bears the cost of your care ethics position?",
+      "What is the strongest criticism of care ethics?"
     ]
   },
   {
@@ -9842,9 +9842,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the wider implications?",
-      "How would you distinguish your position from a weaker version of it?",
-      "Which tension in the question have you not resolved?"
+      "What harm from public reason would you reduce first?",
+      "Which trade-off does your public reason proposal involve?",
+      "How would you judge whether public reason improved?"
     ]
   },
   {
@@ -9858,9 +9858,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who bears the cost, and who benefits?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "What would it mean to take the opposing view seriously?"
+      "Which question about historical memory exposes a tension in your view?",
+      "Who bears the cost of public memory, and who benefits?",
+      "What would a historian say about public memory policy?"
     ]
   },
   {
@@ -9874,9 +9874,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What trade-offs does your proposal involve?",
-      "What does your view imply for institutions, not just individuals?",
-      "What is the strongest counterargument to your position?"
+      "What would you ask first about language extinction?",
+      "How would you avoid premature conclusions about language loss?",
+      "Which group's voice should the inquiry centre?"
     ]
   },
   {
@@ -9890,9 +9890,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out, and why?",
-      "How would you test that claim in practice?",
-      "Which assumption in your answer deserves closer scrutiny?"
+      "What is your strongest point about aesthetic value?",
+      "What remains uncertain about public funding for art?",
+      "What would a critic who says beauty is subjective say?"
     ]
   },
   {
@@ -9906,9 +9906,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out, and why?",
-      "What is left out of your account, and why?",
-      "How would you respond to someone who rejects that premise?"
+      "Which assumption behind institutional trust would you challenge first?",
+      "Who benefits from the assumption behind institutional trust?",
+      "What would a critic who says trust is earned by performance say?"
     ]
   },
   {
@@ -9922,9 +9922,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "Which tension in the question have you not resolved?",
-      "What evidence would change your mind?"
+      "Which response to the limits of expertise would you defend first, and why?",
+      "Which response would experts resist most?",
+      "What would a critic who distrusts expertise say about limits?"
     ]
   },
   {
@@ -9938,9 +9938,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the wider implications?",
-      "What is left out of your account, and why?",
-      "Which assumption in your answer deserves closer scrutiny?"
+      "Which hidden assumption behind campus free speech is most vulnerable?",
+      "Who is left out by the campus speech assumption?",
+      "What would a critic who prioritises a safe campus say?"
     ]
   },
   {
@@ -9954,9 +9954,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "What is the strongest counterargument to your position?",
-      "Where does your argument rely on a value judgement?"
+      "What situation made the future of intimacy visible to you?",
+      "What did it reveal about how intimacy is changing?",
+      "What would a critic who says intimacy is private say?"
     ]
   },
   {
@@ -9970,9 +9970,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
-      "Which assumption in your answer deserves closer scrutiny?",
-      "What would a critic from another tradition say?"
+      "Which response to consumer sovereignty is more defensible, and why?",
+      "What would make the rival consumer response work?",
+      "Which consumers would resist your preferred response?"
     ]
   },
   {
@@ -9986,9 +9986,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out, and why?",
-      "Which consequence of that view matters most, and why?",
-      "How would you test that claim in practice?"
+      "Why can policy alone not resolve the tragedy of the commons?",
+      "What would a commons policy still need to do?",
+      "What would a critic who says communities can self-govern say?"
     ]
   },
   {
@@ -10002,9 +10002,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a different perspective notice?",
-      "Where does your argument rely on a value judgement?",
-      "What is left out of your account, and why?"
+      "What decision shaped by identity and citizenship are you describing?",
+      "What did it reveal about belonging and duty?",
+      "What would a critic who prioritises shared citizenship say?"
     ]
   },
   {
@@ -10018,9 +10018,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who bears the cost, and who benefits?",
-      "What would a critic from another tradition say?",
-      "Which tension in the question have you not resolved?"
+      "What is your controversial position on the politics of nostalgia?",
+      "Who bears the cost of your nostalgia position?",
+      "What is the strongest criticism of nostalgia politics?"
     ]
   },
   {
@@ -10034,9 +10034,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
-      "How would you distinguish your position from a weaker version of it?",
-      "What would it mean to take the opposing view seriously?"
+      "What harm from the ethics of storytelling would you reduce first?",
+      "Which trade-off does your storytelling proposal involve?",
+      "How would you judge whether storytelling ethics improved?"
     ]
   },
   {
@@ -10050,9 +10050,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "What is the strongest counterargument to your position?"
+      "Which question about digital sovereignty exposes a tension in your view?",
+      "Who bears the cost of digital sovereignty, and who benefits?",
+      "What would a critic who favours open data borders say?"
     ]
   },
   {
@@ -10066,9 +10066,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "What does your view imply for institutions, not just individuals?",
-      "Which assumption in your answer deserves closer scrutiny?"
+      "What would you ask first about the purpose of education?",
+      "How would you avoid premature conclusions about education?",
+      "Whose voice should an education inquiry centre?"
     ]
   },
   {
@@ -10082,9 +10082,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
-      "How would you test that claim in practice?",
-      "How would you respond to someone who rejects that premise?"
+      "What is your strongest point about the moral status of animals?",
+      "What remains uncertain about animal welfare policy?",
+      "What would a critic who prioritises human needs say?"
     ]
   },
   {
@@ -10098,9 +10098,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
-      "What is left out of your account, and why?",
-      "What evidence would change your mind?"
+      "Which assumption behind the distribution of attention would you challenge first?",
+      "Who benefits from the assumption about attention?",
+      "What would a critic who says attention is a personal matter say?"
     ]
   },
   {
@@ -10114,9 +10114,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "Which tension in the question have you not resolved?",
-      "Which consequence of that view matters most, and why?"
+      "Which response to the future of friendship would you defend first, and why?",
+      "Which response would be hardest to put into practice?",
+      "What would a critic who sees no crisis say?"
     ]
   },
   {
@@ -10130,9 +10130,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "What would it mean to take the opposing view seriously?",
-      "Where does your argument rely on a value judgement?"
+      "Which hidden assumption behind the authority of science is most vulnerable?",
+      "Who is left out by the assumption about scientific authority?",
+      "What would a critic who distrusts scientific authority say?"
     ]
   },
   {
@@ -10146,9 +10146,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the wider implications?",
-      "What is the strongest counterargument to your position?",
-      "What would a critic from another tradition say?"
+      "What situation made the ethics of prediction visible to you?",
+      "What did it reveal about how predictions shape decisions?",
+      "What would a critic who says prediction is too unreliable say?"
     ]
   },
   {
@@ -10162,9 +10162,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "What would it mean to take the opposing view seriously?",
-      "Which consequence of that view matters most, and why?"
+      "Which response to the ownership of data is more defensible, and why?",
+      "What would make the rival data ownership response work?",
+      "Which companies would resist your preferred response?"
     ]
   },
   {
@@ -10178,9 +10178,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption shapes the way you describe it?",
-      "How would you respond to someone who rejects that premise?",
-      "Which part of your answer is most vulnerable to criticism?"
+      "Why can policy alone not resolve the meaning of merit?",
+      "What would a merit policy still need to do?",
+      "What would a critic who says merit is mostly inherited say?"
     ]
   },
   {
@@ -10194,9 +10194,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the wider implications?",
-      "What evidence would change your mind?",
-      "What does your view imply for institutions, not just individuals?"
+      "What decision shaped by the limits of empathy are you describing?",
+      "What did it reveal about the limits of empathy?",
+      "What would a critic who says empathy is overrated say?"
     ]
   },
   {
@@ -10210,9 +10210,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the wider implications?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "How would you respond to someone who rejects that premise?"
+      "What is your controversial position on the ethics of humour?",
+      "Who bears the cost of your humour position?",
+      "What is the strongest criticism of humour ethics?"
     ]
   },
   {
@@ -10226,9 +10226,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
-      "What does your view imply for institutions, not just individuals?",
-      "What evidence would change your mind?"
+      "What harm from the politics of memory would you reduce first?",
+      "Which trade-off does your memory proposal involve?",
+      "How would you judge whether memory politics improved?"
     ]
   },
   {
@@ -10242,9 +10242,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you measure success?",
-      "How would you test that claim in practice?",
-      "Which consequence of that view matters most, and why?"
+      "Which question about the idea of progress exposes a tension in your view?",
+      "Who bears the cost of progress, and who benefits?",
+      "What would a critic who rejects the idea of progress say?"
     ]
   }
 ]
