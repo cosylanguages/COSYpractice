@@ -139,7 +139,7 @@
     "follow_ups": [
       "Écoutez-vous de la musique en travaillant ?",
       "Quel art vous touche le plus, et pourquoi ?",
-      "Quelle preuve soutient votre opinion ?"
+      "Quel exemple musical illustre votre propos ?"
     ],
     "theme": "b1-loisirs-culture"
   },
@@ -492,7 +492,7 @@
     "follow_ups": [
       "A-t-elle été difficile à acquérir ?",
       "La recommanderiez-vous à quelqu'un de votre âge ?",
-      "Quel est l'argument le plus fort contre votre point de vue ?"
+      "Quelle difficulté avez-vous rencontrée en apprenant cette compétence ?"
     ],
     "theme": "b1-vie-professionnelle"
   },
@@ -549,7 +549,7 @@
     "follow_ups": [
       "Qui pourrait s'y opposer, et pourquoi ?",
       "Qu'a déjà tenté votre ville ?",
-      "Quel est l'argument le plus fort contre votre point de vue ?"
+      "Quelle mesure serait la plus difficile à appliquer ?"
     ],
     "theme": "b1-transports"
   },
@@ -587,7 +587,7 @@
     "follow_ups": [
       "Que choisiriez-vous avec un budget limité ?",
       "Quel est le principal avantage de chaque méthode ?",
-      "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
+      "Quelle méthode vous a le plus aidé ?"
     ],
     "theme": "b1-apprentissage-francais"
   },
@@ -1054,7 +1054,7 @@
     "follow_ups": [
       "Qu'est-ce qui a été le plus difficile dans ce choix ?",
       "Referiez-vous le même parcours ?",
-      "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
+      "Quel conseil donneriez-vous à un jeune qui hésite ?"
     ],
     "theme": "b1-vie-professionnelle"
   },
@@ -1361,7 +1361,7 @@
     "follow_ups": [
       "Quel âge est le meilleur pour commencer ?",
       "Comment l'école peut-elle aider les familles ?",
-      "Comment cela a-t-il changé avec le temps ?"
+      "Quel avantage les enfants en retirent-ils ?"
     ],
     "theme": "b1-vie-scolaire"
   },
@@ -1758,7 +1758,7 @@
     "follow_ups": [
       "Quels métiers seraient les plus utiles ?",
       "Cela laisserait-il moins de temps aux autres matières ?",
-      "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
+      "Quel métier manuel choisiriez-vous ?"
     ],
     "theme": "b1-vie-scolaire"
   },
@@ -1920,7 +1920,7 @@
     "follow_ups": [
       "Préférez-vous apprendre en classe ou sur Internet ?",
       "Quel conseil donneriez-vous à un débutant ?",
-      "Quel est l'argument le plus fort contre votre point de vue ?"
+      "Qu’est-ce qui vous plaît le plus dans votre centre ?"
     ]
   },
   {
@@ -1939,7 +1939,7 @@
     "follow_ups": [
       "Qui pourrait participer ?",
       "Comment trouver un local ?",
-      "Comment cela a-t-il changé avec le temps ?"
+      "Quelle fête voulez-vous organiser en premier ?"
     ]
   },
   {
@@ -1958,7 +1958,7 @@
     "follow_ups": [
       "Voudriez-vous travailler à distance ?",
       "Comment garder le contact avec ses collègues ?",
-      "Comment cela pourrait-il affecter différents groupes ?"
+      "Quel inconvénient du télétravail vous semble le plus sérieux ?"
     ]
   },
   {
@@ -1977,7 +1977,7 @@
     "follow_ups": [
       "Quelle règle serait facile à appliquer ?",
       "Que font les élèves pendant les pauses ?",
-      "Quel est l'argument le plus fort contre votre point de vue ?"
+      "Comment faire respecter cette interdiction ?"
     ]
   },
   {
@@ -1996,7 +1996,7 @@
     "follow_ups": [
       "Qui fait quoi chez vous ?",
       "Faut-il payer les enfants pour certaines tâches ?",
-      "Comment cela a-t-il changé avec le temps ?"
+      "Quelle tâche est la plus difficile à partager ?"
     ]
   },
   {
@@ -2015,7 +2015,7 @@
     "follow_ups": [
       "Y retourneriez-vous ?",
       "Quelle sortie conseilleriez-vous à un ami ?",
-      "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
+      "Qu’est-ce qui vous a le plus marqué dans cette sortie ?"
     ]
   },
   {
@@ -2034,7 +2034,7 @@
     "follow_ups": [
       "Le vendeur propose un échange. Acceptez-vous ?",
       "Comment rester poli quand on n'est pas content ?",
-      "Quelle est la première étape ?"
+      "Quelle solution attendez-vous du vendeur ?"
     ]
   },
   {
@@ -2053,7 +2053,7 @@
     "follow_ups": [
       "Qu'est-ce qui vous a le plus surpris ?",
       "Partiriez-vous une deuxième fois ?",
-      "Comment cela a-t-il changé avec le temps ?"
+      "Quel conseil donneriez-vous avant un séjour linguistique ?"
     ]
   },
   {
@@ -2072,7 +2072,7 @@
     "follow_ups": [
       "Combien d'heures dormez-vous ?",
       "Que changeriez-vous dans votre routine ?",
-      "Comment l'expliqueriez-vous à quelqu'un qui ne l'a jamais vu ?"
+      "Que faudrait-il changer dans les habitudes des adolescents ?"
     ]
   },
   {
@@ -2091,7 +2091,7 @@
     "follow_ups": [
       "Quelle mesure serait la plus facile à accepter ?",
       "Que faites-vous déjà pour réduire vos déchets ?",
-      "Quel détail compte le plus, et pourquoi ?"
+      "Quelle mesure serait la plus efficace ?"
     ]
   },
   {
@@ -2110,7 +2110,7 @@
     "follow_ups": [
       "Comment financer cette gratuité ?",
       "Quels problèmes cela pourrait-il créer ?",
-      "Comment cela a-t-il changé avec le temps ?"
+      "Quel avantage la gratuité apporterait-elle ?"
     ]
   },
   {
@@ -5545,9 +5545,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Pourquoi ce point est-il important pour vous ?",
-      "Comment cela a-t-il changé ces dernières années ?"
+      "Quel rôle la vie professionnelle joue-t-elle dans votre vie ?",
+      "Qu’est-ce qui a changé dans votre travail ?",
+      "Que faudrait-il améliorer dans la vie professionnelle ?"
     ]
   },
   {
@@ -5563,9 +5563,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Pourquoi ce point est-il important pour vous ?",
-      "Quel serait l'argument contraire ?"
+      "Quel souvenir gardez-vous de vos études supérieures ?",
+      "Qu’avez-vous appris pendant vos études ?",
+      "Que changeriez-vous dans vos études ?"
     ]
   },
   {
@@ -5581,9 +5581,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Pourquoi ce point est-il important pour vous ?",
-      "Qui est le plus concerné, et pourquoi ?"
+      "Que faites-vous pour rester en bonne santé ?",
+      "Quel exemple de santé quotidienne citez-vous ?",
+      "Que faudrait-il améliorer dans l’accès aux soins ?"
     ]
   },
   {
@@ -5599,9 +5599,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Pourquoi ce point est-il important pour vous ?",
-      "Que faudrait-il améliorer en priorité ?"
+      "Parle-t-on plus de l’alimentation qu’avant ?",
+      "Qu’est-ce qui a changé dans vos habitudes alimentaires ?",
+      "Quel conseil donneriez-vous pour mieux manger ?"
     ]
   },
   {
@@ -5617,9 +5617,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Pourquoi ce point est-il important pour vous ?",
-      "Avez-vous observé cela autour de vous ?"
+      "Quel conseil donneriez-vous à un débutant en sport ?",
+      "Quel sport conseilleriez-vous à un enfant ?",
+      "Comment garder la motivation pour le sport ?"
     ]
   },
   {
@@ -5635,9 +5635,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Pourquoi ce point est-il important pour vous ?",
-      "Comment réagiriez-vous à une opinion différente ?"
+      "Quel rôle les voyages jouent-ils dans votre vie ?",
+      "Quel voyage vous a le plus marqué ?",
+      "Que faudrait-il améliorer dans les voyages aujourd’hui ?"
     ]
   },
   {
@@ -5653,9 +5653,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Pourquoi ce point est-il important pour vous ?",
-      "Quelle conséquence cela peut-il avoir ?"
+      "Quelle expérience du tourisme racontez-vous ?",
+      "Qu’avez-vous appris sur le tourisme ?",
+      "Quel effet le tourisme a-t-il sur votre région ?"
     ]
   },
   {
@@ -5671,9 +5671,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Pourquoi ce point est-il important pour vous ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?"
+      "Quel problème environnemental vous préoccupe le plus ?",
+      "Quel exemple d’action environnementale citez-vous ?",
+      "Que faudrait-il faire en priorité ?"
     ]
   },
   {
@@ -5689,9 +5689,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Pourquoi ce point est-il important pour vous ?",
-      "Pouvez-vous préciser votre idée ?"
+      "Parle-t-on plus du recyclage qu’avant ?",
+      "Que recyclez-vous chez vous ?",
+      "Qu’est-ce qui rend le recyclage difficile ?"
     ]
   },
   {
@@ -5707,9 +5707,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Pourquoi ce point est-il important pour vous ?",
-      "Quel est le point le plus difficile à résoudre ?"
+      "Quel conseil donneriez-vous à quelqu’un qui découvre les transports en commun ?",
+      "Quel transport conseillez-vous dans votre ville ?",
+      "Que faudrait-il améliorer dans les transports ?"
     ]
   },
   {
@@ -5725,9 +5725,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quel serait l'argument contraire ?"
+      "Quel rôle la technologie joue-t-elle dans votre vie ?",
+      "Quel outil numérique utilisez-vous le plus ?",
+      "Que faudrait-il améliorer dans la technologie ?"
     ]
   },
   {
@@ -5743,9 +5743,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Qui est le plus concerné, et pourquoi ?"
+      "Quelle expérience des réseaux sociaux racontez-vous ?",
+      "Qu’avez-vous appris sur vous-même ?",
+      "Quel effet les réseaux sociaux ont-ils sur les jeunes ?"
     ]
   },
   {
@@ -5761,9 +5761,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Que faudrait-il améliorer en priorité ?"
+      "Que pensez-vous de la vie en ligne ?",
+      "Quel exemple de vie en ligne citez-vous ?",
+      "Que faudrait-il améliorer dans la vie en ligne ?"
     ]
   },
   {
@@ -5779,9 +5779,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Avez-vous observé cela autour de vous ?"
+      "Parle-t-on plus des médias qu’avant ?",
+      "Quel média utilisez-vous le plus ?",
+      "Comment repérez-vous une fausse information ?"
     ]
   },
   {
@@ -5797,9 +5797,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Comment réagiriez-vous à une opinion différente ?"
+      "Quel conseil donneriez-vous à quelqu’un qui découvre la culture ?",
+      "Quel événement culturel conseillez-vous ?",
+      "Comment rendre la culture plus accessible ?"
     ]
   },
   {
@@ -5815,9 +5815,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quelle conséquence cela peut-il avoir ?"
+      "Quel rôle la musique joue-t-elle dans votre vie ?",
+      "Quel style musical écoutez-vous le plus ?",
+      "Quel concert vous a marqué ?"
     ]
   },
   {
@@ -5833,9 +5833,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?"
+      "Quelle expérience du cinéma racontez-vous ?",
+      "Qu’avez-vous appris sur le cinéma ?",
+      "Quel film conseilleriez-vous ?"
     ]
   },
   {
@@ -5851,9 +5851,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Pouvez-vous préciser votre idée ?"
+      "Que pensez-vous de la lecture ?",
+      "Quel livre vous a marqué ?",
+      "Comment donner le goût de lire ?"
     ]
   },
   {
@@ -5869,9 +5869,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Comment cela a-t-il changé ces dernières années ?",
-      "Quel est le point le plus difficile à résoudre ?"
+      "Parle-t-on plus des loisirs qu’avant ?",
+      "Quel loisir choisissez-vous pour vous reposer ?",
+      "Quel loisir conseilleriez-vous à un adulte fatigué ?"
     ]
   },
   {
@@ -5887,9 +5887,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Quel serait l'argument contraire ?",
-      "Qui est le plus concerné, et pourquoi ?"
+      "Quel conseil donneriez-vous à quelqu’un qui découvre le bénévolat ?",
+      "Quel bénévolat conseillez-vous ?",
+      "Comment recruter plus de bénévoles ?"
     ]
   },
   {
@@ -5905,9 +5905,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Quel serait l'argument contraire ?",
-      "Que faudrait-il améliorer en priorité ?"
+      "Quel rôle la vie associative joue-t-elle dans votre vie ?",
+      "Quelle association connaissez-vous ?",
+      "Comment faire vivre une association locale ?"
     ]
   },
   {
@@ -5923,9 +5923,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Quel serait l'argument contraire ?",
-      "Avez-vous observé cela autour de vous ?"
+      "Quelle expérience de la famille racontez-vous ?",
+      "Qu’avez-vous appris dans votre famille ?",
+      "Comment mieux partager les tâches familiales ?"
     ]
   },
   {
@@ -5941,9 +5941,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Quel serait l'argument contraire ?",
-      "Comment réagiriez-vous à une opinion différente ?"
+      "Que pensez-vous des amis ?",
+      "Quel exemple d’amitié citez-vous ?",
+      "Comment garder ses amis avec le temps ?"
     ]
   },
   {
@@ -5959,9 +5959,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Quel serait l'argument contraire ?",
-      "Quelle conséquence cela peut-il avoir ?"
+      "Parle-t-on plus du logement qu’avant ?",
+      "Quel problème de logement connaissez-vous ?",
+      "Quel conseil donneriez-vous à un jeune qui cherche un logement ?"
     ]
   },
   {
@@ -5977,9 +5977,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Quel serait l'argument contraire ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?"
+      "Quel conseil donneriez-vous à quelqu’un qui découvre votre ville ?",
+      "Quel endroit de votre ville conseillez-vous ?",
+      "Comment rendre votre ville plus agréable ?"
     ]
   },
   {
@@ -5995,9 +5995,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Quel serait l'argument contraire ?",
-      "Pouvez-vous préciser votre idée ?"
+      "Quel rôle la campagne joue-t-elle dans votre vie ?",
+      "Quel souvenir de la campagne gardez-vous ?",
+      "Quels services manquent à la campagne ?"
     ]
   },
   {
@@ -6013,9 +6013,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Quel serait l'argument contraire ?",
-      "Quel est le point le plus difficile à résoudre ?"
+      "Quelle expérience de l’argent racontez-vous ?",
+      "Qu’avez-vous appris sur l’argent ?",
+      "Quel conseil donneriez-vous à un jeune sur l’argent ?"
     ]
   },
   {
@@ -6031,9 +6031,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Que faudrait-il améliorer en priorité ?"
+      "Que pensez-vous du travail ?",
+      "Quel exemple de travail citez-vous ?",
+      "Comment améliorer la vie au travail ?"
     ]
   },
   {
@@ -6049,9 +6049,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Avez-vous observé cela autour de vous ?"
+      "Parle-t-on plus du chômage qu’avant ?",
+      "Quelles sont les causes du chômage ?",
+      "Que faudrait-il faire pour aider les chômeurs ?"
     ]
   },
   {
@@ -6067,9 +6067,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Comment réagiriez-vous à une opinion différente ?"
+      "Quel conseil donneriez-vous à quelqu’un qui découvre la formation ?",
+      "Quelle formation conseillez-vous ?",
+      "Comment choisir une formation utile ?"
     ]
   },
   {
@@ -6085,9 +6085,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Quelle conséquence cela peut-il avoir ?"
+      "Quel rôle l’école joue-t-elle dans votre vie ?",
+      "Quel souvenir d’école gardez-vous ?",
+      "Que faudrait-il améliorer à l’école ?"
     ]
   },
   {
@@ -6103,9 +6103,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel exemple concret pouvez-vous donner ?",
-      "Qui est le plus concerné, et pourquoi ?",
-      "Que diriez-vous à une personne qui n'est pas d'accord ?"
+      "Quelle expérience des langues racontez-vous ?",
+      "Qu’avez-vous appris en apprenant une langue ?",
+      "Quel conseil donneriez-vous à un débutant en langue ?"
     ]
   },
   {
