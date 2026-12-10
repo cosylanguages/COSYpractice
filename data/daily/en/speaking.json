@@ -191,7 +191,7 @@
     "follow_ups": [
       "How do you usually practise speaking English?",
       "Which language do you like most?",
-      "Why is that important to you?"
+      "Which language do you use most often?"
     ],
     "activity": "interview"
   },
@@ -222,8 +222,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Who cooks it in your home?",
-      "Would you eat it every day?",
-      "What would you say next?"
+      "Who usually cooks it?",
+      "What do you drink with it?"
     ],
     "activity": "describe"
   },
@@ -393,7 +393,7 @@
     "follow_ups": [
       "How do you spell your name?",
       "What do you usually do at the weekend?",
-      "Why is that important to you?"
+      "What do you enjoy most about your work or studies?"
     ],
     "activity": "interview"
   },
@@ -410,7 +410,7 @@
     "follow_ups": [
       "Which of these things do you use every day?",
       "Is your room big or small?",
-      "Can you add one more detail?"
+      "Which thing in your room do you use every day?"
     ],
     "activity": "describe"
   },
@@ -427,7 +427,7 @@
     "follow_ups": [
       "Who are you closest to in your family?",
       "Do you have any brothers or sisters?",
-      "What would you say next?"
+      "Who do you look like in your family?"
     ],
     "activity": "describe"
   },
@@ -443,8 +443,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Do you cook breakfast yourself?",
-      "What is your favourite drink?",
-      "Why is that important to you?"
+      "What do you drink with breakfast?",
+      "Where do you eat breakfast?"
     ],
     "activity": "describe"
   },
@@ -461,7 +461,7 @@
     "follow_ups": [
       "Are you a morning person?",
       "What do you do before you sleep?",
-      "Can you add one more detail?"
+      "What do you do first in the morning?"
     ],
     "activity": "describe"
   },
@@ -478,7 +478,7 @@
     "follow_ups": [
       "Now ask for the bill politely.",
       "What do you say if you want water?",
-      "What would you do if it went wrong?"
+      "How would you ask for the bill?"
     ],
     "activity": "describe"
   },
@@ -495,7 +495,7 @@
     "follow_ups": [
       "What do you wear when it rains?",
       "Which season do you like best?",
-      "Why is that important to you?"
+      "What do you wear when it is cold?"
     ],
     "activity": "describe"
   },
@@ -512,7 +512,7 @@
     "follow_ups": [
       "How much is a coffee in your town?",
       "Do you think things are expensive now?",
-      "Can you add one more detail?"
+      "Which of the three things is cheapest?"
     ],
     "activity": "describe"
   },
@@ -1216,7 +1216,7 @@
     "follow_ups": [
       "How do the people feel at the end?",
       "What would you change in the story?",
-      "What would you say next?"
+      "What does the person see behind the door?"
     ],
     "activity": "narrate"
   },
@@ -1233,7 +1233,7 @@
     "follow_ups": [
       "Is there another way to group them?",
       "Which one do you use most?",
-      "Can you add one more detail?"
+      "Which of the four things is the strangest, and why?"
     ],
     "activity": "compare"
   },
@@ -1672,7 +1672,7 @@
     "follow_ups": [
       "Who is in the garden?",
       "What are they doing?",
-      "What is the weather like?"
+      "What are the people in the garden wearing?"
     ],
     "activity": "describe"
   },
@@ -1688,7 +1688,7 @@
     "follow_ups": [
       "Which animal do you like best?",
       "Do you have a pet at home?",
-      "Can you give one example?"
+      "What do the four things have in common?"
     ],
     "activity": "compare"
   },
@@ -1703,8 +1703,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Do you have your own room?",
-      "What can you see from your window?",
-      "Can you add one more detail?"
+      "Which room is your favourite, and why?",
+      "What would you change about your home?"
     ],
     "activity": "interview"
   },
@@ -1873,9 +1873,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "What do you wear in winter?",
+      "Which item of clothing is your favourite?",
       "Who chose these clothes?",
-      "What would you say next?"
+      "What do you wear at the weekend?"
     ]
   },
   {
@@ -2009,7 +2009,7 @@
     "follow_ups": [
       "What colour is the bed?",
       "Is there a window in the room?",
-      "What would you say next?"
+      "What is on your bedside table?"
     ],
     "activity": "describe"
   },
@@ -2025,7 +2025,7 @@
     "follow_ups": [
       "Which park do you like better?",
       "Is there a tree in your park?",
-      "Why is that important to you?"
+      "What is the same about the two parks?"
     ],
     "activity": "compare"
   },
@@ -2041,7 +2041,7 @@
     "follow_ups": [
       "Where do you meet your friend?",
       "What games do you play?",
-      "What do you say first?"
+      "How did you meet your best friend?"
     ],
     "activity": "describe"
   },
@@ -2346,9 +2346,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Is it easy to walk around?",
+      "What is the most useful shop near you?",
       "What do you do in your neighbourhood?",
-      "Would you like to move?"
+      "What would you add to your neighbourhood?"
     ]
   },
   {
@@ -2364,7 +2364,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Do you go alone or with other people?",
-      "How often do you go?",
+      "What do you usually drink there?",
       "What is the best time to go?"
     ]
   },
@@ -2381,8 +2381,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Is it cheap or expensive?",
-      "Who works there?",
-      "Would you recommend it?"
+      "What time does the shop open?",
+      "What is the best thing about the shop?"
     ]
   },
   {
@@ -2398,7 +2398,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Was the café busy?",
-      "What did you order?",
+      "How much does your order cost?",
       "Did you leave a tip?"
     ]
   },
@@ -2432,7 +2432,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Is the station far?",
-      "How will you go there?",
+      "What do you say if you do not understand the directions?",
       "What will you do if you get lost again?"
     ]
   },
@@ -2482,7 +2482,7 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Is it free?",
+      "How much time do you spend on the app each day?",
       "Who told you about it?",
       "What app would you like to have?"
     ]
@@ -2517,7 +2517,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Which day do you prefer?",
-      "What will you do if it rains?",
+      "What do you need to buy for the weekend?",
       "What do you usually do on Sunday evening?"
     ]
   },
@@ -2533,8 +2533,8 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "How much will it cost?",
-      "What time will you start?",
+      "Where would you like to go?",
+      "Who would you like to meet?",
       "What will you do after that?"
     ]
   },
@@ -2584,9 +2584,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Is it easy to make?",
+      "What do you need to buy for it?",
       "Where can you buy it?",
-      "Would you eat it every day?"
+      "Do you eat it at home or in a restaurant?"
     ]
   },
   {
@@ -2601,8 +2601,8 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Who did you go with?",
-      "Was it expensive?",
+      "What was the name of the restaurant?",
+      "What did you drink with the meal?",
       "What did you drink?"
     ]
   },
@@ -2618,7 +2618,7 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Is it busy?",
+      "What time does the market open?",
       "What is the best thing to buy there?",
       "Do you prefer a market or a supermarket?"
     ]
@@ -2705,7 +2705,7 @@
     "follow_ups": [
       "Why did you buy it?",
       "Do you use it often?",
-      "Would you buy it again?"
+      "Is it still in good condition?"
     ]
   },
   {
@@ -2720,7 +2720,7 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Do you have the receipt?",
+      "What size do you need?",
       "What will you say if they say no?",
       "How do you feel about returning things?"
     ]
@@ -2772,7 +2772,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "When did you order it?",
-      "What did you order?",
+      "When did you place the order?",
       "What solution would you like?"
     ]
   },
@@ -2823,7 +2823,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Is it clean and safe?",
-      "Who do you go with?",
+      "What is the best time to go there?",
       "What could make the park better?"
     ]
   },
@@ -2856,9 +2856,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "How often do you go?",
+      "What equipment do you use there?",
       "What sport do you enjoy?",
-      "Is it expensive?"
+      "What do you like most about it?"
     ]
   },
   {
@@ -2873,7 +2873,7 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Who did you go with?",
+      "What is the museum's name?",
       "Was it busy?",
       "What museum would you like to visit?"
     ]
@@ -2891,7 +2891,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "When does it happen?",
-      "Is it free?",
+      "When does the event happen?",
       "Would you like to help organise it?"
     ]
   },
@@ -2907,9 +2907,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "When did you meet them?",
-      "Do you help each other?",
-      "What makes a good neighbour?"
+      "What is your neighbour's name?",
+      "What do you talk about with them?",
+      "What do they do for a living?"
     ]
   },
   {
@@ -2924,8 +2924,8 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "How often do you see them?",
-      "What do you have in common?",
+      "What do they do at work or study?",
+      "What do they like doing?",
       "What did you learn from them?"
     ]
   },
@@ -2992,7 +2992,7 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Who will you go with?",
+      "What time will you leave?",
       "When will you go?",
       "What will you take?"
     ]
@@ -3043,7 +3043,7 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "How do they get there?",
+      "What can a visitor do nearby?",
       "When is the best time to visit?",
       "What should they take with them?"
     ]
@@ -3061,7 +3061,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "What is the best part of your job or studies?",
-      "What is difficult?",
+      "What time do they finish work or study?",
       "What would you like to change?"
     ]
   },
@@ -3077,7 +3077,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Where did you meet?",
-      "What do you talk about?",
+      "Where do you usually meet?",
       "What makes a good friend?"
     ],
     "activity": "interview"
@@ -3127,7 +3127,7 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "How will you go there?",
+      "What do you say first to ask for directions?",
       "Is it near?",
       "What will you do if you miss the bus?"
     ],
@@ -3178,9 +3178,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "What did you order?",
+      "What is your favourite meal there?",
       "Was the food good?",
-      "How much was it?"
+      "Who did you eat with?"
     ],
     "activity": "role-play"
   },
@@ -3230,8 +3230,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Did you stay at home?",
-      "What did you eat?",
-      "What will you do next weekend?"
+      "How did you travel there?",
+      "What was the best part of the weekend?"
     ],
     "activity": "interview"
   },
@@ -3246,9 +3246,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Who did you go with?",
+      "How long was the holiday?",
       "Was the weather good?",
-      "Would you go again?"
+      "What was the weather like?"
     ],
     "activity": "interview"
   },
@@ -3280,8 +3280,8 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "How often do you go?",
-      "Who do you go with?",
+      "What is the place called?",
+      "When do you usually go?",
       "What is near it?"
     ],
     "activity": "interview"
@@ -3314,9 +3314,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "What time do you get up?",
+      "What do you drink in the morning?",
       "Do you have coffee or tea?",
-      "Are you busy in the morning?"
+      "What do you take with you when you leave?"
     ],
     "activity": "interview"
   },
@@ -3333,7 +3333,7 @@
     "follow_ups": [
       "Do you cook in the evening?",
       "Do you go out?",
-      "What do you do before bed?"
+      "What time do you have dinner?"
     ],
     "activity": "interview"
   },
@@ -3416,9 +3416,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "What will you eat?",
-      "What time will you start?",
-      "What will you do if it rains?"
+      "Where will you go first?",
+      "Who will you spend the most time with?",
+      "What will you do on Sunday?"
     ],
     "activity": "interview"
   },
@@ -3433,7 +3433,7 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "What do you wear in winter?",
+      "What do you wear to work or school?",
       "Do you wear a uniform?",
       "Where do you buy your clothes?"
     ],
@@ -3450,9 +3450,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Is it big or small?",
-      "What do you buy there?",
-      "Is it expensive?"
+      "What is the shop's name?",
+      "What time does it open?",
+      "Who do you usually see there?"
     ],
     "activity": "interview"
   },
@@ -3467,9 +3467,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Is it big or small?",
+      "What is your town's name?",
       "What can visitors do there?",
-      "Would you like to live somewhere else?"
+      "What is the best thing about your town?"
     ],
     "activity": "role-play"
   },
@@ -3518,9 +3518,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "How often do you see them?",
-      "What do they like?",
-      "What do you talk about?"
+      "What is their name?",
+      "Where do they live?",
+      "What do you do together at the weekend?"
     ],
     "activity": "interview"
   },
@@ -3537,7 +3537,7 @@
     "follow_ups": [
       "Who do you watch it with?",
       "What is it about?",
-      "Would you recommend it?"
+      "Where do you watch it?"
     ],
     "activity": "describe"
   },
@@ -3552,9 +3552,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "How do you travel there?",
+      "What time do you start?",
       "Who do you work or study with?",
-      "What is difficult?"
+      "What do you do at lunchtime?"
     ],
     "activity": "interview"
   },
@@ -3570,8 +3570,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Who cooks it?",
-      "Is it easy to make?",
-      "What food do visitors like?"
+      "Who cooks it in your family?",
+      "What food do you eat at celebrations?"
     ],
     "activity": "interview"
   },

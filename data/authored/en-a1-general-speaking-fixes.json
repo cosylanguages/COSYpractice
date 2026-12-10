@@ -1,0 +1,292 @@
+{
+  "en:speaking:c1": [
+    "How do you usually practise speaking English?",
+    "Which language do you like most?",
+    "Which language do you use most often?"
+  ],
+  "en:speaking:c3": [
+    "Who cooks it in your home?",
+    "Who usually cooks it?",
+    "What do you drink with it?"
+  ],
+  "en:speaking:c13": [
+    "How do you spell your name?",
+    "What do you usually do at the weekend?",
+    "What do you enjoy most about your work or studies?"
+  ],
+  "en:speaking:c14": [
+    "Which of these things do you use every day?",
+    "Is your room big or small?",
+    "Which thing in your room do you use every day?"
+  ],
+  "en:speaking:c15": [
+    "Who are you closest to in your family?",
+    "Do you have any brothers or sisters?",
+    "Who do you look like in your family?"
+  ],
+  "en:speaking:c16": [
+    "Do you cook breakfast yourself?",
+    "What do you drink with breakfast?",
+    "Where do you eat breakfast?"
+  ],
+  "en:speaking:c17": [
+    "Are you a morning person?",
+    "What do you do before you sleep?",
+    "What do you do first in the morning?"
+  ],
+  "en:speaking:c18": [
+    "Now ask for the bill politely.",
+    "What do you say if you want water?",
+    "How would you ask for the bill?"
+  ],
+  "en:speaking:c19": [
+    "What do you wear when it rains?",
+    "Which season do you like best?",
+    "What do you wear when it is cold?"
+  ],
+  "en:speaking:c20": [
+    "How much is a coffee in your town?",
+    "Do you think things are expensive now?",
+    "Which of the three things is cheapest?"
+  ],
+  "en:speaking:c46": [
+    "How do the people feel at the end?",
+    "What would you change in the story?",
+    "What does the person see behind the door?"
+  ],
+  "en:speaking:c47": [
+    "Is there another way to group them?",
+    "Which one do you use most?",
+    "Which of the four things is the strangest, and why?"
+  ],
+  "en:speaking:c63": [
+    "Who is in the garden?",
+    "What are they doing?",
+    "What are the people in the garden wearing?"
+  ],
+  "en:speaking:c64": [
+    "Which animal do you like best?",
+    "Do you have a pet at home?",
+    "What do the four things have in common?"
+  ],
+  "en:speaking:c65": [
+    "Do you have your own room?",
+    "Which room is your favourite, and why?",
+    "What would you change about your home?"
+  ],
+  "en:speaking:gx5": [
+    "Which item of clothing is your favourite?",
+    "Who chose these clothes?",
+    "What do you wear at the weekend?"
+  ],
+  "en:speaking:c75": [
+    "What colour is the bed?",
+    "Is there a window in the room?",
+    "What is on your bedside table?"
+  ],
+  "en:speaking:c76": [
+    "Which park do you like better?",
+    "Is there a tree in your park?",
+    "What is the same about the two parks?"
+  ],
+  "en:speaking:c77": [
+    "Where do you meet your friend?",
+    "What games do you play?",
+    "How did you meet your best friend?"
+  ],
+  "en:speaking:gx15": [
+    "What is the most useful shop near you?",
+    "What do you do in your neighbourhood?",
+    "What would you add to your neighbourhood?"
+  ],
+  "en:speaking:gx16": [
+    "Do you go alone or with other people?",
+    "What do you usually drink there?",
+    "What is the best time to go?"
+  ],
+  "en:speaking:gx17": [
+    "Is it cheap or expensive?",
+    "What time does the shop open?",
+    "What is the best thing about the shop?"
+  ],
+  "en:speaking:gx18": [
+    "Was the café busy?",
+    "How much does your order cost?",
+    "Did you leave a tip?"
+  ],
+  "en:speaking:gx20": [
+    "Is the station far?",
+    "What do you say if you do not understand the directions?",
+    "What will you do if you get lost again?"
+  ],
+  "en:speaking:gx23": [
+    "How much time do you spend on the app each day?",
+    "Who told you about it?",
+    "What app would you like to have?"
+  ],
+  "en:speaking:gx25": [
+    "Which day do you prefer?",
+    "What do you need to buy for the weekend?",
+    "What do you usually do on Sunday evening?"
+  ],
+  "en:speaking:gx26": [
+    "Where would you like to go?",
+    "Who would you like to meet?",
+    "What will you do after that?"
+  ],
+  "en:speaking:gx29": [
+    "What do you need to buy for it?",
+    "Where can you buy it?",
+    "Do you eat it at home or in a restaurant?"
+  ],
+  "en:speaking:gx30": [
+    "What was the name of the restaurant?",
+    "What did you drink with the meal?",
+    "What did you drink?"
+  ],
+  "en:speaking:gx31": [
+    "What time does the market open?",
+    "What is the best thing to buy there?",
+    "Do you prefer a market or a supermarket?"
+  ],
+  "en:speaking:gx36": [
+    "Why did you buy it?",
+    "Do you use it often?",
+    "Is it still in good condition?"
+  ],
+  "en:speaking:gx37": [
+    "What size do you need?",
+    "What will you say if they say no?",
+    "How do you feel about returning things?"
+  ],
+  "en:speaking:gx40": [
+    "When did you order it?",
+    "When did you place the order?",
+    "What solution would you like?"
+  ],
+  "en:speaking:gx43": [
+    "Is it clean and safe?",
+    "What is the best time to go there?",
+    "What could make the park better?"
+  ],
+  "en:speaking:gx45": [
+    "What equipment do you use there?",
+    "What sport do you enjoy?",
+    "What do you like most about it?"
+  ],
+  "en:speaking:gx46": [
+    "What is the museum's name?",
+    "Was it busy?",
+    "What museum would you like to visit?"
+  ],
+  "en:speaking:gx47": [
+    "When does it happen?",
+    "When does the event happen?",
+    "Would you like to help organise it?"
+  ],
+  "en:speaking:gx48": [
+    "What is your neighbour's name?",
+    "What do you talk about with them?",
+    "What do they do for a living?"
+  ],
+  "en:speaking:gx49": [
+    "What do they do at work or study?",
+    "What do they like doing?",
+    "What did you learn from them?"
+  ],
+  "en:speaking:gx53": [
+    "What time will you leave?",
+    "When will you go?",
+    "What will you take?"
+  ],
+  "en:speaking:gx56": [
+    "What can a visitor do nearby?",
+    "When is the best time to visit?",
+    "What should they take with them?"
+  ],
+  "en:speaking:gx57": [
+    "What is the best part of your job or studies?",
+    "What time do they finish work or study?",
+    "What would you like to change?"
+  ],
+  "en:speaking:c87": [
+    "Where did you meet?",
+    "Where do you usually meet?",
+    "What makes a good friend?"
+  ],
+  "en:speaking:c90": [
+    "What do you say first to ask for directions?",
+    "Is it near?",
+    "What will you do if you miss the bus?"
+  ],
+  "en:speaking:c93": [
+    "What is your favourite meal there?",
+    "Was the food good?",
+    "Who did you eat with?"
+  ],
+  "en:speaking:c96": [
+    "Did you stay at home?",
+    "How did you travel there?",
+    "What was the best part of the weekend?"
+  ],
+  "en:speaking:c97": [
+    "How long was the holiday?",
+    "Was the weather good?",
+    "What was the weather like?"
+  ],
+  "en:speaking:c99": [
+    "What is the place called?",
+    "When do you usually go?",
+    "What is near it?"
+  ],
+  "en:speaking:c101": [
+    "What do you drink in the morning?",
+    "Do you have coffee or tea?",
+    "What do you take with you when you leave?"
+  ],
+  "en:speaking:c102": [
+    "Do you cook in the evening?",
+    "Do you go out?",
+    "What time do you have dinner?"
+  ],
+  "en:speaking:c107": [
+    "Where will you go first?",
+    "Who will you spend the most time with?",
+    "What will you do on Sunday?"
+  ],
+  "en:speaking:c108": [
+    "What do you wear to work or school?",
+    "Do you wear a uniform?",
+    "Where do you buy your clothes?"
+  ],
+  "en:speaking:c109": [
+    "What is the shop's name?",
+    "What time does it open?",
+    "Who do you usually see there?"
+  ],
+  "en:speaking:c110": [
+    "What is your town's name?",
+    "What can visitors do there?",
+    "What is the best thing about your town?"
+  ],
+  "en:speaking:c113": [
+    "What is their name?",
+    "Where do they live?",
+    "What do you do together at the weekend?"
+  ],
+  "en:speaking:c114": [
+    "Who do you watch it with?",
+    "What is it about?",
+    "Where do you watch it?"
+  ],
+  "en:speaking:c115": [
+    "What time do you start?",
+    "Who do you work or study with?",
+    "What do you do at lunchtime?"
+  ],
+  "en:speaking:c116": [
+    "Who cooks it?",
+    "Who cooks it in your family?",
+    "What food do you eat at celebrations?"
+  ]
+}
