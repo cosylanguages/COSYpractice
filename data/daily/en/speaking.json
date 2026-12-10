@@ -1788,9 +1788,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which idea costs the most?",
-      "Who should pay for it?",
-      "What could go wrong, and how would you prepare?"
+      "Which of the three ideas would young people notice first, and why?",
+      "What would the town have to give up to pay for your preferred idea?",
+      "How would you persuade older residents to support it?"
     ]
   },
   {
@@ -1805,9 +1805,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What else could a library offer?",
-      "Who uses libraries most in your country?",
-      "What is the strongest argument against your view?"
+      "Which library services could not be replaced by a website, and why?",
+      "How might libraries change in the next twenty years to stay relevant?",
+      "What would you say to someone who says libraries are only for older people?"
     ]
   },
   {
@@ -2159,9 +2159,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which trades would be most useful?",
-      "Would this leave less time for other subjects?",
-      "What evidence supports your opinion?"
+      "Which practical trade would help students most, and what would they learn from it?",
+      "How could schools fit a trade course without reducing academic subjects?",
+      "What evidence would show that the change had worked?"
     ]
   },
   {
@@ -2176,9 +2176,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Should towns do more to protect their shops?",
-      "Do you shop online more than you used to?",
-      "What is the strongest argument against your view?"
+      "Which kinds of shops are most at risk from online shopping, and why?",
+      "What could town centres offer that websites cannot?",
+      "How has your own shopping changed in the last five years?"
     ]
   },
   {
@@ -4919,9 +4919,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about artificial intelligence and work should come first?",
-      "What example could you add about artificial intelligence and work?",
-      "What would a listener ask about artificial intelligence and work?"
+      "Which jobs are most likely to change because of AI, and which are safest?",
+      "What new skills will workers need if AI takes over routine tasks?",
+      "How should companies help staff adapt without losing trust?"
     ]
   },
   {
@@ -4937,9 +4937,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about a difficult decision should come first?",
-      "What example could you add about a difficult decision?",
-      "What would a listener ask about a difficult decision?"
+      "What made that decision difficult at the time?",
+      "Who did you talk to before deciding, and what did they say?",
+      "What would you do differently if you faced the same choice now?"
     ]
   },
   {
@@ -4955,9 +4955,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about free public transport should come first?",
-      "What example could you add about free public transport?",
-      "What would a listener ask about free public transport?"
+      "Who would benefit most from free public transport, and who would pay for it?",
+      "What problems could appear if a city made all buses and trains free?",
+      "How could a city test the idea before changing the whole system?"
     ]
   },
   {
@@ -4973,9 +4973,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which point about city and countryside living should come first?",
-      "What example could you add about city and countryside living?",
-      "What would a listener ask about city and countryside living?"
+      "Which daily routines would be easier in the city centre, and which would be easier in the countryside?",
+      "What would you miss most if you moved to the other place?",
+      "How might your choice change as you get older?"
     ]
   },
   {
@@ -5009,9 +5009,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which point about a cultural event you attended should come first?",
-      "What example could you add about a cultural event you attended?",
-      "What would a listener ask about a cultural event you attended?"
+      "What surprised you most about the event?",
+      "How did the event help you understand the culture better?",
+      "Would you recommend it to someone from a different background, and why?"
     ]
   },
   {
@@ -5027,9 +5027,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about volunteering in the community should come first?",
-      "What example could you add about volunteering in the community?",
-      "What would a listener ask about volunteering in the community?"
+      "What motivates people to volunteer instead of being paid?",
+      "How could schools encourage more young people to volunteer?",
+      "What can volunteers learn that paid workers sometimes cannot?"
     ]
   },
   {
@@ -5045,9 +5045,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Which point about a four-day working week should come first?",
-      "What example could you add about a four-day working week?",
-      "What would a listener ask about a four-day working week?"
+      "Which advantage of a four-day week would matter most to employees?",
+      "What risk would a company need to manage before trying it?",
+      "Would you prefer a four-day week with longer hours, or five shorter days?"
     ]
   },
   {
@@ -5063,9 +5063,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about a book or film that changed your view should come first?",
-      "What example could you add about a book or film that changed your view?",
-      "What would a listener ask about a book or film that changed your view?"
+      "What exactly did the book or film make you question?",
+      "How did it change the way you behaved afterwards?",
+      "Would you recommend it to someone who holds your old view, and why?"
     ]
   },
   {
@@ -5081,9 +5081,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about tourism and local communities should come first?",
-      "What example could you add about tourism and local communities?",
-      "What would a listener ask about tourism and local communities?"
+      "Which kinds of tourism help a community most, and which cause the most damage?",
+      "How can visitors show respect for local customs?",
+      "What should a town do when tourism grows too quickly?"
     ]
   },
   {
@@ -6576,9 +6576,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How has this changed over time?",
-      "What is a common misunderstanding about that?",
-      "Which part matters most to you, and why?"
+      "Which technology has changed your relationships most, and in what way?",
+      "When does online contact feel less real than meeting in person?",
+      "How could people use technology to strengthen local friendships?"
     ]
   },
   {
@@ -6593,9 +6593,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence supports your opinion?",
-      "Which part matters most to you, and why?",
-      "What made you choose that example?"
+      "Who should pay for university if students do not, and why?",
+      "What would change if university were free for everyone?",
+      "Which courses should receive public money first?"
     ]
   },
   {
@@ -6610,9 +6610,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the first step?",
-      "What made you choose that example?",
-      "How does that compare with your own experience?"
+      "What was the moment you realised your plans had to change?",
+      "How did you explain the change to the people affected?",
+      "What did that experience teach you about making plans?"
     ]
   },
   {
@@ -6644,9 +6644,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How has this changed over time?",
-      "What would you say to someone who disagrees?",
-      "Why do you think that is the case?"
+      "Which jobs are unsuitable for working from home, and why?",
+      "How can a team stay close when people work in different places?",
+      "What would you ask an employer before accepting a remote role?"
     ]
   },
   {
@@ -6661,9 +6661,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "Why do you think that is the case?",
-      "What could be done to improve that?"
+      "What is the space used for now, and by whom?",
+      "Which change would make the biggest difference to the people who use it?",
+      "How could the town pay for the improvement without closing the space?"
     ]
   },
   {
@@ -6678,9 +6678,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "What could be done to improve that?",
-      "How might that change in the future?"
+      "Which local problems does tourism make worse, and which does it solve?",
+      "How can a community benefit from tourism without losing its identity?",
+      "Should visitors pay a local tax, and what should it fund?"
     ]
   },
   {
@@ -6695,9 +6695,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How has this changed over time?",
-      "How might that change in the future?",
-      "What is the most important point you have made?"
+      "Which social media platform shapes opinions most in your country, and why?",
+      "How can young people tell reliable information from misleading posts?",
+      "What should schools teach about social media?"
     ]
   },
   {
@@ -6712,9 +6712,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "What is the most important point you have made?",
-      "Can you give a specific example?"
+      "What argument finally changed the other person's mind?",
+      "How did you decide when to compromise?",
+      "What would you do differently in a similar situation now?"
     ]
   },
   {
@@ -6729,9 +6729,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "Can you give a specific example?",
-      "What would you say to someone who has not tried it?"
+      "Which group of people would benefit most from spending on public transport?",
+      "What would happen to traffic if the city built more roads instead?",
+      "How could the government balance the needs of drivers and non-drivers?"
     ]
   },
   {
@@ -6746,9 +6746,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the first step?",
-      "What would you say to someone who has not tried it?",
-      "How does that affect people around you?"
+      "Which part of language learning is easier in a classroom, and which is easier abroad?",
+      "How could a learner create an immersive experience without moving abroad?",
+      "What would you say to someone who cannot afford to study abroad?"
     ]
   },
   {
@@ -6763,9 +6763,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "How does that affect people around you?",
-      "What is a common misunderstanding about that?"
+      "Which abilities are difficult to measure in an exam, and why?",
+      "How could teachers assess progress without relying only on tests?",
+      "What would make an exam fairer for students who feel anxious?"
     ]
   },
   {
@@ -6780,9 +6780,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence supports your opinion?",
-      "What made you choose that example?",
-      "What would you say to someone who disagrees?"
+      "Which character or scene made the strongest impression on you?",
+      "How did your view change after discussing it with someone else?",
+      "What other book or film would you recommend to someone with the same question?"
     ]
   },
   {
@@ -6797,9 +6797,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "How does that compare with your own experience?",
-      "Why do you think that is the case?"
+      "Which everyday task has AI already changed for you or people you know?",
+      "What risk of AI worries you most, and why?",
+      "How should people be told when AI is making a decision about them?"
     ]
   },
   {
@@ -6814,9 +6814,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence supports your opinion?",
-      "What would you say to someone who disagrees?",
-      "What could be done to improve that?"
+      "Which environmental cost of a product is hardest for customers to see?",
+      "How could companies be made responsible for the waste they create?",
+      "Should governments or customers have more power to change company behaviour?"
     ]
   },
   {
@@ -6831,9 +6831,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How might this affect different groups?",
-      "Why do you think that is the case?",
-      "How might that change in the future?"
+      "Which part of the tradition has stayed the same, and which has changed?",
+      "Who has benefited most from the change?",
+      "What would you want to keep for the next generation?"
     ]
   },
   {
@@ -6848,9 +6848,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How has this changed over time?",
-      "What could be done to improve that?",
-      "What is the most important point you have made?"
+      "What would young people gain from compulsory volunteering?",
+      "Why might some young people resist it?",
+      "How could a school make volunteering feel useful rather than forced?"
     ]
   },
   {
@@ -6865,9 +6865,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "How might that change in the future?",
-      "Can you give a specific example?"
+      "Which details of a public figure's private life are relevant to the public, and which are not?",
+      "How does reporting private lives affect the people around them?",
+      "What rule would you give newspapers about privacy?"
     ]
   },
   {
@@ -6882,9 +6882,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the first step?",
-      "What is the most important point you have made?",
-      "What would you say to someone who has not tried it?"
+      "Why will that skill be more important than it is today?",
+      "How could someone start learning that skill now?",
+      "Which jobs would be most affected if people lacked that skill?"
     ]
   },
   {
@@ -6899,9 +6899,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "Can you give a specific example?",
-      "How does that affect people around you?"
+      "Who would find a car limit hardest, and what support would they need?",
+      "What would improve public transport enough to make the limit work?",
+      "How could the city measure whether the limit had succeeded?"
     ]
   },
   {
@@ -6916,9 +6916,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the first step?",
-      "What would you say to someone who has not tried it?",
-      "What is a common misunderstanding about that?"
+      "Which subject works well online, and which needs a classroom?",
+      "How can online students stay motivated without a teacher nearby?",
+      "What would you check before joining an online course?"
     ]
   },
   {
@@ -6933,9 +6933,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How has this changed over time?",
-      "How does that affect people around you?",
-      "Which part matters most to you, and why?"
+      "What are the main costs of renting that buyers do not have?",
+      "How does the choice depend on a person's age or job?",
+      "What advice would you give someone deciding for the first time?"
     ]
   },
   {
@@ -6950,9 +6950,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "What is a common misunderstanding about that?",
-      "What made you choose that example?"
+      "What did each person contribute to the solution?",
+      "What would have happened if one person had not been there?",
+      "How could a team prevent one person from doing all the work?"
     ]
   },
   {
@@ -6967,9 +6967,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What could go wrong, and how would you prepare?",
-      "Which part matters most to you, and why?",
-      "How does that compare with your own experience?"
+      "What is one thing money cannot make easier in daily life?",
+      "How does your answer change for people with very different incomes?",
+      "What would you spend extra money on if you had it tomorrow?"
     ]
   },
   {
