@@ -139,7 +139,7 @@
     "follow_ups": [
       "Ascolti musica mentre lavori?",
       "Quale forma d'arte ti emoziona di più?",
-      "Quale prova sostiene la tua opinione?"
+      "Quale prova concreta sostiene la tua opinione sulla musica?"
     ]
   },
   {
@@ -488,7 +488,7 @@
     "follow_ups": [
       "È stata difficile all'inizio?",
       "La consiglieresti a una persona della tua età?",
-      "Quale prova sostiene la tua opinione?"
+      "Quale prova concreta sostiene la tua opinione sulla competenza?"
     ]
   },
   {
@@ -542,7 +542,7 @@
     "follow_ups": [
       "Chi potrebbe opporsi e perché?",
       "Cosa ha già provato la tua città?",
-      "Come è cambiato nel tempo?"
+      "Come è cambiato il traffico negli ultimi anni?"
     ]
   },
   {
@@ -578,7 +578,7 @@
     "follow_ups": [
       "Cosa sceglieresti con un budget limitato?",
       "Qual è il vantaggio principale di ciascun metodo?",
-      "Quale dettaglio conta di più, e perché?"
+      "Quale dettaglio conta di più nel confronto tra i due metodi?"
     ]
   },
   {
@@ -596,7 +596,7 @@
     "follow_ups": [
       "Va bene per tutte le professioni?",
       "Cosa perdono i datori di lavoro?",
-      "Come è cambiato nel tempo?"
+      "Come è cambiato il lavoro a distanza nel tempo?"
     ]
   },
   {
@@ -1032,7 +1032,7 @@
     "follow_ups": [
       "Accetteresti un cambio di camera?",
       "Come chiederesti un rimborso?",
-      "Qual è il primo passo?"
+      "Qual è il primo passo con il receptionist?"
     ]
   },
   {
@@ -1050,7 +1050,7 @@
     "follow_ups": [
       "Quali alternative proponi?",
       "Chi verrebbe penalizzato?",
-      "Come lo spiegheresti a chi non l'ha mai visto?"
+      "Come spiegheresti il divieto a chi non vive in centro?"
     ]
   },
   {
@@ -1337,7 +1337,7 @@
     "follow_ups": [
       "Qual è l'età migliore per iniziare?",
       "Come può aiutare la scuola?",
-      "Come potrebbe influire su gruppi diversi?"
+      "Come potrebbe influire su bambini e famiglie?"
     ]
   },
   {
@@ -1371,7 +1371,7 @@
     "follow_ups": [
       "Quali lavori non possono farlo?",
       "Come si mantiene il contatto con il gruppo?",
-      "Come è cambiato nel tempo?"
+      "Come è cambiato il lavoro da remoto nel tempo?"
     ]
   },
   {
@@ -1725,7 +1725,7 @@
     "follow_ups": [
       "Quali mestieri sarebbero più utili?",
       "Rimandrebbe meno tempo alle altre materie?",
-      "Qual è l'argomento più forte contro la tua opinione?"
+      "Qual è l’argomento più forte contro l’apprendimento dei mestieri?"
     ]
   },
   {
@@ -1742,7 +1742,7 @@
     "follow_ups": [
       "Le città dovrebbero proteggere i negozi?",
       "Compri online più di prima?",
-      "Quale prova sostiene la tua opinione?"
+      "Quale prova concreta sostiene la tua opinione sugli acquisti online?"
     ]
   },
   {
@@ -4382,9 +4382,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Perché questo punto è importante per te?",
-      "Come è cambiato negli ultimi anni?"
+      "Che ruolo ha nella tua vita parlare della vita professionale?",
+      "Perché è importante per te parlando della vita professionale?",
+      "Come è cambiato il tuo rapporto con la vita professionale?"
     ]
   },
   {
@@ -4400,9 +4400,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Perché questo punto è importante per te?",
-      "Qual è l'argomento contrario?"
+      "Cosa hai imparato dalla tua esperienza con gli studi universitari?",
+      "Quale episodio ricordi meglio parlando degli studi universitari?",
+      "Come useresti questa esperienza parlando degli studi universitari?"
     ]
   },
   {
@@ -4418,9 +4418,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Perché questo punto è importante per te?",
-      "Chi è più coinvolto, e perché?"
+      "Quale esempio fai parlando della salute quotidiana?",
+      "Perché questo esempio sostiene la tua opinione parlando della salute quotidiana?",
+      "Quale obiezione consideri parlando della salute quotidiana?"
     ]
   },
   {
@@ -4436,9 +4436,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Perché questo punto è importante per te?",
-      "Che cosa andrebbe migliorato per primo?"
+      "Perché se ne parla più di prima parlando dell’alimentazione?",
+      "Quale effetto positivo vedi parlando dell’alimentazione?",
+      "Quale rischio vedi parlando dell’alimentazione?"
     ]
   },
   {
@@ -4454,9 +4454,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Perché questo punto è importante per te?",
-      "Hai osservato questo intorno a te?"
+      "Quale primo consiglio daresti parlando dello sport e la salute?",
+      "Quale errore evitare parlando dello sport e la salute?",
+      "Come capiresti che il consiglio funziona parlando dello sport e la salute?"
     ]
   },
   {
@@ -4472,9 +4472,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Perché questo punto è importante per te?",
-      "Come reagiresti a un'opinione diversa?"
+      "Che ruolo ha nella tua vita parlare dei viaggi?",
+      "Perché è importante per te parlando dei viaggi?",
+      "Come è cambiato il tuo rapporto con i viaggi?"
     ]
   },
   {
@@ -4490,9 +4490,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Perché questo punto è importante per te?",
-      "Quali conseguenze può avere?"
+      "Cosa hai imparato dalla tua esperienza con il turismo?",
+      "Quale episodio ricordi meglio parlando del turismo?",
+      "Come useresti questa esperienza parlando del turismo?"
     ]
   },
   {
@@ -4508,9 +4508,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Perché questo punto è importante per te?",
-      "Che cosa diresti a chi non è d'accordo?"
+      "Quale esempio fai parlando dell’ambiente?",
+      "Perché questo esempio sostiene la tua opinione parlando dell’ambiente?",
+      "Quale obiezione consideri parlando dell’ambiente?"
     ]
   },
   {
@@ -4526,9 +4526,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Perché questo punto è importante per te?",
-      "Puoi precisare la tua idea?"
+      "Perché se ne parla più di prima parlando della raccolta differenziata?",
+      "Quale effetto positivo vedi parlando della raccolta differenziata?",
+      "Quale rischio vedi parlando della raccolta differenziata?"
     ]
   },
   {
@@ -4544,9 +4544,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Perché questo punto è importante per te?",
-      "Qual è il punto più difficile da risolvere?"
+      "Quale primo consiglio daresti parlando dei trasporti?",
+      "Quale errore evitare parlando dei trasporti?",
+      "Come capiresti che il consiglio funziona parlando dei trasporti?"
     ]
   },
   {
@@ -4562,9 +4562,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Come è cambiato negli ultimi anni?",
-      "Qual è l'argomento contrario?"
+      "Che ruolo ha nella tua vita parlare della tecnologia?",
+      "Perché è importante per te parlando della tecnologia?",
+      "Come è cambiato il tuo rapporto con la tecnologia?"
     ]
   },
   {
@@ -4580,9 +4580,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Come è cambiato negli ultimi anni?",
-      "Chi è più coinvolto, e perché?"
+      "Cosa hai imparato dalla tua esperienza con i social network?",
+      "Quale episodio ricordi meglio parlando dei social network?",
+      "Come useresti questa esperienza parlando dei social network?"
     ]
   },
   {
@@ -4598,9 +4598,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Come è cambiato negli ultimi anni?",
-      "Che cosa andrebbe migliorato per primo?"
+      "Quale esempio fai parlando della vita online?",
+      "Perché questo esempio sostiene la tua opinione parlando della vita online?",
+      "Quale obiezione consideri parlando della vita online?"
     ]
   },
   {
@@ -4616,9 +4616,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Come è cambiato negli ultimi anni?",
-      "Hai osservato questo intorno a te?"
+      "Perché se ne parla più di prima parlando dei media?",
+      "Quale effetto positivo vedi parlando dei media?",
+      "Quale rischio vedi parlando dei media?"
     ]
   },
   {
@@ -4634,9 +4634,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Come è cambiato negli ultimi anni?",
-      "Come reagiresti a un'opinione diversa?"
+      "Quale primo consiglio daresti parlando della cultura?",
+      "Quale errore evitare parlando della cultura?",
+      "Come capiresti che il consiglio funziona parlando della cultura?"
     ]
   },
   {
@@ -4652,9 +4652,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Come è cambiato negli ultimi anni?",
-      "Quali conseguenze può avere?"
+      "Che ruolo ha nella tua vita parlare della musica?",
+      "Perché è importante per te parlando della musica?",
+      "Come è cambiato il tuo rapporto con la musica?"
     ]
   },
   {
@@ -4670,9 +4670,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Come è cambiato negli ultimi anni?",
-      "Che cosa diresti a chi non è d'accordo?"
+      "Cosa hai imparato dalla tua esperienza con il cinema?",
+      "Quale episodio ricordi meglio parlando del cinema?",
+      "Come useresti questa esperienza parlando del cinema?"
     ]
   },
   {
@@ -4688,9 +4688,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Come è cambiato negli ultimi anni?",
-      "Puoi precisare la tua idea?"
+      "Quale esempio fai parlando della lettura?",
+      "Perché questo esempio sostiene la tua opinione parlando della lettura?",
+      "Quale obiezione consideri parlando della lettura?"
     ]
   },
   {
@@ -4706,9 +4706,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Come è cambiato negli ultimi anni?",
-      "Qual è il punto più difficile da risolvere?"
+      "Perché se ne parla più di prima parlando delle attività del tempo libero?",
+      "Quale effetto positivo vedi parlando delle attività del tempo libero?",
+      "Quale rischio vedi parlando delle attività del tempo libero?"
     ]
   },
   {
@@ -4724,9 +4724,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Qual è l'argomento contrario?",
-      "Chi è più coinvolto, e perché?"
+      "Quale primo consiglio daresti parlando del volontariato?",
+      "Quale errore evitare parlando del volontariato?",
+      "Come capiresti che il consiglio funziona parlando del volontariato?"
     ]
   },
   {
@@ -4742,9 +4742,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Qual è l'argomento contrario?",
-      "Che cosa andrebbe migliorato per primo?"
+      "Che ruolo ha nella tua vita parlare della vita associativa?",
+      "Perché è importante per te parlando della vita associativa?",
+      "Come è cambiato il tuo rapporto con la vita associativa?"
     ]
   },
   {
@@ -4760,9 +4760,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Qual è l'argomento contrario?",
-      "Hai osservato questo intorno a te?"
+      "Cosa hai imparato dalla tua esperienza con la famiglia?",
+      "Quale episodio ricordi meglio parlando della famiglia?",
+      "Come useresti questa esperienza parlando della famiglia?"
     ]
   },
   {
@@ -4778,9 +4778,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Qual è l'argomento contrario?",
-      "Come reagiresti a un'opinione diversa?"
+      "Quale esempio fai parlando degli amici?",
+      "Perché questo esempio sostiene la tua opinione parlando degli amici?",
+      "Quale obiezione consideri parlando degli amici?"
     ]
   },
   {
@@ -4796,9 +4796,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Qual è l'argomento contrario?",
-      "Quali conseguenze può avere?"
+      "Perché se ne parla più di prima parlando della casa?",
+      "Quale effetto positivo vedi parlando della casa?",
+      "Quale rischio vedi parlando della casa?"
     ]
   },
   {
@@ -4814,9 +4814,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Qual è l'argomento contrario?",
-      "Che cosa diresti a chi non è d'accordo?"
+      "Quale primo consiglio daresti parlando della città?",
+      "Quale errore evitare parlando della città?",
+      "Come capiresti che il consiglio funziona parlando della città?"
     ]
   },
   {
@@ -4832,9 +4832,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Qual è l'argomento contrario?",
-      "Puoi precisare la tua idea?"
+      "Che ruolo ha nella tua vita parlare della campagna?",
+      "Perché è importante per te parlando della campagna?",
+      "Come è cambiato il tuo rapporto con la campagna?"
     ]
   },
   {
@@ -4850,9 +4850,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Qual è l'argomento contrario?",
-      "Qual è il punto più difficile da risolvere?"
+      "Cosa hai imparato dalla tua esperienza con i soldi?",
+      "Quale episodio ricordi meglio parlando dei soldi?",
+      "Come useresti questa esperienza parlando dei soldi?"
     ]
   },
   {
@@ -4868,9 +4868,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Chi è più coinvolto, e perché?",
-      "Che cosa andrebbe migliorato per primo?"
+      "Quale esempio fai parlando del lavoro?",
+      "Perché questo esempio sostiene la tua opinione parlando del lavoro?",
+      "Quale obiezione consideri parlando del lavoro?"
     ]
   },
   {
@@ -4886,9 +4886,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Chi è più coinvolto, e perché?",
-      "Hai osservato questo intorno a te?"
+      "Perché se ne parla più di prima parlando della disoccupazione?",
+      "Quale effetto positivo vedi parlando della disoccupazione?",
+      "Quale rischio vedi parlando della disoccupazione?"
     ]
   },
   {
@@ -4904,9 +4904,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Chi è più coinvolto, e perché?",
-      "Come reagiresti a un'opinione diversa?"
+      "Quale primo consiglio daresti parlando della formazione?",
+      "Quale errore evitare parlando della formazione?",
+      "Come capiresti che il consiglio funziona parlando della formazione?"
     ]
   },
   {
@@ -4922,9 +4922,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Chi è più coinvolto, e perché?",
-      "Quali conseguenze può avere?"
+      "Che ruolo ha nella tua vita parlare della scuola?",
+      "Perché è importante per te parlando della scuola?",
+      "Come è cambiato il tuo rapporto con la scuola?"
     ]
   },
   {
@@ -4940,9 +4940,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Chi è più coinvolto, e perché?",
-      "Che cosa diresti a chi non è d'accordo?"
+      "Cosa hai imparato dalla tua esperienza con le lingue?",
+      "Quale episodio ricordi meglio parlando delle lingue?",
+      "Come useresti questa esperienza parlando delle lingue?"
     ]
   },
   {
@@ -4958,9 +4958,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Chi è più coinvolto, e perché?",
-      "Puoi precisare la tua idea?"
+      "Quale esempio fai parlando dell’immigrazione?",
+      "Perché questo esempio sostiene la tua opinione parlando dell’immigrazione?",
+      "Quale obiezione consideri parlando dell’immigrazione?"
     ]
   },
   {
@@ -4976,9 +4976,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Chi è più coinvolto, e perché?",
-      "Qual è il punto più difficile da risolvere?"
+      "Perché se ne parla più di prima parlando della diversità?",
+      "Quale effetto positivo vedi parlando della diversità?",
+      "Quale rischio vedi parlando della diversità?"
     ]
   },
   {
@@ -4994,9 +4994,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Hai osservato questo intorno a te?"
+      "Quale primo consiglio daresti parlando delle tradizioni?",
+      "Quale errore evitare parlando delle tradizioni?",
+      "Come capiresti che il consiglio funziona parlando delle tradizioni?"
     ]
   },
   {
@@ -5012,9 +5012,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Come reagiresti a un'opinione diversa?"
+      "Che ruolo ha nella tua vita parlare delle feste?",
+      "Perché è importante per te parlando delle feste?",
+      "Come è cambiato il tuo rapporto con le feste?"
     ]
   },
   {
@@ -5030,9 +5030,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Quali conseguenze può avere?"
+      "Cosa hai imparato dalla tua esperienza con la gastronomia?",
+      "Quale episodio ricordi meglio parlando della gastronomia?",
+      "Come useresti questa esperienza parlando della gastronomia?"
     ]
   },
   {
@@ -5048,9 +5048,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Che cosa diresti a chi non è d'accordo?"
+      "Quale esempio fai parlando del clima?",
+      "Perché questo esempio sostiene la tua opinione parlando del clima?",
+      "Quale obiezione consideri parlando del clima?"
     ]
   },
   {
@@ -5066,9 +5066,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio concreto puoi fare?",
-      "Che cosa andrebbe migliorato per primo?",
-      "Puoi precisare la tua idea?"
+      "Perché se ne parla più di prima parlando dell’energia?",
+      "Quale effetto positivo vedi parlando dell’energia?",
+      "Quale rischio vedi parlando dell’energia?"
     ]
   },
   {
