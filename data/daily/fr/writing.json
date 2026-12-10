@@ -607,7 +607,7 @@
     "follow_ups": [
       "Quel emplacement proposez-vous ?",
       "Qui doit décider ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?"
+      "Quels moyens faut-il pour créer le jardin ?"
     ],
     "theme": "c1-urbanisme"
   },
@@ -632,7 +632,7 @@
     "follow_ups": [
       "Quels risques voyez-vous ?",
       "Quel équilibre proposez-vous ?",
-      "Que vous demanderait un lecteur ?"
+      "Quel exemple de télétravail illustre votre propos ?"
     ],
     "theme": "b2-travail"
   },
@@ -656,8 +656,8 @@
     ],
     "follow_ups": [
       "Que lisent les jeunes autour de vous ?",
-      "Quel exemple donnez-vous ?",
-      "Avez-vous donné assez de détails ou de preuves ?"
+      "Quel exemple de lecture citez-vous ?",
+      "Comment donner le goût de lire aux adultes ?"
     ],
     "theme": "b2-loisirs-culture"
   },
@@ -680,9 +680,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelles positions s'opposent ?",
+      "Quelles positions s’opposent ?",
       "Quelle synthèse proposez-vous ?",
-      "Votre idée principale est-elle claire dès le premier paragraphe ?"
+      "Quelle décision recommandez-vous ?"
     ],
     "theme": "b2-transports"
   },
@@ -1545,9 +1545,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Quelle est votre idée principale ?",
-      "Quel exemple concret la soutient ?",
-      "Quelle objection devez-vous prendre en compte ?"
+      "Quel avantage des cours à distance présentez-vous ?",
+      "Quelle limite des cours à distance présentez-vous ?",
+      "Quel exemple d’étudiant illustre votre article ?"
     ]
   },
   {
@@ -1571,9 +1571,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Quelle formule de politesse allez-vous utiliser ?",
-      "Quelle information devez-vous absolument inclure ?",
-      "Quel ton convient à votre destinataire ?"
+      "Quelle proposition faites-vous au directeur ?",
+      "Quel argument justifie le télétravail ?",
+      "Quel résultat attendez-vous pour l’entreprise ?"
     ]
   },
   {
@@ -1597,9 +1597,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Quelle est votre idée principale ?",
-      "Quelle objection devez-vous prendre en compte ?",
-      "Quel exemple personnel pouvez-vous ajouter ?"
+      "Quel danger de l’automédication décrivez-vous ?",
+      "Quel exemple concret citez-vous ?",
+      "Quel conseil donnez-vous aux lecteurs ?"
     ]
   },
   {
@@ -1623,9 +1623,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "À qui adressez-vous votre lettre ?",
-      "Quel est l'objet précis de votre demande ?",
-      "Quelle formule de politesse allez-vous utiliser ?"
+      "Pourquoi défendez-vous le cinéma municipal ?",
+      "Quel argument culturel avancez-vous ?",
+      "Quelle solution alternative proposez-vous au maire ?"
     ]
   },
   {
@@ -1649,9 +1649,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "À qui adressez-vous votre lettre ?",
-      "Quel argument ou détail rend votre demande convaincante ?",
-      "Quelle information devez-vous absolument inclure ?"
+      "Quel appareil est tombé en panne ?",
+      "Quand la panne est-elle arrivée ?",
+      "Quelle réparation ou quel remboursement demandez-vous ?"
     ]
   },
   {
@@ -1675,9 +1675,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Quelle est votre idée principale ?",
-      "Quel exemple concret la soutient ?",
-      "Quel exemple personnel pouvez-vous ajouter ?"
+      "Quelle solution contre le gaspillage proposez-vous ?",
+      "Quel exemple de restaurant citez-vous ?",
+      "Quel bénéfice les restaurateurs en tireraient-ils ?"
     ]
   },
   {
@@ -1701,9 +1701,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Quel est l'objet précis de votre demande ?",
-      "Quelle formule de politesse allez-vous utiliser ?",
-      "Quelle information devez-vous absolument inclure ?"
+      "Quel projet proposez-vous pour les personnes âgées ?",
+      "Qui participerait à ce projet ?",
+      "Quel résultat attendez-vous pour les personnes âgées ?"
     ]
   },
   {
@@ -1727,9 +1727,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Quelle conclusion voulez-vous laisser au lecteur ?",
-      "Quel exemple personnel pouvez-vous ajouter ?",
-      "Quel titre donneriez-vous à votre texte ?"
+      "Quelle mesure contre les inégalités salariales proposez-vous ?",
+      "Pourquoi cette mesure serait-elle efficace ?",
+      "Quelle objection devez-vous anticiper ?"
     ]
   },
   {
@@ -1753,9 +1753,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Quelle est votre idée principale ?",
-      "Quelle objection devez-vous prendre en compte ?",
-      "Quel titre donneriez-vous à votre texte ?"
+      "Quel est votre point de vue sur les repas en famille ?",
+      "Quel argument opposé devez-vous discuter ?",
+      "Quel exemple personnel ajoutez-vous ?"
     ]
   },
   {
@@ -1779,9 +1779,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Quelle est votre idée principale ?",
-      "Quelle objection devez-vous prendre en compte ?",
-      "Quelle conclusion voulez-vous laisser au lecteur ?"
+      "Quel argument pour la réserve naturelle présentez-vous ?",
+      "Quel argument contre présentez-vous ?",
+      "Quelle conclusion proposez-vous ?"
     ]
   },
   {
@@ -1805,9 +1805,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Quelle est votre idée principale ?",
-      "Quelle conclusion voulez-vous laisser au lecteur ?",
-      "Quel titre donneriez-vous à votre texte ?"
+      "Faut-il interdire les smartphones au restaurant ?",
+      "Quel argument opposez-vous à cette interdiction ?",
+      "Quelle règle proposez-vous pour les smartphones ?"
     ]
   },
   {
@@ -1831,9 +1831,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Quel argument ou détail rend votre demande convaincante ?",
-      "Quelle formule de politesse allez-vous utiliser ?",
-      "Quel ton convient à votre destinataire ?"
+      "Pourquoi défendez-vous la gratuité des transports ?",
+      "Comment la ville financerait-elle cette gratuité ?",
+      "Quel effet attendez-vous sur la ville ?"
     ]
   },
   {
@@ -1857,9 +1857,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Quelle est votre idée principale ?",
-      "Quel exemple personnel pouvez-vous ajouter ?",
-      "Quel titre donneriez-vous à votre texte ?"
+      "Quel argument pour la simplification de l’orthographe présentez-vous ?",
+      "Quel argument contre la simplification présentez-vous ?",
+      "Quelle position personnelle adoptez-vous ?"
     ]
   },
   {
@@ -1883,9 +1883,9 @@
       "J'ai utilisé un registre adapté et des connecteurs variés (en revanche, par conséquent, bien que)."
     ],
     "follow_ups": [
-      "Quel exemple concret la soutient ?",
-      "Quelle objection devez-vous prendre en compte ?",
-      "Quel titre donneriez-vous à votre texte ?"
+      "Quel effet d’Instagram sur les lieux touristiques critiquez-vous ?",
+      "Quel exemple de lieu illustre votre article ?",
+      "Quelle alternative proposez-vous ?"
     ]
   },
   {
@@ -8705,9 +8705,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous distingué thèse, antithèse et synthèse ?",
-      "Chaque paragraphe défend-il une seule idée ?"
+      "Quel problème professionnel présentez-vous ?",
+      "Quelle mesure proposez-vous ?",
+      "Pourquoi cette mesure est-elle justifiée ?"
     ]
   },
   {
@@ -8729,9 +8729,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous distingué thèse, antithèse et synthèse ?",
-      "Avez-vous anticipé une objection réelle ?"
+      "Quelle thèse défendez-vous sur les études ?",
+      "Quelle antithèse présentez-vous ?",
+      "Quelle synthèse personnelle proposez-vous ?"
     ]
   },
   {
@@ -8753,9 +8753,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous distingué thèse, antithèse et synthèse ?",
-      "Vos exemples sont-ils suffisamment précis ?"
+      "Quel problème de santé analysez-vous ?",
+      "Quelle solution réaliste proposez-vous ?",
+      "Qui devrait appliquer cette solution ?"
     ]
   },
   {
@@ -8777,9 +8777,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous distingué thèse, antithèse et synthèse ?",
-      "Le registre convient-il au destinataire ?"
+      "Quelle situation alimentaire décrivez-vous ?",
+      "Quelles causes identifiez-vous ?",
+      "Quelles trois recommandations formulez-vous ?"
     ]
   },
   {
@@ -8801,9 +8801,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous distingué thèse, antithèse et synthèse ?",
-      "Quelle transition logique manque encore ?"
+      "Quel problème de sport présentez-vous ?",
+      "Quelle mesure sportive proposez-vous ?",
+      "Pourquoi cette mesure sportive est-elle justifiée ?"
     ]
   },
   {
@@ -8825,9 +8825,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous distingué thèse, antithèse et synthèse ?",
-      "Votre conclusion découle-t-elle de votre argumentation ?"
+      "Quelle thèse défendez-vous sur les voyages ?",
+      "Quelle antithèse sur les voyages présentez-vous ?",
+      "Quelle synthèse personnelle sur les voyages proposez-vous ?"
     ]
   },
   {
@@ -8849,9 +8849,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous distingué thèse, antithèse et synthèse ?",
-      "Quelle formulation serait plus nuancée ?"
+      "Quel problème touristique analysez-vous ?",
+      "Quelle solution réaliste pour le tourisme proposez-vous ?",
+      "Quels acteurs devraient agir pour le tourisme ?"
     ]
   },
   {
@@ -8873,9 +8873,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous distingué thèse, antithèse et synthèse ?",
-      "Que faudrait-il supprimer pour gagner en clarté ?"
+      "Quelle situation environnementale décrivez-vous ?",
+      "Quelles causes environnementales identifiez-vous ?",
+      "Quelles trois recommandations environnementales formulez-vous ?"
     ]
   },
   {
@@ -8897,9 +8897,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Chaque paragraphe défend-il une seule idée ?",
-      "Avez-vous anticipé une objection réelle ?"
+      "Quel problème de recyclage présentez-vous ?",
+      "Quelle mesure de recyclage proposez-vous ?",
+      "Pourquoi cette mesure de recyclage est-elle justifiée ?"
     ]
   },
   {
@@ -8921,9 +8921,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Chaque paragraphe défend-il une seule idée ?",
-      "Vos exemples sont-ils suffisamment précis ?"
+      "Quelle thèse défendez-vous sur les transports ?",
+      "Quelle antithèse sur les transports présentez-vous ?",
+      "Quelle synthèse personnelle sur les transports proposez-vous ?"
     ]
   },
   {
@@ -8945,9 +8945,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Chaque paragraphe défend-il une seule idée ?",
-      "Le registre convient-il au destinataire ?"
+      "Quel problème technologique analysez-vous ?",
+      "Quelle solution technologique réaliste proposez-vous ?",
+      "Quels acteurs devraient agir pour la technologie ?"
     ]
   },
   {
@@ -8969,9 +8969,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Chaque paragraphe défend-il une seule idée ?",
-      "Quelle transition logique manque encore ?"
+      "Quelle situation des réseaux sociaux décrivez-vous ?",
+      "Quelles causes des réseaux sociaux identifiez-vous ?",
+      "Quelles trois recommandations sur les réseaux formulez-vous ?"
     ]
   },
   {
@@ -8993,9 +8993,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Chaque paragraphe défend-il une seule idée ?",
-      "Votre conclusion découle-t-elle de votre argumentation ?"
+      "Quel problème de vie en ligne présentez-vous ?",
+      "Quelle mesure pour la vie en ligne proposez-vous ?",
+      "Pourquoi cette mesure numérique est-elle justifiée ?"
     ]
   },
   {
@@ -9017,9 +9017,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Chaque paragraphe défend-il une seule idée ?",
-      "Quelle formulation serait plus nuancée ?"
+      "Quelle thèse défendez-vous sur les médias ?",
+      "Quelle antithèse sur les médias présentez-vous ?",
+      "Quelle synthèse personnelle sur les médias proposez-vous ?"
     ]
   },
   {
@@ -9041,9 +9041,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Chaque paragraphe défend-il une seule idée ?",
-      "Que faudrait-il supprimer pour gagner en clarté ?"
+      "Quel problème culturel analysez-vous ?",
+      "Quelle solution culturelle réaliste proposez-vous ?",
+      "Quels acteurs devraient agir pour la culture ?"
     ]
   },
   {
@@ -9065,9 +9065,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous anticipé une objection réelle ?",
-      "Vos exemples sont-ils suffisamment précis ?"
+      "Quelle situation musicale décrivez-vous ?",
+      "Quelles causes musicales identifiez-vous ?",
+      "Quelles trois recommandations musicales formulez-vous ?"
     ]
   },
   {
@@ -9089,9 +9089,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous anticipé une objection réelle ?",
-      "Le registre convient-il au destinataire ?"
+      "Quel problème de cinéma présentez-vous ?",
+      "Quelle mesure pour le cinéma proposez-vous ?",
+      "Pourquoi cette mesure cinématographique est-elle justifiée ?"
     ]
   },
   {
@@ -9113,9 +9113,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous anticipé une objection réelle ?",
-      "Quelle transition logique manque encore ?"
+      "Quelle thèse défendez-vous sur la lecture ?",
+      "Quelle antithèse sur la lecture présentez-vous ?",
+      "Quelle synthèse personnelle sur la lecture proposez-vous ?"
     ]
   },
   {
@@ -9137,9 +9137,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous anticipé une objection réelle ?",
-      "Votre conclusion découle-t-elle de votre argumentation ?"
+      "Quel problème de loisirs analysez-vous ?",
+      "Quelle solution de loisirs réaliste proposez-vous ?",
+      "Quels acteurs devraient agir pour les loisirs ?"
     ]
   },
   {
@@ -9161,9 +9161,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous anticipé une objection réelle ?",
-      "Quelle formulation serait plus nuancée ?"
+      "Quelle situation du bénévolat décrivez-vous ?",
+      "Quelles causes du bénévolat identifiez-vous ?",
+      "Quelles trois recommandations sur le bénévolat formulez-vous ?"
     ]
   },
   {
@@ -9185,9 +9185,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Avez-vous anticipé une objection réelle ?",
-      "Que faudrait-il supprimer pour gagner en clarté ?"
+      "Quel problème associatif présentez-vous ?",
+      "Quelle mesure associative proposez-vous ?",
+      "Pourquoi cette mesure associative est-elle justifiée ?"
     ]
   },
   {
@@ -9209,9 +9209,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Vos exemples sont-ils suffisamment précis ?",
-      "Le registre convient-il au destinataire ?"
+      "Quelle thèse défendez-vous sur la famille ?",
+      "Quelle antithèse sur la famille présentez-vous ?",
+      "Quelle synthèse personnelle sur la famille proposez-vous ?"
     ]
   },
   {
@@ -9233,9 +9233,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Vos exemples sont-ils suffisamment précis ?",
-      "Quelle transition logique manque encore ?"
+      "Quel problème d’amitié analysez-vous ?",
+      "Quelle solution amicale réaliste proposez-vous ?",
+      "Quels acteurs devraient agir pour l’amitié ?"
     ]
   },
   {
@@ -9257,9 +9257,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Vos exemples sont-ils suffisamment précis ?",
-      "Votre conclusion découle-t-elle de votre argumentation ?"
+      "Quelle situation du logement décrivez-vous ?",
+      "Quelles causes du logement identifiez-vous ?",
+      "Quelles trois recommandations sur le logement formulez-vous ?"
     ]
   },
   {
@@ -9281,9 +9281,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Vos exemples sont-ils suffisamment précis ?",
-      "Quelle formulation serait plus nuancée ?"
+      "Quel problème urbain présentez-vous ?",
+      "Quelle mesure urbaine proposez-vous ?",
+      "Pourquoi cette mesure urbaine est-elle justifiée ?"
     ]
   },
   {
@@ -9305,9 +9305,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Vos exemples sont-ils suffisamment précis ?",
-      "Que faudrait-il supprimer pour gagner en clarté ?"
+      "Quelle thèse défendez-vous sur la campagne ?",
+      "Quelle antithèse sur la campagne présentez-vous ?",
+      "Quelle synthèse personnelle sur la campagne proposez-vous ?"
     ]
   },
   {
@@ -9329,9 +9329,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Le registre convient-il au destinataire ?",
-      "Quelle transition logique manque encore ?"
+      "Quel problème financier analysez-vous ?",
+      "Quelle solution financière réaliste proposez-vous ?",
+      "Quels acteurs devraient agir pour l’argent ?"
     ]
   },
   {
@@ -9353,9 +9353,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Le registre convient-il au destinataire ?",
-      "Votre conclusion découle-t-elle de votre argumentation ?"
+      "Quelle situation du travail décrivez-vous ?",
+      "Quelles causes du travail identifiez-vous ?",
+      "Quelles trois recommandations sur le travail formulez-vous ?"
     ]
   },
   {
@@ -9377,9 +9377,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Le registre convient-il au destinataire ?",
-      "Quelle formulation serait plus nuancée ?"
+      "Quel problème de chômage présentez-vous ?",
+      "Quelle mesure contre le chômage proposez-vous ?",
+      "Pourquoi cette mesure contre le chômage est-elle justifiée ?"
     ]
   },
   {
@@ -9401,9 +9401,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Le registre convient-il au destinataire ?",
-      "Que faudrait-il supprimer pour gagner en clarté ?"
+      "Quelle thèse défendez-vous sur la formation ?",
+      "Quelle antithèse sur la formation présentez-vous ?",
+      "Quelle synthèse personnelle sur la formation proposez-vous ?"
     ]
   },
   {
@@ -9425,9 +9425,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Quelle transition logique manque encore ?",
-      "Votre conclusion découle-t-elle de votre argumentation ?"
+      "Quel problème scolaire analysez-vous ?",
+      "Quelle solution scolaire réaliste proposez-vous ?",
+      "Quels acteurs devraient agir pour l’école ?"
     ]
   },
   {
@@ -9449,9 +9449,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre thèse est-elle explicite dès l'introduction ?",
-      "Quelle transition logique manque encore ?",
-      "Quelle formulation serait plus nuancée ?"
+      "Quelle situation linguistique décrivez-vous ?",
+      "Quelles causes linguistiques identifiez-vous ?",
+      "Quelles trois recommandations sur les langues formulez-vous ?"
     ]
   },
   {

@@ -1,0 +1,252 @@
+{
+  "fr:writing:wx15": [
+    "Quel emplacement proposez-vous ?",
+    "Qui doit décider ?",
+    "Quels moyens faut-il pour créer le jardin ?"
+  ],
+  "fr:writing:wx16": [
+    "Quels risques voyez-vous ?",
+    "Quel équilibre proposez-vous ?",
+    "Quel exemple de télétravail illustre votre propos ?"
+  ],
+  "fr:writing:wx17": [
+    "Que lisent les jeunes autour de vous ?",
+    "Quel exemple de lecture citez-vous ?",
+    "Comment donner le goût de lire aux adultes ?"
+  ],
+  "fr:writing:wx18": [
+    "Quelles positions s’opposent ?",
+    "Quelle synthèse proposez-vous ?",
+    "Quelle décision recommandez-vous ?"
+  ],
+  "fr:writing:x12": [
+    "Quel avantage des cours à distance présentez-vous ?",
+    "Quelle limite des cours à distance présentez-vous ?",
+    "Quel exemple d’étudiant illustre votre article ?"
+  ],
+  "fr:writing:x13": [
+    "Quelle proposition faites-vous au directeur ?",
+    "Quel argument justifie le télétravail ?",
+    "Quel résultat attendez-vous pour l’entreprise ?"
+  ],
+  "fr:writing:x14": [
+    "Quel danger de l’automédication décrivez-vous ?",
+    "Quel exemple concret citez-vous ?",
+    "Quel conseil donnez-vous aux lecteurs ?"
+  ],
+  "fr:writing:x15": [
+    "Pourquoi défendez-vous le cinéma municipal ?",
+    "Quel argument culturel avancez-vous ?",
+    "Quelle solution alternative proposez-vous au maire ?"
+  ],
+  "fr:writing:x16": [
+    "Quel appareil est tombé en panne ?",
+    "Quand la panne est-elle arrivée ?",
+    "Quelle réparation ou quel remboursement demandez-vous ?"
+  ],
+  "fr:writing:x17": [
+    "Quelle solution contre le gaspillage proposez-vous ?",
+    "Quel exemple de restaurant citez-vous ?",
+    "Quel bénéfice les restaurateurs en tireraient-ils ?"
+  ],
+  "fr:writing:x18": [
+    "Quel projet proposez-vous pour les personnes âgées ?",
+    "Qui participerait à ce projet ?",
+    "Quel résultat attendez-vous pour les personnes âgées ?"
+  ],
+  "fr:writing:x19": [
+    "Quelle mesure contre les inégalités salariales proposez-vous ?",
+    "Pourquoi cette mesure serait-elle efficace ?",
+    "Quelle objection devez-vous anticiper ?"
+  ],
+  "fr:writing:x20": [
+    "Quel est votre point de vue sur les repas en famille ?",
+    "Quel argument opposé devez-vous discuter ?",
+    "Quel exemple personnel ajoutez-vous ?"
+  ],
+  "fr:writing:x21": [
+    "Quel argument pour la réserve naturelle présentez-vous ?",
+    "Quel argument contre présentez-vous ?",
+    "Quelle conclusion proposez-vous ?"
+  ],
+  "fr:writing:x22": [
+    "Faut-il interdire les smartphones au restaurant ?",
+    "Quel argument opposez-vous à cette interdiction ?",
+    "Quelle règle proposez-vous pour les smartphones ?"
+  ],
+  "fr:writing:x23": [
+    "Pourquoi défendez-vous la gratuité des transports ?",
+    "Comment la ville financerait-elle cette gratuité ?",
+    "Quel effet attendez-vous sur la ville ?"
+  ],
+  "fr:writing:x24": [
+    "Quel argument pour la simplification de l’orthographe présentez-vous ?",
+    "Quel argument contre la simplification présentez-vous ?",
+    "Quelle position personnelle adoptez-vous ?"
+  ],
+  "fr:writing:x25": [
+    "Quel effet d’Instagram sur les lieux touristiques critiquez-vous ?",
+    "Quel exemple de lieu illustre votre article ?",
+    "Quelle alternative proposez-vous ?"
+  ],
+  "fr:writing:b2e1": [
+    "Quel problème professionnel présentez-vous ?",
+    "Quelle mesure proposez-vous ?",
+    "Pourquoi cette mesure est-elle justifiée ?"
+  ],
+  "fr:writing:b2e2": [
+    "Quelle thèse défendez-vous sur les études ?",
+    "Quelle antithèse présentez-vous ?",
+    "Quelle synthèse personnelle proposez-vous ?"
+  ],
+  "fr:writing:b2e3": [
+    "Quel problème de santé analysez-vous ?",
+    "Quelle solution réaliste proposez-vous ?",
+    "Qui devrait appliquer cette solution ?"
+  ],
+  "fr:writing:b2e4": [
+    "Quelle situation alimentaire décrivez-vous ?",
+    "Quelles causes identifiez-vous ?",
+    "Quelles trois recommandations formulez-vous ?"
+  ],
+  "fr:writing:b2e5": [
+    "Quel problème de sport présentez-vous ?",
+    "Quelle mesure sportive proposez-vous ?",
+    "Pourquoi cette mesure sportive est-elle justifiée ?"
+  ],
+  "fr:writing:b2e6": [
+    "Quelle thèse défendez-vous sur les voyages ?",
+    "Quelle antithèse sur les voyages présentez-vous ?",
+    "Quelle synthèse personnelle sur les voyages proposez-vous ?"
+  ],
+  "fr:writing:b2e7": [
+    "Quel problème touristique analysez-vous ?",
+    "Quelle solution réaliste pour le tourisme proposez-vous ?",
+    "Quels acteurs devraient agir pour le tourisme ?"
+  ],
+  "fr:writing:b2e8": [
+    "Quelle situation environnementale décrivez-vous ?",
+    "Quelles causes environnementales identifiez-vous ?",
+    "Quelles trois recommandations environnementales formulez-vous ?"
+  ],
+  "fr:writing:b2e9": [
+    "Quel problème de recyclage présentez-vous ?",
+    "Quelle mesure de recyclage proposez-vous ?",
+    "Pourquoi cette mesure de recyclage est-elle justifiée ?"
+  ],
+  "fr:writing:b2e10": [
+    "Quelle thèse défendez-vous sur les transports ?",
+    "Quelle antithèse sur les transports présentez-vous ?",
+    "Quelle synthèse personnelle sur les transports proposez-vous ?"
+  ],
+  "fr:writing:b2e11": [
+    "Quel problème technologique analysez-vous ?",
+    "Quelle solution technologique réaliste proposez-vous ?",
+    "Quels acteurs devraient agir pour la technologie ?"
+  ],
+  "fr:writing:b2e12": [
+    "Quelle situation des réseaux sociaux décrivez-vous ?",
+    "Quelles causes des réseaux sociaux identifiez-vous ?",
+    "Quelles trois recommandations sur les réseaux formulez-vous ?"
+  ],
+  "fr:writing:b2e13": [
+    "Quel problème de vie en ligne présentez-vous ?",
+    "Quelle mesure pour la vie en ligne proposez-vous ?",
+    "Pourquoi cette mesure numérique est-elle justifiée ?"
+  ],
+  "fr:writing:b2e14": [
+    "Quelle thèse défendez-vous sur les médias ?",
+    "Quelle antithèse sur les médias présentez-vous ?",
+    "Quelle synthèse personnelle sur les médias proposez-vous ?"
+  ],
+  "fr:writing:b2e15": [
+    "Quel problème culturel analysez-vous ?",
+    "Quelle solution culturelle réaliste proposez-vous ?",
+    "Quels acteurs devraient agir pour la culture ?"
+  ],
+  "fr:writing:b2e16": [
+    "Quelle situation musicale décrivez-vous ?",
+    "Quelles causes musicales identifiez-vous ?",
+    "Quelles trois recommandations musicales formulez-vous ?"
+  ],
+  "fr:writing:b2e17": [
+    "Quel problème de cinéma présentez-vous ?",
+    "Quelle mesure pour le cinéma proposez-vous ?",
+    "Pourquoi cette mesure cinématographique est-elle justifiée ?"
+  ],
+  "fr:writing:b2e18": [
+    "Quelle thèse défendez-vous sur la lecture ?",
+    "Quelle antithèse sur la lecture présentez-vous ?",
+    "Quelle synthèse personnelle sur la lecture proposez-vous ?"
+  ],
+  "fr:writing:b2e19": [
+    "Quel problème de loisirs analysez-vous ?",
+    "Quelle solution de loisirs réaliste proposez-vous ?",
+    "Quels acteurs devraient agir pour les loisirs ?"
+  ],
+  "fr:writing:b2e20": [
+    "Quelle situation du bénévolat décrivez-vous ?",
+    "Quelles causes du bénévolat identifiez-vous ?",
+    "Quelles trois recommandations sur le bénévolat formulez-vous ?"
+  ],
+  "fr:writing:b2e21": [
+    "Quel problème associatif présentez-vous ?",
+    "Quelle mesure associative proposez-vous ?",
+    "Pourquoi cette mesure associative est-elle justifiée ?"
+  ],
+  "fr:writing:b2e22": [
+    "Quelle thèse défendez-vous sur la famille ?",
+    "Quelle antithèse sur la famille présentez-vous ?",
+    "Quelle synthèse personnelle sur la famille proposez-vous ?"
+  ],
+  "fr:writing:b2e23": [
+    "Quel problème d’amitié analysez-vous ?",
+    "Quelle solution amicale réaliste proposez-vous ?",
+    "Quels acteurs devraient agir pour l’amitié ?"
+  ],
+  "fr:writing:b2e24": [
+    "Quelle situation du logement décrivez-vous ?",
+    "Quelles causes du logement identifiez-vous ?",
+    "Quelles trois recommandations sur le logement formulez-vous ?"
+  ],
+  "fr:writing:b2e25": [
+    "Quel problème urbain présentez-vous ?",
+    "Quelle mesure urbaine proposez-vous ?",
+    "Pourquoi cette mesure urbaine est-elle justifiée ?"
+  ],
+  "fr:writing:b2e26": [
+    "Quelle thèse défendez-vous sur la campagne ?",
+    "Quelle antithèse sur la campagne présentez-vous ?",
+    "Quelle synthèse personnelle sur la campagne proposez-vous ?"
+  ],
+  "fr:writing:b2e27": [
+    "Quel problème financier analysez-vous ?",
+    "Quelle solution financière réaliste proposez-vous ?",
+    "Quels acteurs devraient agir pour l’argent ?"
+  ],
+  "fr:writing:b2e28": [
+    "Quelle situation du travail décrivez-vous ?",
+    "Quelles causes du travail identifiez-vous ?",
+    "Quelles trois recommandations sur le travail formulez-vous ?"
+  ],
+  "fr:writing:b2e29": [
+    "Quel problème de chômage présentez-vous ?",
+    "Quelle mesure contre le chômage proposez-vous ?",
+    "Pourquoi cette mesure contre le chômage est-elle justifiée ?"
+  ],
+  "fr:writing:b2e30": [
+    "Quelle thèse défendez-vous sur la formation ?",
+    "Quelle antithèse sur la formation présentez-vous ?",
+    "Quelle synthèse personnelle sur la formation proposez-vous ?"
+  ],
+  "fr:writing:b2e31": [
+    "Quel problème scolaire analysez-vous ?",
+    "Quelle solution scolaire réaliste proposez-vous ?",
+    "Quels acteurs devraient agir pour l’école ?"
+  ],
+  "fr:writing:b2e32": [
+    "Quelle situation linguistique décrivez-vous ?",
+    "Quelles causes linguistiques identifiez-vous ?",
+    "Quelles trois recommandations sur les langues formulez-vous ?"
+  ]
+}
