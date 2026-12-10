@@ -1941,9 +1941,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How long did it take you to learn?",
-      "What advice would you give first?",
-      "How has this changed over time?"
+      "What is the first step someone should learn?",
+      "Which mistake do beginners make most often?",
+      "How would you explain the hardest step to a beginner?"
     ]
   },
   {
@@ -6015,9 +6015,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
-      "What made you choose that example?",
-      "What could be done to improve that?"
+      "Which of your five ideas would be cheapest to start?",
+      "Which idea would need the most people to join?",
+      "What would convince a neighbour to try your first idea?"
     ]
   },
   {
@@ -6031,9 +6031,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that affect people around you?",
-      "How does that compare with your own experience?",
-      "How might that change in the future?"
+      "Which reason for learning a language is most common in your country?",
+      "Which reason has helped you most personally?",
+      "How might the reasons change for the next generation?"
     ]
   },
   {
@@ -6047,9 +6047,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
-      "What would you say to someone who disagrees?",
-      "What is the most important point you have made?"
+      "What can you buy there that is hard to find elsewhere?",
+      "How often do you go, and who do you go with?",
+      "What would make the shop or market better?"
     ]
   },
   {
@@ -6063,9 +6063,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which part matters most to you, and why?",
-      "Why do you think that is the case?",
-      "Can you give a specific example?"
+      "Which way helps you concentrate more, and why?",
+      "What can a group give you that studying alone cannot?",
+      "When would you choose the other way?"
     ]
   },
   {
@@ -6079,9 +6079,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "What could be done to improve that?",
-      "What would you say to someone who has not tried it?"
+      "Which activity do children gain most from, and why?",
+      "How could schools offer activities without making children tired?",
+      "What would you say to a parent who wants fewer activities?"
     ]
   },
   {
@@ -6095,9 +6095,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What evidence supports your opinion?",
-      "How might that change in the future?",
-      "How does that affect people around you?"
+      "What was the first thing that went wrong?",
+      "How did you deal with the problem?",
+      "What would you do differently now?"
     ]
   },
   {
@@ -6111,9 +6111,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that compare with your own experience?",
-      "What could be done to improve that?",
-      "Can you give a specific example?"
+      "Which question about the flat is most important, and why?",
+      "How would you ask about the rent politely?",
+      "What would you do if the landlord avoided a question?"
     ]
   },
   {
@@ -6127,9 +6127,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
-      "How might that change in the future?",
-      "What would you say to someone who has not tried it?"
+      "Who would you contact first, and why?",
+      "What would you say to explain the mistake?",
+      "How would you make sure it does not happen again?"
     ]
   },
   {
@@ -6143,9 +6143,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What could go wrong, and how would you prepare?",
-      "What would you say to someone who has not tried it?",
-      "What made you choose that example?"
+      "Which part of your ideal job matters most, and why?",
+      "What skill would you need to improve for that job?",
+      "Which answer surprised you, and why?"
     ]
   },
   {
@@ -6159,9 +6159,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What could go wrong, and how would you prepare?",
-      "How does that affect people around you?",
-      "How does that compare with your own experience?"
+      "Where would you take your visitor first, and why?",
+      "What would you need to book or buy?",
+      "What would you do if the weather was bad?"
     ]
   },
   {
@@ -6175,9 +6175,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "What is a common misunderstanding about that?",
-      "What would you say to someone who disagrees?"
+      "What is the first point you would make about your hobby?",
+      "What equipment or cost should a beginner know about?",
+      "How would you persuade someone to try it?"
     ]
   },
   {
@@ -6191,9 +6191,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How might this affect different groups?",
-      "Which part matters most to you, and why?",
-      "Why do you think that is the case?"
+      "Which of the three things would be hardest to live without?",
+      "How would your day change if you lost it?",
+      "Which one do you use most often?"
     ]
   },
   {
@@ -6207,9 +6207,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that affect people around you?",
-      "What would you say to someone who disagrees?",
-      "Can you give a specific example?"
+      "Which saving idea would be easiest to keep for a month?",
+      "Which idea would save the most money?",
+      "What makes saving hard for people on a low income?"
     ]
   },
   {
@@ -6223,9 +6223,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
-      "Why do you think that is the case?",
-      "What would you say to someone who has not tried it?"
+      "Which reason for stopping exercise is most common among your friends?",
+      "What would help someone start again?",
+      "How could a gym or club make exercise easier to continue?"
     ]
   },
   {
@@ -6239,9 +6239,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which part matters most to you, and why?",
-      "What could be done to improve that?",
-      "How does that affect people around you?"
+      "What do people use the space for most?",
+      "Which improvement would help the most people?",
+      "What would you change first if you had a small budget?"
     ]
   },
   {
@@ -6255,9 +6255,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What made you choose that example?",
-      "How might that change in the future?",
-      "What is a common misunderstanding about that?"
+      "Which is cheaper for everyday food, and why?",
+      "Which is better for fresh food, and why?",
+      "How might shopping habits change in the next ten years?"
     ]
   },
   {
@@ -6271,9 +6271,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that compare with your own experience?",
-      "What is the most important point you have made?",
-      "Which part matters most to you, and why?"
+      "Which cooking skill should everyone learn first?",
+      "What can people save by cooking at home?",
+      "What would you say to someone who says cooking is too slow?"
     ]
   },
   {
@@ -6287,9 +6287,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
-      "Can you give a specific example?",
-      "What made you choose that example?"
+      "What caused the journey to take longer?",
+      "How did you pass the time?",
+      "What did you learn about planning journeys?"
     ]
   },
   {
@@ -6303,9 +6303,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "What is the most important point you have made?",
-      "What is a common misunderstanding about that?"
+      "What exactly is wrong with the bill?",
+      "What would you ask the company to do?",
+      "How would you stay calm if they refuse?"
     ]
   },
   {
@@ -6319,9 +6319,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "Can you give a specific example?",
-      "Which part matters most to you, and why?"
+      "What would you pack first, and why?",
+      "How could you share the work fairly?",
+      "What would you do if you ran out of time?"
     ]
   },
   {
@@ -6335,9 +6335,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How might that change in the future?",
-      "What is a common misunderstanding about that?",
-      "Why do you think that is the case?"
+      "What habit do you want to change, and why?",
+      "What is the first small step you could take?",
+      "What might make you give up, and how would you prepare?"
     ]
   },
   {
@@ -6351,9 +6351,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the most important point you have made?",
-      "Which part matters most to you, and why?",
-      "What could be done to improve that?"
+      "What would you organise first, and why?",
+      "What could go wrong on the day?",
+      "What would you ask a friend to help with?"
     ]
   },
   {
@@ -6367,9 +6367,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Can you give a specific example?",
-      "What made you choose that example?",
-      "How might that change in the future?"
+      "Which place would you choose, and why?",
+      "What should a visitor do first when they arrive?",
+      "What is the best time of year to visit?"
     ]
   },
   {
@@ -6383,9 +6383,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
-      "How does that compare with your own experience?",
-      "What is the most important point you have made?"
+      "Which sound do you hear first in the morning?",
+      "Which sound tells you the day will be busy?",
+      "How would your morning feel without that sound?"
     ]
   },
   {
@@ -6399,9 +6399,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What evidence supports your opinion?",
-      "What is the most important point you have made?",
-      "How does that compare with your own experience?"
+      "Which way of meeting people would be easiest for a shy person?",
+      "Which way would take the most courage?",
+      "What would you say first to a new person?"
     ]
   },
   {
@@ -6415,9 +6415,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How would you explain it to someone who has never seen it?",
-      "Can you give a specific example?",
-      "What would you say to someone who disagrees?"
+      "Which reason for using social media is most common among your friends?",
+      "Which reason do you think is least healthy?",
+      "How could people use social media more deliberately?"
     ]
   },
   {
@@ -6431,9 +6431,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that compare with your own experience?",
-      "What would you say to someone who has not tried it?",
-      "Why do you think that is the case?"
+      "What ingredients do you always use?",
+      "How long does it take to make?",
+      "What would you change about the recipe?"
     ]
   },
   {
@@ -6447,9 +6447,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
-      "How does that affect people around you?",
-      "What could be done to improve that?"
+      "Which holiday would be more relaxing, and why?",
+      "Which holiday would cost more, and why?",
+      "Which would you recommend to a family with children?"
     ]
   },
   {
@@ -6463,9 +6463,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How might this affect different groups?",
-      "What is a common misunderstanding about that?",
-      "How might that change in the future?"
+      "Which is better for someone who moves often, and why?",
+      "What costs do buyers often forget?",
+      "How might the choice change at different ages?"
     ]
   },
   {
@@ -6479,9 +6479,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How might this affect different groups?",
-      "Which part matters most to you, and why?",
-      "What is the most important point you have made?"
+      "What mistake did you make?",
+      "What did you change after it?",
+      "What advice would you give someone in the same situation?"
     ]
   },
   {
@@ -6495,9 +6495,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "What would you say to someone who has not tried it?",
-      "How does that compare with your own experience?"
+      "What is wrong with the item?",
+      "What would you ask the assistant to do?",
+      "What would you do if the shop refused?"
     ]
   },
   {
@@ -6511,9 +6511,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "How does that affect people around you?",
-      "What would you say to someone who disagrees?"
+      "How would you decide which task is most urgent?",
+      "What could you delay or ask someone else to do?",
+      "How would you protect time to rest?"
     ]
   },
   {
@@ -6527,9 +6527,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Who else needs to agree?",
-      "What would you say to someone who disagrees?",
-      "How does that affect people around you?"
+      "Which quality matters most in a neighbour, and why?",
+      "How could neighbours share responsibilities?",
+      "What would you do about a neighbour who makes too much noise?"
     ]
   },
   {
@@ -6543,9 +6543,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What evidence supports your opinion?",
-      "Why do you think that is the case?",
-      "What is a common misunderstanding about that?"
+      "What would you do first without the internet?",
+      "Which part of the day would be hardest?",
+      "What would you enjoy more without it?"
     ]
   },
   {
@@ -6559,9 +6559,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the strongest argument against your view?",
-      "What could be done to improve that?",
-      "Which part matters most to you, and why?"
+      "What is the object, and where did you get it?",
+      "Why is it important to you?",
+      "What would you do if you lost it?"
     ]
   },
   {
