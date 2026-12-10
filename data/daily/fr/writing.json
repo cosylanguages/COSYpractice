@@ -1162,7 +1162,7 @@
     "follow_ups": [
       "Qu'avez-vous supprimé d'abord ?",
       "Quelle preuve doit rester ?",
-      "Quelle est l'objection la plus forte à votre idée principale ?"
+      "Quelle preuve gardez-vous dans votre résumé ?"
     ],
     "theme": "b2-travail"
   },
@@ -1210,7 +1210,7 @@
     "follow_ups": [
       "Où le parti pris est-il le plus net ?",
       "Quelle preuve manque ?",
-      "Qu'avez-vous laissé inexploré ?"
+      "Quel parti pris du documentaire relevez-vous ?"
     ],
     "theme": "c1-medias"
   },
@@ -13168,9 +13168,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Quel passage repose sur une pétition de principe ?"
+      "Quelle catégorie disponible rend invisible un aspect de la vie professionnelle ?",
+      "Quel phénomène de la vie professionnelle échappe aux catégories actuelles ?",
+      "Quelle conséquence cette invisibilité a-t-elle sur la vie professionnelle ?"
     ]
   },
   {
@@ -13191,9 +13191,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Quel angle mort a faussé votre jugement sur les études supérieures ?",
+      "Comment avez-vous découvert cet angle mort sur les études supérieures ?",
+      "Qu’est-ce que cette découverte a changé dans votre récit sur les études supérieures ?"
     ]
   },
   {
@@ -13214,9 +13214,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Qu’est-ce qui est établi sur la santé au quotidien ?",
+      "Qu’est-ce qui reste contesté sur la santé au quotidien ?",
+      "Qu’est-ce qui demeure inconnaissable sur la santé au quotidien ?"
     ]
   },
   {
@@ -13237,9 +13237,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quelle meilleure objection à l’alimentation sert de moteur à votre essai ?",
+      "Comment votre thèse sur l’alimentation se transforme-t-elle face à cette objection ?",
+      "Quel exemple rend votre essai sur l’alimentation convaincant ?"
     ]
   },
   {
@@ -13260,9 +13260,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Quel passage repose sur une pétition de principe ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Quel mécanisme de rétroaction caractérise le sport et la santé ?",
+      "Pourquoi une explication simple de le sport et la santé serait-elle trompeuse ?",
+      "Quel effet de rétroaction de le sport et la santé est le plus difficile à saisir ?"
     ]
   },
   {
@@ -13283,9 +13283,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Quel passage repose sur une pétition de principe ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quel critère d’évaluation de les voyages justifiez-vous ?",
+      "Quelle limite de ce critère sur les voyages exposez-vous ?",
+      "Comment votre cadre d’évaluation de les voyages reste-t-il utilisable ?"
     ]
   },
   {
@@ -13306,9 +13306,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Quel passage repose sur une pétition de principe ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Qu’est-ce qui oppose les camps sur le tourisme au-delà des faits ?",
+      "Quel désaccord de valeurs sur le tourisme restituez-vous ?",
+      "Quelle synthèse critique de le tourisme proposez-vous ?"
     ]
   },
   {
@@ -13329,9 +13329,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quelle interprétation concurrente de l’environnement situez-vous ?",
+      "Quelle thèse sur l’environnement défendez-vous dans ce paysage ?",
+      "Quelle limite de votre critique environnementale reconnaissez-vous ?"
     ]
   },
   {
@@ -13352,9 +13352,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quelle conviction sur le recyclage s’est fragilisée ?",
+      "Qu’est-ce qui a fragilisé cette conviction sur le recyclage ?",
+      "Comment votre conviction sur le recyclage a-t-elle évolué ?"
     ]
   },
   {
@@ -13375,9 +13375,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Quelle formule gagnerait à être moins catégorique ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quelle position minoritaire défendez-vous sur les transports ?",
+      "Quelle objection institutionnelle à les transports anticipez-vous ?",
+      "Quelle réponse opposez-vous à l’objection institutionnelle sur les transports ?"
     ]
   },
   {
@@ -13398,9 +13398,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Quel passage repose sur une pétition de principe ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Quel conflit de valeurs irréconciliable oppose les personnages sur la technologie ?",
+      "Comment ce conflit sur la technologie se révèle-t-il dans le dialogue ?",
+      "Pourquoi ne tranchez-vous pas le désaccord sur la technologie ?"
     ]
   },
   {
@@ -13421,9 +13421,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Quel passage repose sur une pétition de principe ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quelle certitude sur les réseaux sociaux avez-vous abandonnée ?",
+      "Que protégeait cette certitude sur les réseaux sociaux ?",
+      "Qu’est-ce que cet abandon a changé en vous ?"
     ]
   },
   {
@@ -13444,9 +13444,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Quel passage repose sur une pétition de principe ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quelle catégorie disponible rend invisible un aspect de la vie en ligne ?",
+      "Quel phénomène de la vie en ligne échappe aux catégories actuelles ?",
+      "Quelle conséquence cette invisibilité a-t-elle sur la vie en ligne ?"
     ]
   },
   {
@@ -13467,9 +13467,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quel angle mort a faussé votre jugement sur les médias ?",
+      "Comment avez-vous découvert cet angle mort sur les médias ?",
+      "Qu’est-ce que cette découverte a changé dans votre récit sur les médias ?"
     ]
   },
   {
@@ -13490,9 +13490,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Qu’est-ce qui est établi sur la culture ?",
+      "Qu’est-ce qui reste contesté sur la culture ?",
+      "Qu’est-ce qui demeure inconnaissable sur la culture ?"
     ]
   },
   {
@@ -13513,9 +13513,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Quelle formule gagnerait à être moins catégorique ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quelle meilleure objection à la musique sert de moteur à votre essai ?",
+      "Comment votre thèse sur la musique se transforme-t-elle face à cette objection ?",
+      "Quel exemple rend votre essai sur la musique convaincant ?"
     ]
   },
   {
@@ -13536,9 +13536,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel passage repose sur une pétition de principe ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quel mécanisme de rétroaction caractérise le cinéma ?",
+      "Pourquoi une explication simple de le cinéma serait-elle trompeuse ?",
+      "Quel effet de rétroaction de le cinéma est le plus difficile à saisir ?"
     ]
   },
   {
@@ -13559,9 +13559,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel passage repose sur une pétition de principe ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quel critère d’évaluation de la lecture justifiez-vous ?",
+      "Quelle limite de ce critère sur la lecture exposez-vous ?",
+      "Comment votre cadre d’évaluation de la lecture reste-t-il utilisable ?"
     ]
   },
   {
@@ -13582,9 +13582,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel passage repose sur une pétition de principe ?",
-      "Quelle formule gagnerait à être moins catégorique ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Qu’est-ce qui oppose les camps sur les loisirs au-delà des faits ?",
+      "Quel désaccord de valeurs sur les loisirs restituez-vous ?",
+      "Quelle synthèse critique de les loisirs proposez-vous ?"
     ]
   },
   {
@@ -13605,9 +13605,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?",
-      "Quelle formule gagnerait à être moins catégorique ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quelle interprétation concurrente de le bénévolat situez-vous ?",
+      "Quelle thèse sur le bénévolat défendez-vous dans ce paysage ?",
+      "Quelle limite de votre critique du bénévolat reconnaissez-vous ?"
     ]
   },
   {
@@ -13628,9 +13628,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quelle conviction sur la vie associative s’est fragilisée ?",
+      "Qu’est-ce qui a fragilisé cette conviction sur la vie associative ?",
+      "Comment votre conviction sur la vie associative a-t-elle évolué ?"
     ]
   },
   {
@@ -13651,9 +13651,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quelle position minoritaire défendez-vous sur la famille ?",
+      "Quelle objection institutionnelle à la famille anticipez-vous ?",
+      "Quelle réponse opposez-vous à l’objection institutionnelle sur la famille ?"
     ]
   },
   {
@@ -13674,9 +13674,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Votre problème est-il véritablement problématique, ou seulement complexe ?",
-      "Quelle formule gagnerait à être moins catégorique ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quel conflit de valeurs irréconciliable oppose les personnages sur les amis ?",
+      "Comment ce conflit sur les amis se révèle-t-il dans le dialogue ?",
+      "Pourquoi ne tranchez-vous pas le désaccord sur les amis ?"
     ]
   },
   {
@@ -13697,9 +13697,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?"
+      "Quelle certitude sur le logement avez-vous abandonnée ?",
+      "Que protégeait cette certitude sur le logement ?",
+      "Qu’est-ce que cet abandon a changé dans votre rapport au logement ?"
     ]
   },
   {
@@ -13720,9 +13720,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Vos distinctions conceptuelles sont-elles stables ?"
+      "Quelle catégorie disponible rend invisible un aspect de la ville ?",
+      "Quel phénomène de la ville échappe aux catégories actuelles ?",
+      "Quelle conséquence cette invisibilité a-t-elle sur la ville ?"
     ]
   },
   {
@@ -13743,9 +13743,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?"
+      "Quel angle mort a faussé votre jugement sur la campagne ?",
+      "Comment avez-vous découvert cet angle mort sur la campagne ?",
+      "Qu’est-ce que cette découverte a changé dans votre récit sur la campagne ?"
     ]
   },
   {
@@ -13766,9 +13766,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Quel passage repose sur une pétition de principe ?"
+      "Qu’est-ce qui est établi sur l’argent ?",
+      "Qu’est-ce qui reste contesté sur l’argent ?",
+      "Qu’est-ce qui demeure inconnaissable sur l’argent ?"
     ]
   },
   {
@@ -13789,9 +13789,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Quelle meilleure objection à le travail sert de moteur à votre essai ?",
+      "Comment votre thèse sur le travail se transforme-t-elle face à cette objection ?",
+      "Quel exemple rend votre essai sur le travail convaincant ?"
     ]
   },
   {
@@ -13812,9 +13812,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quel mécanisme de rétroaction caractérise le chômage ?",
+      "Pourquoi une explication simple de le chômage serait-elle trompeuse ?",
+      "Quel effet de rétroaction de le chômage est le plus difficile à saisir ?"
     ]
   },
   {
@@ -13835,9 +13835,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Votre démonstration progresse-t-elle par objections surmontées ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quel critère d’évaluation de la formation justifiez-vous ?",
+      "Quelle limite de ce critère sur la formation exposez-vous ?",
+      "Comment votre cadre d’évaluation de la formation reste-t-il utilisable ?"
     ]
   },
   {
@@ -13858,9 +13858,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?",
-      "Vos distinctions conceptuelles sont-elles stables ?"
+      "Qu’est-ce qui oppose les camps sur l’école au-delà des faits ?",
+      "Quel désaccord de valeurs sur l’école restituez-vous ?",
+      "Quelle synthèse critique de l’école proposez-vous ?"
     ]
   },
   {
@@ -13881,9 +13881,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?"
+      "Quelle interprétation concurrente de les langues situez-vous ?",
+      "Quelle thèse sur les langues défendez-vous dans ce paysage ?",
+      "Quelle limite de votre critique des langues reconnaissez-vous ?"
     ]
   },
   {
@@ -13904,9 +13904,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?",
-      "Quel passage repose sur une pétition de principe ?"
+      "Quelle conviction sur l’immigration s’est fragilisée ?",
+      "Qu’est-ce qui a fragilisé cette conviction sur l’immigration ?",
+      "Comment votre conviction sur l’immigration a-t-elle évolué ?"
     ]
   },
   {
@@ -13927,9 +13927,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Quelle position minoritaire défendez-vous sur la diversité ?",
+      "Quelle objection institutionnelle à la diversité anticipez-vous ?",
+      "Comment répondez-vous à cette objection sur la diversité ?"
     ]
   },
   {
@@ -13950,9 +13950,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quel conflit de valeurs irréconciliable oppose les personnages sur les traditions ?",
+      "Comment ce conflit sur les traditions se révèle-t-il dans le dialogue ?",
+      "Pourquoi ne tranchez-vous pas le désaccord sur les traditions ?"
     ]
   },
   {
@@ -13973,9 +13973,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Avez-vous donné à l'adversaire sa formulation la plus forte ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quelle certitude sur les fêtes avez-vous abandonnée ?",
+      "Que protégeait cette certitude sur les fêtes ?",
+      "Qu’est-ce que cet abandon a changé dans votre rapport aux fêtes ?"
     ]
   },
   {
@@ -13996,9 +13996,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?"
+      "Quelle catégorie disponible rend invisible un aspect de la gastronomie ?",
+      "Quel phénomène de la gastronomie échappe aux catégories actuelles ?",
+      "Quelle conséquence cette invisibilité a-t-elle sur la gastronomie ?"
     ]
   },
   {
@@ -14019,9 +14019,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Quel passage repose sur une pétition de principe ?"
+      "Quel angle mort a faussé votre jugement sur le climat ?",
+      "Comment avez-vous découvert cet angle mort sur le climat ?",
+      "Qu’est-ce que cette découverte a changé dans votre récit sur le climat ?"
     ]
   },
   {
@@ -14042,9 +14042,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Qu’est-ce qui est établi sur l’énergie ?",
+      "Qu’est-ce qui reste contesté sur l’énergie ?",
+      "Qu’est-ce qui demeure inconnaissable sur l’énergie ?"
     ]
   },
   {
@@ -14065,9 +14065,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quelle meilleure objection à la pollution sert de moteur à votre essai ?",
+      "Comment votre thèse sur la pollution se transforme-t-elle face à cette objection ?",
+      "Quel exemple rend votre essai sur la pollution convaincant ?"
     ]
   },
   {
@@ -14088,9 +14088,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Vos distinctions conceptuelles sont-elles stables ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quel mécanisme de rétroaction caractérise la mobilité ?",
+      "Pourquoi une explication simple de la mobilité serait-elle trompeuse ?",
+      "Quel effet de rétroaction de la mobilité est le plus difficile à saisir ?"
     ]
   },
   {
@@ -14111,9 +14111,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Quel passage repose sur une pétition de principe ?"
+      "Quel critère d’évaluation de le numérique justifiez-vous ?",
+      "Quelle limite de ce critère sur le numérique exposez-vous ?",
+      "Comment votre cadre d’évaluation de le numérique reste-t-il utilisable ?"
     ]
   },
   {
@@ -14134,9 +14134,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Qu’est-ce qui oppose les camps sur la publicité au-delà des faits ?",
+      "Quel désaccord de valeurs sur la publicité restituez-vous ?",
+      "Quelle synthèse critique de la publicité proposez-vous ?"
     ]
   },
   {
@@ -14157,9 +14157,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quelle interprétation concurrente de la consommation situez-vous ?",
+      "Quelle thèse sur la consommation défendez-vous dans ce paysage ?",
+      "Quelle limite de votre analyse de la consommation reconnaissez-vous ?"
     ]
   },
   {
@@ -14180,9 +14180,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Le registre est-il à la hauteur de l'enjeu sans être emphatique ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quelle conviction sur le temps libre s’est fragilisée ?",
+      "Qu’est-ce qui a fragilisé cette conviction sur le temps libre ?",
+      "Comment votre conviction sur le temps libre a-t-elle évolué ?"
     ]
   },
   {
@@ -14203,9 +14203,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Quel passage repose sur une pétition de principe ?",
-      "Votre synthèse dépasse-t-elle réellement la thèse et l'antithèse ?"
+      "Quelle position minoritaire défendez-vous sur le sommeil ?",
+      "Quelle objection institutionnelle à le sommeil anticipez-vous ?",
+      "Comment répondez-vous à cette objection sur le sommeil ?"
     ]
   },
   {
@@ -14226,9 +14226,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Quel passage repose sur une pétition de principe ?",
-      "Quelle formule gagnerait à être moins catégorique ?"
+      "Quel conflit de valeurs irréconciliable oppose les personnages sur le stress ?",
+      "Comment ce conflit sur le stress se révèle-t-il dans le dialogue ?",
+      "Pourquoi ne tranchez-vous pas le désaccord sur le stress ?"
     ]
   },
   {
@@ -14249,9 +14249,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Avez-vous explicité les présupposés de votre thèse ?",
-      "Quel passage repose sur une pétition de principe ?",
-      "Que faudrait-il sacrifier pour rendre le texte plus cohérent ?"
+      "Quelle certitude sur la solidarité avez-vous abandonnée ?",
+      "Que protégeait cette certitude sur la solidarité ?",
+      "Qu’est-ce que cet abandon a changé dans votre rapport à la solidarité ?"
     ]
   }
 ]
