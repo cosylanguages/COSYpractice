@@ -156,7 +156,7 @@
     "follow_ups": [
       "Che cosa è più difficile da adulti?",
       "Che consiglio daresti a un principiante?",
-      "Quale dettaglio conta di più, e perché?"
+      "Quale dettaglio rende la metropoli meno vivibile?"
     ]
   },
   {
@@ -506,7 +506,7 @@
     "follow_ups": [
       "Con cosa sostituiresti gli esami?",
       "Come influenzano il modo di studiare?",
-      "Come lo spiegheresti a chi non l'ha mai visto?"
+      "Come spiegheresti gli esami a chi studia all’estero?"
     ]
   },
   {
@@ -524,7 +524,7 @@
     "follow_ups": [
       "Cosa fa fallire un gruppo?",
       "Hai mai guidato un gruppo?",
-      "Qual è l'argomento più forte contro la tua opinione?"
+      "Qual è l’argomento più forte contro il lavoro di gruppo?"
     ]
   },
   {
@@ -560,7 +560,7 @@
     "follow_ups": [
       "Cosa hai imparato?",
       "Impariamo più dagli errori o dai successi?",
-      "Come lo spiegheresti a chi non l'ha mai visto?"
+      "Come spiegheresti quella decisione a un amico più giovane?"
     ]
   },
   {
@@ -614,7 +614,7 @@
     "follow_ups": [
       "Come convinceresti chi non è d'accordo?",
       "Cosa guadagna il comune in ciascun caso?",
-      "Come lo spiegheresti a chi non l'ha mai visto?"
+      "Come spiegheresti il progetto a chi non conosce il quartiere?"
     ]
   },
   {
@@ -1354,7 +1354,7 @@
     "follow_ups": [
       "Chi si occupa della manutenzione?",
       "Come dividete il raccolto?",
-      "Qual è l'argomento più forte contro la tua opinione?"
+      "Qual è l’argomento più forte contro l’orto condiviso?"
     ]
   },
   {
@@ -1708,7 +1708,7 @@
     "follow_ups": [
       "Ti piacerebbe essere in questa situazione?",
       "Cosa è successo subito prima della foto?",
-      "Chi altro deve essere d'accordo?"
+      "Chi altro frequenta il luogo che descrivi?"
     ]
   },
   {
@@ -5849,9 +5849,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Qual è l'argomento più solido contro la tua posizione?",
-      "Quali gruppi sarebbero più colpiti, e perché?"
+      "Quale problema è più urgente parlando della vita professionale?",
+      "Perché è importante oggi parlando della vita professionale?",
+      "Chi ne soffre di più parlando della vita professionale?"
     ]
   },
   {
@@ -5867,9 +5867,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Qual è l'argomento più solido contro la tua posizione?",
-      "Come concilieresti interessi diversi?"
+      "Quale posizione prendi parlando degli studi universitari?",
+      "Come la giustifichi parlando degli studi universitari?",
+      "Quale obiezione consideri parlando degli studi universitari?"
     ]
   },
   {
@@ -5885,9 +5885,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Qual è l'argomento più solido contro la tua posizione?",
-      "Quale misura avrebbe il miglior rapporto costi-benefici?"
+      "Quale impatto è più visibile parlando della salute quotidiana?",
+      "Quale conseguenza è meno visibile parlando della salute quotidiana?",
+      "Chi paga il costo maggiore parlando della salute quotidiana?"
     ]
   },
   {
@@ -5903,9 +5903,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Qual è l'argomento più solido contro la tua posizione?",
-      "Quali effetti a lungo termine vanno previsti?"
+      "Quale approccio è più efficace parlando dell’alimentazione?",
+      "Quale approccio costa meno parlando dell’alimentazione?",
+      "Quale limite vedi nell’approccio scelto parlando dell’alimentazione?"
     ]
   },
   {
@@ -5921,9 +5921,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Qual è l'argomento più solido contro la tua posizione?",
-      "La tua posizione resta valida in un altro contesto?"
+      "A quali condizioni dare priorità parlando dello sport e la salute?",
+      "Chi dovrebbe decidere parlando dello sport e la salute?",
+      "Quale rischio accetti parlando dello sport e la salute?"
     ]
   },
   {
@@ -5939,9 +5939,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Qual è l'argomento più solido contro la tua posizione?",
-      "Quale sfumatura importante aggiungeresti?"
+      "Quale problema è più urgente parlando dei viaggi?",
+      "Perché è importante oggi parlando dei viaggi?",
+      "Chi ne soffre di più parlando dei viaggi?"
     ]
   },
   {
@@ -5957,9 +5957,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Qual è l'argomento più solido contro la tua posizione?",
-      "Come risponderesti a un'obiezione legittima?"
+      "Quale posizione prendi parlando del turismo?",
+      "Come la giustifichi parlando del turismo?",
+      "Quale obiezione consideri parlando del turismo?"
     ]
   },
   {
@@ -5975,9 +5975,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Qual è l'argomento più solido contro la tua posizione?",
-      "Quale esempio contraddice la tua tesi, e come lo spieghi?"
+      "Quale impatto è più visibile parlando dell’ambiente?",
+      "Quale conseguenza è meno visibile parlando dell’ambiente?",
+      "Chi paga il costo maggiore parlando dell’ambiente?"
     ]
   },
   {
@@ -5993,9 +5993,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Qual è l'argomento più solido contro la tua posizione?",
-      "Quale priorità sceglieresti con risorse limitate?"
+      "Quale approccio è più efficace parlando della raccolta differenziata?",
+      "Quale approccio costa meno parlando della raccolta differenziata?",
+      "Quale limite vedi nell’approccio scelto parlando della raccolta differenziata?"
     ]
   },
   {
@@ -6011,9 +6011,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Qual è l'argomento più solido contro la tua posizione?",
-      "Che cosa renderebbe il tuo argomento più convincente?"
+      "A quali condizioni dare priorità parlando dei trasporti?",
+      "Chi dovrebbe decidere parlando dei trasporti?",
+      "Quale rischio accetti parlando dei trasporti?"
     ]
   },
   {
@@ -6029,9 +6029,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali gruppi sarebbero più colpiti, e perché?",
-      "Come concilieresti interessi diversi?"
+      "Quale problema è più urgente parlando della tecnologia?",
+      "Perché è importante oggi parlando della tecnologia?",
+      "Chi ne soffre di più parlando della tecnologia?"
     ]
   },
   {
@@ -6047,9 +6047,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali gruppi sarebbero più colpiti, e perché?",
-      "Quale misura avrebbe il miglior rapporto costi-benefici?"
+      "Quale posizione prendi parlando dei social network?",
+      "Come la giustifichi parlando dei social network?",
+      "Quale obiezione consideri parlando dei social network?"
     ]
   },
   {
@@ -6065,9 +6065,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali gruppi sarebbero più colpiti, e perché?",
-      "Quali effetti a lungo termine vanno previsti?"
+      "Quale impatto è più visibile parlando della vita online?",
+      "Quale conseguenza è meno visibile parlando della vita online?",
+      "Chi paga il costo maggiore parlando della vita online?"
     ]
   },
   {
@@ -6083,9 +6083,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali gruppi sarebbero più colpiti, e perché?",
-      "La tua posizione resta valida in un altro contesto?"
+      "Quale approccio è più efficace parlando dei media?",
+      "Quale approccio costa meno parlando dei media?",
+      "Quale limite vedi nell’approccio scelto parlando dei media?"
     ]
   },
   {
@@ -6101,9 +6101,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali gruppi sarebbero più colpiti, e perché?",
-      "Quale sfumatura importante aggiungeresti?"
+      "A quali condizioni dare priorità parlando della cultura?",
+      "Chi dovrebbe decidere parlando della cultura?",
+      "Quale rischio accetti parlando della cultura?"
     ]
   },
   {
@@ -6119,9 +6119,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali gruppi sarebbero più colpiti, e perché?",
-      "Come risponderesti a un'obiezione legittima?"
+      "Quale problema è più urgente parlando della musica?",
+      "Perché è importante oggi parlando della musica?",
+      "Chi ne soffre di più parlando della musica?"
     ]
   },
   {
@@ -6137,9 +6137,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali gruppi sarebbero più colpiti, e perché?",
-      "Quale esempio contraddice la tua tesi, e come lo spieghi?"
+      "Quale posizione prendi parlando del cinema?",
+      "Come la giustifichi parlando del cinema?",
+      "Quale obiezione consideri parlando del cinema?"
     ]
   },
   {
@@ -6155,9 +6155,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali gruppi sarebbero più colpiti, e perché?",
-      "Quale priorità sceglieresti con risorse limitate?"
+      "Quale impatto è più visibile parlando della lettura?",
+      "Quale conseguenza è meno visibile parlando della lettura?",
+      "Chi paga il costo maggiore parlando della lettura?"
     ]
   },
   {
@@ -6173,9 +6173,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali gruppi sarebbero più colpiti, e perché?",
-      "Che cosa renderebbe il tuo argomento più convincente?"
+      "Quale approccio è più efficace parlando delle attività del tempo libero?",
+      "Quale approccio costa meno parlando delle attività del tempo libero?",
+      "Quale limite vedi nell’approccio scelto parlando delle attività del tempo libero?"
     ]
   },
   {
@@ -6191,9 +6191,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Come concilieresti interessi diversi?",
-      "Quale misura avrebbe il miglior rapporto costi-benefici?"
+      "A quali condizioni dare priorità parlando del volontariato?",
+      "Chi dovrebbe decidere parlando del volontariato?",
+      "Quale rischio accetti parlando del volontariato?"
     ]
   },
   {
@@ -6209,9 +6209,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Come concilieresti interessi diversi?",
-      "Quali effetti a lungo termine vanno previsti?"
+      "Quale problema è più urgente parlando della vita associativa?",
+      "Perché è importante oggi parlando della vita associativa?",
+      "Chi ne soffre di più parlando della vita associativa?"
     ]
   },
   {
@@ -6227,9 +6227,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Come concilieresti interessi diversi?",
-      "La tua posizione resta valida in un altro contesto?"
+      "Quale posizione prendi parlando della famiglia?",
+      "Come la giustifichi parlando della famiglia?",
+      "Quale obiezione consideri parlando della famiglia?"
     ]
   },
   {
@@ -6245,9 +6245,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Come concilieresti interessi diversi?",
-      "Quale sfumatura importante aggiungeresti?"
+      "Quale impatto è più visibile parlando degli amici?",
+      "Quale conseguenza è meno visibile parlando degli amici?",
+      "Chi paga il costo maggiore parlando degli amici?"
     ]
   },
   {
@@ -6263,9 +6263,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Come concilieresti interessi diversi?",
-      "Come risponderesti a un'obiezione legittima?"
+      "Quale approccio è più efficace parlando della casa?",
+      "Quale approccio costa meno parlando della casa?",
+      "Quale limite vedi nell’approccio scelto parlando della casa?"
     ]
   },
   {
@@ -6281,9 +6281,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Come concilieresti interessi diversi?",
-      "Quale esempio contraddice la tua tesi, e come lo spieghi?"
+      "A quali condizioni dare priorità parlando della città?",
+      "Chi dovrebbe decidere parlando della città?",
+      "Quale rischio accetti parlando della città?"
     ]
   },
   {
@@ -6299,9 +6299,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Come concilieresti interessi diversi?",
-      "Quale priorità sceglieresti con risorse limitate?"
+      "Quale problema è più urgente parlando della campagna?",
+      "Perché è importante oggi parlando della campagna?",
+      "Chi ne soffre di più parlando della campagna?"
     ]
   },
   {
@@ -6317,9 +6317,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Come concilieresti interessi diversi?",
-      "Che cosa renderebbe il tuo argomento più convincente?"
+      "Quale posizione prendi parlando dei soldi?",
+      "Come la giustifichi parlando dei soldi?",
+      "Quale obiezione consideri parlando dei soldi?"
     ]
   },
   {
@@ -6335,9 +6335,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quale misura avrebbe il miglior rapporto costi-benefici?",
-      "Quali effetti a lungo termine vanno previsti?"
+      "Quale impatto è più visibile parlando del lavoro?",
+      "Quale conseguenza è meno visibile parlando del lavoro?",
+      "Chi paga il costo maggiore parlando del lavoro?"
     ]
   },
   {
@@ -6353,9 +6353,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quale misura avrebbe il miglior rapporto costi-benefici?",
-      "La tua posizione resta valida in un altro contesto?"
+      "Quale approccio è più efficace parlando della disoccupazione?",
+      "Quale approccio costa meno parlando della disoccupazione?",
+      "Quale limite vedi nell’approccio scelto parlando della disoccupazione?"
     ]
   },
   {
@@ -6371,9 +6371,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quale misura avrebbe il miglior rapporto costi-benefici?",
-      "Quale sfumatura importante aggiungeresti?"
+      "A quali condizioni dare priorità parlando della formazione?",
+      "Chi dovrebbe decidere parlando della formazione?",
+      "Quale rischio accetti parlando della formazione?"
     ]
   },
   {
@@ -6389,9 +6389,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quale misura avrebbe il miglior rapporto costi-benefici?",
-      "Come risponderesti a un'obiezione legittima?"
+      "Quale problema è più urgente parlando della scuola?",
+      "Perché è importante oggi parlando della scuola?",
+      "Chi ne soffre di più parlando della scuola?"
     ]
   },
   {
@@ -6407,9 +6407,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quale misura avrebbe il miglior rapporto costi-benefici?",
-      "Quale esempio contraddice la tua tesi, e come lo spieghi?"
+      "Quale posizione prendi parlando delle lingue?",
+      "Come la giustifichi parlando delle lingue?",
+      "Quale obiezione consideri parlando delle lingue?"
     ]
   },
   {
@@ -6425,9 +6425,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quale misura avrebbe il miglior rapporto costi-benefici?",
-      "Quale priorità sceglieresti con risorse limitate?"
+      "Quale impatto è più visibile parlando dell’immigrazione?",
+      "Quale conseguenza è meno visibile parlando dell’immigrazione?",
+      "Chi paga il costo maggiore parlando dell’immigrazione?"
     ]
   },
   {
@@ -6443,9 +6443,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quale misura avrebbe il miglior rapporto costi-benefici?",
-      "Che cosa renderebbe il tuo argomento più convincente?"
+      "Quale approccio è più efficace parlando della diversità?",
+      "Quale approccio costa meno parlando della diversità?",
+      "Quale limite vedi nell’approccio scelto parlando della diversità?"
     ]
   },
   {
@@ -6461,9 +6461,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali effetti a lungo termine vanno previsti?",
-      "La tua posizione resta valida in un altro contesto?"
+      "A quali condizioni dare priorità parlando delle tradizioni?",
+      "Chi dovrebbe decidere parlando delle tradizioni?",
+      "Quale rischio accetti parlando delle tradizioni?"
     ]
   },
   {
@@ -6479,9 +6479,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali effetti a lungo termine vanno previsti?",
-      "Quale sfumatura importante aggiungeresti?"
+      "Quale problema è più urgente parlando delle feste?",
+      "Perché è importante oggi parlando delle feste?",
+      "Chi ne soffre di più parlando delle feste?"
     ]
   },
   {
@@ -6497,9 +6497,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali effetti a lungo termine vanno previsti?",
-      "Come risponderesti a un'obiezione legittima?"
+      "Quale posizione prendi parlando della gastronomia?",
+      "Come la giustifichi parlando della gastronomia?",
+      "Quale obiezione consideri parlando della gastronomia?"
     ]
   },
   {
@@ -6515,9 +6515,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali effetti a lungo termine vanno previsti?",
-      "Quale esempio contraddice la tua tesi, e come lo spieghi?"
+      "Quale impatto è più visibile parlando del clima?",
+      "Quale conseguenza è meno visibile parlando del clima?",
+      "Chi paga il costo maggiore parlando del clima?"
     ]
   },
   {
@@ -6533,9 +6533,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali effetti a lungo termine vanno previsti?",
-      "Quale priorità sceglieresti con risorse limitate?"
+      "Quale approccio è più efficace parlando dell’energia?",
+      "Quale approccio costa meno parlando dell’energia?",
+      "Quale limite vedi nell’approccio scelto parlando dell’energia?"
     ]
   },
   {
@@ -6551,9 +6551,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "Quali effetti a lungo termine vanno previsti?",
-      "Che cosa renderebbe il tuo argomento più convincente?"
+      "A quali condizioni dare priorità parlando dell’inquinamento?",
+      "Chi dovrebbe decidere parlando dell’inquinamento?",
+      "Quale rischio accetti parlando dell’inquinamento?"
     ]
   },
   {
@@ -6569,9 +6569,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "La tua posizione resta valida in un altro contesto?",
-      "Quale sfumatura importante aggiungeresti?"
+      "Quale problema è più urgente parlando della mobilità?",
+      "Perché è importante oggi parlando della mobilità?",
+      "Chi ne soffre di più parlando della mobilità?"
     ]
   },
   {
@@ -6587,9 +6587,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "La tua posizione resta valida in un altro contesto?",
-      "Come risponderesti a un'obiezione legittima?"
+      "Quale posizione prendi parlando del digitale?",
+      "Come la giustifichi parlando del digitale?",
+      "Quale obiezione consideri parlando del digitale?"
     ]
   },
   {
@@ -6605,9 +6605,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale prova concreta sostiene la tua analisi?",
-      "La tua posizione resta valida in un altro contesto?",
-      "Quale esempio contraddice la tua tesi, e come lo spieghi?"
+      "Quale impatto è più visibile parlando della pubblicità?",
+      "Quale conseguenza è meno visibile parlando della pubblicità?",
+      "Chi paga il costo maggiore parlando della pubblicità?"
     ]
   },
   {
