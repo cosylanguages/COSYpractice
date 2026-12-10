@@ -949,9 +949,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Qu'est-ce qui a mal commencé ?",
-      "Comment la journée s'est-elle terminée ?",
-      "Quelle phrase est la plus importante ?"
+      "Qu’est-ce qui a mal commencé ?",
+      "Comment la journée s’est-elle terminée ?",
+      "Qu’auriez-vous pu faire autrement ?"
     ]
   },
   {
@@ -972,9 +972,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quelles dates voulez-vous ?",
-      "Le petit-déjeuner est-il compris ?",
-      "Que changeriez-vous ?"
+      "Quelles dates demandez-vous ?",
+      "Combien de personnes voyagent ?",
+      "Quel petit-déjeuner souhaitez-vous ?"
     ]
   },
   {
@@ -995,9 +995,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Qu'avez-vous commandé ?",
-      "Y retourneriez-vous ?",
-      "Que pourriez-vous ajouter d'autre ?"
+      "Qu’avez-vous pris au café ?",
+      "Comment était le service ?",
+      "Y retourneriez-vous, et pourquoi ?"
     ]
   },
   {
@@ -1018,9 +1018,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Combien de temps à pied ?",
-      "Qu'y a-t-il à côté de la gare ?",
-      "Quelle phrase est la plus importante ?"
+      "Quel est le premier repère ?",
+      "Où faut-il tourner ?",
+      "Combien de temps prend le trajet ?"
     ]
   },
   {
@@ -5725,9 +5725,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Comment avez-vous terminé ?",
-      "Quel détail pourriez-vous ajouter ?",
-      "Avez-vous posé une question ?"
+      "À quelle heure commencez votre matinée ?",
+      "Quelle habitude du matin vous aide le plus ?",
+      "Qu’est-ce que vous aimeriez changer dans votre routine ?"
     ]
   },
   {
@@ -5748,9 +5748,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Comment avez-vous terminé ?",
-      "Quel détail pourriez-vous ajouter ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?"
+      "Où êtes-vous allé en vacances ?",
+      "Qu’avez-vous fait pendant ce séjour ?",
+      "Quel moment avez-vous préféré ?"
     ]
   },
   {
@@ -5771,9 +5771,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Comment avez-vous terminé ?",
-      "Quel détail pourriez-vous ajouter ?",
-      "Qui va lire ce texte ?"
+      "Quelle information devez-vous annoncer à vos voisins ?",
+      "Quand cette information s’applique-t-elle ?",
+      "Qui devez-vous prévenir en premier ?"
     ]
   },
   {
@@ -5794,9 +5794,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Comment avez-vous terminé ?",
-      "Quel détail pourriez-vous ajouter ?",
-      "Que changeriez-vous ?"
+      "Quel plat voulez-vous faire découvrir ?",
+      "Pourquoi ce plat est-il spécial ?",
+      "Où peut-on le goûter ?"
     ]
   },
   {
@@ -5817,9 +5817,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Comment avez-vous terminé ?",
-      "Avez-vous posé une question ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?"
+      "Quel film vous a marqué ?",
+      "Pourquoi ce film est-il important pour vous ?",
+      "À qui le conseilleriez-vous ?"
     ]
   },
   {
@@ -5840,9 +5840,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Comment avez-vous terminé ?",
-      "Avez-vous posé une question ?",
-      "Qui va lire ce texte ?"
+      "Quel lieu voulez-vous faire visiter ?",
+      "Quelle est la première étape de la visite ?",
+      "Quand la visite commence-t-elle ?"
     ]
   },
   {
@@ -5863,9 +5863,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Comment avez-vous terminé ?",
-      "Avez-vous posé une question ?",
-      "Que changeriez-vous ?"
+      "Qu’avez-vous appris sur votre quartier ?",
+      "Quel endroit du quartier préférez-vous ?",
+      "Quel changement aimeriez-vous voir ?"
     ]
   },
   {
@@ -5886,9 +5886,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Comment avez-vous terminé ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?",
-      "Qui va lire ce texte ?"
+      "Qu’est-ce que vous avez aimé dans cette journée ?",
+      "Qu’est-ce que vous n’avez pas aimé ?",
+      "Comment pourrait-elle être meilleure ?"
     ]
   },
   {
@@ -5909,9 +5909,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Comment avez-vous terminé ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?",
-      "Que changeriez-vous ?"
+      "Quelle question posez-vous à votre ami sur ses amis ?",
+      "Pourquoi voulez-vous lui poser cette question ?",
+      "Qu’est-ce que vous allez proposer ensuite ?"
     ]
   },
   {
@@ -5932,9 +5932,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Comment avez-vous terminé ?",
-      "Qui va lire ce texte ?",
-      "Que changeriez-vous ?"
+      "Quelle demande faites-vous pour la fête de famille ?",
+      "Quand la fête a-t-elle lieu ?",
+      "Qui doit répondre à votre message ?"
     ]
   },
   {
@@ -5955,9 +5955,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel détail pourriez-vous ajouter ?",
-      "Avez-vous posé une question ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?"
+      "Où se passe la scène ?",
+      "Qui est la personne que vous décrivez ?",
+      "Qu’est-ce que cette personne achète ?"
     ]
   },
   {
@@ -5978,9 +5978,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel détail pourriez-vous ajouter ?",
-      "Avez-vous posé une question ?",
-      "Qui va lire ce texte ?"
+      "Quel temps fait-il aujourd’hui ?",
+      "Comment ce temps vous fait-il sentir ?",
+      "Qu’est-ce que vous allez faire malgré le temps ?"
     ]
   },
   {
@@ -6001,9 +6001,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel détail pourriez-vous ajouter ?",
-      "Avez-vous posé une question ?",
-      "Que changeriez-vous ?"
+      "Quel sport pratiquez-vous ?",
+      "Pourquoi ce sport est-il important pour vous ?",
+      "Quand avez-vous commencé ?"
     ]
   },
   {
@@ -6024,9 +6024,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel détail pourriez-vous ajouter ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?",
-      "Qui va lire ce texte ?"
+      "Quelle musique écoutez-vous le plus ?",
+      "Quand écoutez-vous cette musique ?",
+      "Quel souvenir associez-vous à cette musique ?"
     ]
   },
   {
@@ -6047,9 +6047,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel détail pourriez-vous ajouter ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?",
-      "Que changeriez-vous ?"
+      "Quelle information donnez-vous sur la lecture ?",
+      "Où les voisins peuvent-ils lire ?",
+      "Quand la bibliothèque est-elle ouverte ?"
     ]
   },
   {
@@ -6070,9 +6070,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel détail pourriez-vous ajouter ?",
-      "Qui va lire ce texte ?",
-      "Que changeriez-vous ?"
+      "Quel bénévolat voulez-vous faire découvrir ?",
+      "Pourquoi cette activité aide-t-elle les autres ?",
+      "Comment peut-on participer ?"
     ]
   },
   {
@@ -6093,9 +6093,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous posé une question ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?",
-      "Qui va lire ce texte ?"
+      "Quel transport en commun utilisez-vous ?",
+      "Pourquoi ce transport est-il utile pour vous ?",
+      "Quel problème rencontrez-vous parfois ?"
     ]
   },
   {
@@ -6116,9 +6116,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous posé une question ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?",
-      "Que changeriez-vous ?"
+      "Quelle habitude saine voulez-vous conseiller ?",
+      "Quand faut-il la pratiquer ?",
+      "Quel bénéfice apporte-t-elle ?"
     ]
   },
   {
@@ -6139,9 +6139,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous posé une question ?",
-      "Qui va lire ce texte ?",
-      "Que changeriez-vous ?"
+      "Qu’avez-vous appris sur le recyclage ?",
+      "Quel déchet est le plus difficile à trier ?",
+      "Que ferez-vous différemment maintenant ?"
     ]
   },
   {
@@ -6162,9 +6162,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous utilisé parce que, et, mais ou donc ?",
-      "Qui va lire ce texte ?",
-      "Que changeriez-vous ?"
+      "Qu’est-ce que vous aimez sur internet ?",
+      "Qu’est-ce que vous n’aimez pas ?",
+      "Comment utilisez-vous internet plus prudemment ?"
     ]
   },
   {
@@ -6185,9 +6185,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Quel temps avez-vous utilisé ?",
-      "Que changeriez-vous ?"
+      "Quelle question posez-vous sur l’argent de poche ?",
+      "Que feriez-vous avec plus d’argent de poche ?",
+      "Qui pourrait vous conseiller ?"
     ]
   },
   {
@@ -6208,9 +6208,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Comment avez-vous commencé ?",
-      "Comment avez-vous terminé ?"
+      "Quelle demande faites-vous au sujet du logement ?",
+      "Quel problème de logement avez-vous ?",
+      "Quand attendez-vous une réponse ?"
     ]
   },
   {
@@ -6231,9 +6231,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Comment avez-vous commencé ?",
-      "Quel détail pourriez-vous ajouter ?"
+      "Où se passe la scène avec les voisins ?",
+      "Qui est le voisin que vous décrivez ?",
+      "Qu’est-ce qui se passe entre les voisins ?"
     ]
   },
   {
@@ -6254,9 +6254,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Comment avez-vous commencé ?",
-      "Avez-vous posé une question ?"
+      "Quel souvenir d’enfance racontez-vous ?",
+      "Qui était présent dans ce souvenir ?",
+      "Pourquoi ce souvenir est-il important ?"
     ]
   },
   {
@@ -6277,9 +6277,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Comment avez-vous commencé ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?"
+      "Quel projet avez-vous pour l’avenir ?",
+      "Pourquoi ce projet est-il important pour vous ?",
+      "Quel est le premier pas concret ?"
     ]
   },
   {
@@ -6300,9 +6300,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Comment avez-vous commencé ?",
-      "Qui va lire ce texte ?"
+      "Quelle règle de l’école avez-vous connue ?",
+      "Pourquoi cette règle existait-elle ?",
+      "Quelle règle changerait-on aujourd’hui ?"
     ]
   },
   {
@@ -6323,9 +6323,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Comment avez-vous commencé ?",
-      "Que changeriez-vous ?"
+      "Quelle célébration annoncez-vous ?",
+      "Quand et où a-t-elle lieu ?",
+      "Qu’est-ce que les voisins doivent apporter ?"
     ]
   },
   {
@@ -6346,9 +6346,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Comment avez-vous terminé ?",
-      "Quel détail pourriez-vous ajouter ?"
+      "Quel plat de famille voulez-vous partager ?",
+      "Pourquoi ce plat est-il facile à préparer ?",
+      "Où peut-on acheter les ingrédients ?"
     ]
   },
   {
@@ -6369,9 +6369,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Comment avez-vous terminé ?",
-      "Avez-vous posé une question ?"
+      "Quel exercice conseillez-vous ?",
+      "Pourquoi cet exercice est-il important ?",
+      "Combien de fois par semaine le pratiquez-vous ?"
     ]
   },
   {
@@ -6392,9 +6392,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Comment avez-vous terminé ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?"
+      "Quel passe-temps voulez-vous expliquer ?",
+      "Quel matériel faut-il ?",
+      "Combien de temps faut-il pour commencer ?"
     ]
   },
   {
@@ -6415,9 +6415,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Comment avez-vous terminé ?",
-      "Qui va lire ce texte ?"
+      "Qu’avez-vous appris sur l’aide aux autres ?",
+      "Quelle aide avez-vous apportée récemment ?",
+      "Comment pourrait-on aider plus souvent ?"
     ]
   },
   {
@@ -6438,9 +6438,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Comment avez-vous terminé ?",
-      "Que changeriez-vous ?"
+      "Quel choix difficile avez-vous fait ?",
+      "Qu’est-ce qui a été positif dans ce choix ?",
+      "Qu’est-ce qui a été difficile ?"
     ]
   },
   {
@@ -6461,9 +6461,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Quel détail pourriez-vous ajouter ?",
-      "Avez-vous posé une question ?"
+      "Quelle question posez-vous sur la technologie ?",
+      "Quelle technologie utilisez-vous le plus ?",
+      "Qu’est-ce qui vous aide avec cette technologie ?"
     ]
   },
   {
@@ -6484,9 +6484,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Quel détail pourriez-vous ajouter ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?"
+      "Quelle demande faites-vous pour la fête locale ?",
+      "À quelle date commence la fête locale ?",
+      "Quel groupe prépare la fête locale ?"
     ]
   },
   {
@@ -6507,9 +6507,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Quel détail pourriez-vous ajouter ?",
-      "Qui va lire ce texte ?"
+      "Où se passe la scène de voyage ?",
+      "Qui voyage avec vous ?",
+      "Qu’est-ce que vous emportez dans vos bagages ?"
     ]
   },
   {
@@ -6530,9 +6530,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Quel détail pourriez-vous ajouter ?",
-      "Que changeriez-vous ?"
+      "Quel plat de rue voulez-vous décrire ?",
+      "Quel stand conseillez-vous ?",
+      "Pourquoi cette nourriture est-elle populaire ?"
     ]
   },
   {
@@ -6553,9 +6553,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Avez-vous posé une question ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?"
+      "Quel animal avez-vous, ou aimeriez-vous avoir ?",
+      "Pourquoi cet animal est-il important pour vous ?",
+      "Qu’est-ce que cet animal change dans votre vie ?"
     ]
   },
   {
@@ -6576,9 +6576,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Avez-vous posé une question ?",
-      "Qui va lire ce texte ?"
+      "Quelle saison vous plaît le plus ?",
+      "Qu’avez-vous fait pendant cette saison ?",
+      "Quel temps préférez-vous éviter ?"
     ]
   },
   {
@@ -6599,9 +6599,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Avez-vous posé une question ?",
-      "Que changeriez-vous ?"
+      "Quelle information donnez-vous sur les études ?",
+      "Où peut-on étudier dans le quartier ?",
+      "Quand les cours commencent-ils ?"
     ]
   },
   {
@@ -6622,9 +6622,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?",
-      "Qui va lire ce texte ?"
+      "Quel travail voulez-vous faire découvrir ?",
+      "Pourquoi ce travail est-il intéressant ?",
+      "Quelles qualités faut-il pour ce travail ?"
     ]
   },
   {
@@ -6645,9 +6645,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?",
-      "Que changeriez-vous ?"
+      "Quel loisir pratiquez-vous ?",
+      "Pourquoi ce loisir est-il important ?",
+      "Avec qui partagez-vous ce loisir ?"
     ]
   },
   {
@@ -6668,9 +6668,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Avez-vous donné toutes les informations ?",
-      "Qui va lire ce texte ?",
-      "Que changeriez-vous ?"
+      "Comment choisissez-vous un livre ?",
+      "Où trouvez-vous des recommandations ?",
+      "Combien de temps lisez-vous chaque jour ?"
     ]
   },
   {
@@ -6691,9 +6691,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel temps avez-vous utilisé ?",
-      "Comment avez-vous commencé ?",
-      "Comment avez-vous terminé ?"
+      "Quel jeu avez-vous découvert ?",
+      "Quelles règles faut-il connaître ?",
+      "Pourquoi ce jeu est-il amusant ?"
     ]
   },
   {
@@ -6714,9 +6714,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel temps avez-vous utilisé ?",
-      "Comment avez-vous commencé ?",
-      "Quel détail pourriez-vous ajouter ?"
+      "Qu’est-ce que vous aimez dans votre famille ?",
+      "Qu’est-ce qui est parfois difficile ?",
+      "Comment passez-vous du temps ensemble ?"
     ]
   },
   {
@@ -6737,9 +6737,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel temps avez-vous utilisé ?",
-      "Comment avez-vous commencé ?",
-      "Avez-vous posé une question ?"
+      "Quelle question posez-vous sur les amis d’enfance ?",
+      "Avez-vous encore des amis d’enfance ?",
+      "Qu’est-ce que vous faisiez ensemble ?"
     ]
   },
   {
@@ -6760,9 +6760,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel temps avez-vous utilisé ?",
-      "Comment avez-vous commencé ?",
-      "Avez-vous utilisé parce que, et, mais ou donc ?"
+      "Quelle demande faites-vous pour les vacances ?",
+      "Quand partez-vous à la mer ?",
+      "Combien de personnes viennent avec vous ?"
     ]
   },
   {
