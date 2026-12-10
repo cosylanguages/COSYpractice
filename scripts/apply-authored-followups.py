@@ -47,9 +47,11 @@ def bank_questions():
     bank = json.loads(path.read_text(encoding="utf-8"))
     questions = set()
     for language in bank.values():
-        for section in ("speaking", "writing"):
-            for tier in language.get(section, {}).values():
+        for category in language.get("speaking", {}).values():
+            for tier in category.values():
                 questions.update(norm(q) for q in tier)
+        for tier in language.get("writing", {}).values():
+            questions.update(norm(q) for q in tier)
     return questions
 
 

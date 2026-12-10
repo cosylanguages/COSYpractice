@@ -25,3 +25,6 @@ python3 scripts/apply-authored-followups.py data/authored/en-pilot.json
 Use `--check` to verify that every question is unique across the language
 before writing. The script refuses to apply a map that copies a question-bank
 template or repeats a question already used by another card.
+
+Measure the remaining gap with `node scripts/audit-followup-quality.js`. Add
+`--strict` when the language is fully authored and the check should fail CI.
