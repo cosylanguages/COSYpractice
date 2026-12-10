@@ -122,15 +122,18 @@ const intermediate = helpers.computeCounts(indexData, themesIndex, 'intermediate
 assert.strictEqual(intermediate.total, 1);
 assert.strictEqual(intermediate.uncategorized, 1);
 
+const frenchIndex = { 'Actions & Verbes/Actions physiques': ['fr:a'], 'Nourriture & Boissons/Général': ['fr:b'] };
 const frenchCounts = helpers.computeCounts(
   { 'fr:a': 'a2/actions.json', 'fr:b': 'a2/food.json' },
-  { 'Actions & Verbes/Actions physiques': ['fr:a'], 'Nourriture & Boissons/Général': ['fr:b'] },
+  frenchIndex,
   'all'
 );
 assert.strictEqual(frenchCounts.total, 2);
 assert.strictEqual(frenchCounts.uncategorized, 0);
 assert.strictEqual(frenchCounts.themes.actions, 1);
 assert.strictEqual(frenchCounts.themes.food, 1);
+assert.deepStrictEqual(helpers.rawKeysForCategory('actions/general', frenchIndex), ['Actions & Verbes/Actions physiques']);
+assert.deepStrictEqual(helpers.rawKeysForCategory('food/general', frenchIndex), ['Nourriture & Boissons/Général']);
 
 assert.deepStrictEqual(
   helpers.rawKeysForCategory('work/professions_jobs', themesIndex),

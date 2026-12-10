@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cosypractice-v19';
+const CACHE_NAME = 'cosypractice-v20';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

@@ -489,10 +489,20 @@
     }
 
     if (isTheme) {
-      return Object.keys(index).filter(function (key) {
+      var matches = Object.keys(index).filter(function (key) {
         return candidatesForKey(key).some(function (normal) {
           if (normal.theme !== target.theme) return false;
           return target.subTheme ? normal.subTheme === target.subTheme : true;
+        });
+      });
+      if (matches.length || !target.subTheme) return matches;
+
+      // Localised datasets may not carry canonical sub-theme slugs. When the
+      // requested sub-theme has no exact keys, fall back to the whole theme so
+      // a visible, counted option never returns an empty practice set.
+      return Object.keys(index).filter(function (key) {
+        return candidatesForKey(key).some(function (normal) {
+          return normal.theme === target.theme;
         });
       });
     }
