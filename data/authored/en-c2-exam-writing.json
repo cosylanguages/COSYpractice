@@ -1,0 +1,252 @@
+{
+  "en:writing:c8": [
+    "Which creative discipline is most exposed to AI, and why?",
+    "What should artists demand from AI tools in terms of credit and control?",
+    "Which objection to your synthesis is strongest?"
+  ],
+  "en:writing:wx33": [
+    "Where should the limit between free expression and social cohesion sit, and why?",
+    "Which of the two arguments you read is more persuasive, and what weakens the other?",
+    "What would a reader who prioritises order say about your conclusion?"
+  ],
+  "en:writing:wx34": [
+    "What is the book's weakest argument, and why?",
+    "How does its style affect its persuasiveness?",
+    "Who would benefit from reading it, and who might be misled?"
+  ],
+  "en:writing:wx40": [
+    "What does calling internet access a human right add to the argument?",
+    "Which objection to the right is strongest, and how do you answer it?",
+    "What obligation would the right place on governments and companies?"
+  ],
+  "en:writing:c2e1": [
+    "Which example best shows moral luck creating a contradiction in values?",
+    "Which of the two perspectives explains blame more convincingly?",
+    "What would a reader who rejects moral luck say?"
+  ],
+  "en:writing:c2e2": [
+    "Which reaction to algorithmic governance is most justified, and why?",
+    "Which example shows the gap between public fear and actual risk?",
+    "What would a measured conclusion need to concede?"
+  ],
+  "en:writing:c2e3": [
+    "Which claim in the work is best supported by evidence?",
+    "How does the work's cultural position shape its argument?",
+    "What would a critic who sees attention as a private matter say?"
+  ],
+  "en:writing:c2e4": [
+    "Which risk to epistemic trust is most urgent, and why?",
+    "Which opportunity could rebuild trust without centralising authority?",
+    "What would make your trust-building recommendation credible to a policy institute?"
+  ],
+  "en:writing:c2e5": [
+    "Which part of the public body's approach is most inadequate, and why?",
+    "What principle should guide a fairer approach?",
+    "Which objection from artists or communities is strongest, and how do you answer it?"
+  ],
+  "en:writing:c2e6": [
+    "Which contradiction in contemporary values does restorative justice expose?",
+    "Which of the two perspectives on restorative justice is stronger, and why?",
+    "What would a victim who prefers punishment say?"
+  ],
+  "en:writing:c2e7": [
+    "Which reaction to intergenerational fairness is most justified, and why?",
+    "Which example shows the conflict between present and future needs?",
+    "What would a measured conclusion need to concede to the present generation?"
+  ],
+  "en:writing:c2e8": [
+    "Which part of the right to be forgotten does the work defend most convincingly?",
+    "How does the work's evidence connect privacy to public memory?",
+    "What would a critic who prioritises public memory say about the work?"
+  ],
+  "en:writing:c2e9": [
+    "Which risk of universal basic services is most serious, and why?",
+    "Which opportunity would improve both security and efficiency?",
+    "What would make your recommendation affordable and fair?"
+  ],
+  "en:writing:c2e10": [
+    "Which part of the public body's approach to neurotechnology is most inadequate?",
+    "What principle should protect mental privacy?",
+    "Which objection from researchers or companies is strongest, and how do you answer it?"
+  ],
+  "en:writing:c2e11": [
+    "Which contradiction in contemporary values does synthetic media expose?",
+    "Which of the two perspectives on synthetic media is stronger, and why?",
+    "What would a reader who prioritises free expression say?"
+  ],
+  "en:writing:c2e12": [
+    "Which reaction to climate reparations is most justified, and why?",
+    "Which example shows the difficulty of assigning responsibility?",
+    "What would a measured conclusion need to concede to critics?"
+  ],
+  "en:writing:c2e13": [
+    "Which claim about platform power does the work support best?",
+    "How does the work's evidence connect market dominance to cultural influence?",
+    "What would a critic who says platforms face strong competition say about the work?"
+  ],
+  "en:writing:c2e14": [
+    "Which risk to civic virtue is most urgent, and why?",
+    "Which opportunity could strengthen civic virtue without coercion?",
+    "What would make your civic-virtue recommendation credible to a policy institute?"
+  ],
+  "en:writing:c2e15": [
+    "Which part of the public body's approach to the meaning of work is most inadequate?",
+    "What principle should guide policy when paid work no longer provides meaning?",
+    "Which objection from employers is strongest when work loses its meaning, and how do you answer it?"
+  ],
+  "en:writing:c2e16": [
+    "Which contradiction in contemporary values does deliberative democracy expose?",
+    "Which of the two perspectives on deliberation is stronger, and why?",
+    "What would a reader who prefers voting say?"
+  ],
+  "en:writing:c2e17": [
+    "Which reaction to genetic privacy is most justified, and why?",
+    "Which example shows the gap between individual consent and family risk?",
+    "What would a measured conclusion need to concede to insurers or researchers?"
+  ],
+  "en:writing:c2e18": [
+    "Which ethical claim about autonomous weapons does the work support best?",
+    "How does the work's evidence connect automation to responsibility?",
+    "What would a critic who says autonomous weapons can reduce harm say about the work?"
+  ],
+  "en:writing:c2e19": [
+    "Which risk of ignoring care ethics is most serious, and why?",
+    "Which opportunity would make care work more visible and valued?",
+    "What would make your care-ethics recommendation credible to a policy institute?"
+  ],
+  "en:writing:c2e20": [
+    "Which part of the public body's approach to public reason is most inadequate?",
+    "What principle should guide public argument when citizens disagree on basic values?",
+    "Which objection from religious or cultural communities is strongest, and how do you answer it?"
+  ],
+  "en:writing:c2e21": [
+    "Which contradiction in contemporary values does historical memory expose?",
+    "Which of the two perspectives on memory is stronger, and why?",
+    "What would a reader who says memory should be left to historians say?"
+  ],
+  "en:writing:c2e22": [
+    "Which reaction to language extinction is most justified, and why?",
+    "Which example shows the tension between preservation and adaptation?",
+    "What would a measured conclusion need to concede to speakers who choose a dominant language?"
+  ],
+  "en:writing:c2e23": [
+    "Which claim about aesthetic value does the work support best?",
+    "How does the work's evidence connect beauty to culture?",
+    "What would a critic who says beauty is entirely subjective say about the work?"
+  ],
+  "en:writing:c2e24": [
+    "Which risk to institutional trust is most urgent, and why?",
+    "Which opportunity could rebuild trust without demanding deference?",
+    "What would make your trust-repair recommendation credible to a policy institute?"
+  ],
+  "en:writing:c2e25": [
+    "Which part of the public body's approach to expertise is most inadequate?",
+    "What principle should guide the relationship between experts and citizens?",
+    "Which objection from experts is strongest, and how do you answer it?"
+  ],
+  "en:writing:c2e26": [
+    "Which contradiction in contemporary values does campus free speech expose?",
+    "Which of the two perspectives on campus speech is stronger, and why?",
+    "What would a reader who prioritises a safe campus say?"
+  ],
+  "en:writing:c2e27": [
+    "Which reaction to the future of intimacy is most justified, and why?",
+    "Which example shows the tension between protection and privacy?",
+    "What would a measured conclusion need to concede to critics of regulation?"
+  ],
+  "en:writing:c2e28": [
+    "Which claim about consumer sovereignty does the work support best?",
+    "How does the work's evidence connect choice to market power?",
+    "What would a critic who trusts markets to correct themselves say about the work?"
+  ],
+  "en:writing:c2e29": [
+    "Which risk in the tragedy of the commons is most urgent, and why?",
+    "Which opportunity could improve collective governance?",
+    "What would make your commons-governance recommendation credible to a policy institute?"
+  ],
+  "en:writing:c2e30": [
+    "Which part of the public body's approach to citizenship is most inadequate?",
+    "What principle should guide the recognition of multiple identities?",
+    "Which objection from those who prioritise national cohesion is strongest, and how do you answer it?"
+  ],
+  "en:writing:c2e31": [
+    "Which contradiction in contemporary values does nostalgia expose?",
+    "Which of the two perspectives on nostalgia is stronger, and why?",
+    "What would a reader who says nostalgia is mostly harmless say?"
+  ],
+  "en:writing:c2e32": [
+    "Which reaction to the ethics of storytelling is most justified, and why?",
+    "Which example shows the tension between truth and engagement?",
+    "What would a measured conclusion need to concede to storytellers?"
+  ],
+  "en:writing:c2e33": [
+    "Which claim about digital sovereignty does the work support best?",
+    "How does the work's evidence connect data control to state power?",
+    "What would a critic who favours open data borders say about the work?"
+  ],
+  "en:writing:c2e34": [
+    "Which risk of a narrow purpose of education is most serious, and why?",
+    "Which opportunity would balance work and citizenship?",
+    "What would make your education recommendation credible to a policy institute?"
+  ],
+  "en:writing:c2e35": [
+    "Which part of the public body's approach to animal welfare is most inadequate?",
+    "What principle should guide policy when animal and human interests conflict?",
+    "Which objection from farmers or researchers is strongest, and how do you answer it?"
+  ],
+  "en:writing:c2e36": [
+    "Which contradiction in contemporary values does the distribution of attention expose?",
+    "Which of the two perspectives on attention is stronger, and why?",
+    "What would a reader who says attention is a private matter say?"
+  ],
+  "en:writing:c2e37": [
+    "Which reaction to the future of friendship is most justified, and why?",
+    "Which example shows how digital contact has changed friendship?",
+    "What would a measured conclusion need to concede to those who see no crisis?"
+  ],
+  "en:writing:c2e38": [
+    "Which claim about scientific authority does the work support best?",
+    "How does the work's evidence connect expertise to public trust?",
+    "What would a critic who distrusts scientific institutions say about the work?"
+  ],
+  "en:writing:c2e39": [
+    "Which risk in the ethics of prediction is most urgent, and why?",
+    "Which opportunity could make prediction more accountable?",
+    "What would make your prediction-oversight recommendation credible to a policy institute?"
+  ],
+  "en:writing:c2e40": [
+    "Which part of the public body's approach to data ownership is most inadequate?",
+    "What principle should guide the allocation of data rights?",
+    "Which objection from technology companies is strongest, and how do you answer it?"
+  ],
+  "en:writing:c2e41": [
+    "Which contradiction in contemporary values does merit expose?",
+    "Which of the two perspectives on merit is stronger, and why?",
+    "What would a reader who says merit is mostly luck say?"
+  ],
+  "en:writing:c2e42": [
+    "Which reaction to the limits of empathy is most justified, and why?",
+    "Which example shows empathy failing or succeeding in public life?",
+    "What would a measured conclusion need to concede to critics of empathy?"
+  ],
+  "en:writing:c2e43": [
+    "Which claim about humour does the work support best?",
+    "How does the work's evidence connect comedy to harm?",
+    "What would a critic who says humour should have no limits say about the work?"
+  ],
+  "en:writing:c2e44": [
+    "Which risk in the politics of memory is most urgent, and why?",
+    "Which opportunity could make public memory more inclusive?",
+    "What would make your memory-policy recommendation credible to a policy institute?"
+  ],
+  "en:writing:c2e45": [
+    "Which part of the public body's approach to progress is most inadequate?",
+    "What principle should guide a fairer idea of progress?",
+    "Which objection from economic growth advocates is strongest, and how do you answer it?"
+  ],
+  "en:writing:c2e46": [
+    "Which contradiction in contemporary values does the common good expose?",
+    "Which of the two perspectives on the common good is stronger, and why?",
+    "What would a reader who prioritises individual liberty say?"
+  ]
+}
