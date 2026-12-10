@@ -1,4 +1,49 @@
 {
+  "it:writing:c3": [
+    "Chi è con te quel giorno?",
+    "Cosa fai la sera?",
+    "Quale frase del testo sulla giornata ideale è più importante?"
+  ],
+  "it:writing:c4": [
+    "Quale giorno proponi?",
+    "A che ora vi incontrate?",
+    "Cosa cambieresti nell’invito al caffè?"
+  ],
+  "it:writing:wx3": [
+    "Quanto tempo stai via?",
+    "Dove è la chiave?",
+    "Cosa cambieresti nella cartolina?"
+  ],
+  "it:writing:wx7": [
+    "Cosa bisogna portare?",
+    "Cosa farete insieme?",
+    "Quale altra cosa aggiungi al messaggio?"
+  ],
+  "it:writing:wx8": [
+    "Con chi sei andato?",
+    "Cosa è successo?",
+    "Quale frase del racconto è più importante?"
+  ],
+  "it:writing:wx9": [
+    "Quale trasporto consigli?",
+    "Quale quartiere è più pratico?",
+    "Cosa cambieresti nei consigli?"
+  ],
+  "it:writing:wx10": [
+    "Qual è il problema esatto?",
+    "Quale cambio chiedi?",
+    "Quale altra informazione aggiungi al negozio?"
+  ],
+  "it:writing:wx11": [
+    "Cosa c'è la sera?",
+    "Perché ti piace questo quartiere?",
+    "Quale frase della descrizione è più importante?"
+  ],
+  "it:writing:wx12": [
+    "Qual era il regalo?",
+    "Come lo userai?",
+    "Cosa cambieresti nel ringraziamento?"
+  ],
   "it:writing:a2e1": [
     "Quale dettaglio scegli per aprire il testo parlando della routine del mattino?",
     "Che cosa vuoi far capire al lettore parlando della routine del mattino?",
@@ -203,50 +248,5 @@
     "Quale dettaglio scegli per aprire il testo parlando del tempo libero?",
     "Che cosa vuoi far capire al lettore parlando del tempo libero?",
     "Perché hai scelto questo dettaglio parlando del tempo libero?"
-  ],
-  "it:writing:c3": [
-    "Chi è con te quel giorno?",
-    "Cosa fai la sera?",
-    "Quale frase del testo sulla giornata ideale è più importante?"
-  ],
-  "it:writing:c4": [
-    "Quale giorno proponi?",
-    "A che ora vi incontrate?",
-    "Cosa cambieresti nell’invito al caffè?"
-  ],
-  "it:writing:wx3": [
-    "Quanto tempo stai via?",
-    "Dove è la chiave?",
-    "Cosa cambieresti nella cartolina?"
-  ],
-  "it:writing:wx7": [
-    "Cosa bisogna portare?",
-    "Cosa farete insieme?",
-    "Quale altra cosa aggiungi al messaggio?"
-  ],
-  "it:writing:wx8": [
-    "Con chi sei andato?",
-    "Cosa è successo?",
-    "Quale frase del racconto è più importante?"
-  ],
-  "it:writing:wx9": [
-    "Quale trasporto consigli?",
-    "Quale quartiere è più pratico?",
-    "Cosa cambieresti nei consigli?"
-  ],
-  "it:writing:wx10": [
-    "Qual è il problema esatto?",
-    "Quale cambio chiedi?",
-    "Quale altra informazione aggiungi al negozio?"
-  ],
-  "it:writing:wx11": [
-    "Cosa c'è la sera?",
-    "Perché ti piace questo quartiere?",
-    "Quale frase della descrizione è più importante?"
-  ],
-  "it:writing:wx12": [
-    "Qual era il regalo?",
-    "Come lo userai?",
-    "Cosa cambieresti nel ringraziamento?"
   ]
 }

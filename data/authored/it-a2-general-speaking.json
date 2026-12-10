@@ -1,4 +1,59 @@
 {
+  "it:speaking:g4": [
+    "Perché hai tenuto questa foto?",
+    "Come ti sentivi quel giorno?",
+    "Scatteresti di nuovo la stessa foto?"
+  ],
+  "it:speaking:g5": [
+    "Cosa potrebbe andare storto, e come lo risolveresti?",
+    "Chi farà cosa?",
+    "Quanto costerà la festa?"
+  ],
+  "it:speaking:g6": [
+    "Cosa diresti all'azienda di trasporti?",
+    "Come tornerai a casa?",
+    "Come eviterai che succeda di nuovo?"
+  ],
+  "it:speaking:gx2": [
+    "Quale risposta ti ha sorpreso?",
+    "In cosa la sua giornata è diversa dalla tua?",
+    "Cosa cambieresti della sua routine?"
+  ],
+  "it:speaking:g16": [
+    "Cosa compra di solito lì?",
+    "C'è un negozio che evita?",
+    "Cosa rende buono un negozio?"
+  ],
+  "it:speaking:g17": [
+    "E se piove?",
+    "Quale momento aspetta di più?",
+    "Quanto costerà il sabato?"
+  ],
+  "it:speaking:gx6": [
+    "Cucini a casa?",
+    "Qual è la tua bevanda preferita?",
+    "Chi ha cucinato ieri?"
+  ],
+  "it:speaking:gx7": [
+    "Cosa cambieresti nella tua città?",
+    "Ti piacerebbe vivere altrove?",
+    "Cosa direbbe un’altra persona della città?"
+  ],
+  "it:speaking:gx8": [
+    "Come organizzi il tuo tempo?",
+    "Cosa fai quando sei in ritardo?",
+    "Cosa dici all’amico quando arrivi?"
+  ],
+  "it:speaking:g20": [
+    "È stata una bella giornata?",
+    "Quale regalo ti è piaciuto di più?",
+    "Cosa farai l'anno prossimo?"
+  ],
+  "it:speaking:g21": [
+    "È caro?",
+    "Cosa hai comprato l'ultima volta?",
+    "Ti piacerebbe lavorare in un negozio così?"
+  ],
   "it:speaking:a2g1": [
     "Quale idea sceglieresti per prima parlando della routine del mattino?",
     "Perché questa idea è la migliore parlando della routine del mattino?",
