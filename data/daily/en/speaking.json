@@ -241,7 +241,7 @@
     "follow_ups": [
       "What is the first thing you do after waking up?",
       "Do you ever skip breakfast?",
-      "Why is that important to you?"
+      "Which part of your morning helps you most?"
     ]
   },
   {
@@ -258,7 +258,7 @@
     "follow_ups": [
       "Would you go there again?",
       "What did you enjoy most about it?",
-      "Can you add one more detail?"
+      "What did you do on the trip that you would repeat?"
     ]
   },
   {
@@ -275,7 +275,7 @@
     "follow_ups": [
       "What do you usually do on sunny weekends?",
       "Do you prefer staying in or going out?",
-      "What would you say next?"
+      "What would make a rainy Sunday feel cosy?"
     ]
   },
   {
@@ -549,7 +549,7 @@
     "follow_ups": [
       "Was it a typical weekend for you?",
       "What are you doing next weekend?",
-      "Why is that important to you?"
+      "What made last weekend different from a usual one?"
     ]
   },
   {
@@ -566,8 +566,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Why did you choose that place?",
-      "Would you go back?",
-      "Can you add one more detail?"
+      "What would you do differently on another visit?",
+      "Which moment from the day do you remember most?"
     ]
   },
   {
@@ -585,7 +585,7 @@
     "follow_ups": [
       "The assistant offers a bigger size. What do you say?",
       "How do you stay polite when you are unhappy?",
-      "What would you do if it went wrong?"
+      "What would you say if the shop refuses a refund?"
     ]
   },
   {
@@ -603,7 +603,7 @@
     "follow_ups": [
       "How often do you eat out?",
       "What dish can you cook well?",
-      "Why is that important to you?"
+      "Which choice is cheaper for you, and why?"
     ]
   },
   {
@@ -621,7 +621,7 @@
     "follow_ups": [
       "Who will you spend it with?",
       "Have you planned how much it will cost?",
-      "Can you add one more detail?"
+      "What would you like to do first next summer?"
     ]
   },
   {
@@ -639,7 +639,7 @@
     "follow_ups": [
       "Is public transport good where you live?",
       "What would make your journey easier?",
-      "What would you say next?"
+      "What do you usually do during the journey?"
     ]
   },
   {
@@ -1252,7 +1252,7 @@
     "follow_ups": [
       "Why is that the best choice?",
       "What will you need to bring?",
-      "What would someone else say?"
+      "Which activity would be easiest to organise?"
     ]
   },
   {
@@ -1270,7 +1270,7 @@
     "follow_ups": [
       "Would you like to try something different?",
       "How often do you have a free evening?",
-      "Can you give one example?"
+      "What would you do if you had one extra free evening?"
     ]
   },
   {
@@ -1722,7 +1722,7 @@
     "follow_ups": [
       "Do you prefer Saturdays or Sundays?",
       "What would you like to try next?",
-      "What would you say next?"
+      "What would you like to do more often at the weekend?"
     ]
   },
   {
@@ -1739,7 +1739,7 @@
     "follow_ups": [
       "How much would you spend?",
       "Why is a card a good idea?",
-      "Can you give one example?"
+      "Which present would be most useful for a teacher?"
     ]
   },
   {
@@ -1754,9 +1754,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "How often do you do it?",
+      "How many hours a week do you spend on it?",
       "What do you need to start?",
-      "Why do you think so?"
+      "What would you tell a friend who wants to try it?"
     ]
   },
   {
@@ -2074,9 +2074,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Who did you watch it with?",
-      "Would you watch it again?",
-      "What would you say next?"
+      "What kind of film or programme was it?",
+      "Which scene did you like best?",
+      "Who would you recommend it to?"
     ]
   },
   {
@@ -2093,7 +2093,7 @@
     "follow_ups": [
       "How will you travel there?",
       "What will you take with you?",
-      "What happens next?"
+      "What would you do if the weather changes?"
     ]
   },
   {
@@ -2108,9 +2108,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "How often do you go there?",
-      "When is the best time to visit?",
-      "Why do you think so?"
+      "What is the place, and where is it?",
+      "Why would a visitor find it interesting?",
+      "What should a visitor do nearby?"
     ]
   },
   {
@@ -3605,7 +3605,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Do you do the same thing every day?",
-      "What would you like to change?",
+      "What would you like to do more after work or school?",
       "When do you relax?"
     ]
   },
@@ -3621,7 +3621,7 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "Who cooks it?",
+      "Which ingredient makes it special?",
       "When do you eat it?",
       "Would you make it for a friend?"
     ]
@@ -3655,9 +3655,9 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "How did you meet?",
+      "Where did you first meet this friend?",
       "Where do you go?",
-      "What do you have in common?"
+      "What do you both enjoy doing?"
     ]
   },
   {
@@ -3673,7 +3673,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Do you prefer busy or quiet Saturdays?",
-      "Who are you with?",
+      "What do you usually do with them on Saturday?",
       "What did you do last Saturday?"
     ]
   },
@@ -3690,7 +3690,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "What is your favourite thing in it?",
-      "What would you change?",
+      "What would make the room more comfortable?",
       "Who else uses this room?"
     ]
   },
@@ -3706,7 +3706,7 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "How long does it take?",
+      "Which part of the journey takes the most time?",
       "Do you like the journey?",
       "What do you do on the way?"
     ]
@@ -3725,7 +3725,7 @@
     "follow_ups": [
       "Was it a good price?",
       "Where did you buy it?",
-      "Do you use it often?"
+      "Would you buy the same thing again?"
     ]
   },
   {
@@ -3740,9 +3740,9 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "How often do you go there?",
-      "Who do you go with?",
-      "What can you do there?"
+      "What is the place called, and where is it?",
+      "What do you usually do there?",
+      "Who would you take there?"
     ]
   },
   {
@@ -3776,7 +3776,7 @@
     "follow_ups": [
       "How long have you had it?",
       "What app do you use most?",
-      "Could you live without it?"
+      "What would you miss most if you changed phones?"
     ]
   },
   {
@@ -3843,7 +3843,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Where did you go?",
-      "What did you order?",
+      "Which dish would you recommend from that meal?",
       "Was it good value?"
     ]
   },
@@ -3876,7 +3876,7 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "What time will you start?",
+      "What is the first thing you will do tomorrow?",
       "Who will you see?",
       "What are you looking forward to?"
     ]
@@ -3893,8 +3893,8 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "What do you buy there?",
-      "Why do you go there?",
+      "What is the shop's name, and where is it?",
+      "What makes it better than other shops?",
       "Is it near your home?"
     ]
   },
@@ -3945,8 +3945,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "What was it about?",
-      "Who did you watch it with?",
-      "Would you watch it again?"
+      "Where did you watch it?",
+      "Which part would you tell a friend about?"
     ]
   },
   {
@@ -3980,7 +3980,7 @@
     "follow_ups": [
       "Where would you go?",
       "Who would be there?",
-      "What would you eat?"
+      "What would you do in the evening?"
     ]
   },
   {
@@ -3995,8 +3995,8 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "Who taught you?",
-      "How often do you cook it?",
+      "Where did you learn to cook it?",
+      "When do you usually make it?",
       "What do you need to buy?"
     ]
   },
@@ -4063,9 +4063,9 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "Did you stay at home?",
-      "Who were you with?",
-      "What would you do differently?"
+      "Where did you go on your last day off?",
+      "Which part of the day felt most relaxing?",
+      "What would you like to do on your next day off?"
     ]
   },
   {
