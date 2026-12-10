@@ -1,0 +1,502 @@
+{
+  "br:speaking:c1": [
+    "Petra a lavarit diwar-benn «En em ginnit: livirit hoc'h anv, e pelec'h e vevit, petra a rit hag ar pezh a blij deoc'h ober»?",
+    "Peseurt skouer a roit diwar-benn «En em ginnit: livirit hoc'h anv, e pelec'h e vevit, petra a rit hag ar pezh a blij deoc'h ober»?",
+    "Perak eo «En em ginnit: livirit hoc'h anv, e pelec'h e vevit, petra a rit hag ar pezh a blij deoc'h ober» pouezus evidoc'h?"
+  ],
+  "br:speaking:c2": [
+    "Petra a lavarit diwar-benn «Anvit pemp traezenn en ho kambr ha livirit pe liv int»?",
+    "Peseurt skouer a roit diwar-benn «Anvit pemp traezenn en ho kambr ha livirit pe liv int»?",
+    "Perak eo «Anvit pemp traezenn en ho kambr ha livirit pe liv int» pouezus evidoc'h?"
+  ],
+  "br:speaking:c3": [
+    "Petra a lavarit diwar-benn «Komzit eus ho familh: ped den zo, piv int ha petra a reont»?",
+    "Peseurt skouer a roit diwar-benn «Komzit eus ho familh: ped den zo, piv int ha petra a reont»?",
+    "Perak eo «Komzit eus ho familh: ped den zo, piv int ha petra a reont» pouezus evidoc'h?"
+  ],
+  "br:speaking:c4": [
+    "Petra a lavarit diwar-benn «Petra a zebrit ha petra a evit diouzh ar beure»?",
+    "Peseurt skouer a roit diwar-benn «Petra a zebrit ha petra a evit diouzh ar beure»?",
+    "Perak eo «Petra a zebrit ha petra a evit diouzh ar beure» pouezus evidoc'h?"
+  ],
+  "br:speaking:g1": [
+    "Petra a lavarit diwar-benn «Sellit ouzh ho tro er sal m'emaoc'h»?",
+    "Peseurt skouer a roit diwar-benn «Sellit ouzh ho tro er sal m'emaoc'h»?",
+    "Perak eo «Sellit ouzh ho tro er sal m'emaoc'h» pouezus evidoc'h?"
+  ],
+  "br:speaking:g2": [
+    "Petra a lavarit diwar-benn «Deskrivit ho korn muiañ-karet en ho ti»?",
+    "Peseurt skouer a roit diwar-benn «Deskrivit ho korn muiañ-karet en ho ti»?",
+    "Perak eo «Deskrivit ho korn muiañ-karet en ho ti» pouezus evidoc'h?"
+  ],
+  "br:speaking:x1": [
+    "Petra a lavarit diwar-benn «Anvit tri objed eus ho kambr hag evit da belec'h emaint: war an daol, dindan an daol, e-kichen ar werenn»?",
+    "Peseurt skouer a roit diwar-benn «Anvit tri objed eus ho kambr hag evit da belec'h emaint: war an daol, dindan an daol, e-kichen ar werenn»?",
+    "Perak eo «Anvit tri objed eus ho kambr hag evit da belec'h emaint: war an daol, dindan an daol, e-kichen ar werenn» pouezus evidoc'h?"
+  ],
+  "br:speaking:x2": [
+    "Petra a lavarit diwar-benn «Kontait ur gontadenn verr en amzer-vremañ: unan bennak a zigor un nor, a wel un dra dic'hortoz ha a ziviz petra ober»?",
+    "Peseurt skouer a roit diwar-benn «Kontait ur gontadenn verr en amzer-vremañ: unan bennak a zigor un nor, a wel un dra dic'hortoz ha a ziviz petra ober»?",
+    "Perak eo «Kontait ur gontadenn verr en amzer-vremañ: unan bennak a zigor un nor, a wel un dra dic'hortoz ha a ziviz petra ober» pouezus evidoc'h?"
+  ],
+  "br:speaking:x3": [
+    "Petra a lavarit diwar-benn «Anviñ a ran pevar tra: ur bus, ur marc'h-houarn, un tren hag un aval»?",
+    "Peseurt skouer a roit diwar-benn «Anviñ a ran pevar tra: ur bus, ur marc'h-houarn, un tren hag un aval»?",
+    "Perak eo «Anviñ a ran pevar tra: ur bus, ur marc'h-houarn, un tren hag un aval» pouezus evidoc'h?"
+  ],
+  "br:speaking:x4": [
+    "Petra a lavarit diwar-benn «Penaos eo an amzer hiziv»?",
+    "Peseurt skouer a roit diwar-benn «Penaos eo an amzer hiziv»?",
+    "Perak eo «Penaos eo an amzer hiziv» pouezus evidoc'h?"
+  ],
+  "br:speaking:gx1": [
+    "Petra a lavarit diwar-benn «Sellit ouzh div doare da vont d'al labour: ar bus hag ar marc'h-houarn»?",
+    "Peseurt skouer a roit diwar-benn «Sellit ouzh div doare da vont d'al labour: ar bus hag ar marc'h-houarn»?",
+    "Perak eo «Sellit ouzh div doare da vont d'al labour: ar bus hag ar marc'h-houarn» pouezus evidoc'h?"
+  ],
+  "br:speaking:gy1": [
+    "Petra a lavarit diwar-benn «Lakaat da soñjal: divizet hoc'h eus gant ur mignon aozañ lein asambles»?",
+    "Peseurt skouer a roit diwar-benn «Lakaat da soñjal: divizet hoc'h eus gant ur mignon aozañ lein asambles»?",
+    "Perak eo «Lakaat da soñjal: divizet hoc'h eus gant ur mignon aozañ lein asambles» pouezus evidoc'h?"
+  ],
+  "br:speaking:c17": [
+    "Petra a lavarit diwar-benn «Pegoulz e savit»?",
+    "Peseurt skouer a roit diwar-benn «Pegoulz e savit»?",
+    "Perak eo «Pegoulz e savit» pouezus evidoc'h?"
+  ],
+  "br:speaking:c18": [
+    "Petra a lavarit diwar-benn «Er stal e c'houlennit bara, laezh hag avaloù»?",
+    "Peseurt skouer a roit diwar-benn «Er stal e c'houlennit bara, laezh hag avaloù»?",
+    "Perak eo «Er stal e c'houlennit bara, laezh hag avaloù» pouezus evidoc'h?"
+  ],
+  "br:speaking:g11": [
+    "Petra a lavarit diwar-benn «Digorit ho sac'h»?",
+    "Peseurt skouer a roit diwar-benn «Digorit ho sac'h»?",
+    "Perak eo «Digorit ho sac'h» pouezus evidoc'h?"
+  ],
+  "br:speaking:c25": [
+    "Petra a lavarit diwar-benn «Deskrivit ho kambr: anvit pemp tra ha lavarit pelec'h emaint»?",
+    "Peseurt skouer a roit diwar-benn «Deskrivit ho kambr: anvit pemp tra ha lavarit pelec'h emaint»?",
+    "Perak eo «Deskrivit ho kambr: anvit pemp tra ha lavarit pelec'h emaint» pouezus evidoc'h?"
+  ],
+  "br:speaking:c26": [
+    "Petra a lavarit diwar-benn «Kont din diwar-benn da wellañ mignon»?",
+    "Peseurt skouer a roit diwar-benn «Kont din diwar-benn da wellañ mignon»?",
+    "Perak eo «Kont din diwar-benn da wellañ mignon» pouezus evidoc'h?"
+  ],
+  "br:speaking:c27": [
+    "Petra a lavarit diwar-benn «Emaoc'h en ur c'hafe»?",
+    "Peseurt skouer a roit diwar-benn «Emaoc'h en ur c'hafe»?",
+    "Perak eo «Emaoc'h en ur c'hafe» pouezus evidoc'h?"
+  ],
+  "br:speaking:g15": [
+    "Petra a lavarit diwar-benn «Kont din diwar-benn da zeiz-ha-bloaz diwezhañ»?",
+    "Peseurt skouer a roit diwar-benn «Kont din diwar-benn da zeiz-ha-bloaz diwezhañ»?",
+    "Perak eo «Kont din diwar-benn da zeiz-ha-bloaz diwezhañ» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g1": [
+    "Petra a lavarit diwar-benn «Roit pemp soñj war ar sujed «santé»»?",
+    "Peseurt skouer a roit diwar-benn «Roit pemp soñj war ar sujed «santé»»?",
+    "Perak eo «Roit pemp soñj war ar sujed «santé»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g2": [
+    "Petra a lavarit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «boued»»?",
+    "Peseurt skouer a roit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «boued»»?",
+    "Perak eo «Petra eo an abeg pouezusañ war ar sujed «boued»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g3": [
+    "Petra a lavarit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «sport»»?",
+    "Peseurt skouer a roit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «sport»»?",
+    "Perak eo «Deskrivit ho pezh a-bezh war ar sujed «sport»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g4": [
+    "Petra a lavarit diwar-benn «Keñveriit daou skouer war ar sujed «familh»»?",
+    "Peseurt skouer a roit diwar-benn «Keñveriit daou skouer war ar sujed «familh»»?",
+    "Perak eo «Keñveriit daou skouer war ar sujed «familh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g5": [
+    "Petra a lavarit diwar-benn «Petra a soñjit eus ar sujed «mignoned»»?",
+    "Peseurt skouer a roit diwar-benn «Petra a soñjit eus ar sujed «mignoned»»?",
+    "Perak eo «Petra a soñjit eus ar sujed «mignoned»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g6": [
+    "Petra a lavarit diwar-benn «Kontit ur gontadenn verr war ar sujed «labour»»?",
+    "Peseurt skouer a roit diwar-benn «Kontit ur gontadenn verr war ar sujed «labour»»?",
+    "Perak eo «Kontit ur gontadenn verr war ar sujed «labour»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g7": [
+    "Petra a lavarit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «skol»»?",
+    "Peseurt skouer a roit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «skol»»?",
+    "Perak eo «C'hoant hoc'h eus da ginnig un dra war ar sujed «skol»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g8": [
+    "Petra a lavarit diwar-benn «Ur gudenn hoc'h eus war ar sujed «deskadurezh»»?",
+    "Peseurt skouer a roit diwar-benn «Ur gudenn hoc'h eus war ar sujed «deskadurezh»»?",
+    "Perak eo «Ur gudenn hoc'h eus war ar sujed «deskadurezh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g9": [
+    "Petra a lavarit diwar-benn «Goulennit tri goulenn war ar sujed «studio»»?",
+    "Peseurt skouer a roit diwar-benn «Goulennit tri goulenn war ar sujed «studio»»?",
+    "Perak eo «Goulennit tri goulenn war ar sujed «studio»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g10": [
+    "Petra a lavarit diwar-benn «Steuñvit un dra bennak war ar sujed «arc'hant»»?",
+    "Peseurt skouer a roit diwar-benn «Steuñvit un dra bennak war ar sujed «arc'hant»»?",
+    "Perak eo «Steuñvit un dra bennak war ar sujed «arc'hant»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g11": [
+    "Petra a lavarit diwar-benn «Kinnigit ho soñj war ar sujed «lojeiz»»?",
+    "Peseurt skouer a roit diwar-benn «Kinnigit ho soñj war ar sujed «lojeiz»»?",
+    "Perak eo «Kinnigit ho soñj war ar sujed «lojeiz»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g12": [
+    "Petra a lavarit diwar-benn «Lavit tri zra war ar sujed «kêr»»?",
+    "Peseurt skouer a roit diwar-benn «Lavit tri zra war ar sujed «kêr»»?",
+    "Perak eo «Lavit tri zra war ar sujed «kêr»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g13": [
+    "Petra a lavarit diwar-benn «Roit pemp soñj war ar sujed «kêriadenn»»?",
+    "Peseurt skouer a roit diwar-benn «Roit pemp soñj war ar sujed «kêriadenn»»?",
+    "Perak eo «Roit pemp soñj war ar sujed «kêriadenn»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g14": [
+    "Petra a lavarit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «endro»»?",
+    "Peseurt skouer a roit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «endro»»?",
+    "Perak eo «Petra eo an abeg pouezusañ war ar sujed «endro»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g15": [
+    "Petra a lavarit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «amzer»»?",
+    "Peseurt skouer a roit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «amzer»»?",
+    "Perak eo «Deskrivit ho pezh a-bezh war ar sujed «amzer»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g16": [
+    "Petra a lavarit diwar-benn «Keñveriit daou skouer war ar sujed «hin»»?",
+    "Peseurt skouer a roit diwar-benn «Keñveriit daou skouer war ar sujed «hin»»?",
+    "Perak eo «Keñveriit daou skouer war ar sujed «hin»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g17": [
+    "Petra a lavarit diwar-benn «Petra a soñjit eus ar sujed «beaj»»?",
+    "Peseurt skouer a roit diwar-benn «Petra a soñjit eus ar sujed «beaj»»?",
+    "Perak eo «Petra a soñjit eus ar sujed «beaj»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g18": [
+    "Petra a lavarit diwar-benn «Kontit ur gontadenn verr war ar sujed «vakañsoù»»?",
+    "Peseurt skouer a roit diwar-benn «Kontit ur gontadenn verr war ar sujed «vakañsoù»»?",
+    "Perak eo «Kontit ur gontadenn verr war ar sujed «vakañsoù»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g19": [
+    "Petra a lavarit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «leti»»?",
+    "Peseurt skouer a roit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «leti»»?",
+    "Perak eo «C'hoant hoc'h eus da ginnig un dra war ar sujed «leti»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g20": [
+    "Petra a lavarit diwar-benn «Ur gudenn hoc'h eus war ar sujed «treuzdougerezh»»?",
+    "Peseurt skouer a roit diwar-benn «Ur gudenn hoc'h eus war ar sujed «treuzdougerezh»»?",
+    "Perak eo «Ur gudenn hoc'h eus war ar sujed «treuzdougerezh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g21": [
+    "Petra a lavarit diwar-benn «Goulennit tri goulenn war ar sujed «teknologiezh»»?",
+    "Peseurt skouer a roit diwar-benn «Goulennit tri goulenn war ar sujed «teknologiezh»»?",
+    "Perak eo «Goulennit tri goulenn war ar sujed «teknologiezh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g22": [
+    "Petra a lavarit diwar-benn «Steuñvit un dra bennak war ar sujed «internet»»?",
+    "Peseurt skouer a roit diwar-benn «Steuñvit un dra bennak war ar sujed «internet»»?",
+    "Perak eo «Steuñvit un dra bennak war ar sujed «internet»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g23": [
+    "Petra a lavarit diwar-benn «Kinnigit ho soñj war ar sujed «rouedadoù sokial»»?",
+    "Peseurt skouer a roit diwar-benn «Kinnigit ho soñj war ar sujed «rouedadoù sokial»»?",
+    "Perak eo «Kinnigit ho soñj war ar sujed «rouedadoù sokial»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g24": [
+    "Petra a lavarit diwar-benn «Lavit tri zra war ar sujed «pellgomz»»?",
+    "Peseurt skouer a roit diwar-benn «Lavit tri zra war ar sujed «pellgomz»»?",
+    "Perak eo «Lavit tri zra war ar sujed «pellgomz»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g25": [
+    "Petra a lavarit diwar-benn «Roit pemp soñj war ar sujed «sonerezh»»?",
+    "Peseurt skouer a roit diwar-benn «Roit pemp soñj war ar sujed «sonerezh»»?",
+    "Perak eo «Roit pemp soñj war ar sujed «sonerezh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g26": [
+    "Petra a lavarit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «sinema»»?",
+    "Peseurt skouer a roit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «sinema»»?",
+    "Perak eo «Petra eo an abeg pouezusañ war ar sujed «sinema»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g27": [
+    "Petra a lavarit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «skinwel»»?",
+    "Peseurt skouer a roit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «skinwel»»?",
+    "Perak eo «Deskrivit ho pezh a-bezh war ar sujed «skinwel»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g28": [
+    "Petra a lavarit diwar-benn «Keñveriit daou skouer war ar sujed «lenn»»?",
+    "Peseurt skouer a roit diwar-benn «Keñveriit daou skouer war ar sujed «lenn»»?",
+    "Perak eo «Keñveriit daou skouer war ar sujed «lenn»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g29": [
+    "Petra a lavarit diwar-benn «Petra a soñjit eus ar sujed «sevenadur»»?",
+    "Peseurt skouer a roit diwar-benn «Petra a soñjit eus ar sujed «sevenadur»»?",
+    "Perak eo «Petra a soñjit eus ar sujed «sevenadur»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g30": [
+    "Petra a lavarit diwar-benn «Kontit ur gontadenn verr war ar sujed «gouelioù»»?",
+    "Peseurt skouer a roit diwar-benn «Kontit ur gontadenn verr war ar sujed «gouelioù»»?",
+    "Perak eo «Kontit ur gontadenn verr war ar sujed «gouelioù»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g31": [
+    "Petra a lavarit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «pred»»?",
+    "Peseurt skouer a roit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «pred»»?",
+    "Perak eo «C'hoant hoc'h eus da ginnig un dra war ar sujed «pred»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g32": [
+    "Petra a lavarit diwar-benn «Ur gudenn hoc'h eus war ar sujed «kegin»»?",
+    "Peseurt skouer a roit diwar-benn «Ur gudenn hoc'h eus war ar sujed «kegin»»?",
+    "Perak eo «Ur gudenn hoc'h eus war ar sujed «kegin»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g33": [
+    "Petra a lavarit diwar-benn «Goulennit tri goulenn war ar sujed «dilhad»»?",
+    "Peseurt skouer a roit diwar-benn «Goulennit tri goulenn war ar sujed «dilhad»»?",
+    "Perak eo «Goulennit tri goulenn war ar sujed «dilhad»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g34": [
+    "Petra a lavarit diwar-benn «Steuñvit un dra bennak war ar sujed «preñv»»?",
+    "Peseurt skouer a roit diwar-benn «Steuñvit un dra bennak war ar sujed «preñv»»?",
+    "Perak eo «Steuñvit un dra bennak war ar sujed «preñv»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g35": [
+    "Petra a lavarit diwar-benn «Kinnigit ho soñj war ar sujed «amzer vak»»?",
+    "Peseurt skouer a roit diwar-benn «Kinnigit ho soñj war ar sujed «amzer vak»»?",
+    "Perak eo «Kinnigit ho soñj war ar sujed «amzer vak»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g36": [
+    "Petra a lavarit diwar-benn «Lavit tri zra war ar sujed «poelladennoù»»?",
+    "Peseurt skouer a roit diwar-benn «Lavit tri zra war ar sujed «poelladennoù»»?",
+    "Perak eo «Lavit tri zra war ar sujed «poelladennoù»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g37": [
+    "Petra a lavarit diwar-benn «Roit pemp soñj war ar sujed «kousket»»?",
+    "Peseurt skouer a roit diwar-benn «Roit pemp soñj war ar sujed «kousket»»?",
+    "Perak eo «Roit pemp soñj war ar sujed «kousket»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g38": [
+    "Petra a lavarit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «stres»»?",
+    "Peseurt skouer a roit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «stres»»?",
+    "Perak eo «Petra eo an abeg pouezusañ war ar sujed «stres»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g39": [
+    "Petra a lavarit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «mignoniezh»»?",
+    "Peseurt skouer a roit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «mignoniezh»»?",
+    "Perak eo «Deskrivit ho pezh a-bezh war ar sujed «mignoniezh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g40": [
+    "Petra a lavarit diwar-benn «Keñveriit daou skouer war ar sujed «amezegezh»»?",
+    "Peseurt skouer a roit diwar-benn «Keñveriit daou skouer war ar sujed «amezegezh»»?",
+    "Perak eo «Keñveriit daou skouer war ar sujed «amezegezh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g41": [
+    "Petra a lavarit diwar-benn «Petra a soñjit eus ar sujed «volonteur»»?",
+    "Peseurt skouer a roit diwar-benn «Petra a soñjit eus ar sujed «volonteur»»?",
+    "Perak eo «Petra a soñjit eus ar sujed «volonteur»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g42": [
+    "Petra a lavarit diwar-benn «Kontit ur gontadenn verr war ar sujed «politik»»?",
+    "Peseurt skouer a roit diwar-benn «Kontit ur gontadenn verr war ar sujed «politik»»?",
+    "Perak eo «Kontit ur gontadenn verr war ar sujed «politik»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g43": [
+    "Petra a lavarit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «kelenn»»?",
+    "Peseurt skouer a roit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «kelenn»»?",
+    "Perak eo «C'hoant hoc'h eus da ginnig un dra war ar sujed «kelenn»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g44": [
+    "Petra a lavarit diwar-benn «Ur gudenn hoc'h eus war ar sujed «yezh»»?",
+    "Peseurt skouer a roit diwar-benn «Ur gudenn hoc'h eus war ar sujed «yezh»»?",
+    "Perak eo «Ur gudenn hoc'h eus war ar sujed «yezh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g45": [
+    "Petra a lavarit diwar-benn «Goulennit tri goulenn war ar sujed «enbroañ»»?",
+    "Peseurt skouer a roit diwar-benn «Goulennit tri goulenn war ar sujed «enbroañ»»?",
+    "Perak eo «Goulennit tri goulenn war ar sujed «enbroañ»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g46": [
+    "Petra a lavarit diwar-benn «Steuñvit un dra bennak war ar sujed «liesseurted»»?",
+    "Peseurt skouer a roit diwar-benn «Steuñvit un dra bennak war ar sujed «liesseurted»»?",
+    "Perak eo «Steuñvit un dra bennak war ar sujed «liesseurted»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g47": [
+    "Petra a lavarit diwar-benn «Kinnigit ho soñj war ar sujed «hengoun»»?",
+    "Peseurt skouer a roit diwar-benn «Kinnigit ho soñj war ar sujed «hengoun»»?",
+    "Perak eo «Kinnigit ho soñj war ar sujed «hengoun»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g48": [
+    "Petra a lavarit diwar-benn «Lavit tri zra war ar sujed «pouez labour-buhez»»?",
+    "Peseurt skouer a roit diwar-benn «Lavit tri zra war ar sujed «pouez labour-buhez»»?",
+    "Perak eo «Lavit tri zra war ar sujed «pouez labour-buhez»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g49": [
+    "Petra a lavarit diwar-benn «Roit pemp soñj war ar sujed «dazont»»?",
+    "Peseurt skouer a roit diwar-benn «Roit pemp soñj war ar sujed «dazont»»?",
+    "Perak eo «Roit pemp soñj war ar sujed «dazont»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g50": [
+    "Petra a lavarit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «evurusted»»?",
+    "Peseurt skouer a roit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «evurusted»»?",
+    "Perak eo «Petra eo an abeg pouezusañ war ar sujed «evurusted»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g51": [
+    "Petra a lavarit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «santé»»?",
+    "Peseurt skouer a roit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «santé»»?",
+    "Perak eo «Deskrivit ho pezh a-bezh war ar sujed «santé»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g52": [
+    "Petra a lavarit diwar-benn «Keñveriit daou skouer war ar sujed «boued»»?",
+    "Peseurt skouer a roit diwar-benn «Keñveriit daou skouer war ar sujed «boued»»?",
+    "Perak eo «Keñveriit daou skouer war ar sujed «boued»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g53": [
+    "Petra a lavarit diwar-benn «Petra a soñjit eus ar sujed «sport»»?",
+    "Peseurt skouer a roit diwar-benn «Petra a soñjit eus ar sujed «sport»»?",
+    "Perak eo «Petra a soñjit eus ar sujed «sport»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g54": [
+    "Petra a lavarit diwar-benn «Kontit ur gontadenn verr war ar sujed «familh»»?",
+    "Peseurt skouer a roit diwar-benn «Kontit ur gontadenn verr war ar sujed «familh»»?",
+    "Perak eo «Kontit ur gontadenn verr war ar sujed «familh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g55": [
+    "Petra a lavarit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «mignoned»»?",
+    "Peseurt skouer a roit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «mignoned»»?",
+    "Perak eo «C'hoant hoc'h eus da ginnig un dra war ar sujed «mignoned»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g56": [
+    "Petra a lavarit diwar-benn «Ur gudenn hoc'h eus war ar sujed «labour»»?",
+    "Peseurt skouer a roit diwar-benn «Ur gudenn hoc'h eus war ar sujed «labour»»?",
+    "Perak eo «Ur gudenn hoc'h eus war ar sujed «labour»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g57": [
+    "Petra a lavarit diwar-benn «Goulennit tri goulenn war ar sujed «skol»»?",
+    "Peseurt skouer a roit diwar-benn «Goulennit tri goulenn war ar sujed «skol»»?",
+    "Perak eo «Goulennit tri goulenn war ar sujed «skol»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g58": [
+    "Petra a lavarit diwar-benn «Steuñvit un dra bennak war ar sujed «deskadurezh»»?",
+    "Peseurt skouer a roit diwar-benn «Steuñvit un dra bennak war ar sujed «deskadurezh»»?",
+    "Perak eo «Steuñvit un dra bennak war ar sujed «deskadurezh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g59": [
+    "Petra a lavarit diwar-benn «Kinnigit ho soñj war ar sujed «studio»»?",
+    "Peseurt skouer a roit diwar-benn «Kinnigit ho soñj war ar sujed «studio»»?",
+    "Perak eo «Kinnigit ho soñj war ar sujed «studio»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g60": [
+    "Petra a lavarit diwar-benn «Lavit tri zra war ar sujed «arc'hant»»?",
+    "Peseurt skouer a roit diwar-benn «Lavit tri zra war ar sujed «arc'hant»»?",
+    "Perak eo «Lavit tri zra war ar sujed «arc'hant»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g61": [
+    "Petra a lavarit diwar-benn «Roit pemp soñj war ar sujed «lojeiz»»?",
+    "Peseurt skouer a roit diwar-benn «Roit pemp soñj war ar sujed «lojeiz»»?",
+    "Perak eo «Roit pemp soñj war ar sujed «lojeiz»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g62": [
+    "Petra a lavarit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «kêr»»?",
+    "Peseurt skouer a roit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «kêr»»?",
+    "Perak eo «Petra eo an abeg pouezusañ war ar sujed «kêr»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g63": [
+    "Petra a lavarit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «kêriadenn»»?",
+    "Peseurt skouer a roit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «kêriadenn»»?",
+    "Perak eo «Deskrivit ho pezh a-bezh war ar sujed «kêriadenn»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g64": [
+    "Petra a lavarit diwar-benn «Keñveriit daou skouer war ar sujed «endro»»?",
+    "Peseurt skouer a roit diwar-benn «Keñveriit daou skouer war ar sujed «endro»»?",
+    "Perak eo «Keñveriit daou skouer war ar sujed «endro»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g65": [
+    "Petra a lavarit diwar-benn «Petra a soñjit eus ar sujed «amzer»»?",
+    "Peseurt skouer a roit diwar-benn «Petra a soñjit eus ar sujed «amzer»»?",
+    "Perak eo «Petra a soñjit eus ar sujed «amzer»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g66": [
+    "Petra a lavarit diwar-benn «Kontit ur gontadenn verr war ar sujed «hin»»?",
+    "Peseurt skouer a roit diwar-benn «Kontit ur gontadenn verr war ar sujed «hin»»?",
+    "Perak eo «Kontit ur gontadenn verr war ar sujed «hin»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g67": [
+    "Petra a lavarit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «beaj»»?",
+    "Peseurt skouer a roit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «beaj»»?",
+    "Perak eo «C'hoant hoc'h eus da ginnig un dra war ar sujed «beaj»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g68": [
+    "Petra a lavarit diwar-benn «Ur gudenn hoc'h eus war ar sujed «vakañsoù»»?",
+    "Peseurt skouer a roit diwar-benn «Ur gudenn hoc'h eus war ar sujed «vakañsoù»»?",
+    "Perak eo «Ur gudenn hoc'h eus war ar sujed «vakañsoù»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g69": [
+    "Petra a lavarit diwar-benn «Goulennit tri goulenn war ar sujed «leti»»?",
+    "Peseurt skouer a roit diwar-benn «Goulennit tri goulenn war ar sujed «leti»»?",
+    "Perak eo «Goulennit tri goulenn war ar sujed «leti»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g70": [
+    "Petra a lavarit diwar-benn «Steuñvit un dra bennak war ar sujed «treuzdougerezh»»?",
+    "Peseurt skouer a roit diwar-benn «Steuñvit un dra bennak war ar sujed «treuzdougerezh»»?",
+    "Perak eo «Steuñvit un dra bennak war ar sujed «treuzdougerezh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g71": [
+    "Petra a lavarit diwar-benn «Kinnigit ho soñj war ar sujed «teknologiezh»»?",
+    "Peseurt skouer a roit diwar-benn «Kinnigit ho soñj war ar sujed «teknologiezh»»?",
+    "Perak eo «Kinnigit ho soñj war ar sujed «teknologiezh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g72": [
+    "Petra a lavarit diwar-benn «Lavit tri zra war ar sujed «internet»»?",
+    "Peseurt skouer a roit diwar-benn «Lavit tri zra war ar sujed «internet»»?",
+    "Perak eo «Lavit tri zra war ar sujed «internet»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g73": [
+    "Petra a lavarit diwar-benn «Roit pemp soñj war ar sujed «rouedadoù sokial»»?",
+    "Peseurt skouer a roit diwar-benn «Roit pemp soñj war ar sujed «rouedadoù sokial»»?",
+    "Perak eo «Roit pemp soñj war ar sujed «rouedadoù sokial»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g74": [
+    "Petra a lavarit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «pellgomz»»?",
+    "Peseurt skouer a roit diwar-benn «Petra eo an abeg pouezusañ war ar sujed «pellgomz»»?",
+    "Perak eo «Petra eo an abeg pouezusañ war ar sujed «pellgomz»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g75": [
+    "Petra a lavarit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «sonerezh»»?",
+    "Peseurt skouer a roit diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «sonerezh»»?",
+    "Perak eo «Deskrivit ho pezh a-bezh war ar sujed «sonerezh»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g76": [
+    "Petra a lavarit diwar-benn «Keñveriit daou skouer war ar sujed «sinema»»?",
+    "Peseurt skouer a roit diwar-benn «Keñveriit daou skouer war ar sujed «sinema»»?",
+    "Perak eo «Keñveriit daou skouer war ar sujed «sinema»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g77": [
+    "Petra a lavarit diwar-benn «Petra a soñjit eus ar sujed «skinwel»»?",
+    "Peseurt skouer a roit diwar-benn «Petra a soñjit eus ar sujed «skinwel»»?",
+    "Perak eo «Petra a soñjit eus ar sujed «skinwel»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g78": [
+    "Petra a lavarit diwar-benn «Kontit ur gontadenn verr war ar sujed «lenn»»?",
+    "Peseurt skouer a roit diwar-benn «Kontit ur gontadenn verr war ar sujed «lenn»»?",
+    "Perak eo «Kontit ur gontadenn verr war ar sujed «lenn»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g79": [
+    "Petra a lavarit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «sevenadur»»?",
+    "Peseurt skouer a roit diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «sevenadur»»?",
+    "Perak eo «C'hoant hoc'h eus da ginnig un dra war ar sujed «sevenadur»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g80": [
+    "Petra a lavarit diwar-benn «Ur gudenn hoc'h eus war ar sujed «gouelioù»»?",
+    "Peseurt skouer a roit diwar-benn «Ur gudenn hoc'h eus war ar sujed «gouelioù»»?",
+    "Perak eo «Ur gudenn hoc'h eus war ar sujed «gouelioù»» pouezus evidoc'h?"
+  ],
+  "br:speaking:a1g81": [
+    "Petra a lavarit diwar-benn «Goulennit tri goulenn war ar sujed «pred»»?",
+    "Peseurt skouer a roit diwar-benn «Goulennit tri goulenn war ar sujed «pred»»?",
+    "Perak eo «Goulennit tri goulenn war ar sujed «pred»» pouezus evidoc'h?"
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "br:speaking:c13": [
+    "Peseurt techet don a ziskouez «Ar bedeladur a laka muioc'h a yezhoù en arvar eget ma liamm o c'homzerien en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Ar bedeladur a laka muioc'h a yezhoù en arvar eget ma liamm o c'homzerien en arnodenn»?",
+    "Peseurt prouadur a harpez «Ar bedeladur a laka muioc'h a yezhoù en arvar eget ma liamm o c'homzerien en arnodenn»?"
+  ],
+  "br:speaking:c15": [
+    "Peseurt techet don a ziskouez «Digeriñ a rit un diviz diwar-benn distro oberoù arz tabutet en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Digeriñ a rit un diviz diwar-benn distro oberoù arz tabutet en arnodenn»?",
+    "Peseurt prouadur a harpez «Digeriñ a rit un diviz diwar-benn distro oberoù arz tabutet en arnodenn»?"
+  ],
+  "br:speaking:g7": [
+    "Peseurt techet don a ziskouez «Kemerit ur pennad-keloù nevez»?",
+    "Peseurt martezeadennoù a zo dindan «Kemerit ur pennad-keloù nevez»?",
+    "Peseurt prouadur a harpez «Kemerit ur pennad-keloù nevez»?"
+  ],
+  "br:speaking:g10": [
+    "Peseurt techet don a ziskouez «Ar skol a bouezh an notennoù kentoc'h eget ar c'hoant-gouzout»?",
+    "Peseurt martezeadennoù a zo dindan «Ar skol a bouezh an notennoù kentoc'h eget ar c'hoant-gouzout»?",
+    "Peseurt prouadur a harpez «Ar skol a bouezh an notennoù kentoc'h eget ar c'hoant-gouzout»?"
+  ],
+  "br:speaking:g14": [
+    "Peseurt techet don a ziskouez «Dielfennit al levr pe ar film ho peus lennet pe gwelet nevez zo: peseurt mennozh a fell d'an aozer tremen ha penaos e ra»?",
+    "Peseurt martezeadennoù a zo dindan «Dielfennit al levr pe ar film ho peus lennet pe gwelet nevez zo: peseurt mennozh a fell d'an aozer tremen ha penaos e ra»?",
+    "Peseurt prouadur a harpez «Dielfennit al levr pe ar film ho peus lennet pe gwelet nevez zo: peseurt mennozh a fell d'an aozer tremen ha penaos e ra»?"
+  ],
+  "br:speaking:g20": [
+    "Peseurt techet don a ziskouez «Ha gouest eo unan da vezañ gwirion ha objektivel pa ginnig ar c'heloù»?",
+    "Peseurt martezeadennoù a zo dindan «Ha gouest eo unan da vezañ gwirion ha objektivel pa ginnig ar c'heloù»?",
+    "Peseurt prouadur a harpez «Ha gouest eo unan da vezañ gwirion ha objektivel pa ginnig ar c'heloù»?"
+  ],
+  "br:speaking:c1e1": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «santé» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «santé» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «santé» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e2": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «boued» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «boued» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «boued» en arnodenn»?"
+  ],
+  "br:speaking:c1e3": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «sport» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «sport» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «sport» en arnodenn»?"
+  ],
+  "br:speaking:c1e4": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «familh» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «familh» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «familh» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e5": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «mignoned» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «mignoned» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «mignoned» en arnodenn»?"
+  ],
+  "br:speaking:c1e6": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «labour» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «labour» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «labour» en arnodenn»?"
+  ],
+  "br:speaking:c1e7": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «skol» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «skol» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «skol» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e8": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «deskadurezh» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «deskadurezh» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «deskadurezh» en arnodenn»?"
+  ],
+  "br:speaking:c1e9": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «studio» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «studio» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «studio» en arnodenn»?"
+  ],
+  "br:speaking:c1e10": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «arc'hant» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «arc'hant» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «arc'hant» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e11": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «lojeiz» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «lojeiz» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «lojeiz» en arnodenn»?"
+  ],
+  "br:speaking:c1e12": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «kêr» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «kêr» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «kêr» en arnodenn»?"
+  ],
+  "br:speaking:c1e13": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «kêriadenn» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «kêriadenn» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «kêriadenn» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e14": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «endro» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «endro» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «endro» en arnodenn»?"
+  ],
+  "br:speaking:c1e15": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «amzer» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «amzer» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «amzer» en arnodenn»?"
+  ],
+  "br:speaking:c1e16": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «hin» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «hin» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «hin» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e17": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «beaj» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «beaj» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «beaj» en arnodenn»?"
+  ],
+  "br:speaking:c1e18": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «vakañsoù» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «vakañsoù» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «vakañsoù» en arnodenn»?"
+  ],
+  "br:speaking:c1e19": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «leti» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «leti» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «leti» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e20": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «treuzdougerezh» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «treuzdougerezh» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «treuzdougerezh» en arnodenn»?"
+  ],
+  "br:speaking:c1e21": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «teknologiezh» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «teknologiezh» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «teknologiezh» en arnodenn»?"
+  ],
+  "br:speaking:c1e22": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «internet» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «internet» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «internet» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e23": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «rouedadoù sokial» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «rouedadoù sokial» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «rouedadoù sokial» en arnodenn»?"
+  ],
+  "br:speaking:c1e24": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «pellgomz» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «pellgomz» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «pellgomz» en arnodenn»?"
+  ],
+  "br:speaking:c1e25": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «sonerezh» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «sonerezh» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «sonerezh» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e26": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «sinema» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «sinema» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «sinema» en arnodenn»?"
+  ],
+  "br:speaking:c1e27": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «skinwel» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «skinwel» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «skinwel» en arnodenn»?"
+  ],
+  "br:speaking:c1e28": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «lenn» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «lenn» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «lenn» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e29": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «sevenadur» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «sevenadur» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «sevenadur» en arnodenn»?"
+  ],
+  "br:speaking:c1e30": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «gouelioù» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «gouelioù» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «gouelioù» en arnodenn»?"
+  ],
+  "br:speaking:c1e31": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «pred» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «pred» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «pred» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e32": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «kegin» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «kegin» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «kegin» en arnodenn»?"
+  ],
+  "br:speaking:c1e33": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «dilhad» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «dilhad» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «dilhad» en arnodenn»?"
+  ],
+  "br:speaking:c1e34": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «preñv» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «preñv» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «preñv» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e35": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «amzer vak» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «amzer vak» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «amzer vak» en arnodenn»?"
+  ],
+  "br:speaking:c1e36": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «poelladennoù» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «poelladennoù» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «poelladennoù» en arnodenn»?"
+  ],
+  "br:speaking:c1e37": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «kousket» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «kousket» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «kousket» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e38": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «stres» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «stres» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «stres» en arnodenn»?"
+  ],
+  "br:speaking:c1e39": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «mignoniezh» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «mignoniezh» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «mignoniezh» en arnodenn»?"
+  ],
+  "br:speaking:c1e40": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «amezegezh» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «amezegezh» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «amezegezh» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e41": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «volonteur» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «volonteur» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «volonteur» en arnodenn»?"
+  ],
+  "br:speaking:c1e42": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «politik» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «politik» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «politik» en arnodenn»?"
+  ],
+  "br:speaking:c1e43": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «kelenn» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «kelenn» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «kelenn» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e44": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «yezh» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «yezh» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «yezh» en arnodenn»?"
+  ],
+  "br:speaking:c1e45": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «enbroañ» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «enbroañ» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «enbroañ» en arnodenn»?"
+  ],
+  "br:speaking:c1e46": [
+    "Peseurt techet don a ziskouez «Analizit ar sujed «liesseurted» en ur gomz berr en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit ar sujed «liesseurted» en ur gomz berr en arnodenn»?",
+    "Peseurt prouadur a harpez «Analizit ar sujed «liesseurted» en ur gomz berr en arnodenn»?"
+  ],
+  "br:speaking:c1e47": [
+    "Peseurt techet don a ziskouez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «hengoun» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Peseurt talvoudegezhioù enep a ziskouez ar sujed «hengoun» en arnodenn»?",
+    "Peseurt prouadur a harpez «Peseurt talvoudegezhioù enep a ziskouez ar sujed «hengoun» en arnodenn»?"
+  ],
+  "br:speaking:c1e48": [
+    "Peseurt techet don a ziskouez «Savit ur senario war ar sujed «pouez labour-buhez» en arnodenn»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur senario war ar sujed «pouez labour-buhez» en arnodenn»?",
+    "Peseurt prouadur a harpez «Savit ur senario war ar sujed «pouez labour-buhez» en arnodenn»?"
+  ],
+  "br:speaking:c1g1": [
+    "Peseurt techet don a ziskouez «Savit pemp tezenn war ar sujed «santé»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit pemp tezenn war ar sujed «santé»»?",
+    "Peseurt prouadur a harpez «Savit pemp tezenn war ar sujed «santé»»?"
+  ],
+  "br:speaking:c1g2": [
+    "Peseurt techet don a ziskouez «Analizit rakpredadoù ar sujed «boued»»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit rakpredadoù ar sujed «boued»»?",
+    "Peseurt prouadur a harpez «Analizit rakpredadoù ar sujed «boued»»?"
+  ],
+  "br:speaking:c1g3": [
+    "Peseurt techet don a ziskouez «Deskrivit ar c'hendalc'had hag ar freuzadur er sujed «sport»»?",
+    "Peseurt martezeadennoù a zo dindan «Deskrivit ar c'hendalc'had hag ar freuzadur er sujed «sport»»?",
+    "Peseurt prouadur a harpez «Deskrivit ar c'hendalc'had hag ar freuzadur er sujed «sport»»?"
+  ],
+  "br:speaking:c1g4": [
+    "Peseurt techet don a ziskouez «Keñveriit div hengoun soñjal war ar sujed «familh»»?",
+    "Peseurt martezeadennoù a zo dindan «Keñveriit div hengoun soñjal war ar sujed «familh»»?",
+    "Peseurt prouadur a harpez «Keñveriit div hengoun soñjal war ar sujed «familh»»?"
+  ],
+  "br:speaking:c1g5": [
+    "Peseurt techet don a ziskouez «Kaozeit: ar sujed «mignoned» zo araokadenn pe kiladenn»?",
+    "Peseurt martezeadennoù a zo dindan «Kaozeit: ar sujed «mignoned» zo araokadenn pe kiladenn»?",
+    "Peseurt prouadur a harpez «Kaozeit: ar sujed «mignoned» zo araokadenn pe kiladenn»?"
+  ],
+  "br:speaking:c1g6": [
+    "Peseurt techet don a ziskouez «Kontit ur pezh a-bezh war ar sujed «labour» en deus hejet ho sell»?",
+    "Peseurt martezeadennoù a zo dindan «Kontit ur pezh a-bezh war ar sujed «labour» en deus hejet ho sell»?",
+    "Peseurt prouadur a harpez «Kontit ur pezh a-bezh war ar sujed «labour» en deus hejet ho sell»?"
+  ],
+  "br:speaking:c1g7": [
+    "Peseurt techet don a ziskouez «Kaozeit war ar sujed «skol» gant tuioù dezho interestoù enep»?",
+    "Peseurt martezeadennoù a zo dindan «Kaozeit war ar sujed «skol» gant tuioù dezho interestoù enep»?",
+    "Peseurt prouadur a harpez «Kaozeit war ar sujed «skol» gant tuioù dezho interestoù enep»?"
+  ],
+  "br:speaking:c1g8": [
+    "Peseurt techet don a ziskouez «Savit ur politikerezh foran war ar sujed «deskadurezh»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur politikerezh foran war ar sujed «deskadurezh»»?",
+    "Peseurt prouadur a harpez «Savit ur politikerezh foran war ar sujed «deskadurezh»»?"
+  ],
+  "br:speaking:c1g9": [
+    "Peseurt techet don a ziskouez «Savit tri goulenn enklask war ar sujed «studio»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit tri goulenn enklask war ar sujed «studio»»?",
+    "Peseurt prouadur a harpez «Savit tri goulenn enklask war ar sujed «studio»»?"
+  ],
+  "br:speaking:c1g10": [
+    "Peseurt techet don a ziskouez «Savit ur strategiezh war ar sujed «arc'hant»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur strategiezh war ar sujed «arc'hant»»?",
+    "Peseurt prouadur a harpez «Savit ur strategiezh war ar sujed «arc'hant»»?"
+  ],
+  "br:speaking:c1g11": [
+    "Peseurt techet don a ziskouez «Kinnigit un analiz varnadel war ar sujed «lojeiz»»?",
+    "Peseurt martezeadennoù a zo dindan «Kinnigit un analiz varnadel war ar sujed «lojeiz»»?",
+    "Peseurt prouadur a harpez «Kinnigit un analiz varnadel war ar sujed «lojeiz»»?"
+  ],
+  "br:speaking:c1g12": [
+    "Peseurt techet don a ziskouez «Merkit tri paradoks war ar sujed «kêr»»?",
+    "Peseurt martezeadennoù a zo dindan «Merkit tri paradoks war ar sujed «kêr»»?",
+    "Peseurt prouadur a harpez «Merkit tri paradoks war ar sujed «kêr»»?"
+  ],
+  "br:speaking:c1g13": [
+    "Peseurt techet don a ziskouez «Savit pemp tezenn war ar sujed «kêriadenn»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit pemp tezenn war ar sujed «kêriadenn»»?",
+    "Peseurt prouadur a harpez «Savit pemp tezenn war ar sujed «kêriadenn»»?"
+  ],
+  "br:speaking:c1g14": [
+    "Peseurt techet don a ziskouez «Analizit rakpredadoù ar sujed «endro»»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit rakpredadoù ar sujed «endro»»?",
+    "Peseurt prouadur a harpez «Analizit rakpredadoù ar sujed «endro»»?"
+  ],
+  "br:speaking:c1g15": [
+    "Peseurt techet don a ziskouez «Deskrivit ar c'hendalc'had hag ar freuzadur er sujed «amzer»»?",
+    "Peseurt martezeadennoù a zo dindan «Deskrivit ar c'hendalc'had hag ar freuzadur er sujed «amzer»»?",
+    "Peseurt prouadur a harpez «Deskrivit ar c'hendalc'had hag ar freuzadur er sujed «amzer»»?"
+  ],
+  "br:speaking:c1g16": [
+    "Peseurt techet don a ziskouez «Keñveriit div hengoun soñjal war ar sujed «hin»»?",
+    "Peseurt martezeadennoù a zo dindan «Keñveriit div hengoun soñjal war ar sujed «hin»»?",
+    "Peseurt prouadur a harpez «Keñveriit div hengoun soñjal war ar sujed «hin»»?"
+  ],
+  "br:speaking:c1g17": [
+    "Peseurt techet don a ziskouez «Kaozeit: ar sujed «beaj» zo araokadenn pe kiladenn»?",
+    "Peseurt martezeadennoù a zo dindan «Kaozeit: ar sujed «beaj» zo araokadenn pe kiladenn»?",
+    "Peseurt prouadur a harpez «Kaozeit: ar sujed «beaj» zo araokadenn pe kiladenn»?"
+  ],
+  "br:speaking:c1g18": [
+    "Peseurt techet don a ziskouez «Kontit ur pezh a-bezh war ar sujed «vakañsoù» en deus hejet ho sell»?",
+    "Peseurt martezeadennoù a zo dindan «Kontit ur pezh a-bezh war ar sujed «vakañsoù» en deus hejet ho sell»?",
+    "Peseurt prouadur a harpez «Kontit ur pezh a-bezh war ar sujed «vakañsoù» en deus hejet ho sell»?"
+  ],
+  "br:speaking:c1g19": [
+    "Peseurt techet don a ziskouez «Kaozeit war ar sujed «leti» gant tuioù dezho interestoù enep»?",
+    "Peseurt martezeadennoù a zo dindan «Kaozeit war ar sujed «leti» gant tuioù dezho interestoù enep»?",
+    "Peseurt prouadur a harpez «Kaozeit war ar sujed «leti» gant tuioù dezho interestoù enep»?"
+  ],
+  "br:speaking:c1g20": [
+    "Peseurt techet don a ziskouez «Savit ur politikerezh foran war ar sujed «treuzdougerezh»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur politikerezh foran war ar sujed «treuzdougerezh»»?",
+    "Peseurt prouadur a harpez «Savit ur politikerezh foran war ar sujed «treuzdougerezh»»?"
+  ],
+  "br:speaking:c1g21": [
+    "Peseurt techet don a ziskouez «Savit tri goulenn enklask war ar sujed «teknologiezh»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit tri goulenn enklask war ar sujed «teknologiezh»»?",
+    "Peseurt prouadur a harpez «Savit tri goulenn enklask war ar sujed «teknologiezh»»?"
+  ],
+  "br:speaking:c1g22": [
+    "Peseurt techet don a ziskouez «Savit ur strategiezh war ar sujed «internet»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur strategiezh war ar sujed «internet»»?",
+    "Peseurt prouadur a harpez «Savit ur strategiezh war ar sujed «internet»»?"
+  ],
+  "br:speaking:c1g23": [
+    "Peseurt techet don a ziskouez «Kinnigit un analiz varnadel war ar sujed «rouedadoù sokial»»?",
+    "Peseurt martezeadennoù a zo dindan «Kinnigit un analiz varnadel war ar sujed «rouedadoù sokial»»?",
+    "Peseurt prouadur a harpez «Kinnigit un analiz varnadel war ar sujed «rouedadoù sokial»»?"
+  ],
+  "br:speaking:c1g24": [
+    "Peseurt techet don a ziskouez «Merkit tri paradoks war ar sujed «pellgomz»»?",
+    "Peseurt martezeadennoù a zo dindan «Merkit tri paradoks war ar sujed «pellgomz»»?",
+    "Peseurt prouadur a harpez «Merkit tri paradoks war ar sujed «pellgomz»»?"
+  ],
+  "br:speaking:c1g25": [
+    "Peseurt techet don a ziskouez «Savit pemp tezenn war ar sujed «sonerezh»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit pemp tezenn war ar sujed «sonerezh»»?",
+    "Peseurt prouadur a harpez «Savit pemp tezenn war ar sujed «sonerezh»»?"
+  ],
+  "br:speaking:c1g26": [
+    "Peseurt techet don a ziskouez «Analizit rakpredadoù ar sujed «sinema»»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit rakpredadoù ar sujed «sinema»»?",
+    "Peseurt prouadur a harpez «Analizit rakpredadoù ar sujed «sinema»»?"
+  ],
+  "br:speaking:c1g27": [
+    "Peseurt techet don a ziskouez «Deskrivit ar c'hendalc'had hag ar freuzadur er sujed «skinwel»»?",
+    "Peseurt martezeadennoù a zo dindan «Deskrivit ar c'hendalc'had hag ar freuzadur er sujed «skinwel»»?",
+    "Peseurt prouadur a harpez «Deskrivit ar c'hendalc'had hag ar freuzadur er sujed «skinwel»»?"
+  ],
+  "br:speaking:c1g28": [
+    "Peseurt techet don a ziskouez «Keñveriit div hengoun soñjal war ar sujed «lenn»»?",
+    "Peseurt martezeadennoù a zo dindan «Keñveriit div hengoun soñjal war ar sujed «lenn»»?",
+    "Peseurt prouadur a harpez «Keñveriit div hengoun soñjal war ar sujed «lenn»»?"
+  ],
+  "br:speaking:c1g29": [
+    "Peseurt techet don a ziskouez «Kaozeit: ar sujed «sevenadur» zo araokadenn pe kiladenn»?",
+    "Peseurt martezeadennoù a zo dindan «Kaozeit: ar sujed «sevenadur» zo araokadenn pe kiladenn»?",
+    "Peseurt prouadur a harpez «Kaozeit: ar sujed «sevenadur» zo araokadenn pe kiladenn»?"
+  ],
+  "br:speaking:c1g30": [
+    "Peseurt techet don a ziskouez «Kontit ur pezh a-bezh war ar sujed «gouelioù» en deus hejet ho sell»?",
+    "Peseurt martezeadennoù a zo dindan «Kontit ur pezh a-bezh war ar sujed «gouelioù» en deus hejet ho sell»?",
+    "Peseurt prouadur a harpez «Kontit ur pezh a-bezh war ar sujed «gouelioù» en deus hejet ho sell»?"
+  ],
+  "br:speaking:c1g31": [
+    "Peseurt techet don a ziskouez «Kaozeit war ar sujed «pred» gant tuioù dezho interestoù enep»?",
+    "Peseurt martezeadennoù a zo dindan «Kaozeit war ar sujed «pred» gant tuioù dezho interestoù enep»?",
+    "Peseurt prouadur a harpez «Kaozeit war ar sujed «pred» gant tuioù dezho interestoù enep»?"
+  ],
+  "br:speaking:c1g32": [
+    "Peseurt techet don a ziskouez «Savit ur politikerezh foran war ar sujed «kegin»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur politikerezh foran war ar sujed «kegin»»?",
+    "Peseurt prouadur a harpez «Savit ur politikerezh foran war ar sujed «kegin»»?"
+  ],
+  "br:speaking:c1g33": [
+    "Peseurt techet don a ziskouez «Savit tri goulenn enklask war ar sujed «dilhad»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit tri goulenn enklask war ar sujed «dilhad»»?",
+    "Peseurt prouadur a harpez «Savit tri goulenn enklask war ar sujed «dilhad»»?"
+  ],
+  "br:speaking:c1g34": [
+    "Peseurt techet don a ziskouez «Savit ur strategiezh war ar sujed «preñv»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur strategiezh war ar sujed «preñv»»?",
+    "Peseurt prouadur a harpez «Savit ur strategiezh war ar sujed «preñv»»?"
+  ],
+  "br:speaking:c1g35": [
+    "Peseurt techet don a ziskouez «Kinnigit un analiz varnadel war ar sujed «amzer vak»»?",
+    "Peseurt martezeadennoù a zo dindan «Kinnigit un analiz varnadel war ar sujed «amzer vak»»?",
+    "Peseurt prouadur a harpez «Kinnigit un analiz varnadel war ar sujed «amzer vak»»?"
+  ],
+  "br:speaking:c1g36": [
+    "Peseurt techet don a ziskouez «Merkit tri paradoks war ar sujed «poelladennoù»»?",
+    "Peseurt martezeadennoù a zo dindan «Merkit tri paradoks war ar sujed «poelladennoù»»?",
+    "Peseurt prouadur a harpez «Merkit tri paradoks war ar sujed «poelladennoù»»?"
+  ],
+  "br:speaking:c1g37": [
+    "Peseurt techet don a ziskouez «Savit pemp tezenn war ar sujed «kousket»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit pemp tezenn war ar sujed «kousket»»?",
+    "Peseurt prouadur a harpez «Savit pemp tezenn war ar sujed «kousket»»?"
+  ],
+  "br:speaking:c1g38": [
+    "Peseurt techet don a ziskouez «Analizit rakpredadoù ar sujed «stres»»?",
+    "Peseurt martezeadennoù a zo dindan «Analizit rakpredadoù ar sujed «stres»»?",
+    "Peseurt prouadur a harpez «Analizit rakpredadoù ar sujed «stres»»?"
+  ],
+  "br:speaking:c1g39": [
+    "Peseurt techet don a ziskouez «Deskrivit ar c'hendalc'had hag ar freuzadur er sujed «mignoniezh»»?",
+    "Peseurt martezeadennoù a zo dindan «Deskrivit ar c'hendalc'had hag ar freuzadur er sujed «mignoniezh»»?",
+    "Peseurt prouadur a harpez «Deskrivit ar c'hendalc'had hag ar freuzadur er sujed «mignoniezh»»?"
+  ],
+  "br:speaking:c1g40": [
+    "Peseurt techet don a ziskouez «Keñveriit div hengoun soñjal war ar sujed «amezegezh»»?",
+    "Peseurt martezeadennoù a zo dindan «Keñveriit div hengoun soñjal war ar sujed «amezegezh»»?",
+    "Peseurt prouadur a harpez «Keñveriit div hengoun soñjal war ar sujed «amezegezh»»?"
+  ],
+  "br:speaking:c1g41": [
+    "Peseurt techet don a ziskouez «Kaozeit: ar sujed «volonteur» zo araokadenn pe kiladenn»?",
+    "Peseurt martezeadennoù a zo dindan «Kaozeit: ar sujed «volonteur» zo araokadenn pe kiladenn»?",
+    "Peseurt prouadur a harpez «Kaozeit: ar sujed «volonteur» zo araokadenn pe kiladenn»?"
+  ],
+  "br:speaking:c1g42": [
+    "Peseurt techet don a ziskouez «Kontit ur pezh a-bezh war ar sujed «politik» en deus hejet ho sell»?",
+    "Peseurt martezeadennoù a zo dindan «Kontit ur pezh a-bezh war ar sujed «politik» en deus hejet ho sell»?",
+    "Peseurt prouadur a harpez «Kontit ur pezh a-bezh war ar sujed «politik» en deus hejet ho sell»?"
+  ],
+  "br:speaking:c1g43": [
+    "Peseurt techet don a ziskouez «Kaozeit war ar sujed «kelenn» gant tuioù dezho interestoù enep»?",
+    "Peseurt martezeadennoù a zo dindan «Kaozeit war ar sujed «kelenn» gant tuioù dezho interestoù enep»?",
+    "Peseurt prouadur a harpez «Kaozeit war ar sujed «kelenn» gant tuioù dezho interestoù enep»?"
+  ],
+  "br:speaking:c1g44": [
+    "Peseurt techet don a ziskouez «Savit ur politikerezh foran war ar sujed «yezh»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur politikerezh foran war ar sujed «yezh»»?",
+    "Peseurt prouadur a harpez «Savit ur politikerezh foran war ar sujed «yezh»»?"
+  ],
+  "br:speaking:c1g45": [
+    "Peseurt techet don a ziskouez «Savit tri goulenn enklask war ar sujed «enbroañ»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit tri goulenn enklask war ar sujed «enbroañ»»?",
+    "Peseurt prouadur a harpez «Savit tri goulenn enklask war ar sujed «enbroañ»»?"
+  ],
+  "br:speaking:c1g46": [
+    "Peseurt techet don a ziskouez «Savit ur strategiezh war ar sujed «liesseurted»»?",
+    "Peseurt martezeadennoù a zo dindan «Savit ur strategiezh war ar sujed «liesseurted»»?",
+    "Peseurt prouadur a harpez «Savit ur strategiezh war ar sujed «liesseurted»»?"
+  ]
+}

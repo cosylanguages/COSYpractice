@@ -1,0 +1,502 @@
+{
+  "br:speaking:c5": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ho karter: petra zo e-kichen ho ti ha petra a blij deoc'h eno en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ho karter: petra zo e-kichen ho ti ha petra a blij deoc'h eno en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ho karter: petra zo e-kichen ho ti ha petra a blij deoc'h eno en arnodenn»?"
+  ],
+  "br:speaking:c6": [
+    "Kontit din muioc'h diwar-benn «Petra hoc'h eus graet ar sizhun dibenn tremenet en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra hoc'h eus graet ar sizhun dibenn tremenet en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra hoc'h eus graet ar sizhun dibenn tremenet en arnodenn»?"
+  ],
+  "br:speaking:c7": [
+    "Kontit din muioc'h diwar-benn «Deskrivit un deiz heverk eus ho vakañsoù diwezhañ: piv a oa eno, pelec'h e oa ha petra a c'hoarveze en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit un deiz heverk eus ho vakañsoù diwezhañ: piv a oa eno, pelec'h e oa ha petra a c'hoarveze en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit un deiz heverk eus ho vakañsoù diwezhañ: piv a oa eno, pelec'h e oa ha petra a c'hoarveze en arnodenn»?"
+  ],
+  "br:speaking:c8": [
+    "Kontit din muioc'h diwar-benn «C'hoant hoc'h eus da zistreiñ ur roched re vihan en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «C'hoant hoc'h eus da zistreiñ ur roched re vihan en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «C'hoant hoc'h eus da zistreiñ ur roched re vihan en arnodenn»?"
+  ],
+  "br:speaking:g3": [
+    "Kontit din muioc'h diwar-benn «Choazit ur poltred en ho pellgomz ha kontit e istor».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Choazit ur poltred en ho pellgomz ha kontit e istor»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Choazit ur poltred en ho pellgomz ha kontit e istor»?"
+  ],
+  "br:speaking:g4": [
+    "Kontit din muioc'h diwar-benn «Kollet hoc'h eus ho sac'h en bus».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Kollet hoc'h eus ho sac'h en bus»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Kollet hoc'h eus ho sac'h en bus»?"
+  ],
+  "br:speaking:x5": [
+    "Kontit din muioc'h diwar-benn «C'hwi hoc'h eus un endervezh dieub en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «C'hwi hoc'h eus un endervezh dieub en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «C'hwi hoc'h eus un endervezh dieub en arnodenn»?"
+  ],
+  "br:speaking:x6": [
+    "Kontit din muioc'h diwar-benn «Penaos e plij deoc'h tremen ar beurevezh en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Penaos e plij deoc'h tremen ar beurevezh en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Penaos e plij deoc'h tremen ar beurevezh en arnodenn»?"
+  ],
+  "br:speaking:x7": [
+    "Kontit din muioc'h diwar-benn «Ar wech diwezhañ ma oac'h er stal, petra a brenit en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Ar wech diwezhañ ma oac'h er stal, petra a brenit en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Ar wech diwezhañ ma oac'h er stal, petra a brenit en arnodenn»?"
+  ],
+  "br:speaking:x8": [
+    "Kontit din muioc'h diwar-benn «Ar stal en deus gwerzhet dilhad gant ar vent fall deoc'h en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Ar stal en deus gwerzhet dilhad gant ar vent fall deoc'h en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Ar stal en deus gwerzhet dilhad gant ar vent fall deoc'h en arnodenn»?"
+  ],
+  "br:speaking:gx2": [
+    "Kontit din muioc'h diwar-benn «Soñjit en un den a anavezit mat».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Soñjit en un den a anavezit mat»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Soñjit en un den a anavezit mat»?"
+  ],
+  "br:speaking:gy2": [
+    "Kontit din muioc'h diwar-benn «Lakaat da soñjal: gant ur mignon e steuñvit ur veaj un devezh».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Lakaat da soñjal: gant ur mignon e steuñvit ur veaj un devezh»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Lakaat da soñjal: gant ur mignon e steuñvit ur veaj un devezh»?"
+  ],
+  "br:speaking:c19": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ur mignon tost: penaos eo an den-se, penaos hoc'h eus e anavezet ha petra a rit asambles en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ur mignon tost: penaos eo an den-se, penaos hoc'h eus e anavezet ha petra a rit asambles en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ur mignon tost: penaos eo an den-se, penaos hoc'h eus e anavezet ha petra a rit asambles en arnodenn»?"
+  ],
+  "br:speaking:c20": [
+    "Kontit din muioc'h diwar-benn «Pellgomz a rit d'ar medisin evit kemer ur randevou en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Pellgomz a rit d'ar medisin evit kemer ur randevou en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Pellgomz a rit d'ar medisin evit kemer ur randevou en arnodenn»?"
+  ],
+  "br:speaking:g12": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ho meuz muiañ-karet: eus petra eo graet, piv a fard anezhañ ha pegoulz e tebrit anezhañ».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ho meuz muiañ-karet: eus petra eo graet, piv a fard anezhañ ha pegoulz e tebrit anezhañ»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ho meuz muiañ-karet: eus petra eo graet, piv a fard anezhañ ha pegoulz e tebrit anezhañ»?"
+  ],
+  "br:speaking:c28": [
+    "Kontit din muioc'h diwar-benn «Kont din diwar-benn ar film diwezhañ az peus gwelet en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Kont din diwar-benn ar film diwezhañ az peus gwelet en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Kont din diwar-benn ar film diwezhañ az peus gwelet en arnodenn»?"
+  ],
+  "br:speaking:c29": [
+    "Kontit din muioc'h diwar-benn «Emaoc'h o prientiñ un droiad gant ur mignon en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Emaoc'h o prientiñ un droiad gant ur mignon en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Emaoc'h o prientiñ un droiad gant ur mignon en arnodenn»?"
+  ],
+  "br:speaking:c30": [
+    "Kontit din muioc'h diwar-benn «Deskriv ul lec'h en da gêr a dlefe an douristed gwelet en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskriv ul lec'h en da gêr a dlefe an douristed gwelet en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskriv ul lec'h en da gêr a dlefe an douristed gwelet en arnodenn»?"
+  ],
+  "br:speaking:g16": [
+    "Kontit din muioc'h diwar-benn «Deskriv da stal muiañ-karet».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskriv da stal muiañ-karet»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskriv da stal muiañ-karet»?"
+  ],
+  "br:speaking:a2e1": [
+    "Kontit din muioc'h diwar-benn «En em ginnigit ha komzit war ar sujed «santé» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «En em ginnigit ha komzit war ar sujed «santé» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «En em ginnigit ha komzit war ar sujed «santé» en arnodenn»?"
+  ],
+  "br:speaking:a2e2": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ur pezh a-bezh war ar sujed «boued» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ur pezh a-bezh war ar sujed «boued» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ur pezh a-bezh war ar sujed «boued» en arnodenn»?"
+  ],
+  "br:speaking:a2e3": [
+    "Kontit din muioc'h diwar-benn «Petra a soñjit eus ar sujed «sport» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra a soñjit eus ar sujed «sport» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra a soñjit eus ar sujed «sport» en arnodenn»?"
+  ],
+  "br:speaking:a2e4": [
+    "Kontit din muioc'h diwar-benn «Grit ur ginnig war ar sujed «familh» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Grit ur ginnig war ar sujed «familh» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Grit ur ginnig war ar sujed «familh» en arnodenn»?"
+  ],
+  "br:speaking:a2e5": [
+    "Kontit din muioc'h diwar-benn «En em ginnigit ha komzit war ar sujed «mignoned» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «En em ginnigit ha komzit war ar sujed «mignoned» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «En em ginnigit ha komzit war ar sujed «mignoned» en arnodenn»?"
+  ],
+  "br:speaking:a2e6": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ur pezh a-bezh war ar sujed «labour» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ur pezh a-bezh war ar sujed «labour» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ur pezh a-bezh war ar sujed «labour» en arnodenn»?"
+  ],
+  "br:speaking:a2e7": [
+    "Kontit din muioc'h diwar-benn «Petra a soñjit eus ar sujed «skol» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra a soñjit eus ar sujed «skol» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra a soñjit eus ar sujed «skol» en arnodenn»?"
+  ],
+  "br:speaking:a2e8": [
+    "Kontit din muioc'h diwar-benn «Grit ur ginnig war ar sujed «deskadurezh» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Grit ur ginnig war ar sujed «deskadurezh» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Grit ur ginnig war ar sujed «deskadurezh» en arnodenn»?"
+  ],
+  "br:speaking:a2e9": [
+    "Kontit din muioc'h diwar-benn «En em ginnigit ha komzit war ar sujed «studio» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «En em ginnigit ha komzit war ar sujed «studio» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «En em ginnigit ha komzit war ar sujed «studio» en arnodenn»?"
+  ],
+  "br:speaking:a2e10": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ur pezh a-bezh war ar sujed «arc'hant» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ur pezh a-bezh war ar sujed «arc'hant» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ur pezh a-bezh war ar sujed «arc'hant» en arnodenn»?"
+  ],
+  "br:speaking:a2e11": [
+    "Kontit din muioc'h diwar-benn «Petra a soñjit eus ar sujed «lojeiz» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra a soñjit eus ar sujed «lojeiz» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra a soñjit eus ar sujed «lojeiz» en arnodenn»?"
+  ],
+  "br:speaking:a2e12": [
+    "Kontit din muioc'h diwar-benn «Grit ur ginnig war ar sujed «kêr» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Grit ur ginnig war ar sujed «kêr» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Grit ur ginnig war ar sujed «kêr» en arnodenn»?"
+  ],
+  "br:speaking:a2e13": [
+    "Kontit din muioc'h diwar-benn «En em ginnigit ha komzit war ar sujed «kêriadenn» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «En em ginnigit ha komzit war ar sujed «kêriadenn» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «En em ginnigit ha komzit war ar sujed «kêriadenn» en arnodenn»?"
+  ],
+  "br:speaking:a2e14": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ur pezh a-bezh war ar sujed «endro» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ur pezh a-bezh war ar sujed «endro» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ur pezh a-bezh war ar sujed «endro» en arnodenn»?"
+  ],
+  "br:speaking:a2e15": [
+    "Kontit din muioc'h diwar-benn «Petra a soñjit eus ar sujed «amzer» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra a soñjit eus ar sujed «amzer» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra a soñjit eus ar sujed «amzer» en arnodenn»?"
+  ],
+  "br:speaking:a2e16": [
+    "Kontit din muioc'h diwar-benn «Grit ur ginnig war ar sujed «hin» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Grit ur ginnig war ar sujed «hin» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Grit ur ginnig war ar sujed «hin» en arnodenn»?"
+  ],
+  "br:speaking:a2e17": [
+    "Kontit din muioc'h diwar-benn «En em ginnigit ha komzit war ar sujed «beaj» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «En em ginnigit ha komzit war ar sujed «beaj» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «En em ginnigit ha komzit war ar sujed «beaj» en arnodenn»?"
+  ],
+  "br:speaking:a2e18": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ur pezh a-bezh war ar sujed «vakañsoù» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ur pezh a-bezh war ar sujed «vakañsoù» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ur pezh a-bezh war ar sujed «vakañsoù» en arnodenn»?"
+  ],
+  "br:speaking:a2e19": [
+    "Kontit din muioc'h diwar-benn «Petra a soñjit eus ar sujed «leti» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra a soñjit eus ar sujed «leti» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra a soñjit eus ar sujed «leti» en arnodenn»?"
+  ],
+  "br:speaking:a2e20": [
+    "Kontit din muioc'h diwar-benn «Grit ur ginnig war ar sujed «treuzdougerezh» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Grit ur ginnig war ar sujed «treuzdougerezh» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Grit ur ginnig war ar sujed «treuzdougerezh» en arnodenn»?"
+  ],
+  "br:speaking:a2e21": [
+    "Kontit din muioc'h diwar-benn «En em ginnigit ha komzit war ar sujed «teknologiezh» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «En em ginnigit ha komzit war ar sujed «teknologiezh» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «En em ginnigit ha komzit war ar sujed «teknologiezh» en arnodenn»?"
+  ],
+  "br:speaking:a2e22": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ur pezh a-bezh war ar sujed «internet» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ur pezh a-bezh war ar sujed «internet» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ur pezh a-bezh war ar sujed «internet» en arnodenn»?"
+  ],
+  "br:speaking:a2e23": [
+    "Kontit din muioc'h diwar-benn «Petra a soñjit eus ar sujed «rouedadoù sokial» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra a soñjit eus ar sujed «rouedadoù sokial» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra a soñjit eus ar sujed «rouedadoù sokial» en arnodenn»?"
+  ],
+  "br:speaking:a2e24": [
+    "Kontit din muioc'h diwar-benn «Grit ur ginnig war ar sujed «pellgomz» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Grit ur ginnig war ar sujed «pellgomz» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Grit ur ginnig war ar sujed «pellgomz» en arnodenn»?"
+  ],
+  "br:speaking:a2e25": [
+    "Kontit din muioc'h diwar-benn «En em ginnigit ha komzit war ar sujed «sonerezh» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «En em ginnigit ha komzit war ar sujed «sonerezh» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «En em ginnigit ha komzit war ar sujed «sonerezh» en arnodenn»?"
+  ],
+  "br:speaking:a2e26": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ur pezh a-bezh war ar sujed «sinema» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ur pezh a-bezh war ar sujed «sinema» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ur pezh a-bezh war ar sujed «sinema» en arnodenn»?"
+  ],
+  "br:speaking:a2e27": [
+    "Kontit din muioc'h diwar-benn «Petra a soñjit eus ar sujed «skinwel» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra a soñjit eus ar sujed «skinwel» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra a soñjit eus ar sujed «skinwel» en arnodenn»?"
+  ],
+  "br:speaking:a2e28": [
+    "Kontit din muioc'h diwar-benn «Grit ur ginnig war ar sujed «lenn» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Grit ur ginnig war ar sujed «lenn» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Grit ur ginnig war ar sujed «lenn» en arnodenn»?"
+  ],
+  "br:speaking:a2e29": [
+    "Kontit din muioc'h diwar-benn «En em ginnigit ha komzit war ar sujed «sevenadur» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «En em ginnigit ha komzit war ar sujed «sevenadur» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «En em ginnigit ha komzit war ar sujed «sevenadur» en arnodenn»?"
+  ],
+  "br:speaking:a2e30": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ur pezh a-bezh war ar sujed «gouelioù» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ur pezh a-bezh war ar sujed «gouelioù» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ur pezh a-bezh war ar sujed «gouelioù» en arnodenn»?"
+  ],
+  "br:speaking:a2e31": [
+    "Kontit din muioc'h diwar-benn «Petra a soñjit eus ar sujed «pred» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra a soñjit eus ar sujed «pred» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra a soñjit eus ar sujed «pred» en arnodenn»?"
+  ],
+  "br:speaking:a2e32": [
+    "Kontit din muioc'h diwar-benn «Grit ur ginnig war ar sujed «kegin» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Grit ur ginnig war ar sujed «kegin» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Grit ur ginnig war ar sujed «kegin» en arnodenn»?"
+  ],
+  "br:speaking:a2e33": [
+    "Kontit din muioc'h diwar-benn «En em ginnigit ha komzit war ar sujed «dilhad» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «En em ginnigit ha komzit war ar sujed «dilhad» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «En em ginnigit ha komzit war ar sujed «dilhad» en arnodenn»?"
+  ],
+  "br:speaking:a2e34": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ur pezh a-bezh war ar sujed «preñv» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ur pezh a-bezh war ar sujed «preñv» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ur pezh a-bezh war ar sujed «preñv» en arnodenn»?"
+  ],
+  "br:speaking:a2e35": [
+    "Kontit din muioc'h diwar-benn «Petra a soñjit eus ar sujed «amzer vak» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra a soñjit eus ar sujed «amzer vak» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra a soñjit eus ar sujed «amzer vak» en arnodenn»?"
+  ],
+  "br:speaking:a2e36": [
+    "Kontit din muioc'h diwar-benn «Grit ur ginnig war ar sujed «poelladennoù» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Grit ur ginnig war ar sujed «poelladennoù» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Grit ur ginnig war ar sujed «poelladennoù» en arnodenn»?"
+  ],
+  "br:speaking:a2e37": [
+    "Kontit din muioc'h diwar-benn «En em ginnigit ha komzit war ar sujed «kousket» en arnodenn».",
+    "Petra a blij deoc'h ha petra ne blij ket e «En em ginnigit ha komzit war ar sujed «kousket» en arnodenn»?",
+    "Peseurt skiant-prenet hoc'h eus gant «En em ginnigit ha komzit war ar sujed «kousket» en arnodenn»?"
+  ],
+  "br:speaking:a2g1": [
+    "Kontit din muioc'h diwar-benn «Roit pemp soñj war ar sujed «santé»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Roit pemp soñj war ar sujed «santé»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Roit pemp soñj war ar sujed «santé»»?"
+  ],
+  "br:speaking:a2g2": [
+    "Kontit din muioc'h diwar-benn «Petra eo an abegoù pouezusañ war ar sujed «boued»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra eo an abegoù pouezusañ war ar sujed «boued»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra eo an abegoù pouezusañ war ar sujed «boued»»?"
+  ],
+  "br:speaking:a2g3": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «sport»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ho pezh a-bezh war ar sujed «sport»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ho pezh a-bezh war ar sujed «sport»»?"
+  ],
+  "br:speaking:a2g4": [
+    "Kontit din muioc'h diwar-benn «Keñveriit daou soñj war ar sujed «familh»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Keñveriit daou soñj war ar sujed «familh»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Keñveriit daou soñj war ar sujed «familh»»?"
+  ],
+  "br:speaking:a2g5": [
+    "Kontit din muioc'h diwar-benn «Tud zo a lavar eo ar sujed «mignoned» pouezus-kenañ».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Tud zo a lavar eo ar sujed «mignoned» pouezus-kenañ»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Tud zo a lavar eo ar sujed «mignoned» pouezus-kenañ»?"
+  ],
+  "br:speaking:a2g6": [
+    "Kontit din muioc'h diwar-benn «Kontit ur gontadenn war ar sujed «labour»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Kontit ur gontadenn war ar sujed «labour»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Kontit ur gontadenn war ar sujed «labour»»?"
+  ],
+  "br:speaking:a2g7": [
+    "Kontit din muioc'h diwar-benn «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «skol»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «skol»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «skol»»?"
+  ],
+  "br:speaking:a2g8": [
+    "Kontit din muioc'h diwar-benn «Ur gudenn hoc'h eus war ar sujed «deskadurezh»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Ur gudenn hoc'h eus war ar sujed «deskadurezh»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Ur gudenn hoc'h eus war ar sujed «deskadurezh»»?"
+  ],
+  "br:speaking:a2g9": [
+    "Kontit din muioc'h diwar-benn «Goulennit tri goulenn war ar sujed «studio»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Goulennit tri goulenn war ar sujed «studio»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Goulennit tri goulenn war ar sujed «studio»»?"
+  ],
+  "br:speaking:a2g10": [
+    "Kontit din muioc'h diwar-benn «Steuñvit un dra bennak war ar sujed «arc'hant»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Steuñvit un dra bennak war ar sujed «arc'hant»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Steuñvit un dra bennak war ar sujed «arc'hant»»?"
+  ],
+  "br:speaking:a2g11": [
+    "Kontit din muioc'h diwar-benn «Kinnigit ho soñj war ar sujed «lojeiz»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Kinnigit ho soñj war ar sujed «lojeiz»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Kinnigit ho soñj war ar sujed «lojeiz»»?"
+  ],
+  "br:speaking:a2g12": [
+    "Kontit din muioc'h diwar-benn «Lavit tri c'hudenn war ar sujed «kêr»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Lavit tri c'hudenn war ar sujed «kêr»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Lavit tri c'hudenn war ar sujed «kêr»»?"
+  ],
+  "br:speaking:a2g13": [
+    "Kontit din muioc'h diwar-benn «Roit pemp soñj war ar sujed «kêriadenn»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Roit pemp soñj war ar sujed «kêriadenn»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Roit pemp soñj war ar sujed «kêriadenn»»?"
+  ],
+  "br:speaking:a2g14": [
+    "Kontit din muioc'h diwar-benn «Petra eo an abegoù pouezusañ war ar sujed «endro»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra eo an abegoù pouezusañ war ar sujed «endro»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra eo an abegoù pouezusañ war ar sujed «endro»»?"
+  ],
+  "br:speaking:a2g15": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «amzer»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ho pezh a-bezh war ar sujed «amzer»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ho pezh a-bezh war ar sujed «amzer»»?"
+  ],
+  "br:speaking:a2g16": [
+    "Kontit din muioc'h diwar-benn «Keñveriit daou soñj war ar sujed «hin»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Keñveriit daou soñj war ar sujed «hin»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Keñveriit daou soñj war ar sujed «hin»»?"
+  ],
+  "br:speaking:a2g17": [
+    "Kontit din muioc'h diwar-benn «Tud zo a lavar eo ar sujed «beaj» pouezus-kenañ».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Tud zo a lavar eo ar sujed «beaj» pouezus-kenañ»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Tud zo a lavar eo ar sujed «beaj» pouezus-kenañ»?"
+  ],
+  "br:speaking:a2g18": [
+    "Kontit din muioc'h diwar-benn «Kontit ur gontadenn war ar sujed «vakañsoù»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Kontit ur gontadenn war ar sujed «vakañsoù»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Kontit ur gontadenn war ar sujed «vakañsoù»»?"
+  ],
+  "br:speaking:a2g19": [
+    "Kontit din muioc'h diwar-benn «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «leti»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «leti»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «leti»»?"
+  ],
+  "br:speaking:a2g20": [
+    "Kontit din muioc'h diwar-benn «Ur gudenn hoc'h eus war ar sujed «treuzdougerezh»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Ur gudenn hoc'h eus war ar sujed «treuzdougerezh»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Ur gudenn hoc'h eus war ar sujed «treuzdougerezh»»?"
+  ],
+  "br:speaking:a2g21": [
+    "Kontit din muioc'h diwar-benn «Goulennit tri goulenn war ar sujed «teknologiezh»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Goulennit tri goulenn war ar sujed «teknologiezh»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Goulennit tri goulenn war ar sujed «teknologiezh»»?"
+  ],
+  "br:speaking:a2g22": [
+    "Kontit din muioc'h diwar-benn «Steuñvit un dra bennak war ar sujed «internet»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Steuñvit un dra bennak war ar sujed «internet»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Steuñvit un dra bennak war ar sujed «internet»»?"
+  ],
+  "br:speaking:a2g23": [
+    "Kontit din muioc'h diwar-benn «Kinnigit ho soñj war ar sujed «rouedadoù sokial»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Kinnigit ho soñj war ar sujed «rouedadoù sokial»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Kinnigit ho soñj war ar sujed «rouedadoù sokial»»?"
+  ],
+  "br:speaking:a2g24": [
+    "Kontit din muioc'h diwar-benn «Lavit tri c'hudenn war ar sujed «pellgomz»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Lavit tri c'hudenn war ar sujed «pellgomz»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Lavit tri c'hudenn war ar sujed «pellgomz»»?"
+  ],
+  "br:speaking:a2g25": [
+    "Kontit din muioc'h diwar-benn «Roit pemp soñj war ar sujed «sonerezh»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Roit pemp soñj war ar sujed «sonerezh»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Roit pemp soñj war ar sujed «sonerezh»»?"
+  ],
+  "br:speaking:a2g26": [
+    "Kontit din muioc'h diwar-benn «Petra eo an abegoù pouezusañ war ar sujed «sinema»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra eo an abegoù pouezusañ war ar sujed «sinema»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra eo an abegoù pouezusañ war ar sujed «sinema»»?"
+  ],
+  "br:speaking:a2g27": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «skinwel»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ho pezh a-bezh war ar sujed «skinwel»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ho pezh a-bezh war ar sujed «skinwel»»?"
+  ],
+  "br:speaking:a2g28": [
+    "Kontit din muioc'h diwar-benn «Keñveriit daou soñj war ar sujed «lenn»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Keñveriit daou soñj war ar sujed «lenn»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Keñveriit daou soñj war ar sujed «lenn»»?"
+  ],
+  "br:speaking:a2g29": [
+    "Kontit din muioc'h diwar-benn «Tud zo a lavar eo ar sujed «sevenadur» pouezus-kenañ».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Tud zo a lavar eo ar sujed «sevenadur» pouezus-kenañ»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Tud zo a lavar eo ar sujed «sevenadur» pouezus-kenañ»?"
+  ],
+  "br:speaking:a2g30": [
+    "Kontit din muioc'h diwar-benn «Kontit ur gontadenn war ar sujed «gouelioù»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Kontit ur gontadenn war ar sujed «gouelioù»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Kontit ur gontadenn war ar sujed «gouelioù»»?"
+  ],
+  "br:speaking:a2g31": [
+    "Kontit din muioc'h diwar-benn «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «pred»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «pred»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «pred»»?"
+  ],
+  "br:speaking:a2g32": [
+    "Kontit din muioc'h diwar-benn «Ur gudenn hoc'h eus war ar sujed «kegin»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Ur gudenn hoc'h eus war ar sujed «kegin»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Ur gudenn hoc'h eus war ar sujed «kegin»»?"
+  ],
+  "br:speaking:a2g33": [
+    "Kontit din muioc'h diwar-benn «Goulennit tri goulenn war ar sujed «dilhad»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Goulennit tri goulenn war ar sujed «dilhad»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Goulennit tri goulenn war ar sujed «dilhad»»?"
+  ],
+  "br:speaking:a2g34": [
+    "Kontit din muioc'h diwar-benn «Steuñvit un dra bennak war ar sujed «preñv»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Steuñvit un dra bennak war ar sujed «preñv»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Steuñvit un dra bennak war ar sujed «preñv»»?"
+  ],
+  "br:speaking:a2g35": [
+    "Kontit din muioc'h diwar-benn «Kinnigit ho soñj war ar sujed «amzer vak»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Kinnigit ho soñj war ar sujed «amzer vak»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Kinnigit ho soñj war ar sujed «amzer vak»»?"
+  ],
+  "br:speaking:a2g36": [
+    "Kontit din muioc'h diwar-benn «Lavit tri c'hudenn war ar sujed «poelladennoù»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Lavit tri c'hudenn war ar sujed «poelladennoù»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Lavit tri c'hudenn war ar sujed «poelladennoù»»?"
+  ],
+  "br:speaking:a2g37": [
+    "Kontit din muioc'h diwar-benn «Roit pemp soñj war ar sujed «kousket»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Roit pemp soñj war ar sujed «kousket»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Roit pemp soñj war ar sujed «kousket»»?"
+  ],
+  "br:speaking:a2g38": [
+    "Kontit din muioc'h diwar-benn «Petra eo an abegoù pouezusañ war ar sujed «stres»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Petra eo an abegoù pouezusañ war ar sujed «stres»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Petra eo an abegoù pouezusañ war ar sujed «stres»»?"
+  ],
+  "br:speaking:a2g39": [
+    "Kontit din muioc'h diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «mignoniezh»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Deskrivit ho pezh a-bezh war ar sujed «mignoniezh»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Deskrivit ho pezh a-bezh war ar sujed «mignoniezh»»?"
+  ],
+  "br:speaking:a2g40": [
+    "Kontit din muioc'h diwar-benn «Keñveriit daou soñj war ar sujed «amezegezh»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Keñveriit daou soñj war ar sujed «amezegezh»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Keñveriit daou soñj war ar sujed «amezegezh»»?"
+  ],
+  "br:speaking:a2g41": [
+    "Kontit din muioc'h diwar-benn «Tud zo a lavar eo ar sujed «volonteur» pouezus-kenañ».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Tud zo a lavar eo ar sujed «volonteur» pouezus-kenañ»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Tud zo a lavar eo ar sujed «volonteur» pouezus-kenañ»?"
+  ],
+  "br:speaking:a2g42": [
+    "Kontit din muioc'h diwar-benn «Kontit ur gontadenn war ar sujed «politik»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Kontit ur gontadenn war ar sujed «politik»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Kontit ur gontadenn war ar sujed «politik»»?"
+  ],
+  "br:speaking:a2g43": [
+    "Kontit din muioc'h diwar-benn «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «kelenn»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «kelenn»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «kelenn»»?"
+  ],
+  "br:speaking:a2g44": [
+    "Kontit din muioc'h diwar-benn «Ur gudenn hoc'h eus war ar sujed «yezh»».",
+    "Petra a blij deoc'h ha petra ne blij ket e «Ur gudenn hoc'h eus war ar sujed «yezh»»?",
+    "Peseurt skiant-prenet hoc'h eus gant «Ur gudenn hoc'h eus war ar sujed «yezh»»?"
+  ]
+}

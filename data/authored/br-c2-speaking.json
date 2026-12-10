@@ -1,0 +1,502 @@
+{
+  "br:speaking:c14": [
+    "Peseurt poell don a zo e «Peseurt muzul e tle ar Stad reoliañ yezh ar bruderezh dre lezenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Peseurt muzul e tle ar Stad reoliañ yezh ar bruderezh dre lezenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Peseurt muzul e tle ar Stad reoliañ yezh ar bruderezh dre lezenn en arnodenn»?"
+  ],
+  "br:speaking:c16": [
+    "Peseurt poell don a zo e «Ar spered alvezel produktel a grou testennoù hep bevenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Ar spered alvezel produktel a grou testennoù hep bevenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Ar spered alvezel produktel a grou testennoù hep bevenn en arnodenn»?"
+  ],
+  "br:speaking:g8": [
+    "Peseurt poell don a zo e «Kinnigit ur raktres bihan a wellaio ho karter»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit ur raktres bihan a wellaio ho karter»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit ur raktres bihan a wellaio ho karter»?"
+  ],
+  "br:speaking:x13": [
+    "Peseurt poell don a zo e «Gallout a ra ar spered-intentet kemer plas ar c'hrouadur denel en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Gallout a ra ar spered-intentet kemer plas ar c'hrouadur denel en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Gallout a ra ar spered-intentet kemer plas ar c'hrouadur denel en arnodenn»?"
+  ],
+  "br:speaking:x14": [
+    "Peseurt poell don a zo e «Peseurt arc'hant a rank ar Stad lakaat er sevenadur en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Peseurt arc'hant a rank ar Stad lakaat er sevenadur en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Peseurt arc'hant a rank ar Stad lakaat er sevenadur en arnodenn»?"
+  ],
+  "br:speaking:x15": [
+    "Peseurt poell don a zo e «Ar skol a cheñch an doare da briziañ arnodennoù en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Ar skol a cheñch an doare da briziañ arnodennoù en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Ar skol a cheñch an doare da briziañ arnodennoù en arnodenn»?"
+  ],
+  "br:speaking:x16": [
+    "Peseurt poell don a zo e «Al labour a-stroll zo atav gwelloc'h eget al labour hiniennel en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Al labour a-stroll zo atav gwelloc'h eget al labour hiniennel en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Al labour a-stroll zo atav gwelloc'h eget al labour hiniennel en arnodenn»?"
+  ],
+  "br:speaking:gx4": [
+    "Peseurt poell don a zo e «Keñveriit div sav-poent diwar-benn al labour a-bell: espern an amzer beaj met gwanañ a ra spered ar stroll»?",
+    "Peseurt liammoù kuzh a welit e «Keñveriit div sav-poent diwar-benn al labour a-bell: espern an amzer beaj met gwanañ a ra spered ar stroll»?",
+    "Peseurt prouadur a zo termen evit «Keñveriit div sav-poent diwar-benn al labour a-bell: espern an amzer beaj met gwanañ a ra spered ar stroll»?"
+  ],
+  "br:speaking:c23": [
+    "Peseurt poell don a zo e «Peseurt muzul e tle ar media bezañ dizalc'h diouzh ar politikerezh en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Peseurt muzul e tle ar media bezañ dizalc'h diouzh ar politikerezh en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Peseurt muzul e tle ar media bezañ dizalc'h diouzh ar politikerezh en arnodenn»?"
+  ],
+  "br:speaking:c24": [
+    "Peseurt poell don a zo e «Digeriñ a rit un diviz war an tezenn «dav eo kelenn ar brederouriezh er skol» en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Digeriñ a rit un diviz war an tezenn «dav eo kelenn ar brederouriezh er skol» en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Digeriñ a rit un diviz war an tezenn «dav eo kelenn ar brederouriezh er skol» en arnodenn»?"
+  ],
+  "br:speaking:c34": [
+    "Peseurt poell don a zo e «Penaos e c'hall ar c'hêrioù lakaat an treuzdougen foran da vezañ ken dedennus ma lezo an dud o c'harr er gêr en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Penaos e c'hall ar c'hêrioù lakaat an treuzdougen foran da vezañ ken dedennus ma lezo an dud o c'harr er gêr en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Penaos e c'hall ar c'hêrioù lakaat an treuzdougen foran da vezañ ken dedennus ma lezo an dud o c'harr er gêr en arnodenn»?"
+  ],
+  "br:speaking:c35": [
+    "Peseurt poell don a zo e «Dielfenn hag-eñ e krouo arver kresket an naouegezh artifisiel labour leun a sens, pe ne ra nemet skarzhañ al labourerien barrek en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Dielfenn hag-eñ e krouo arver kresket an naouegezh artifisiel labour leun a sens, pe ne ra nemet skarzhañ al labourerien barrek en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Dielfenn hag-eñ e krouo arver kresket an naouegezh artifisiel labour leun a sens, pe ne ra nemet skarzhañ al labourerien barrek en arnodenn»?"
+  ],
+  "br:speaking:c36": [
+    "Peseurt poell don a zo e «Da betra e tlefe ar Stadoù reoliñ an danvez a ginnig ar rouedadoù sokial d'o implijerien en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Da betra e tlefe ar Stadoù reoliñ an danvez a ginnig ar rouedadoù sokial d'o implijerien en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Da betra e tlefe ar Stadoù reoliñ an danvez a ginnig ar rouedadoù sokial d'o implijerien en arnodenn»?"
+  ],
+  "br:speaking:g19": [
+    "Peseurt poell don a zo e «Kinnig arguzennoù a-du pe a-enep dilezel ar feurioù-skol-veur»?",
+    "Peseurt liammoù kuzh a welit e «Kinnig arguzennoù a-du pe a-enep dilezel ar feurioù-skol-veur»?",
+    "Peseurt prouadur a zo termen evit «Kinnig arguzennoù a-du pe a-enep dilezel ar feurioù-skol-veur»?"
+  ],
+  "br:speaking:c2e1": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «santé» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «santé» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «santé» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e2": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «boued» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «boued» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «boued» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e3": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «sport» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «sport» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «sport» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2e4": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «familh» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «familh» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «familh» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e5": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «mignoned» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «mignoned» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «mignoned» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e6": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «labour» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «labour» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «labour» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2e7": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «skol» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «skol» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «skol» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e8": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «deskadurezh» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «deskadurezh» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «deskadurezh» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e9": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «studio» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «studio» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «studio» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2e10": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «arc'hant» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «arc'hant» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «arc'hant» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e11": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «lojeiz» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «lojeiz» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «lojeiz» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e12": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «kêr» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «kêr» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «kêr» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2e13": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «kêriadenn» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «kêriadenn» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «kêriadenn» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e14": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «endro» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «endro» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «endro» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e15": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «amzer» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «amzer» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «amzer» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2e16": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «hin» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «hin» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «hin» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e17": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «beaj» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «beaj» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «beaj» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e18": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «vakañsoù» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «vakañsoù» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «vakañsoù» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2e19": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «leti» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «leti» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «leti» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e20": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «treuzdougerezh» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «treuzdougerezh» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «treuzdougerezh» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e21": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «teknologiezh» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «teknologiezh» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «teknologiezh» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2e22": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «internet» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «internet» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «internet» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e23": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «rouedadoù sokial» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «rouedadoù sokial» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «rouedadoù sokial» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e24": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «pellgomz» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «pellgomz» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «pellgomz» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2e25": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «sonerezh» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «sonerezh» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «sonerezh» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e26": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «sinema» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «sinema» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «sinema» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e27": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «skinwel» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «skinwel» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «skinwel» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2e28": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «lenn» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «lenn» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «lenn» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e29": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «sevenadur» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «sevenadur» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «sevenadur» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e30": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «gouelioù» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «gouelioù» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «gouelioù» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2e31": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «pred» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «pred» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «pred» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e32": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «kegin» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «kegin» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «kegin» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e33": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «dilhad» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «dilhad» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «dilhad» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2e34": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «preñv» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «preñv» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «preñv» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e35": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «amzer vak» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «amzer vak» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «amzer vak» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e36": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «poelladennoù» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «poelladennoù» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «poelladennoù» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2e37": [
+    "Peseurt poell don a zo e «Lakait diazezoù ar sujed «kousket» e goulz en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Lakait diazezoù ar sujed «kousket» e goulz en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Lakait diazezoù ar sujed «kousket» e goulz en arnodenn»?"
+  ],
+  "br:speaking:c2e38": [
+    "Peseurt poell don a zo e «Savit ur gudenn war ar sujed «stres» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur gudenn war ar sujed «stres» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Savit ur gudenn war ar sujed «stres» ha diskouezit perak ne ro ket ur respont eeun en arnodenn»?"
+  ],
+  "br:speaking:c2e39": [
+    "Peseurt poell don a zo e «Kinnigit un interpretadur orin war ar sujed «mignoniezh» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un interpretadur orin war ar sujed «mignoniezh» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un interpretadur orin war ar sujed «mignoniezh» ha gwiriit anezhañ gant daou eneparguzenn en arnodenn»?"
+  ],
+  "br:speaking:c2g1": [
+    "Peseurt poell don a zo e «Savit pemp martezeadenn war ar sujed «santé»»?",
+    "Peseurt liammoù kuzh a welit e «Savit pemp martezeadenn war ar sujed «santé»»?",
+    "Peseurt prouadur a zo termen evit «Savit pemp martezeadenn war ar sujed «santé»»?"
+  ],
+  "br:speaking:c2g2": [
+    "Peseurt poell don a zo e «Analizit genealogiezh ar prezegennoù war ar sujed «boued»»?",
+    "Peseurt liammoù kuzh a welit e «Analizit genealogiezh ar prezegennoù war ar sujed «boued»»?",
+    "Peseurt prouadur a zo termen evit «Analizit genealogiezh ar prezegennoù war ar sujed «boued»»?"
+  ],
+  "br:speaking:c2g3": [
+    "Peseurt poell don a zo e «Deskrivit paradoksoù ar sujed «sport» en ho kevredigezh»?",
+    "Peseurt liammoù kuzh a welit e «Deskrivit paradoksoù ar sujed «sport» en ho kevredigezh»?",
+    "Peseurt prouadur a zo termen evit «Deskrivit paradoksoù ar sujed «sport» en ho kevredigezh»?"
+  ],
+  "br:speaking:c2g4": [
+    "Peseurt poell don a zo e «Keñveriit div hengoun speredel war ar sujed «familh»»?",
+    "Peseurt liammoù kuzh a welit e «Keñveriit div hengoun speredel war ar sujed «familh»»?",
+    "Peseurt prouadur a zo termen evit «Keñveriit div hengoun speredel war ar sujed «familh»»?"
+  ],
+  "br:speaking:c2g5": [
+    "Peseurt poell don a zo e ««mignoned»: dieubidigezh pe stumm nevez ar gontroll»?",
+    "Peseurt liammoù kuzh a welit e ««mignoned»: dieubidigezh pe stumm nevez ar gontroll»?",
+    "Peseurt prouadur a zo termen evit ««mignoned»: dieubidigezh pe stumm nevez ar gontroll»?"
+  ],
+  "br:speaking:c2g6": [
+    "Peseurt poell don a zo e «Kontit ur pezh a-bezh war ar sujed «labour» en deus hejet ur framm anat»?",
+    "Peseurt liammoù kuzh a welit e «Kontit ur pezh a-bezh war ar sujed «labour» en deus hejet ur framm anat»?",
+    "Peseurt prouadur a zo termen evit «Kontit ur pezh a-bezh war ar sujed «labour» en deus hejet ur framm anat»?"
+  ],
+  "br:speaking:c2g7": [
+    "Peseurt poell don a zo e «Kaozeit war ar sujed «skol» en ur c'henflit ma tifenn pep tu ur pennaenn lezennus»?",
+    "Peseurt liammoù kuzh a welit e «Kaozeit war ar sujed «skol» en ur c'henflit ma tifenn pep tu ur pennaenn lezennus»?",
+    "Peseurt prouadur a zo termen evit «Kaozeit war ar sujed «skol» en ur c'henflit ma tifenn pep tu ur pennaenn lezennus»?"
+  ],
+  "br:speaking:c2g8": [
+    "Peseurt poell don a zo e «Savit un adreizhadur war ar sujed «deskadurezh»»?",
+    "Peseurt liammoù kuzh a welit e «Savit un adreizhadur war ar sujed «deskadurezh»»?",
+    "Peseurt prouadur a zo termen evit «Savit un adreizhadur war ar sujed «deskadurezh»»?"
+  ],
+  "br:speaking:c2g9": [
+    "Peseurt poell don a zo e «Savit tri hipotezenn gevezer war ar sujed «studio»»?",
+    "Peseurt liammoù kuzh a welit e «Savit tri hipotezenn gevezer war ar sujed «studio»»?",
+    "Peseurt prouadur a zo termen evit «Savit tri hipotezenn gevezer war ar sujed «studio»»?"
+  ],
+  "br:speaking:c2g10": [
+    "Peseurt poell don a zo e «Savit ur strategiezh war ar sujed «arc'hant»»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur strategiezh war ar sujed «arc'hant»»?",
+    "Peseurt prouadur a zo termen evit «Savit ur strategiezh war ar sujed «arc'hant»»?"
+  ],
+  "br:speaking:c2g11": [
+    "Peseurt poell don a zo e «Kinnigit un tezenn enep-intuitivel war ar sujed «lojeiz»»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un tezenn enep-intuitivel war ar sujed «lojeiz»»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un tezenn enep-intuitivel war ar sujed «lojeiz»»?"
+  ],
+  "br:speaking:c2g12": [
+    "Peseurt poell don a zo e «Merkit tri apori war ar sujed «kêr»»?",
+    "Peseurt liammoù kuzh a welit e «Merkit tri apori war ar sujed «kêr»»?",
+    "Peseurt prouadur a zo termen evit «Merkit tri apori war ar sujed «kêr»»?"
+  ],
+  "br:speaking:c2g13": [
+    "Peseurt poell don a zo e «Savit pemp martezeadenn war ar sujed «kêriadenn»»?",
+    "Peseurt liammoù kuzh a welit e «Savit pemp martezeadenn war ar sujed «kêriadenn»»?",
+    "Peseurt prouadur a zo termen evit «Savit pemp martezeadenn war ar sujed «kêriadenn»»?"
+  ],
+  "br:speaking:c2g14": [
+    "Peseurt poell don a zo e «Analizit genealogiezh ar prezegennoù war ar sujed «endro»»?",
+    "Peseurt liammoù kuzh a welit e «Analizit genealogiezh ar prezegennoù war ar sujed «endro»»?",
+    "Peseurt prouadur a zo termen evit «Analizit genealogiezh ar prezegennoù war ar sujed «endro»»?"
+  ],
+  "br:speaking:c2g15": [
+    "Peseurt poell don a zo e «Deskrivit paradoksoù ar sujed «amzer» en ho kevredigezh»?",
+    "Peseurt liammoù kuzh a welit e «Deskrivit paradoksoù ar sujed «amzer» en ho kevredigezh»?",
+    "Peseurt prouadur a zo termen evit «Deskrivit paradoksoù ar sujed «amzer» en ho kevredigezh»?"
+  ],
+  "br:speaking:c2g16": [
+    "Peseurt poell don a zo e «Keñveriit div hengoun speredel war ar sujed «hin»»?",
+    "Peseurt liammoù kuzh a welit e «Keñveriit div hengoun speredel war ar sujed «hin»»?",
+    "Peseurt prouadur a zo termen evit «Keñveriit div hengoun speredel war ar sujed «hin»»?"
+  ],
+  "br:speaking:c2g17": [
+    "Peseurt poell don a zo e ««beaj»: dieubidigezh pe stumm nevez ar gontroll»?",
+    "Peseurt liammoù kuzh a welit e ««beaj»: dieubidigezh pe stumm nevez ar gontroll»?",
+    "Peseurt prouadur a zo termen evit ««beaj»: dieubidigezh pe stumm nevez ar gontroll»?"
+  ],
+  "br:speaking:c2g18": [
+    "Peseurt poell don a zo e «Kontit ur pezh a-bezh war ar sujed «vakañsoù» en deus hejet ur framm anat»?",
+    "Peseurt liammoù kuzh a welit e «Kontit ur pezh a-bezh war ar sujed «vakañsoù» en deus hejet ur framm anat»?",
+    "Peseurt prouadur a zo termen evit «Kontit ur pezh a-bezh war ar sujed «vakañsoù» en deus hejet ur framm anat»?"
+  ],
+  "br:speaking:c2g19": [
+    "Peseurt poell don a zo e «Kaozeit war ar sujed «leti» en ur c'henflit ma tifenn pep tu ur pennaenn lezennus»?",
+    "Peseurt liammoù kuzh a welit e «Kaozeit war ar sujed «leti» en ur c'henflit ma tifenn pep tu ur pennaenn lezennus»?",
+    "Peseurt prouadur a zo termen evit «Kaozeit war ar sujed «leti» en ur c'henflit ma tifenn pep tu ur pennaenn lezennus»?"
+  ],
+  "br:speaking:c2g20": [
+    "Peseurt poell don a zo e «Savit un adreizhadur war ar sujed «treuzdougerezh»»?",
+    "Peseurt liammoù kuzh a welit e «Savit un adreizhadur war ar sujed «treuzdougerezh»»?",
+    "Peseurt prouadur a zo termen evit «Savit un adreizhadur war ar sujed «treuzdougerezh»»?"
+  ],
+  "br:speaking:c2g21": [
+    "Peseurt poell don a zo e «Savit tri hipotezenn gevezer war ar sujed «teknologiezh»»?",
+    "Peseurt liammoù kuzh a welit e «Savit tri hipotezenn gevezer war ar sujed «teknologiezh»»?",
+    "Peseurt prouadur a zo termen evit «Savit tri hipotezenn gevezer war ar sujed «teknologiezh»»?"
+  ],
+  "br:speaking:c2g22": [
+    "Peseurt poell don a zo e «Savit ur strategiezh war ar sujed «internet»»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur strategiezh war ar sujed «internet»»?",
+    "Peseurt prouadur a zo termen evit «Savit ur strategiezh war ar sujed «internet»»?"
+  ],
+  "br:speaking:c2g23": [
+    "Peseurt poell don a zo e «Kinnigit un tezenn enep-intuitivel war ar sujed «rouedadoù sokial»»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un tezenn enep-intuitivel war ar sujed «rouedadoù sokial»»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un tezenn enep-intuitivel war ar sujed «rouedadoù sokial»»?"
+  ],
+  "br:speaking:c2g24": [
+    "Peseurt poell don a zo e «Merkit tri apori war ar sujed «pellgomz»»?",
+    "Peseurt liammoù kuzh a welit e «Merkit tri apori war ar sujed «pellgomz»»?",
+    "Peseurt prouadur a zo termen evit «Merkit tri apori war ar sujed «pellgomz»»?"
+  ],
+  "br:speaking:c2g25": [
+    "Peseurt poell don a zo e «Savit pemp martezeadenn war ar sujed «sonerezh»»?",
+    "Peseurt liammoù kuzh a welit e «Savit pemp martezeadenn war ar sujed «sonerezh»»?",
+    "Peseurt prouadur a zo termen evit «Savit pemp martezeadenn war ar sujed «sonerezh»»?"
+  ],
+  "br:speaking:c2g26": [
+    "Peseurt poell don a zo e «Analizit genealogiezh ar prezegennoù war ar sujed «sinema»»?",
+    "Peseurt liammoù kuzh a welit e «Analizit genealogiezh ar prezegennoù war ar sujed «sinema»»?",
+    "Peseurt prouadur a zo termen evit «Analizit genealogiezh ar prezegennoù war ar sujed «sinema»»?"
+  ],
+  "br:speaking:c2g27": [
+    "Peseurt poell don a zo e «Deskrivit paradoksoù ar sujed «skinwel» en ho kevredigezh»?",
+    "Peseurt liammoù kuzh a welit e «Deskrivit paradoksoù ar sujed «skinwel» en ho kevredigezh»?",
+    "Peseurt prouadur a zo termen evit «Deskrivit paradoksoù ar sujed «skinwel» en ho kevredigezh»?"
+  ],
+  "br:speaking:c2g28": [
+    "Peseurt poell don a zo e «Keñveriit div hengoun speredel war ar sujed «lenn»»?",
+    "Peseurt liammoù kuzh a welit e «Keñveriit div hengoun speredel war ar sujed «lenn»»?",
+    "Peseurt prouadur a zo termen evit «Keñveriit div hengoun speredel war ar sujed «lenn»»?"
+  ],
+  "br:speaking:c2g29": [
+    "Peseurt poell don a zo e ««sevenadur»: dieubidigezh pe stumm nevez ar gontroll»?",
+    "Peseurt liammoù kuzh a welit e ««sevenadur»: dieubidigezh pe stumm nevez ar gontroll»?",
+    "Peseurt prouadur a zo termen evit ««sevenadur»: dieubidigezh pe stumm nevez ar gontroll»?"
+  ],
+  "br:speaking:c2g30": [
+    "Peseurt poell don a zo e «Kontit ur pezh a-bezh war ar sujed «gouelioù» en deus hejet ur framm anat»?",
+    "Peseurt liammoù kuzh a welit e «Kontit ur pezh a-bezh war ar sujed «gouelioù» en deus hejet ur framm anat»?",
+    "Peseurt prouadur a zo termen evit «Kontit ur pezh a-bezh war ar sujed «gouelioù» en deus hejet ur framm anat»?"
+  ],
+  "br:speaking:c2g31": [
+    "Peseurt poell don a zo e «Kaozeit war ar sujed «pred» en ur c'henflit ma tifenn pep tu ur pennaenn lezennus»?",
+    "Peseurt liammoù kuzh a welit e «Kaozeit war ar sujed «pred» en ur c'henflit ma tifenn pep tu ur pennaenn lezennus»?",
+    "Peseurt prouadur a zo termen evit «Kaozeit war ar sujed «pred» en ur c'henflit ma tifenn pep tu ur pennaenn lezennus»?"
+  ],
+  "br:speaking:c2g32": [
+    "Peseurt poell don a zo e «Savit un adreizhadur war ar sujed «kegin»»?",
+    "Peseurt liammoù kuzh a welit e «Savit un adreizhadur war ar sujed «kegin»»?",
+    "Peseurt prouadur a zo termen evit «Savit un adreizhadur war ar sujed «kegin»»?"
+  ],
+  "br:speaking:c2g33": [
+    "Peseurt poell don a zo e «Savit tri hipotezenn gevezer war ar sujed «dilhad»»?",
+    "Peseurt liammoù kuzh a welit e «Savit tri hipotezenn gevezer war ar sujed «dilhad»»?",
+    "Peseurt prouadur a zo termen evit «Savit tri hipotezenn gevezer war ar sujed «dilhad»»?"
+  ],
+  "br:speaking:c2g34": [
+    "Peseurt poell don a zo e «Savit ur strategiezh war ar sujed «preñv»»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur strategiezh war ar sujed «preñv»»?",
+    "Peseurt prouadur a zo termen evit «Savit ur strategiezh war ar sujed «preñv»»?"
+  ],
+  "br:speaking:c2g35": [
+    "Peseurt poell don a zo e «Kinnigit un tezenn enep-intuitivel war ar sujed «amzer vak»»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un tezenn enep-intuitivel war ar sujed «amzer vak»»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un tezenn enep-intuitivel war ar sujed «amzer vak»»?"
+  ],
+  "br:speaking:c2g36": [
+    "Peseurt poell don a zo e «Merkit tri apori war ar sujed «poelladennoù»»?",
+    "Peseurt liammoù kuzh a welit e «Merkit tri apori war ar sujed «poelladennoù»»?",
+    "Peseurt prouadur a zo termen evit «Merkit tri apori war ar sujed «poelladennoù»»?"
+  ],
+  "br:speaking:c2g37": [
+    "Peseurt poell don a zo e «Savit pemp martezeadenn war ar sujed «kousket»»?",
+    "Peseurt liammoù kuzh a welit e «Savit pemp martezeadenn war ar sujed «kousket»»?",
+    "Peseurt prouadur a zo termen evit «Savit pemp martezeadenn war ar sujed «kousket»»?"
+  ],
+  "br:speaking:c2g38": [
+    "Peseurt poell don a zo e «Analizit genealogiezh ar prezegennoù war ar sujed «stres»»?",
+    "Peseurt liammoù kuzh a welit e «Analizit genealogiezh ar prezegennoù war ar sujed «stres»»?",
+    "Peseurt prouadur a zo termen evit «Analizit genealogiezh ar prezegennoù war ar sujed «stres»»?"
+  ],
+  "br:speaking:c2g39": [
+    "Peseurt poell don a zo e «Deskrivit paradoksoù ar sujed «mignoniezh» en ho kevredigezh»?",
+    "Peseurt liammoù kuzh a welit e «Deskrivit paradoksoù ar sujed «mignoniezh» en ho kevredigezh»?",
+    "Peseurt prouadur a zo termen evit «Deskrivit paradoksoù ar sujed «mignoniezh» en ho kevredigezh»?"
+  ],
+  "br:speaking:c2g40": [
+    "Peseurt poell don a zo e «Keñveriit div hengoun speredel war ar sujed «amezegezh»»?",
+    "Peseurt liammoù kuzh a welit e «Keñveriit div hengoun speredel war ar sujed «amezegezh»»?",
+    "Peseurt prouadur a zo termen evit «Keñveriit div hengoun speredel war ar sujed «amezegezh»»?"
+  ],
+  "br:speaking:c2g41": [
+    "Peseurt poell don a zo e ««volonteur»: dieubidigezh pe stumm nevez ar gontroll»?",
+    "Peseurt liammoù kuzh a welit e ««volonteur»: dieubidigezh pe stumm nevez ar gontroll»?",
+    "Peseurt prouadur a zo termen evit ««volonteur»: dieubidigezh pe stumm nevez ar gontroll»?"
+  ],
+  "br:speaking:c2g42": [
+    "Peseurt poell don a zo e «Kontit ur pezh a-bezh war ar sujed «politik» en deus hejet ur framm anat»?",
+    "Peseurt liammoù kuzh a welit e «Kontit ur pezh a-bezh war ar sujed «politik» en deus hejet ur framm anat»?",
+    "Peseurt prouadur a zo termen evit «Kontit ur pezh a-bezh war ar sujed «politik» en deus hejet ur framm anat»?"
+  ],
+  "br:speaking:c2g43": [
+    "Peseurt poell don a zo e «Kaozeit war ar sujed «kelenn» en ur c'henflit ma tifenn pep tu ur pennaenn lezennus»?",
+    "Peseurt liammoù kuzh a welit e «Kaozeit war ar sujed «kelenn» en ur c'henflit ma tifenn pep tu ur pennaenn lezennus»?",
+    "Peseurt prouadur a zo termen evit «Kaozeit war ar sujed «kelenn» en ur c'henflit ma tifenn pep tu ur pennaenn lezennus»?"
+  ],
+  "br:speaking:c2g44": [
+    "Peseurt poell don a zo e «Savit un adreizhadur war ar sujed «yezh»»?",
+    "Peseurt liammoù kuzh a welit e «Savit un adreizhadur war ar sujed «yezh»»?",
+    "Peseurt prouadur a zo termen evit «Savit un adreizhadur war ar sujed «yezh»»?"
+  ],
+  "br:speaking:c2g45": [
+    "Peseurt poell don a zo e «Savit tri hipotezenn gevezer war ar sujed «enbroañ»»?",
+    "Peseurt liammoù kuzh a welit e «Savit tri hipotezenn gevezer war ar sujed «enbroañ»»?",
+    "Peseurt prouadur a zo termen evit «Savit tri hipotezenn gevezer war ar sujed «enbroañ»»?"
+  ],
+  "br:speaking:c2g46": [
+    "Peseurt poell don a zo e «Savit ur strategiezh war ar sujed «liesseurted»»?",
+    "Peseurt liammoù kuzh a welit e «Savit ur strategiezh war ar sujed «liesseurted»»?",
+    "Peseurt prouadur a zo termen evit «Savit ur strategiezh war ar sujed «liesseurted»»?"
+  ],
+  "br:speaking:c2g47": [
+    "Peseurt poell don a zo e «Kinnigit un tezenn enep-intuitivel war ar sujed «hengoun»»?",
+    "Peseurt liammoù kuzh a welit e «Kinnigit un tezenn enep-intuitivel war ar sujed «hengoun»»?",
+    "Peseurt prouadur a zo termen evit «Kinnigit un tezenn enep-intuitivel war ar sujed «hengoun»»?"
+  ]
+}

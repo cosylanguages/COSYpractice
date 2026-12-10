@@ -23,8 +23,8 @@ jobs:
       - name: Validate the daily speaking and writing prompts
         run: node scripts/validate-daily-prompts.js
 
-      - name: Audit English, French, Italian, Russian, Greek, German, Spanish and Portuguese follow-up uniqueness (strict)
-        run: node scripts/audit-followup-quality.js --strict --lang=en,fr,it,ru,el,de,es,pt
+      - name: Audit All-language follow-up uniqueness (strict)
+        run: node scripts/audit-followup-quality.js --strict
 
       - name: Check for CEFR A0 references
         run: node scripts/check-no-a0.js

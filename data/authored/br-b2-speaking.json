@@ -1,0 +1,502 @@
+{
+  "br:speaking:g6": [
+    "Petra eo ar gudenn vrasañ e «Kinnigit pemp doare da lakaat ho straed pe ho karter da vezañ gwelloc'h»?",
+    "Peseurt diskoulm a zo realistel evit «Kinnigit pemp doare da lakaat ho straed pe ho karter da vezañ gwelloc'h»?",
+    "Petra eo ar gounid pennañ eus «Kinnigit pemp doare da lakaat ho straed pe ho karter da vezañ gwelloc'h»?"
+  ],
+  "br:speaking:gx3": [
+    "Petra eo ar gudenn vrasañ e «C'hoari-rol: ret eo deoc'h lavarout d'ur amezeg eo re uhel e sonerezh da noz»?",
+    "Peseurt diskoulm a zo realistel evit «C'hoari-rol: ret eo deoc'h lavarout d'ur amezeg eo re uhel e sonerezh da noz»?",
+    "Petra eo ar gounid pennañ eus «C'hoari-rol: ret eo deoc'h lavarout d'ur amezeg eo re uhel e sonerezh da noz»?"
+  ],
+  "br:speaking:g17": [
+    "Petra eo ar gudenn vrasañ e «Soñj en ur bruderezh az peus gwelet nevez zo»?",
+    "Peseurt diskoulm a zo realistel evit «Soñj en ur bruderezh az peus gwelet nevez zo»?",
+    "Petra eo ar gounid pennañ eus «Soñj en ur bruderezh az peus gwelet nevez zo»?"
+  ],
+  "br:speaking:y1": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit un deiz a blijas deoc'h nevez zo»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit un deiz a blijas deoc'h nevez zo»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit un deiz a blijas deoc'h nevez zo»?"
+  ],
+  "br:speaking:b2e1": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «santé» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «santé» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «santé» en arnodenn»?"
+  ],
+  "br:speaking:b2e2": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «boued» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «boued» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «boued» en arnodenn»?"
+  ],
+  "br:speaking:b2e3": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «sport» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «sport» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «sport» en arnodenn»?"
+  ],
+  "br:speaking:b2e4": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «familh» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «familh» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «familh» en arnodenn»?"
+  ],
+  "br:speaking:b2e5": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «mignoned» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «mignoned» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «mignoned» en arnodenn»?"
+  ],
+  "br:speaking:b2e6": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «labour» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «labour» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «labour» en arnodenn»?"
+  ],
+  "br:speaking:b2e7": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «skol» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «skol» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «skol» en arnodenn»?"
+  ],
+  "br:speaking:b2e8": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «deskadurezh» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «deskadurezh» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «deskadurezh» en arnodenn»?"
+  ],
+  "br:speaking:b2e9": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «studio» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «studio» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «studio» en arnodenn»?"
+  ],
+  "br:speaking:b2e10": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «arc'hant» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «arc'hant» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «arc'hant» en arnodenn»?"
+  ],
+  "br:speaking:b2e11": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «lojeiz» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «lojeiz» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «lojeiz» en arnodenn»?"
+  ],
+  "br:speaking:b2e12": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «kêr» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «kêr» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «kêr» en arnodenn»?"
+  ],
+  "br:speaking:b2e13": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «kêriadenn» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «kêriadenn» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «kêriadenn» en arnodenn»?"
+  ],
+  "br:speaking:b2e14": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «endro» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «endro» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «endro» en arnodenn»?"
+  ],
+  "br:speaking:b2e15": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «amzer» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «amzer» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «amzer» en arnodenn»?"
+  ],
+  "br:speaking:b2e16": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «hin» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «hin» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «hin» en arnodenn»?"
+  ],
+  "br:speaking:b2e17": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «beaj» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «beaj» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «beaj» en arnodenn»?"
+  ],
+  "br:speaking:b2e18": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «vakañsoù» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «vakañsoù» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «vakañsoù» en arnodenn»?"
+  ],
+  "br:speaking:b2e19": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «leti» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «leti» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «leti» en arnodenn»?"
+  ],
+  "br:speaking:b2e20": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «treuzdougerezh» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «treuzdougerezh» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «treuzdougerezh» en arnodenn»?"
+  ],
+  "br:speaking:b2e21": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «teknologiezh» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «teknologiezh» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «teknologiezh» en arnodenn»?"
+  ],
+  "br:speaking:b2e22": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «internet» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «internet» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «internet» en arnodenn»?"
+  ],
+  "br:speaking:b2e23": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «rouedadoù sokial» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «rouedadoù sokial» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «rouedadoù sokial» en arnodenn»?"
+  ],
+  "br:speaking:b2e24": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «pellgomz» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «pellgomz» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «pellgomz» en arnodenn»?"
+  ],
+  "br:speaking:b2e25": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «sonerezh» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «sonerezh» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «sonerezh» en arnodenn»?"
+  ],
+  "br:speaking:b2e26": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «sinema» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «sinema» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «sinema» en arnodenn»?"
+  ],
+  "br:speaking:b2e27": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «skinwel» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «skinwel» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «skinwel» en arnodenn»?"
+  ],
+  "br:speaking:b2e28": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «lenn» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «lenn» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «lenn» en arnodenn»?"
+  ],
+  "br:speaking:b2e29": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «sevenadur» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «sevenadur» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «sevenadur» en arnodenn»?"
+  ],
+  "br:speaking:b2e30": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «gouelioù» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «gouelioù» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «gouelioù» en arnodenn»?"
+  ],
+  "br:speaking:b2e31": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «pred» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «pred» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «pred» en arnodenn»?"
+  ],
+  "br:speaking:b2e32": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «kegin» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «kegin» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «kegin» en arnodenn»?"
+  ],
+  "br:speaking:b2e33": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «dilhad» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «dilhad» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «dilhad» en arnodenn»?"
+  ],
+  "br:speaking:b2e34": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «preñv» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «preñv» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «preñv» en arnodenn»?"
+  ],
+  "br:speaking:b2e35": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «amzer vak» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «amzer vak» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «amzer vak» en arnodenn»?"
+  ],
+  "br:speaking:b2e36": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «poelladennoù» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «poelladennoù» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «poelladennoù» en arnodenn»?"
+  ],
+  "br:speaking:b2e37": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «kousket» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «kousket» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «kousket» en arnodenn»?"
+  ],
+  "br:speaking:b2e38": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «stres» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «stres» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «stres» en arnodenn»?"
+  ],
+  "br:speaking:b2e39": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «mignoniezh» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «mignoniezh» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «mignoniezh» en arnodenn»?"
+  ],
+  "br:speaking:b2e40": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «amezegezh» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «amezegezh» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «amezegezh» en arnodenn»?"
+  ],
+  "br:speaking:b2e41": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «volonteur» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «volonteur» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «volonteur» en arnodenn»?"
+  ],
+  "br:speaking:b2e42": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «politik» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «politik» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «politik» en arnodenn»?"
+  ],
+  "br:speaking:b2e43": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «kelenn» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «kelenn» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «kelenn» en arnodenn»?"
+  ],
+  "br:speaking:b2e44": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «yezh» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «yezh» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «yezh» en arnodenn»?"
+  ],
+  "br:speaking:b2e45": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «enbroañ» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «enbroañ» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «enbroañ» en arnodenn»?"
+  ],
+  "br:speaking:b2e46": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «liesseurted» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «liesseurted» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «liesseurted» en arnodenn»?"
+  ],
+  "br:speaking:b2e47": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «hengoun» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «hengoun» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «hengoun» en arnodenn»?"
+  ],
+  "br:speaking:b2e48": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit ur senario war ar sujed «pouez labour-buhez» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit ur senario war ar sujed «pouez labour-buhez» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit ur senario war ar sujed «pouez labour-buhez» en arnodenn»?"
+  ],
+  "br:speaking:b2e49": [
+    "Petra eo ar gudenn vrasañ e «Grit ur ginnig berr war ar sujed «dazont» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Grit ur ginnig berr war ar sujed «dazont» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Grit ur ginnig berr war ar sujed «dazont» en arnodenn»?"
+  ],
+  "br:speaking:b2e50": [
+    "Petra eo ar gudenn vrasañ e «Petra eo an arguzennoù a-du hag a-enep ar sujed «evurusted» en arnodenn»?",
+    "Peseurt diskoulm a zo realistel evit «Petra eo an arguzennoù a-du hag a-enep ar sujed «evurusted» en arnodenn»?",
+    "Petra eo ar gounid pennañ eus «Petra eo an arguzennoù a-du hag a-enep ar sujed «evurusted» en arnodenn»?"
+  ],
+  "br:speaking:b2g1": [
+    "Petra eo ar gudenn vrasañ e «Savit pemp hipotezenn war ar sujed «santé»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit pemp hipotezenn war ar sujed «santé»»?",
+    "Petra eo ar gounid pennañ eus «Savit pemp hipotezenn war ar sujed «santé»»?"
+  ],
+  "br:speaking:b2g2": [
+    "Petra eo ar gudenn vrasañ e «Analizit abegoù ar sujed «boued»»?",
+    "Peseurt diskoulm a zo realistel evit «Analizit abegoù ar sujed «boued»»?",
+    "Petra eo ar gounid pennañ eus «Analizit abegoù ar sujed «boued»»?"
+  ],
+  "br:speaking:b2g3": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit cheñchamant ar sujed «sport»»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit cheñchamant ar sujed «sport»»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit cheñchamant ar sujed «sport»»?"
+  ],
+  "br:speaking:b2g4": [
+    "Petra eo ar gudenn vrasañ e «Keñveriit daou savboent war ar sujed «familh»»?",
+    "Peseurt diskoulm a zo realistel evit «Keñveriit daou savboent war ar sujed «familh»»?",
+    "Petra eo ar gounid pennañ eus «Keñveriit daou savboent war ar sujed «familh»»?"
+  ],
+  "br:speaking:b2g5": [
+    "Petra eo ar gudenn vrasañ e «Kaozeit: ar sujed «mignoned» zo un degouezh mat pe ur riskl»?",
+    "Peseurt diskoulm a zo realistel evit «Kaozeit: ar sujed «mignoned» zo un degouezh mat pe ur riskl»?",
+    "Petra eo ar gounid pennañ eus «Kaozeit: ar sujed «mignoned» zo un degouezh mat pe ur riskl»?"
+  ],
+  "br:speaking:b2g6": [
+    "Petra eo ar gudenn vrasañ e «Kontit ur pezh a-bezh war ar sujed «labour» en deus cheñchet ho savpoent»?",
+    "Peseurt diskoulm a zo realistel evit «Kontit ur pezh a-bezh war ar sujed «labour» en deus cheñchet ho savpoent»?",
+    "Petra eo ar gounid pennañ eus «Kontit ur pezh a-bezh war ar sujed «labour» en deus cheñchet ho savpoent»?"
+  ],
+  "br:speaking:b2g7": [
+    "Petra eo ar gudenn vrasañ e «Kaozeit war ar sujed «skol» gant un den hag en deus interestoù all»?",
+    "Peseurt diskoulm a zo realistel evit «Kaozeit war ar sujed «skol» gant un den hag en deus interestoù all»?",
+    "Petra eo ar gounid pennañ eus «Kaozeit war ar sujed «skol» gant un den hag en deus interestoù all»?"
+  ],
+  "br:speaking:b2g8": [
+    "Petra eo ar gudenn vrasañ e «Savit un diskoulm war ar sujed «deskadurezh»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit un diskoulm war ar sujed «deskadurezh»»?",
+    "Petra eo ar gounid pennañ eus «Savit un diskoulm war ar sujed «deskadurezh»»?"
+  ],
+  "br:speaking:b2g9": [
+    "Petra eo ar gudenn vrasañ e «Savit tri goulenn enklask war ar sujed «studio»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit tri goulenn enklask war ar sujed «studio»»?",
+    "Petra eo ar gounid pennañ eus «Savit tri goulenn enklask war ar sujed «studio»»?"
+  ],
+  "br:speaking:b2g10": [
+    "Petra eo ar gudenn vrasañ e «Savit ur strategiezh war ar sujed «arc'hant»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit ur strategiezh war ar sujed «arc'hant»»?",
+    "Petra eo ar gounid pennañ eus «Savit ur strategiezh war ar sujed «arc'hant»»?"
+  ],
+  "br:speaking:b2g11": [
+    "Petra eo ar gudenn vrasañ e «Kinnigit un analiz varnadel war ar sujed «lojeiz»»?",
+    "Peseurt diskoulm a zo realistel evit «Kinnigit un analiz varnadel war ar sujed «lojeiz»»?",
+    "Petra eo ar gounid pennañ eus «Kinnigit un analiz varnadel war ar sujed «lojeiz»»?"
+  ],
+  "br:speaking:b2g12": [
+    "Petra eo ar gudenn vrasañ e «Merkit tri paradoks war ar sujed «kêr»»?",
+    "Peseurt diskoulm a zo realistel evit «Merkit tri paradoks war ar sujed «kêr»»?",
+    "Petra eo ar gounid pennañ eus «Merkit tri paradoks war ar sujed «kêr»»?"
+  ],
+  "br:speaking:b2g13": [
+    "Petra eo ar gudenn vrasañ e «Savit pemp hipotezenn war ar sujed «kêriadenn»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit pemp hipotezenn war ar sujed «kêriadenn»»?",
+    "Petra eo ar gounid pennañ eus «Savit pemp hipotezenn war ar sujed «kêriadenn»»?"
+  ],
+  "br:speaking:b2g14": [
+    "Petra eo ar gudenn vrasañ e «Analizit abegoù ar sujed «endro»»?",
+    "Peseurt diskoulm a zo realistel evit «Analizit abegoù ar sujed «endro»»?",
+    "Petra eo ar gounid pennañ eus «Analizit abegoù ar sujed «endro»»?"
+  ],
+  "br:speaking:b2g15": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit cheñchamant ar sujed «amzer»»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit cheñchamant ar sujed «amzer»»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit cheñchamant ar sujed «amzer»»?"
+  ],
+  "br:speaking:b2g16": [
+    "Petra eo ar gudenn vrasañ e «Keñveriit daou savboent war ar sujed «hin»»?",
+    "Peseurt diskoulm a zo realistel evit «Keñveriit daou savboent war ar sujed «hin»»?",
+    "Petra eo ar gounid pennañ eus «Keñveriit daou savboent war ar sujed «hin»»?"
+  ],
+  "br:speaking:b2g17": [
+    "Petra eo ar gudenn vrasañ e «Kaozeit: ar sujed «beaj» zo un degouezh mat pe ur riskl»?",
+    "Peseurt diskoulm a zo realistel evit «Kaozeit: ar sujed «beaj» zo un degouezh mat pe ur riskl»?",
+    "Petra eo ar gounid pennañ eus «Kaozeit: ar sujed «beaj» zo un degouezh mat pe ur riskl»?"
+  ],
+  "br:speaking:b2g18": [
+    "Petra eo ar gudenn vrasañ e «Kontit ur pezh a-bezh war ar sujed «vakañsoù» en deus cheñchet ho savpoent»?",
+    "Peseurt diskoulm a zo realistel evit «Kontit ur pezh a-bezh war ar sujed «vakañsoù» en deus cheñchet ho savpoent»?",
+    "Petra eo ar gounid pennañ eus «Kontit ur pezh a-bezh war ar sujed «vakañsoù» en deus cheñchet ho savpoent»?"
+  ],
+  "br:speaking:b2g19": [
+    "Petra eo ar gudenn vrasañ e «Kaozeit war ar sujed «leti» gant un den hag en deus interestoù all»?",
+    "Peseurt diskoulm a zo realistel evit «Kaozeit war ar sujed «leti» gant un den hag en deus interestoù all»?",
+    "Petra eo ar gounid pennañ eus «Kaozeit war ar sujed «leti» gant un den hag en deus interestoù all»?"
+  ],
+  "br:speaking:b2g20": [
+    "Petra eo ar gudenn vrasañ e «Savit un diskoulm war ar sujed «treuzdougerezh»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit un diskoulm war ar sujed «treuzdougerezh»»?",
+    "Petra eo ar gounid pennañ eus «Savit un diskoulm war ar sujed «treuzdougerezh»»?"
+  ],
+  "br:speaking:b2g21": [
+    "Petra eo ar gudenn vrasañ e «Savit tri goulenn enklask war ar sujed «teknologiezh»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit tri goulenn enklask war ar sujed «teknologiezh»»?",
+    "Petra eo ar gounid pennañ eus «Savit tri goulenn enklask war ar sujed «teknologiezh»»?"
+  ],
+  "br:speaking:b2g22": [
+    "Petra eo ar gudenn vrasañ e «Savit ur strategiezh war ar sujed «internet»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit ur strategiezh war ar sujed «internet»»?",
+    "Petra eo ar gounid pennañ eus «Savit ur strategiezh war ar sujed «internet»»?"
+  ],
+  "br:speaking:b2g23": [
+    "Petra eo ar gudenn vrasañ e «Kinnigit un analiz varnadel war ar sujed «rouedadoù sokial»»?",
+    "Peseurt diskoulm a zo realistel evit «Kinnigit un analiz varnadel war ar sujed «rouedadoù sokial»»?",
+    "Petra eo ar gounid pennañ eus «Kinnigit un analiz varnadel war ar sujed «rouedadoù sokial»»?"
+  ],
+  "br:speaking:b2g24": [
+    "Petra eo ar gudenn vrasañ e «Merkit tri paradoks war ar sujed «pellgomz»»?",
+    "Peseurt diskoulm a zo realistel evit «Merkit tri paradoks war ar sujed «pellgomz»»?",
+    "Petra eo ar gounid pennañ eus «Merkit tri paradoks war ar sujed «pellgomz»»?"
+  ],
+  "br:speaking:b2g25": [
+    "Petra eo ar gudenn vrasañ e «Savit pemp hipotezenn war ar sujed «sonerezh»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit pemp hipotezenn war ar sujed «sonerezh»»?",
+    "Petra eo ar gounid pennañ eus «Savit pemp hipotezenn war ar sujed «sonerezh»»?"
+  ],
+  "br:speaking:b2g26": [
+    "Petra eo ar gudenn vrasañ e «Analizit abegoù ar sujed «sinema»»?",
+    "Peseurt diskoulm a zo realistel evit «Analizit abegoù ar sujed «sinema»»?",
+    "Petra eo ar gounid pennañ eus «Analizit abegoù ar sujed «sinema»»?"
+  ],
+  "br:speaking:b2g27": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit cheñchamant ar sujed «skinwel»»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit cheñchamant ar sujed «skinwel»»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit cheñchamant ar sujed «skinwel»»?"
+  ],
+  "br:speaking:b2g28": [
+    "Petra eo ar gudenn vrasañ e «Keñveriit daou savboent war ar sujed «lenn»»?",
+    "Peseurt diskoulm a zo realistel evit «Keñveriit daou savboent war ar sujed «lenn»»?",
+    "Petra eo ar gounid pennañ eus «Keñveriit daou savboent war ar sujed «lenn»»?"
+  ],
+  "br:speaking:b2g29": [
+    "Petra eo ar gudenn vrasañ e «Kaozeit: ar sujed «sevenadur» zo un degouezh mat pe ur riskl»?",
+    "Peseurt diskoulm a zo realistel evit «Kaozeit: ar sujed «sevenadur» zo un degouezh mat pe ur riskl»?",
+    "Petra eo ar gounid pennañ eus «Kaozeit: ar sujed «sevenadur» zo un degouezh mat pe ur riskl»?"
+  ],
+  "br:speaking:b2g30": [
+    "Petra eo ar gudenn vrasañ e «Kontit ur pezh a-bezh war ar sujed «gouelioù» en deus cheñchet ho savpoent»?",
+    "Peseurt diskoulm a zo realistel evit «Kontit ur pezh a-bezh war ar sujed «gouelioù» en deus cheñchet ho savpoent»?",
+    "Petra eo ar gounid pennañ eus «Kontit ur pezh a-bezh war ar sujed «gouelioù» en deus cheñchet ho savpoent»?"
+  ],
+  "br:speaking:b2g31": [
+    "Petra eo ar gudenn vrasañ e «Kaozeit war ar sujed «pred» gant un den hag en deus interestoù all»?",
+    "Peseurt diskoulm a zo realistel evit «Kaozeit war ar sujed «pred» gant un den hag en deus interestoù all»?",
+    "Petra eo ar gounid pennañ eus «Kaozeit war ar sujed «pred» gant un den hag en deus interestoù all»?"
+  ],
+  "br:speaking:b2g32": [
+    "Petra eo ar gudenn vrasañ e «Savit un diskoulm war ar sujed «kegin»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit un diskoulm war ar sujed «kegin»»?",
+    "Petra eo ar gounid pennañ eus «Savit un diskoulm war ar sujed «kegin»»?"
+  ],
+  "br:speaking:b2g33": [
+    "Petra eo ar gudenn vrasañ e «Savit tri goulenn enklask war ar sujed «dilhad»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit tri goulenn enklask war ar sujed «dilhad»»?",
+    "Petra eo ar gounid pennañ eus «Savit tri goulenn enklask war ar sujed «dilhad»»?"
+  ],
+  "br:speaking:b2g34": [
+    "Petra eo ar gudenn vrasañ e «Savit ur strategiezh war ar sujed «preñv»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit ur strategiezh war ar sujed «preñv»»?",
+    "Petra eo ar gounid pennañ eus «Savit ur strategiezh war ar sujed «preñv»»?"
+  ],
+  "br:speaking:b2g35": [
+    "Petra eo ar gudenn vrasañ e «Kinnigit un analiz varnadel war ar sujed «amzer vak»»?",
+    "Peseurt diskoulm a zo realistel evit «Kinnigit un analiz varnadel war ar sujed «amzer vak»»?",
+    "Petra eo ar gounid pennañ eus «Kinnigit un analiz varnadel war ar sujed «amzer vak»»?"
+  ],
+  "br:speaking:b2g36": [
+    "Petra eo ar gudenn vrasañ e «Merkit tri paradoks war ar sujed «poelladennoù»»?",
+    "Peseurt diskoulm a zo realistel evit «Merkit tri paradoks war ar sujed «poelladennoù»»?",
+    "Petra eo ar gounid pennañ eus «Merkit tri paradoks war ar sujed «poelladennoù»»?"
+  ],
+  "br:speaking:b2g37": [
+    "Petra eo ar gudenn vrasañ e «Savit pemp hipotezenn war ar sujed «kousket»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit pemp hipotezenn war ar sujed «kousket»»?",
+    "Petra eo ar gounid pennañ eus «Savit pemp hipotezenn war ar sujed «kousket»»?"
+  ],
+  "br:speaking:b2g38": [
+    "Petra eo ar gudenn vrasañ e «Analizit abegoù ar sujed «stres»»?",
+    "Peseurt diskoulm a zo realistel evit «Analizit abegoù ar sujed «stres»»?",
+    "Petra eo ar gounid pennañ eus «Analizit abegoù ar sujed «stres»»?"
+  ],
+  "br:speaking:b2g39": [
+    "Petra eo ar gudenn vrasañ e «Deskrivit cheñchamant ar sujed «mignoniezh»»?",
+    "Peseurt diskoulm a zo realistel evit «Deskrivit cheñchamant ar sujed «mignoniezh»»?",
+    "Petra eo ar gounid pennañ eus «Deskrivit cheñchamant ar sujed «mignoniezh»»?"
+  ],
+  "br:speaking:b2g40": [
+    "Petra eo ar gudenn vrasañ e «Keñveriit daou savboent war ar sujed «amezegezh»»?",
+    "Peseurt diskoulm a zo realistel evit «Keñveriit daou savboent war ar sujed «amezegezh»»?",
+    "Petra eo ar gounid pennañ eus «Keñveriit daou savboent war ar sujed «amezegezh»»?"
+  ],
+  "br:speaking:b2g41": [
+    "Petra eo ar gudenn vrasañ e «Kaozeit: ar sujed «volonteur» zo un degouezh mat pe ur riskl»?",
+    "Peseurt diskoulm a zo realistel evit «Kaozeit: ar sujed «volonteur» zo un degouezh mat pe ur riskl»?",
+    "Petra eo ar gounid pennañ eus «Kaozeit: ar sujed «volonteur» zo un degouezh mat pe ur riskl»?"
+  ],
+  "br:speaking:b2g42": [
+    "Petra eo ar gudenn vrasañ e «Kontit ur pezh a-bezh war ar sujed «politik» en deus cheñchet ho savpoent»?",
+    "Peseurt diskoulm a zo realistel evit «Kontit ur pezh a-bezh war ar sujed «politik» en deus cheñchet ho savpoent»?",
+    "Petra eo ar gounid pennañ eus «Kontit ur pezh a-bezh war ar sujed «politik» en deus cheñchet ho savpoent»?"
+  ],
+  "br:speaking:b2g43": [
+    "Petra eo ar gudenn vrasañ e «Kaozeit war ar sujed «kelenn» gant un den hag en deus interestoù all»?",
+    "Peseurt diskoulm a zo realistel evit «Kaozeit war ar sujed «kelenn» gant un den hag en deus interestoù all»?",
+    "Petra eo ar gounid pennañ eus «Kaozeit war ar sujed «kelenn» gant un den hag en deus interestoù all»?"
+  ],
+  "br:speaking:b2g44": [
+    "Petra eo ar gudenn vrasañ e «Savit un diskoulm war ar sujed «yezh»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit un diskoulm war ar sujed «yezh»»?",
+    "Petra eo ar gounid pennañ eus «Savit un diskoulm war ar sujed «yezh»»?"
+  ],
+  "br:speaking:b2g45": [
+    "Petra eo ar gudenn vrasañ e «Savit tri goulenn enklask war ar sujed «enbroañ»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit tri goulenn enklask war ar sujed «enbroañ»»?",
+    "Petra eo ar gounid pennañ eus «Savit tri goulenn enklask war ar sujed «enbroañ»»?"
+  ],
+  "br:speaking:b2g46": [
+    "Petra eo ar gudenn vrasañ e «Savit ur strategiezh war ar sujed «liesseurted»»?",
+    "Peseurt diskoulm a zo realistel evit «Savit ur strategiezh war ar sujed «liesseurted»»?",
+    "Petra eo ar gounid pennañ eus «Savit ur strategiezh war ar sujed «liesseurted»»?"
+  ]
+}
