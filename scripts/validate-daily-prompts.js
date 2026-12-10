@@ -134,6 +134,8 @@ for (const lang of fs.readdirSync(root).filter((d) => fs.statSync(path.join(root
           errors.push(`${at}: follow_ups must list three questions`);
         } else if (e.follow_ups.some((q) => typeof q !== 'string' || q.trim().length < 5)) {
           errors.push(`${at}: follow_ups entries must be questions`);
+        } else if (new Set(e.follow_ups.map((q) => q.trim().toLowerCase())).size !== e.follow_ups.length) {
+          errors.push(`${at}: follow_ups must not repeat a question`);
         }
 
         // A general-course prompt must ask something, not just issue an order: naming ten kitchen objects is
@@ -189,6 +191,8 @@ for (const lang of fs.readdirSync(root).filter((d) => fs.statSync(path.join(root
           errors.push(`${at}: curated writing needs three follow_ups`);
         } else if (e.follow_ups.some((q) => typeof q !== 'string' || q.trim().length < 5)) {
           errors.push(`${at}: writing follow_ups entries must be questions`);
+        } else if (new Set(e.follow_ups.map((q) => q.trim().toLowerCase())).size !== e.follow_ups.length) {
+          errors.push(`${at}: writing follow_ups must not repeat a question`);
         }
 
         const text = [e.exam, e.part, e.task, e.genre, e.prompt, ...(Array.isArray(e.checklist) ? e.checklist : [])].join(' ');
