@@ -25,27 +25,29 @@ async function test(name, fn) {
 const day = new Date(2026, 10, 18); // 18 Nov 2026
 
 (async () => {
-    await test('prompt bands: beginners alternate, B and C are single bands', () => {
+    await test('prompt levels alternate: A1/A2, B1/B2 and C1/C2 stay separate', () => {
         const s = load();
         assert.deepStrictEqual(Array.from(s.promptBands('a', 0)), ['a1', 'a2']);
         assert.deepStrictEqual(Array.from(s.promptBands('a', 1)), ['a2', 'a1']);
-        assert.deepStrictEqual(Array.from(s.promptBands('b', 5)), ['b1-b2']);
-        assert.deepStrictEqual(Array.from(s.promptBands('c', 5)), ['c1-c2']);
+        assert.deepStrictEqual(Array.from(s.promptBands('b', 0)), ['b1', 'b2']);
+        assert.deepStrictEqual(Array.from(s.promptBands('b', 5)), ['b2', 'b1']);
+        assert.deepStrictEqual(Array.from(s.promptBands('c', 0)), ['c1', 'c2']);
+        assert.deepStrictEqual(Array.from(s.promptBands('c', 5)), ['c2', 'c1']);
     });
 
-    await test('curated prompts win for the band, then loosely tagged ones, then neighbours', () => {
+    await test('curated prompts win for the exact level, then loosely tagged ones, then neighbours', () => {
         const s = load();
         const items = [
             { prompt: 'loose A2-B1', level: 'A2-B1' }, { prompt: 'curated A2', level: 'A2', curated: true },
-            { prompt: 'loose B2-C1', level: 'B2-C1' }, { prompt: 'curated B1-B2', level: 'B1-B2', curated: true }];
+            { prompt: 'loose B2-C1', level: 'B2-C1' }, { prompt: 'curated B1', level: 'B1', curated: true },
+            { prompt: 'curated B2', level: 'B2', curated: true }, { prompt: 'curated C1', level: 'C1', curated: true }];
         for (let d = 0; d < 5; d++) {
             assert.strictEqual(s.pickItemForBand(items, 'a2', d).prompt, 'curated A2');
-            assert.strictEqual(s.pickItemForBand(items, 'b1-b2', d).prompt, 'curated B1-B2');
+            assert.strictEqual(s.pickItemForBand(items, 'b1', d).prompt, 'curated B1');
+            assert.strictEqual(s.pickItemForBand(items, 'b2', d).prompt, 'curated B2');
+            assert.strictEqual(s.pickItemForBand(items, 'c1', d).prompt, 'curated C1');
         }
-        const seen = new Set();
-        for (let d = 0; d < 5; d++) seen.add(s.pickItemForBand(items, 'c1-c2', d).prompt);
-        assert.deepStrictEqual(Array.from(seen), ['loose B2-C1']);               // matches C1-C2 via its C1
-        assert.strictEqual(s.pickItemForBand([{ prompt: 'only B1', level: 'B1' }], 'c1-c2', 0).prompt, 'only B1'); // neighbour
+        assert.strictEqual(s.pickItemForBand([{ prompt: 'only B1', level: 'B1' }], 'c2', 0).prompt, 'only B1'); // neighbour
         assert.strictEqual(s.pickItemForBand([], 'a2', 0), null);
     });
 

@@ -3,10 +3,10 @@
  * Validates data/daily/<lang>/{speaking,writing}.json, the prompts shown by the COSYlanguages daily strip.
  *   node scripts/validate-daily-prompts.js
  *
- * Every entry needs a unique id, a prompt and a CEFR level tag (e.g. "A2", "B1-B2"). Entries flagged
- * "curated": true are preferred by the strip when one matches the learner's level band, so every language
- * must cover every band (A1, A2, B1-B2, C1-C2) with curated prompts: that is what guarantees a different
- * task at each level.
+ * Every entry needs a unique id, a prompt and one exact CEFR level tag (A1, A2, B1, B2, C1 or C2).
+ * B1 and B2 are separate levels, as are C1 and C2. Entries flagged "curated": true are preferred by
+ * the strip when one matches the learner's level, so every language must cover every level it teaches
+ * with curated prompts: that is what guarantees a different task at each level.
  *
  * Curated speaking entries also carry the exam-style scaffolding the strip renders:
  *   exam           exam the task is modelled on, and the level ("IELTS", "DELF B1", "DAB 2")
@@ -34,16 +34,16 @@ const path = require('path');
 
 const root = path.resolve(__dirname, '..', 'data', 'daily');
 const CORE = ['en', 'fr', 'it', 'ru', 'el'];
-const BANDS = { 'A1': /A1|A1/, 'A2': /A2/, 'B1-B2': /B1|B2/, 'C1-C2': /C1|C2/ };
-// Bands learners can actually reach, mirroring window.COSY_LANGUAGE_LEVELS in
-// COSYlanguages/js/data/languages.js. Bands outside a ceiling are still checked for
+const BANDS = { 'A1': /^A1$/, 'A2': /^A2$/, 'B1': /^B1$/, 'B2': /^B2$/, 'C1': /^C1$/, 'C2': /^C2$/ };
+// Levels learners can actually reach, mirroring window.COSY_LANGUAGE_LEVELS in
+// COSYlanguages/js/data/languages.js. Levels outside a ceiling are still checked for
 // coverage, but their follow-up variety is not user-facing yet.
 const CEILINGS = {
-  en: ['A1', 'A2', 'B1-B2', 'C1-C2'],
-  fr: ['A1', 'A2', 'B1-B2', 'C1-C2'],
-  ru: ['A1', 'A2', 'B1-B2', 'C1-C2'],
-  it: ['A1', 'A2', 'B1-B2'],
-  el: ['A1', 'A2', 'B1-B2'],
+  en: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+  fr: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+  ru: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+  it: ['A1', 'A2', 'B1', 'B2'],
+  el: ['A1', 'A2', 'B1', 'B2'],
   de: ['A1', 'A2'],
   es: ['A1', 'A2'],
   pt: ['A1', 'A2'],
@@ -54,7 +54,7 @@ const CEILINGS = {
   cv: ['A1', 'A2'],
   br: ['A1', 'A2'],
 };
-const LEVEL = /^(A1|A1|A2|B1|B2|C1|C2)(-(A1|A1|A2|B1|B2|C1|C2))?$/;
+const LEVEL = /^(A1|A2|B1|B2|C1|C2)$/;
 // Exam names that belong to one language only. A card must never name another language's exam, so an
 // English card may say IELTS/TOEFL/Cambridge but never DELF/DELE/Goethe, and so on.
 const EXAM_OWNERS = {
@@ -120,6 +120,9 @@ for (const lang of fs.readdirSync(root).filter((d) => fs.statSync(path.join(root
 
         const track = e.track === undefined ? 'exam' : e.track;
         if (!TRACKS.includes(track)) errors.push(`${at}: invalid track "${e.track}"`);
+        if (track === 'exam' && String(e.level).toUpperCase().includes('A1')) {
+          errors.push(`${at}: A1 cannot be an exam card; exams start at A2`);
+        }
         if (track === 'exam') {
           if (typeof e.exam !== 'string' || !e.exam.trim()) errors.push(`${at}: curated speaking needs an exam`);
           if (typeof e.part !== 'string' || !e.part.trim()) errors.push(`${at}: curated speaking needs a part`);
@@ -167,6 +170,9 @@ for (const lang of fs.readdirSync(root).filter((d) => fs.statSync(path.join(root
 
         const track = e.track === undefined ? 'exam' : e.track;
         if (!TRACKS.includes(track)) errors.push(`${at}: invalid track "${e.track}"`);
+        if (track === 'exam' && String(e.level).toUpperCase().includes('A1')) {
+          errors.push(`${at}: A1 cannot be an exam card; exams start at A2`);
+        }
         if (track === 'exam') {
           if (typeof e.exam !== 'string' || !e.exam.trim()) errors.push(`${at}: curated writing needs an exam`);
           if (typeof e.part !== 'string' || !e.part.trim()) errors.push(`${at}: curated writing needs a part`);
