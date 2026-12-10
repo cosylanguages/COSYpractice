@@ -961,8 +961,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Come convinceresti un vicino scettico?",
-      "Cosa noterebbe una prospettiva diversa?",
-      "Cosa resta fuori, e perché?"
+      "Cosa noterebbe chi guarda il progetto da fuori?",
+      "Cosa resta fuori dal progetto, e perché?"
     ]
   },
   {
@@ -1541,7 +1541,7 @@
     "follow_ups": [
       "Chi è escluso da questa affermazione?",
       "Cosa risponderebbe un urbanista?",
-      "Quale prova ti farebbe cambiare idea?"
+      "Quale prova concreta ti farebbe cambiare idea sulla città?"
     ]
   },
   {
@@ -8143,9 +8143,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come distingueresti una causa da una correlazione?",
-      "Quali valori sostengono la tua posizione?"
+      "Quale ipotesi sul futuro è la più plausibile parlando della vita professionale?",
+      "Quale ipotesi è più difficile da verificare parlando della vita professionale?",
+      "Quale prova cambierebbe la tua ipotesi parlando della vita professionale?"
     ]
   },
   {
@@ -8160,9 +8160,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come distingueresti una causa da una correlazione?",
-      "Quale compromesso sarebbe giusto e realistico insieme?"
+      "Quale presupposto resiste alla critica parlando degli studi universitari?",
+      "Quale presupposto va messo in discussione parlando degli studi universitari?",
+      "Quale esempio indebolisce l’analisi parlando degli studi universitari?"
     ]
   },
   {
@@ -8177,9 +8177,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come distingueresti una causa da una correlazione?",
-      "Come cambierebbe la tua analisi in un altro paese?"
+      "Quale continuità descrivi per prima parlando della salute quotidiana?",
+      "Quale rottura descrivi parlando della salute quotidiana?",
+      "Cosa distingue il discorso dalla realtà parlando della salute quotidiana?"
     ]
   },
   {
@@ -8194,9 +8194,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come distingueresti una causa da una correlazione?",
-      "Quale obiezione è più difficile da confutare?"
+      "Quale valore oppone le due concezioni parlando dell’alimentazione?",
+      "Quale concezione ti convince di più parlando dell’alimentazione?",
+      "Quale compromesso sarebbe possibile parlando dell’alimentazione?"
     ]
   },
   {
@@ -8211,9 +8211,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come distingueresti una causa da una correlazione?",
-      "Quale esempio indebolisce la tua tesi, e perché?"
+      "Quale argomento supera l’opposizione parlando dello sport e la salute?",
+      "Quale rischio nasconde il progresso parlando dello sport e la salute?",
+      "Quale costo del regresso va considerato parlando dello sport e la salute?"
     ]
   },
   {
@@ -8228,9 +8228,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come distingueresti una causa da una correlazione?",
-      "Cosa dovrebbe essere dimostrato perché tu cambiassi idea?"
+      "Quale episodio ha cambiato la tua comprensione parlando dei viaggi?",
+      "Quale distinzione hai scoperto parlando dei viaggi?",
+      "Come racconteresti questo episodio a chi non c’era parlando dei viaggi?"
     ]
   },
   {
@@ -8245,9 +8245,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come distingueresti una causa da una correlazione?",
-      "Quali effetti imprevisti andrebbero monitorati?"
+      "Quale concessione sarebbe accettabile parlando del turismo?",
+      "A quale prezzo accetteresti questa concessione parlando del turismo?",
+      "Quale interesse opposto difenderesti parlando del turismo?"
     ]
   },
   {
@@ -8262,9 +8262,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come distingueresti una causa da una correlazione?",
-      "Come renderesti la conclusione più prudente senza diluirla?"
+      "Quale effetto indesiderato previeni parlando dell’ambiente?",
+      "Quale misura costa meno parlando dell’ambiente?",
+      "Come misureresti il successo della politica parlando dell’ambiente?"
     ]
   },
   {
@@ -8279,9 +8279,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quali valori sostengono la tua posizione?",
-      "Quale compromesso sarebbe giusto e realistico insieme?"
+      "Quale domanda di ricerca è più utile parlando della raccolta differenziata?",
+      "Quale metodo risponderebbe alla domanda parlando della raccolta differenziata?",
+      "Quale dato manca parlando della raccolta differenziata?"
     ]
   },
   {
@@ -8296,9 +8296,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quali valori sostengono la tua posizione?",
-      "Come cambierebbe la tua analisi in un altro paese?"
+      "Quale compromesso è inevitabile parlando dei trasporti?",
+      "Quale prima mossa faresti parlando dei trasporti?",
+      "Quale attore va coinvolto per primo parlando dei trasporti?"
     ]
   },
   {
@@ -8313,9 +8313,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quali valori sostengono la tua posizione?",
-      "Quale obiezione è più difficile da confutare?"
+      "Quale conclusione è solida parlando della tecnologia?",
+      "Quale conclusione resta speculativa parlando della tecnologia?",
+      "Quale obiezione anticipi parlando della tecnologia?"
     ]
   },
   {
@@ -8330,9 +8330,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quali valori sostengono la tua posizione?",
-      "Quale esempio indebolisce la tua tesi, e perché?"
+      "Quale paradosso spieghi per primo parlando dei social network?",
+      "Come spieghi il paradosso senza ridurlo parlando dei social network?",
+      "Quale esempio illustra il paradosso parlando dei social network?"
     ]
   },
   {
@@ -8347,9 +8347,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quali valori sostengono la tua posizione?",
-      "Cosa dovrebbe essere dimostrato perché tu cambiassi idea?"
+      "Quale ipotesi sul futuro è la più plausibile parlando della vita online?",
+      "Quale ipotesi è più difficile da verificare parlando della vita online?",
+      "Quale prova cambierebbe la tua ipotesi parlando della vita online?"
     ]
   },
   {
@@ -8364,9 +8364,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quali valori sostengono la tua posizione?",
-      "Quali effetti imprevisti andrebbero monitorati?"
+      "Quale presupposto resiste alla critica parlando dei media?",
+      "Quale presupposto va messo in discussione parlando dei media?",
+      "Quale esempio indebolisce l’analisi parlando dei media?"
     ]
   },
   {
@@ -8381,9 +8381,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quali valori sostengono la tua posizione?",
-      "Come renderesti la conclusione più prudente senza diluirla?"
+      "Quale continuità descrivi per prima parlando della cultura?",
+      "Quale rottura descrivi parlando della cultura?",
+      "Cosa distingue il discorso dalla realtà parlando della cultura?"
     ]
   },
   {
@@ -8398,9 +8398,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale compromesso sarebbe giusto e realistico insieme?",
-      "Come cambierebbe la tua analisi in un altro paese?"
+      "Quale valore oppone le due concezioni parlando della musica?",
+      "Quale concezione ti convince di più parlando della musica?",
+      "Quale compromesso sarebbe possibile parlando della musica?"
     ]
   },
   {
@@ -8415,9 +8415,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale compromesso sarebbe giusto e realistico insieme?",
-      "Quale obiezione è più difficile da confutare?"
+      "Quale argomento supera l’opposizione parlando del cinema?",
+      "Quale rischio nasconde il progresso parlando del cinema?",
+      "Quale costo del regresso va considerato parlando del cinema?"
     ]
   },
   {
@@ -8432,9 +8432,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale compromesso sarebbe giusto e realistico insieme?",
-      "Quale esempio indebolisce la tua tesi, e perché?"
+      "Quale episodio ha cambiato la tua comprensione parlando della lettura?",
+      "Quale distinzione hai scoperto parlando della lettura?",
+      "Come racconteresti questo episodio a chi non c’era parlando della lettura?"
     ]
   },
   {
@@ -8449,9 +8449,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale compromesso sarebbe giusto e realistico insieme?",
-      "Cosa dovrebbe essere dimostrato perché tu cambiassi idea?"
+      "Quale concessione sarebbe accettabile parlando delle attività del tempo libero?",
+      "A quale prezzo accetteresti questa concessione parlando delle attività del tempo libero?",
+      "Quale interesse opposto difenderesti parlando delle attività del tempo libero?"
     ]
   },
   {
@@ -8466,9 +8466,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale compromesso sarebbe giusto e realistico insieme?",
-      "Quali effetti imprevisti andrebbero monitorati?"
+      "Quale effetto indesiderato previeni parlando del volontariato?",
+      "Quale misura costa meno parlando del volontariato?",
+      "Come misureresti il successo della politica parlando del volontariato?"
     ]
   },
   {
@@ -8483,9 +8483,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale compromesso sarebbe giusto e realistico insieme?",
-      "Come renderesti la conclusione più prudente senza diluirla?"
+      "Quale domanda di ricerca è più utile parlando della vita associativa?",
+      "Quale metodo risponderebbe alla domanda parlando della vita associativa?",
+      "Quale dato manca parlando della vita associativa?"
     ]
   },
   {
@@ -8500,9 +8500,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come cambierebbe la tua analisi in un altro paese?",
-      "Quale obiezione è più difficile da confutare?"
+      "Quale compromesso è inevitabile parlando della famiglia?",
+      "Quale prima mossa faresti parlando della famiglia?",
+      "Quale attore va coinvolto per primo parlando della famiglia?"
     ]
   },
   {
@@ -8517,9 +8517,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come cambierebbe la tua analisi in un altro paese?",
-      "Quale esempio indebolisce la tua tesi, e perché?"
+      "Quale conclusione è solida parlando degli amici?",
+      "Quale conclusione resta speculativa parlando degli amici?",
+      "Quale obiezione anticipi parlando degli amici?"
     ]
   },
   {
@@ -8534,9 +8534,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come cambierebbe la tua analisi in un altro paese?",
-      "Cosa dovrebbe essere dimostrato perché tu cambiassi idea?"
+      "Quale paradosso spieghi per primo parlando della casa?",
+      "Come spieghi il paradosso senza ridurlo parlando della casa?",
+      "Quale esempio illustra il paradosso parlando della casa?"
     ]
   },
   {
@@ -8551,9 +8551,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come cambierebbe la tua analisi in un altro paese?",
-      "Quali effetti imprevisti andrebbero monitorati?"
+      "Quale ipotesi sul futuro è la più plausibile parlando della città?",
+      "Quale ipotesi è più difficile da verificare parlando della città?",
+      "Quale prova cambierebbe la tua ipotesi parlando della città?"
     ]
   },
   {
@@ -8568,9 +8568,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Come cambierebbe la tua analisi in un altro paese?",
-      "Come renderesti la conclusione più prudente senza diluirla?"
+      "Quale presupposto resiste alla critica parlando della campagna?",
+      "Quale presupposto va messo in discussione parlando della campagna?",
+      "Quale esempio indebolisce l’analisi parlando della campagna?"
     ]
   },
   {
@@ -8585,9 +8585,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale obiezione è più difficile da confutare?",
-      "Quale esempio indebolisce la tua tesi, e perché?"
+      "Quale continuità descrivi per prima parlando dei soldi?",
+      "Quale rottura descrivi parlando dei soldi?",
+      "Cosa distingue il discorso dalla realtà parlando dei soldi?"
     ]
   },
   {
@@ -8602,9 +8602,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale obiezione è più difficile da confutare?",
-      "Cosa dovrebbe essere dimostrato perché tu cambiassi idea?"
+      "Quale valore oppone le due concezioni parlando del lavoro?",
+      "Quale concezione ti convince di più parlando del lavoro?",
+      "Quale compromesso sarebbe possibile parlando del lavoro?"
     ]
   },
   {
@@ -8619,9 +8619,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale obiezione è più difficile da confutare?",
-      "Quali effetti imprevisti andrebbero monitorati?"
+      "Quale argomento supera l’opposizione parlando della disoccupazione?",
+      "Quale rischio nasconde il progresso parlando della disoccupazione?",
+      "Quale costo del regresso va considerato parlando della disoccupazione?"
     ]
   },
   {
@@ -8636,9 +8636,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale obiezione è più difficile da confutare?",
-      "Come renderesti la conclusione più prudente senza diluirla?"
+      "Quale episodio ha cambiato la tua comprensione parlando della formazione?",
+      "Quale distinzione hai scoperto parlando della formazione?",
+      "Come racconteresti questo episodio a chi non c’era parlando della formazione?"
     ]
   },
   {
@@ -8653,9 +8653,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale esempio indebolisce la tua tesi, e perché?",
-      "Cosa dovrebbe essere dimostrato perché tu cambiassi idea?"
+      "Quale concessione sarebbe accettabile parlando della scuola?",
+      "A quale prezzo accetteresti questa concessione parlando della scuola?",
+      "Quale interesse opposto difenderesti parlando della scuola?"
     ]
   },
   {
@@ -8670,9 +8670,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale esempio indebolisce la tua tesi, e perché?",
-      "Quali effetti imprevisti andrebbero monitorati?"
+      "Quale effetto indesiderato previeni parlando delle lingue?",
+      "Quale misura costa meno parlando delle lingue?",
+      "Come misureresti il successo della politica parlando delle lingue?"
     ]
   },
   {
@@ -8687,9 +8687,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quale esempio indebolisce la tua tesi, e perché?",
-      "Come renderesti la conclusione più prudente senza diluirla?"
+      "Quale domanda di ricerca è più utile parlando dell’immigrazione?",
+      "Quale metodo risponderebbe alla domanda parlando dell’immigrazione?",
+      "Quale dato manca parlando dell’immigrazione?"
     ]
   },
   {
@@ -8704,9 +8704,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Cosa dovrebbe essere dimostrato perché tu cambiassi idea?",
-      "Quali effetti imprevisti andrebbero monitorati?"
+      "Quale compromesso è inevitabile parlando della diversità?",
+      "Quale prima mossa faresti parlando della diversità?",
+      "Quale attore va coinvolto per primo parlando della diversità?"
     ]
   },
   {
@@ -8721,9 +8721,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Cosa dovrebbe essere dimostrato perché tu cambiassi idea?",
-      "Come renderesti la conclusione più prudente senza diluirla?"
+      "Quale conclusione è solida parlando delle tradizioni?",
+      "Quale conclusione resta speculativa parlando delle tradizioni?",
+      "Quale obiezione anticipi parlando delle tradizioni?"
     ]
   },
   {
@@ -8738,9 +8738,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale punto cieco lascia il tuo ragionamento?",
-      "Quali effetti imprevisti andrebbero monitorati?",
-      "Come renderesti la conclusione più prudente senza diluirla?"
+      "Quale paradosso spieghi per primo parlando delle feste?",
+      "Come spieghi il paradosso senza ridurlo parlando delle feste?",
+      "Quale esempio illustra il paradosso parlando delle feste?"
     ]
   },
   {
@@ -8755,9 +8755,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come distingueresti una causa da una correlazione?",
-      "Quali valori sostengono la tua posizione?",
-      "Quale compromesso sarebbe giusto e realistico insieme?"
+      "Quale ipotesi sul futuro è la più plausibile parlando della gastronomia?",
+      "Quale ipotesi è più difficile da verificare parlando della gastronomia?",
+      "Quale prova cambierebbe la tua ipotesi parlando della gastronomia?"
     ]
   },
   {
@@ -8772,9 +8772,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come distingueresti una causa da una correlazione?",
-      "Quali valori sostengono la tua posizione?",
-      "Come cambierebbe la tua analisi in un altro paese?"
+      "Quale presupposto resiste alla critica parlando del clima?",
+      "Quale presupposto va messo in discussione parlando del clima?",
+      "Quale esempio indebolisce l’analisi parlando del clima?"
     ]
   },
   {
@@ -8789,9 +8789,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come distingueresti una causa da una correlazione?",
-      "Quali valori sostengono la tua posizione?",
-      "Quale obiezione è più difficile da confutare?"
+      "Quale continuità descrivi per prima parlando dell’energia?",
+      "Quale rottura descrivi parlando dell’energia?",
+      "Cosa distingue il discorso dalla realtà parlando dell’energia?"
     ]
   },
   {
@@ -8806,9 +8806,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come distingueresti una causa da una correlazione?",
-      "Quali valori sostengono la tua posizione?",
-      "Quale esempio indebolisce la tua tesi, e perché?"
+      "Quale valore oppone le due concezioni parlando dell’inquinamento?",
+      "Quale concezione ti convince di più parlando dell’inquinamento?",
+      "Quale compromesso sarebbe possibile parlando dell’inquinamento?"
     ]
   },
   {
@@ -8823,9 +8823,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come distingueresti una causa da una correlazione?",
-      "Quali valori sostengono la tua posizione?",
-      "Cosa dovrebbe essere dimostrato perché tu cambiassi idea?"
+      "Quale argomento supera l’opposizione parlando della mobilità?",
+      "Quale rischio nasconde il progresso parlando della mobilità?",
+      "Quale costo del regresso va considerato parlando della mobilità?"
     ]
   },
   {
@@ -8840,9 +8840,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come distingueresti una causa da una correlazione?",
-      "Quali valori sostengono la tua posizione?",
-      "Quali effetti imprevisti andrebbero monitorati?"
+      "Quale episodio ha cambiato la tua comprensione parlando del digitale?",
+      "Quale distinzione hai scoperto parlando del digitale?",
+      "Come racconteresti questo episodio a chi non c’era parlando del digitale?"
     ]
   },
   {
@@ -8857,9 +8857,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come distingueresti una causa da una correlazione?",
-      "Quali valori sostengono la tua posizione?",
-      "Come renderesti la conclusione più prudente senza diluirla?"
+      "Quale concessione sarebbe accettabile parlando della pubblicità?",
+      "A quale prezzo accetteresti questa concessione parlando della pubblicità?",
+      "Quale interesse opposto difenderesti parlando della pubblicità?"
     ]
   },
   {
@@ -8874,9 +8874,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come distingueresti una causa da una correlazione?",
-      "Quale compromesso sarebbe giusto e realistico insieme?",
-      "Come cambierebbe la tua analisi in un altro paese?"
+      "Quale effetto indesiderato previeni parlando del consumo?",
+      "Quale misura costa meno parlando del consumo?",
+      "Come misureresti il successo della politica parlando del consumo?"
     ]
   },
   {
@@ -8891,9 +8891,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Come distingueresti una causa da una correlazione?",
-      "Quale compromesso sarebbe giusto e realistico insieme?",
-      "Quale obiezione è più difficile da confutare?"
+      "Quale domanda di ricerca è più utile parlando del tempo libero?",
+      "Quale metodo risponderebbe alla domanda parlando del tempo libero?",
+      "Quale dato manca parlando del tempo libero?"
     ]
   },
   {
