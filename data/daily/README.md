@@ -31,6 +31,8 @@ Curated speaking prompts carry the exam-style scaffolding the daily strip render
 | `activity` | For general cards, the speaking activity: `brainstorm`, `analyse`, `describe`, `compare`, `discuss`, `narrate`, `role-play`, `problem-solving`, `interview`, `plan`, `present`, `identify` |
 | `theme` | Optional. On French exam cards, the DELF/DALF category id from `data/exam/fr/delf-dalf-themes.json` that the prompt practises (for example `b2-environnement`). The catalogue holds the full theme list and the official task shapes for B1, B2, C1 and C2. |
 
+No two cards in a language share the same three follow-ups. `scripts/dedupe-daily-followups.py` repairs collisions from the bank, and `scripts/validate-daily-prompts.js` fails the build if one returns.
+
 `exam` and `part` are required **on the exam track**: a learner always sees which real exam task they are practising.
 They are forbidden on a general card, and A1 cards are always general, so A1 never names an exam. Part names follow each
 exam's own structure — IELTS Part 1/2/3; Cambridge A2 Key (2 parts), B1

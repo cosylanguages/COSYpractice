@@ -205,9 +205,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which of these things do you use every day?",
-      "Is there anything on your desk you never use?",
-      "Can you add one more detail?"
+      "Which of the three items do you use most often, and what for?",
+      "Which item would be hardest to replace, and why?",
+      "How would you organise the three items differently if you had more space?"
     ],
     "activity": "describe"
   },
@@ -241,7 +241,7 @@
     "follow_ups": [
       "What is the first thing you do after waking up?",
       "Do you ever skip breakfast?",
-      "Why is that important to you?"
+      "Which part of your morning helps you most?"
     ]
   },
   {
@@ -258,7 +258,7 @@
     "follow_ups": [
       "Would you go there again?",
       "What did you enjoy most about it?",
-      "Can you add one more detail?"
+      "What did you do on the trip that you would repeat?"
     ]
   },
   {
@@ -275,7 +275,7 @@
     "follow_ups": [
       "What do you usually do on sunny weekends?",
       "Do you prefer staying in or going out?",
-      "What would you say next?"
+      "What would make a rainy Sunday feel cosy?"
     ]
   },
   {
@@ -290,9 +290,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Do you ever feel tired of being online?",
-      "How did people keep in touch before smartphones?",
-      "What evidence supports your opinion?"
+      "Which app or device do you use most to stay in touch, and why?",
+      "How did you keep in touch with friends before you had a smartphone?",
+      "When does online contact feel less personal than meeting face to face?"
     ]
   },
   {
@@ -307,9 +307,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who helped you most?",
-      "What advice would you give to someone facing the same thing?",
-      "Which detail matters most, and why?"
+      "Which part of that challenge was hardest to control, and why?",
+      "What would you do differently if you faced the same challenge again?",
+      "How did the people around you help, or fail to help, while you were dealing with it?"
     ]
   },
   {
@@ -324,9 +324,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What do you miss about the other place?",
-      "Would your answer change in ten years?",
-      "How would you explain it to someone who has never seen it?"
+      "Which daily routines would be easier in the city, and which would be easier in the town?",
+      "What would you miss most if you moved from your preferred place to the other one?",
+      "How might your choice change at a different stage of life?"
     ]
   },
   {
@@ -341,9 +341,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Can someone think well in a language they speak badly?",
-      "Does translation ever fully carry meaning across?",
-      "What would a different perspective notice?"
+      "Which cognitive advantage of multilingualism is best supported by evidence, and which is often exaggerated?",
+      "How does the language you use change the way you frame a moral choice?",
+      "What would a monolingual critic say, and how would you answer?"
     ]
   },
   {
@@ -358,9 +358,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Who should decide what an algorithm shows you?",
-      "Has your own feed changed your opinions?",
-      "What is the strongest counterargument to your position?"
+      "Which incentive built into recommendation algorithms does the most damage to public debate?",
+      "How could platforms be made accountable without giving the state control over speech?",
+      "What evidence would show that algorithmic curation has changed culture, not just attention?"
     ]
   },
   {
@@ -375,9 +375,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Should every child learn a global language?",
-      "What dies when a small language disappears?",
-      "What are the wider implications?"
+      "Which is more urgent: protecting a small language or giving every child a global one?",
+      "What is lost politically when a language disappears, beyond communication?",
+      "How should schools balance heritage languages with the languages of wider opportunity?"
     ]
   },
   {
@@ -529,9 +529,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "What would you change about your area?",
-      "Is it easy to meet people there?",
-      "What would you say next?"
+      "Which place near your home do you visit most often, and what makes it useful?",
+      "What would you change about your neighbourhood if you could?",
+      "How does your neighbourhood compare with the area where you grew up?"
     ]
   },
   {
@@ -549,7 +549,7 @@
     "follow_ups": [
       "Was it a typical weekend for you?",
       "What are you doing next weekend?",
-      "Why is that important to you?"
+      "What made last weekend different from a usual one?"
     ]
   },
   {
@@ -566,8 +566,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Why did you choose that place?",
-      "Would you go back?",
-      "Can you add one more detail?"
+      "What would you do differently on another visit?",
+      "Which moment from the day do you remember most?"
     ]
   },
   {
@@ -585,7 +585,7 @@
     "follow_ups": [
       "The assistant offers a bigger size. What do you say?",
       "How do you stay polite when you are unhappy?",
-      "What would you do if it went wrong?"
+      "What would you say if the shop refuses a refund?"
     ]
   },
   {
@@ -603,7 +603,7 @@
     "follow_ups": [
       "How often do you eat out?",
       "What dish can you cook well?",
-      "Why is that important to you?"
+      "Which choice is cheaper for you, and why?"
     ]
   },
   {
@@ -621,7 +621,7 @@
     "follow_ups": [
       "Who will you spend it with?",
       "Have you planned how much it will cost?",
-      "Can you add one more detail?"
+      "What would you like to do first next summer?"
     ]
   },
   {
@@ -639,7 +639,7 @@
     "follow_ups": [
       "Is public transport good where you live?",
       "What would make your journey easier?",
-      "What would you say next?"
+      "What do you usually do during the journey?"
     ]
   },
   {
@@ -655,9 +655,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Do you prefer shopping online or in shops?",
-      "How do you decide what to buy?",
-      "Why is that important to you?"
+      "What made you choose that shop for your last purchase?",
+      "How did that shopping trip compare with buying the same thing online?",
+      "Would you go back to the same shop again, and what would make you return?"
     ]
   },
   {
@@ -673,9 +673,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Was it difficult at the beginning?",
-      "Would you recommend it to someone your age?",
-      "What is the strongest argument against your view?"
+      "Which part of learning that skill was hardest, and how did you get past it?",
+      "How would your daily routine be different if you had never learned it?",
+      "What advice would you give an adult who wants to learn the same skill?"
     ]
   },
   {
@@ -691,9 +691,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you use instead of exams?",
-      "How do exams affect how students learn?",
-      "How might this affect different groups?"
+      "Which abilities do exams measure well, and which ones do they miss?",
+      "What evidence would convince you that exams are unfair to some learners?",
+      "How could schools assess ability without relying only on exams?"
     ]
   },
   {
@@ -709,9 +709,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What makes a team fail?",
-      "Have you ever led a group?",
-      "What evidence supports your opinion?"
+      "What kind of task would you prefer to do alone rather than in a team, and why?",
+      "What example from your own experience shows the value of working in a team?",
+      "How would you answer someone who says teamwork slows decisions down?"
     ]
   },
   {
@@ -727,9 +727,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who might object to your ideas, and why?",
-      "What has your city already tried?",
-      "What is the strongest argument against your view?"
+      "Which of your two measures would drivers accept more easily, and why?",
+      "What could go wrong if the city introduced both measures at the same time?",
+      "How would you persuade local businesses that the plan is worth the disruption?"
     ]
   },
   {
@@ -745,9 +745,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What did you learn from it?",
-      "Do you think people learn more from mistakes than from success?",
-      "How would you explain it to someone who has never seen it?"
+      "What information did you not have when you made that decision?",
+      "Which part of the decision would you keep the same if you could go back?",
+      "How did that experience change the way you make decisions now?"
     ]
   },
   {
@@ -763,9 +763,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which would you choose with limited money?",
-      "What is the biggest advantage of each?",
-      "How has this changed over time?"
+      "Which way of learning a language gave you more confidence, and why?",
+      "What can you learn abroad that a classroom cannot teach?",
+      "Which choice would you recommend to someone with a small budget?"
     ]
   },
   {
@@ -781,9 +781,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Does it suit every profession?",
-      "What do employers lose when staff work from home?",
-      "What is the strongest argument against your view?"
+      "Which expectation about work has changed most because of remote work, and why?",
+      "What example shows a company handling remote work well?",
+      "How might remote work affect the relationship between new employees and their managers?"
     ]
   },
   {
@@ -799,9 +799,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you persuade people who disagree?",
-      "What does the town gain in each case?",
-      "How might this affect different groups?"
+      "Which option would benefit more people in the town over the next ten years?",
+      "What would the town lose if it chose the sports centre instead of restoring the old building?",
+      "How could the town pay for either project without raising taxes?"
     ]
   },
   {
@@ -817,9 +817,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which languages are most at risk, and why?",
-      "What role should schools play?",
-      "What evidence would change your mind?"
+      "Which mechanisms of globalisation damage minority languages most directly?",
+      "When does a lingua franca connect speakers rather than displace their language?",
+      "What policy would protect a language without freezing it in the past?"
     ]
   },
   {
@@ -835,9 +835,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Where is the line between persuasion and manipulation?",
-      "Would self-regulation work better?",
-      "What is the strongest counterargument to your position?"
+      "Which kinds of advertising language are manipulative enough to justify regulation?",
+      "How could a regulator distinguish persuasion from deception without policing taste?",
+      "What would a self-regulatory body need to do to be credible?"
     ]
   },
   {
@@ -853,9 +853,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Does a duty to vote conflict with freedom of expression?",
-      "How would you enforce it?",
-      "What is left out, and why?"
+      "Does compulsory voting strengthen legitimacy or merely increase the number of uninformed ballots?",
+      "Which enforcement method would be proportionate, and which would be coercive?",
+      "What does the strongest argument for voluntary voting overlook?"
     ]
   },
   {
@@ -871,9 +871,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What is lost when a language is only read through software?",
-      "Which professions would be hit first?",
-      "What would a different perspective notice?"
+      "Which kinds of meaning does machine translation still fail to carry?",
+      "Would widespread translation reduce the incentive to learn languages, or change why people learn them?",
+      "Which professions would be transformed rather than eliminated?"
     ]
   },
   {
@@ -889,9 +889,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How do you answer the objection that collections would be dispersed?",
-      "What counts as legitimate ownership?",
-      "Which assumption shapes the way you describe it?"
+      "What principle should decide whether an artefact was legitimately acquired?",
+      "How would you answer the fear that returned objects will be less well preserved?",
+      "Which assumption about national ownership does your position challenge?"
     ]
   },
   {
@@ -907,9 +907,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How should this affect assessment?",
-      "What does a student lose without a lecture hall?",
-      "How would you measure success?"
+      "What pedagogical function does a live lecture serve that a video cannot?",
+      "How should assessment change if lectures become asynchronous?",
+      "What evidence would show that the change improved learning rather than saved money?"
     ]
   },
   {
@@ -925,9 +925,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Can protection turn into exclusion?",
-      "What has history taught us about language laws?",
-      "What evidence would change your mind?"
+      "Which part of language protection is legitimate, and which becomes exclusion?",
+      "How should minority language rights limit a national language law?",
+      "What historical example shows both the benefit and the danger of language legislation?"
     ]
   },
   {
@@ -943,9 +943,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Who should pay for the upkeep of those centres?",
-      "Is there a sustainable number of visitors?",
-      "Which assumption shapes the way you describe it?"
+      "Which policy would keep residents in a historic centre without freezing tourism?",
+      "How should visitors contribute to the upkeep of the places they visit?",
+      "What would 'enough tourism' mean in practice, and who should decide?"
     ]
   },
   {
@@ -1045,9 +1045,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "What would you say to the bus company?",
-      "How will you get home?",
-      "How will you stop this happening again?"
+      "What is the first practical step you would take after realising the bag is missing?",
+      "Who would you contact, and what information would you give them?",
+      "What would you do differently on your next bus journey to prevent the same problem?"
     ]
   },
   {
@@ -1062,9 +1062,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "When does working alone work better?",
-      "What have you learned from someone else?",
-      "What would you tell someone starting today?"
+      "Which part of learning is easier alone, and which part needs other people?",
+      "What example from your own experience shows the difference?",
+      "How would you organise a study group so that it helps rather than distracts?"
     ]
   },
   {
@@ -1252,7 +1252,7 @@
     "follow_ups": [
       "Why is that the best choice?",
       "What will you need to bring?",
-      "What would someone else say?"
+      "Which activity would be easiest to organise?"
     ]
   },
   {
@@ -1270,7 +1270,7 @@
     "follow_ups": [
       "Would you like to try something different?",
       "How often do you have a free evening?",
-      "Can you give one example?"
+      "What would you do if you had one extra free evening?"
     ]
   },
   {
@@ -1286,9 +1286,9 @@
     "prep_seconds": 60,
     "speak_seconds": 60,
     "follow_ups": [
-      "Would you like to be in this photograph?",
-      "What might happen next?",
-      "Which detail matters most, and why?"
+      "Which detail in the place would you describe first, and why?",
+      "How do the people in the scene seem to feel?",
+      "Would you like to spend an afternoon there, and what would you do?"
     ]
   },
   {
@@ -1304,9 +1304,9 @@
     "prep_seconds": 120,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which idea would be cheapest?",
-      "What could go wrong?",
-      "Who else needs to agree?"
+      "Which of the three ideas would be easiest to organise, and why?",
+      "What could go wrong on the trip, and how would you prepare?",
+      "Which two ideas would you choose, and how would you explain the choice?"
     ]
   },
   {
@@ -1322,9 +1322,9 @@
     "prep_seconds": 60,
     "speak_seconds": 60,
     "follow_ups": [
-      "Which job would you prefer, and why?",
-      "How important is the workplace for productivity?",
-      "How has this changed over time?"
+      "Which workplace offers more freedom during the day, and what detail from the description supports that?",
+      "How might the two jobs affect people's health in different ways?",
+      "Which workplace would you choose for a first job, and what would you want to ask before accepting?"
     ]
   },
   {
@@ -1340,9 +1340,9 @@
     "prep_seconds": 10,
     "speak_seconds": 120,
     "follow_ups": [
-      "Has this changed in the last twenty years?",
-      "What advice would you give a school-leaver?",
-      "What is the strongest argument against your view?"
+      "Which careers still depend heavily on a degree, and which now value experience more?",
+      "What evidence would you give an employer who says a degree proves someone can learn quickly?",
+      "How should young people decide between university and work-based training?"
     ]
   },
   {
@@ -1358,9 +1358,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "How does the lecture example fit the reading?",
-      "Can you think of a product like this?",
-      "How would you explain it to someone who has never seen it?"
+      "Which product is the clearest example of planned obsolescence, and what makes it clear?",
+      "How does planned obsolescence affect the choices consumers make?",
+      "What could governments do to make products last longer without harming businesses?"
     ]
   },
   {
@@ -1376,9 +1376,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Which strategy did the speaker prefer?",
-      "What evidence supported it?",
-      "What evidence would change your mind?"
+      "Which of the two strategies would work faster, and which would work more fairly?",
+      "What evidence would a city need before choosing one strategy over the other?",
+      "How could the two strategies support each other instead of competing?"
     ]
   },
   {
@@ -1394,9 +1394,9 @@
     "prep_seconds": 10,
     "speak_seconds": 120,
     "follow_ups": [
-      "What did you learn about yourself?",
-      "How do you judge whether a project succeeded?",
-      "What is the strongest counterargument to your position?"
+      "Which negotiation was hardest, and what did it reveal about your priorities?",
+      "How do you distinguish a successful project from a well-liked one?",
+      "What would you do differently if you led the same project again?"
     ]
   },
   {
@@ -1412,9 +1412,9 @@
     "prep_seconds": 10,
     "speak_seconds": 120,
     "follow_ups": [
-      "Is changing your mind a weakness or a strength?",
-      "How do you weigh new evidence?",
-      "What are the wider implications?"
+      "Which piece of evidence or experience did most to change your view?",
+      "What did you have to give up intellectually by changing your mind?",
+      "How should a person decide when a belief is worth revising?"
     ]
   },
   {
@@ -1430,9 +1430,9 @@
     "prep_seconds": 120,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which principle would be hardest to fund?",
-      "How would you persuade a sceptical council?",
-      "Who bears the cost, and who benefits?"
+      "Which principle would serve the widest range of people, and why?",
+      "How would you reconcile innovation with access if the budget were fixed?",
+      "What would a council need to see before choosing tradition?"
     ]
   },
   {
@@ -1448,9 +1448,9 @@
     "prep_seconds": 90,
     "speak_seconds": 180,
     "follow_ups": [
-      "What is the strongest objection to your view?",
-      "How would you answer it?",
-      "What is the strongest counterargument to your position?"
+      "What is the strongest objection to your topic, and why is it strong?",
+      "Which evidence would you need before changing your position?",
+      "How would you answer someone who accepts your facts but rejects your values?"
     ]
   },
   {
@@ -1466,9 +1466,9 @@
     "prep_seconds": 10,
     "speak_seconds": 180,
     "follow_ups": [
-      "What would a critic of that idea say?",
-      "How would you measure it in practice?",
-      "What are the wider implications?"
+      "Which group best tests a society's stated values, and why?",
+      "How could a society measure how well it treats its weakest members?",
+      "What would a critic who prioritises economic growth say?"
     ]
   },
   {
@@ -1484,9 +1484,9 @@
     "prep_seconds": 120,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the risks of your choice?",
-      "How would you handle staff resistance?",
-      "Who bears the cost, and who benefits?"
+      "Which option would do the least long-term damage to the company, and why?",
+      "How would you protect the employees most affected by your choice?",
+      "Which cost is easiest to underestimate in the short term?"
     ]
   },
   {
@@ -1502,9 +1502,9 @@
     "prep_seconds": 10,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your view?",
-      "How might culture be rebuilt remotely?",
-      "What is the strongest counterargument to your position?"
+      "Which part of workplace culture is hardest to sustain remotely, and why?",
+      "What evidence would show that remote work has weakened culture rather than changed it?",
+      "How could a company rebuild trust without forcing a return to the office?"
     ]
   },
   {
@@ -1519,9 +1519,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which one is better in the rain?",
-      "Which one is healthier?",
-      "What would you choose tomorrow?"
+      "Which option is more practical for a short journey in bad weather, and why?",
+      "What would make the bicycle a realistic choice for more people in your area?",
+      "How do the two options affect your health and your daily schedule?"
     ]
   },
   {
@@ -1553,9 +1553,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What if the neighbour becomes angry?",
-      "How would you say it in writing?",
-      "When is it right to involve the building manager?"
+      "What exact words would you use to open the conversation without sounding angry?",
+      "How would you respond if your neighbour said the music was not loud?",
+      "What solution would you suggest if the problem continued after one conversation?"
     ]
   },
   {
@@ -1722,7 +1722,7 @@
     "follow_ups": [
       "Do you prefer Saturdays or Sundays?",
       "What would you like to try next?",
-      "What would you say next?"
+      "What would you like to do more often at the weekend?"
     ]
   },
   {
@@ -1739,7 +1739,7 @@
     "follow_ups": [
       "How much would you spend?",
       "Why is a card a good idea?",
-      "Can you give one example?"
+      "Which present would be most useful for a teacher?"
     ]
   },
   {
@@ -1754,9 +1754,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "How often do you do it?",
+      "How many hours a week do you spend on it?",
       "What do you need to start?",
-      "Why do you think so?"
+      "What would you tell a friend who wants to try it?"
     ]
   },
   {
@@ -1771,9 +1771,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would make the journey better?",
-      "How has travel changed in your town?",
-      "How would you explain it to someone who has never seen it?"
+      "What do you usually notice first on that journey?",
+      "Which part of the journey is most relaxing, and why?",
+      "What change would make the journey easier for everyone?"
     ]
   },
   {
@@ -1788,9 +1788,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which idea costs the most?",
-      "Who should pay for it?",
-      "What could go wrong, and how would you prepare?"
+      "Which of the three ideas would young people notice first, and why?",
+      "What would the town have to give up to pay for your preferred idea?",
+      "How would you persuade older residents to support it?"
     ]
   },
   {
@@ -1805,9 +1805,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What else could a library offer?",
-      "Who uses libraries most in your country?",
-      "What is the strongest argument against your view?"
+      "Which library services could not be replaced by a website, and why?",
+      "How might libraries change in the next twenty years to stay relevant?",
+      "What would you say to someone who says libraries are only for older people?"
     ]
   },
   {
@@ -1822,9 +1822,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which option helps health most?",
-      "How would you persuade a sceptical taxpayer?",
-      "What is left out, and why?"
+      "Which option would produce the most lasting public benefit, and for whom?",
+      "How would you persuade a taxpayer who never uses any of the three?",
+      "What would you sacrifice to fund your choice?"
     ]
   },
   {
@@ -1839,9 +1839,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What responsibility do platforms have?",
-      "How would you teach news literacy?",
-      "What would a different perspective notice?"
+      "What kind of understanding does long-form journalism provide that short news cannot?",
+      "How could platforms support serious reporting without deciding what is true?",
+      "What would a well-informed citizen need to read, watch or hear each week?"
     ]
   },
   {
@@ -1856,9 +1856,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "What subject would you choose?",
-      "Could this delay graduation?",
-      "What is the strongest counterargument to your position?"
+      "Which outside subject would help most students in their main field, and why?",
+      "What problem could a university create by requiring too many outside subjects?",
+      "How would you explain the value of that policy to a student who wants to specialise immediately?"
     ]
   },
   {
@@ -2074,9 +2074,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Who did you watch it with?",
-      "Would you watch it again?",
-      "What would you say next?"
+      "What kind of film or programme was it?",
+      "Which scene did you like best?",
+      "Who would you recommend it to?"
     ]
   },
   {
@@ -2093,7 +2093,7 @@
     "follow_ups": [
       "How will you travel there?",
       "What will you take with you?",
-      "What happens next?"
+      "What would you do if the weather changes?"
     ]
   },
   {
@@ -2108,9 +2108,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "How often do you go there?",
-      "When is the best time to visit?",
-      "Why do you think so?"
+      "What is the place, and where is it?",
+      "Why would a visitor find it interesting?",
+      "What should a visitor do nearby?"
     ]
   },
   {
@@ -2142,9 +2142,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Would you like to be in this situation?",
-      "What happened just before the photo?",
-      "How would you explain it to someone who has never seen it?"
+      "What can you see and hear in the busiest part of the scene?",
+      "How do the people seem to feel as they move through it?",
+      "Would you like to spend time there, and why?"
     ]
   },
   {
@@ -2159,9 +2159,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which trades would be most useful?",
-      "Would this leave less time for other subjects?",
-      "What evidence supports your opinion?"
+      "Which practical trade would help students most, and what would they learn from it?",
+      "How could schools fit a trade course without reducing academic subjects?",
+      "What evidence would show that the change had worked?"
     ]
   },
   {
@@ -2176,9 +2176,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Should towns do more to protect their shops?",
-      "Do you shop online more than you used to?",
-      "What is the strongest argument against your view?"
+      "Which kinds of shops are most at risk from online shopping, and why?",
+      "What could town centres offer that websites cannot?",
+      "How has your own shopping changed in the last five years?"
     ]
   },
   {
@@ -2227,9 +2227,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which of the three matters most?",
-      "Would congestion charging be fair?",
-      "How would you measure success?"
+      "Which of cost, reliability and comfort changes behaviour most, and why?",
+      "Would congestion charging make the policy fairer or less fair?",
+      "Which measure would show that the policy had changed habits, not just traffic counts?"
     ]
   },
   {
@@ -2244,9 +2244,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Who gains most from this change?",
-      "Should governments intervene, and how?",
-      "What would a different perspective notice?"
+      "Which tasks should AI take over, and which should remain human?",
+      "How should the gains from AI be shared between workers and owners?",
+      "What would meaningful work look like if routine tasks disappeared?"
     ]
   },
   {
@@ -2261,9 +2261,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Where is the line between regulation and censorship?",
-      "Can users protect themselves?",
-      "What is the strongest counterargument to your position?"
+      "Where should the line fall between regulating recommendation systems and censoring speech?",
+      "Could transparency requirements achieve more than content rules?",
+      "What would a regulator need to know that platforms currently keep secret?"
     ]
   },
   {
@@ -3605,7 +3605,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Do you do the same thing every day?",
-      "What would you like to change?",
+      "What would you like to do more after work or school?",
       "When do you relax?"
     ]
   },
@@ -3621,7 +3621,7 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "Who cooks it?",
+      "Which ingredient makes it special?",
       "When do you eat it?",
       "Would you make it for a friend?"
     ]
@@ -3655,9 +3655,9 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "How did you meet?",
+      "Where did you first meet this friend?",
       "Where do you go?",
-      "What do you have in common?"
+      "What do you both enjoy doing?"
     ]
   },
   {
@@ -3673,7 +3673,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Do you prefer busy or quiet Saturdays?",
-      "Who are you with?",
+      "What do you usually do with them on Saturday?",
       "What did you do last Saturday?"
     ]
   },
@@ -3690,7 +3690,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "What is your favourite thing in it?",
-      "What would you change?",
+      "What would make the room more comfortable?",
       "Who else uses this room?"
     ]
   },
@@ -3706,7 +3706,7 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "How long does it take?",
+      "Which part of the journey takes the most time?",
       "Do you like the journey?",
       "What do you do on the way?"
     ]
@@ -3725,7 +3725,7 @@
     "follow_ups": [
       "Was it a good price?",
       "Where did you buy it?",
-      "Do you use it often?"
+      "Would you buy the same thing again?"
     ]
   },
   {
@@ -3740,9 +3740,9 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "How often do you go there?",
-      "Who do you go with?",
-      "What can you do there?"
+      "What is the place called, and where is it?",
+      "What do you usually do there?",
+      "Who would you take there?"
     ]
   },
   {
@@ -3776,7 +3776,7 @@
     "follow_ups": [
       "How long have you had it?",
       "What app do you use most?",
-      "Could you live without it?"
+      "What would you miss most if you changed phones?"
     ]
   },
   {
@@ -3843,7 +3843,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Where did you go?",
-      "What did you order?",
+      "Which dish would you recommend from that meal?",
       "Was it good value?"
     ]
   },
@@ -3876,7 +3876,7 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "What time will you start?",
+      "What is the first thing you will do tomorrow?",
       "Who will you see?",
       "What are you looking forward to?"
     ]
@@ -3893,8 +3893,8 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "What do you buy there?",
-      "Why do you go there?",
+      "What is the shop's name, and where is it?",
+      "What makes it better than other shops?",
       "Is it near your home?"
     ]
   },
@@ -3945,8 +3945,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "What was it about?",
-      "Who did you watch it with?",
-      "Would you watch it again?"
+      "Where did you watch it?",
+      "Which part would you tell a friend about?"
     ]
   },
   {
@@ -3980,7 +3980,7 @@
     "follow_ups": [
       "Where would you go?",
       "Who would be there?",
-      "What would you eat?"
+      "What would you do in the evening?"
     ]
   },
   {
@@ -3995,8 +3995,8 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "Who taught you?",
-      "How often do you cook it?",
+      "Where did you learn to cook it?",
+      "When do you usually make it?",
       "What do you need to buy?"
     ]
   },
@@ -4063,9 +4063,9 @@
     "prep_seconds": 10,
     "speak_seconds": 90,
     "follow_ups": [
-      "Did you stay at home?",
-      "Who were you with?",
-      "What would you do differently?"
+      "Where did you go on your last day off?",
+      "Which part of the day felt most relaxing?",
+      "What would you like to do on your next day off?"
     ]
   },
   {
@@ -4739,9 +4739,9 @@
     "prep_seconds": 60,
     "speak_seconds": 60,
     "follow_ups": [
-      "Which point about a shop you visit often should come first?",
-      "What example could you add about a shop you visit often?",
-      "What would a listener ask about a shop you visit often?"
+      "Where is the shop, and how often do you go there?",
+      "What does it sell that makes it useful to you?",
+      "What would you change about the shop if you could?"
     ]
   },
   {
@@ -4757,9 +4757,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about a weekend when you did something different should come first?",
-      "What example could you add about a weekend when you did something different?",
-      "What would a listener ask about a weekend when you did something different?"
+      "What did you do that was different from your usual weekend?",
+      "How did you feel before and after the activity?",
+      "Would you do it again, and who would you take with you?"
     ]
   },
   {
@@ -4775,9 +4775,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which point about a person who helped you learn something should come first?",
-      "What example could you add about a person who helped you learn something?",
-      "What would a listener ask about a person who helped you learn something?"
+      "What exactly did that person do that made learning easier for you?",
+      "How would you describe their approach to someone who had never met them?",
+      "What would you like to thank them for now that you did not say at the time?"
     ]
   },
   {
@@ -4793,9 +4793,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which point about school uniforms should come first?",
-      "What example could you add about school uniforms?",
-      "What would a listener ask about school uniforms?"
+      "What is one good reason for school uniforms?",
+      "What is one problem with uniforms for students?",
+      "Would you choose uniforms for your own school, and why?"
     ]
   },
   {
@@ -4811,9 +4811,9 @@
     "prep_seconds": 60,
     "speak_seconds": 60,
     "follow_ups": [
-      "Which point about a family meal you remember should come first?",
-      "What example could you add about a family meal you remember?",
-      "What would a listener ask about a family meal you remember?"
+      "Who was at the meal, and what was the occasion?",
+      "What did you eat, and who cooked it?",
+      "What made that meal special for you?"
     ]
   },
   {
@@ -4829,9 +4829,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about a class day trip should come first?",
-      "What example could you add about a class day trip?",
-      "What would a listener ask about a class day trip?"
+      "Which of your three places would be most fun for the class, and why?",
+      "Which place would be easiest and cheapest to visit?",
+      "Which place would you choose, and what would you do there?"
     ]
   },
   {
@@ -4847,9 +4847,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which point about a skill you would like to learn should come first?",
-      "What example could you add about a skill you would like to learn?",
-      "What would a listener ask about a skill you would like to learn?"
+      "Why do you want to learn that skill?",
+      "What would be the first step?",
+      "Who could help you learn it, and how?"
     ]
   },
   {
@@ -4865,9 +4865,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which point about paper books and screen reading should come first?",
-      "What example could you add about paper books and screen reading?",
-      "What would a listener ask about paper books and screen reading?"
+      "Which do you read more often, paper books or a screen?",
+      "What is easier about the one you prefer?",
+      "Would you change your choice for studying or travelling, and why?"
     ]
   },
   {
@@ -4883,9 +4883,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about a journey that did not go as planned should come first?",
-      "What example could you add about a journey that did not go as planned?",
-      "What would a listener ask about a journey that did not go as planned?"
+      "What went wrong on the journey?",
+      "What did you do to solve the problem?",
+      "What would you do differently next time?"
     ]
   },
   {
@@ -4901,9 +4901,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which point about healthy habits should come first?",
-      "What example could you add about healthy habits?",
-      "What would a listener ask about healthy habits?"
+      "What do you do most often to stay healthy?",
+      "Which healthy habit is hardest to keep, and why?",
+      "What would you like to change about your routine?"
     ]
   },
   {
@@ -4919,9 +4919,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about artificial intelligence and work should come first?",
-      "What example could you add about artificial intelligence and work?",
-      "What would a listener ask about artificial intelligence and work?"
+      "Which jobs are most likely to change because of AI, and which are safest?",
+      "What new skills will workers need if AI takes over routine tasks?",
+      "How should companies help staff adapt without losing trust?"
     ]
   },
   {
@@ -4937,9 +4937,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about a difficult decision should come first?",
-      "What example could you add about a difficult decision?",
-      "What would a listener ask about a difficult decision?"
+      "What made that decision difficult at the time?",
+      "Who did you talk to before deciding, and what did they say?",
+      "What would you do differently if you faced the same choice now?"
     ]
   },
   {
@@ -4955,9 +4955,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about free public transport should come first?",
-      "What example could you add about free public transport?",
-      "What would a listener ask about free public transport?"
+      "Who would benefit most from free public transport, and who would pay for it?",
+      "What problems could appear if a city made all buses and trains free?",
+      "How could a city test the idea before changing the whole system?"
     ]
   },
   {
@@ -4973,9 +4973,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which point about city and countryside living should come first?",
-      "What example could you add about city and countryside living?",
-      "What would a listener ask about city and countryside living?"
+      "Which daily routines would be easier in the city centre, and which would be easier in the countryside?",
+      "What would you miss most if you moved to the other place?",
+      "How might your choice change as you get older?"
     ]
   },
   {
@@ -4991,9 +4991,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about advertising to children should come first?",
-      "What example could you add about advertising to children?",
-      "What would a listener ask about advertising to children?"
+      "Which advertising techniques are hardest for children to recognise, and why?",
+      "What evidence would convince you that stricter controls actually protect children?",
+      "How should parents and schools share the responsibility with regulators?"
     ]
   },
   {
@@ -5009,9 +5009,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which point about a cultural event you attended should come first?",
-      "What example could you add about a cultural event you attended?",
-      "What would a listener ask about a cultural event you attended?"
+      "What surprised you most about the event?",
+      "How did the event help you understand the culture better?",
+      "Would you recommend it to someone from a different background, and why?"
     ]
   },
   {
@@ -5027,9 +5027,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about volunteering in the community should come first?",
-      "What example could you add about volunteering in the community?",
-      "What would a listener ask about volunteering in the community?"
+      "What motivates people to volunteer instead of being paid?",
+      "How could schools encourage more young people to volunteer?",
+      "What can volunteers learn that paid workers sometimes cannot?"
     ]
   },
   {
@@ -5045,9 +5045,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Which point about a four-day working week should come first?",
-      "What example could you add about a four-day working week?",
-      "What would a listener ask about a four-day working week?"
+      "Which advantage of a four-day week would matter most to employees?",
+      "What risk would a company need to manage before trying it?",
+      "Would you prefer a four-day week with longer hours, or five shorter days?"
     ]
   },
   {
@@ -5063,9 +5063,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about a book or film that changed your view should come first?",
-      "What example could you add about a book or film that changed your view?",
-      "What would a listener ask about a book or film that changed your view?"
+      "What exactly did the book or film make you question?",
+      "How did it change the way you behaved afterwards?",
+      "Would you recommend it to someone who holds your old view, and why?"
     ]
   },
   {
@@ -5081,9 +5081,9 @@
     "prep_seconds": 15,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which point about tourism and local communities should come first?",
-      "What example could you add about tourism and local communities?",
-      "What would a listener ask about tourism and local communities?"
+      "Which kinds of tourism help a community most, and which cause the most damage?",
+      "How can visitors show respect for local customs?",
+      "What should a town do when tourism grows too quickly?"
     ]
   },
   {
@@ -5438,9 +5438,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that compare with your own experience?",
-      "What would you say to someone who disagrees?",
-      "Why do you think that is the case?"
+      "What do you do first after you wake up?",
+      "What helps you start the day well?",
+      "What would you change about your morning, and why?"
     ]
   },
   {
@@ -5455,9 +5455,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
-      "Why do you think that is the case?",
-      "What could be done to improve that?"
+      "Where did you go, and who went with you?",
+      "What did you see or do that made the journey memorable?",
+      "Would you go back to the same place, and why?"
     ]
   },
   {
@@ -5472,9 +5472,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Why do you think that is the case?",
-      "What could be done to improve that?",
-      "How might that change in the future?"
+      "Why did you choose that skill?",
+      "Which part is most difficult for you?",
+      "How do you practise it, and what helps you improve?"
     ]
   },
   {
@@ -5489,9 +5489,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What could be done to improve that?",
-      "How might that change in the future?",
-      "What is the most important point you have made?"
+      "What is in the meal, and who usually makes it?",
+      "When do you usually eat it?",
+      "Why do you enjoy it more than other meals?"
     ]
   },
   {
@@ -5506,9 +5506,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How might that change in the future?",
-      "What is the most important point you have made?",
-      "Can you give a specific example?"
+      "What is the film about?",
+      "Which part did you like best, and why?",
+      "Who would you recommend it to, and why?"
     ]
   },
   {
@@ -5523,9 +5523,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the most important point you have made?",
-      "Can you give a specific example?",
-      "What would you say to someone who has not tried it?"
+      "Where is the place, and why do you want to visit it?",
+      "What would you do first when you arrive?",
+      "Who would you take with you, and why?"
     ]
   },
   {
@@ -5540,9 +5540,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
-      "What would you say to someone who has not tried it?",
-      "How does that affect people around you?"
+      "What is the best thing about your neighbourhood?",
+      "What is one thing you would like to improve?",
+      "How do your neighbours help each other?"
     ]
   },
   {
@@ -5557,9 +5557,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
-      "How does that affect people around you?",
-      "What is a common misunderstanding about that?"
+      "What is the busiest part of your day?",
+      "What do you usually do at that time?",
+      "How would you make that part of the day easier?"
     ]
   },
   {
@@ -5574,9 +5574,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that affect people around you?",
-      "What is a common misunderstanding about that?",
-      "Which part matters most to you, and why?"
+      "Which way do you use most to keep in touch with friends?",
+      "Why do you prefer that way?",
+      "When do you prefer to meet friends in person?"
     ]
   },
   {
@@ -5591,9 +5591,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
-      "Which part matters most to you, and why?",
-      "What made you choose that example?"
+      "Which festival do you enjoy most, and when is it?",
+      "What happens during the festival?",
+      "Who do you spend it with, and what do you eat?"
     ]
   },
   {
@@ -5608,9 +5608,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part matters most to you, and why?",
-      "What made you choose that example?",
-      "How does that compare with your own experience?"
+      "Do you usually buy food in shops or online?",
+      "What is easier about the way you choose?",
+      "Which way gives you better food, and why?"
     ]
   },
   {
@@ -5625,9 +5625,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What made you choose that example?",
-      "How does that compare with your own experience?",
-      "What would you say to someone who disagrees?"
+      "What is the weather usually like in your city?",
+      "How does the weather change what you do at the weekend?",
+      "Which season do you prefer, and why?"
     ]
   },
   {
@@ -5642,9 +5642,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
-      "What could be done to improve that?",
-      "What is the most important point you have made?"
+      "Which sport do you like, and do you play or watch it?",
+      "How many times a week do you play or watch it?",
+      "Why would you recommend it to a friend?"
     ]
   },
   {
@@ -5659,9 +5659,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Why do you think that is the case?",
-      "How might that change in the future?",
-      "Can you give a specific example?"
+      "What kind of music do you listen to most?",
+      "When do you usually listen to it?",
+      "How does that music make you feel?"
     ]
   },
   {
@@ -5676,9 +5676,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What could be done to improve that?",
-      "What is the most important point you have made?",
-      "What would you say to someone who has not tried it?"
+      "What is the book about?",
+      "Which chapter or scene stayed with you, and why?",
+      "Would you recommend it, and to whom?"
     ]
   },
   {
@@ -5693,9 +5693,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might that change in the future?",
-      "Can you give a specific example?",
-      "How does that affect people around you?"
+      "Who did you help, and what did you do?",
+      "How did the person react?",
+      "What did you learn from helping them?"
     ]
   },
   {
@@ -5710,9 +5710,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the most important point you have made?",
-      "What would you say to someone who has not tried it?",
-      "What is a common misunderstanding about that?"
+      "What kind of public transport do you use most?",
+      "What is good about it?",
+      "What would you improve, and why?"
     ]
   },
   {
@@ -5727,9 +5727,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
-      "How does that affect people around you?",
-      "Which part matters most to you, and why?"
+      "What healthy habit do you have?",
+      "How did you start it?",
+      "What makes it easy or difficult to keep?"
     ]
   },
   {
@@ -5744,9 +5744,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
-      "What is a common misunderstanding about that?",
-      "What made you choose that example?"
+      "What do you recycle at home?",
+      "What is difficult about recycling where you live?",
+      "What would help people recycle more?"
     ]
   },
   {
@@ -5761,9 +5761,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that affect people around you?",
-      "Which part matters most to you, and why?",
-      "How does that compare with your own experience?"
+      "What do you use the internet for every day?",
+      "Which online habit would be hardest to give up?",
+      "How would your day change without the internet?"
     ]
   },
   {
@@ -5778,9 +5778,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
-      "What made you choose that example?",
-      "What would you say to someone who disagrees?"
+      "What do you save money for?",
+      "How do you save it?",
+      "What advice would you give someone who finds saving difficult?"
     ]
   },
   {
@@ -5795,9 +5795,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part matters most to you, and why?",
-      "How does that compare with your own experience?",
-      "Why do you think that is the case?"
+      "What kind of home would you like?",
+      "Which room would be most important to you, and why?",
+      "What would you change about your home now?"
     ]
   },
   {
@@ -5812,9 +5812,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What made you choose that example?",
-      "What would you say to someone who disagrees?",
-      "What could be done to improve that?"
+      "Which qualities matter most in a neighbour?",
+      "How well do you know your neighbours?",
+      "What could your street do to help neighbours get on better?"
     ]
   },
   {
@@ -5829,9 +5829,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that compare with your own experience?",
-      "Why do you think that is the case?",
-      "How might that change in the future?"
+      "What happened in the memory?",
+      "Which people were part of that memory?",
+      "Why do you remember it so clearly?"
     ]
   },
   {
@@ -5846,9 +5846,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Why do you think that is the case?",
-      "What is the most important point you have made?",
-      "How does that affect people around you?"
+      "What do you hope to do next year?",
+      "What is the first step you need to take?",
+      "Who or what could help you?"
     ]
   },
   {
@@ -5863,9 +5863,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What could be done to improve that?",
-      "Can you give a specific example?",
-      "What is a common misunderstanding about that?"
+      "What is the rule, and where is it?",
+      "Why does the rule exist?",
+      "Is the rule fair, and how would you change it?"
     ]
   },
   {
@@ -5880,9 +5880,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How might that change in the future?",
-      "What would you say to someone who has not tried it?",
-      "Which part matters most to you, and why?"
+      "Which celebration do you remember?",
+      "What made it special?",
+      "Who was there, and what did you do together?"
     ]
   },
   {
@@ -5897,9 +5897,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the most important point you have made?",
-      "How does that affect people around you?",
-      "What made you choose that example?"
+      "What did you cook, and who did you cook for?",
+      "How did you prepare it?",
+      "How did the meal go, and what would you change?"
     ]
   },
   {
@@ -5914,9 +5914,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
-      "What is a common misunderstanding about that?",
-      "How does that compare with your own experience?"
+      "What exercise do you do?",
+      "How many days a week do you exercise?",
+      "Why is that exercise good for you?"
     ]
   },
   {
@@ -5931,9 +5931,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
-      "Which part matters most to you, and why?",
-      "What would you say to someone who disagrees?"
+      "What is your hobby?",
+      "How did you become interested in it?",
+      "What do you enjoy most about it?"
     ]
   },
   {
@@ -5948,9 +5948,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that affect people around you?",
-      "What made you choose that example?",
-      "Why do you think that is the case?"
+      "Who did you help, and what was the situation?",
+      "What did you do to help?",
+      "How did you feel afterwards?"
     ]
   },
   {
@@ -5965,9 +5965,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
-      "How does that compare with your own experience?",
-      "What could be done to improve that?"
+      "What choice did you have to make?",
+      "What were the options?",
+      "Why did you choose the option you did?"
     ]
   },
   {
@@ -5982,9 +5982,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which part matters most to you, and why?",
-      "What would you say to someone who disagrees?",
-      "How might that change in the future?"
+      "Which piece of technology do you use every day?",
+      "What would life be like without it?",
+      "How could you use it less?"
     ]
   },
   {
@@ -5999,9 +5999,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What made you choose that example?",
-      "Why do you think that is the case?",
-      "What is the most important point you have made?"
+      "What was the event, and where was it?",
+      "What happened while you were there?",
+      "Would you go again, and why?"
     ]
   },
   {
@@ -6079,7 +6079,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What made you choose that example?",
+      "How would you explain it to someone who has never seen it?",
       "What could be done to improve that?",
       "What would you say to someone who has not tried it?"
     ]
@@ -6095,7 +6095,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that compare with your own experience?",
+      "What evidence supports your opinion?",
       "How might that change in the future?",
       "How does that affect people around you?"
     ]
@@ -6143,7 +6143,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What could be done to improve that?",
+      "What could go wrong, and how would you prepare?",
       "What would you say to someone who has not tried it?",
       "What made you choose that example?"
     ]
@@ -6159,7 +6159,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How might that change in the future?",
+      "What could go wrong, and how would you prepare?",
       "How does that affect people around you?",
       "How does that compare with your own experience?"
     ]
@@ -6175,7 +6175,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the most important point you have made?",
+      "What is the strongest argument against your view?",
       "What is a common misunderstanding about that?",
       "What would you say to someone who disagrees?"
     ]
@@ -6191,7 +6191,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Can you give a specific example?",
+      "How might this affect different groups?",
       "Which part matters most to you, and why?",
       "Why do you think that is the case?"
     ]
@@ -6303,7 +6303,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
+      "What is the strongest argument against your view?",
       "What is the most important point you have made?",
       "What is a common misunderstanding about that?"
     ]
@@ -6319,7 +6319,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "What is the strongest argument against your view?",
       "Can you give a specific example?",
       "Which part matters most to you, and why?"
     ]
@@ -6399,7 +6399,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which part matters most to you, and why?",
+      "What evidence supports your opinion?",
       "What is the most important point you have made?",
       "How does that compare with your own experience?"
     ]
@@ -6415,7 +6415,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What made you choose that example?",
+      "How would you explain it to someone who has never seen it?",
       "Can you give a specific example?",
       "What would you say to someone who disagrees?"
     ]
@@ -6463,7 +6463,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "How might this affect different groups?",
       "What is a common misunderstanding about that?",
       "How might that change in the future?"
     ]
@@ -6479,7 +6479,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What could be done to improve that?",
+      "How might this affect different groups?",
       "Which part matters most to you, and why?",
       "What is the most important point you have made?"
     ]
@@ -6495,7 +6495,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "What is the strongest argument against your view?",
       "What would you say to someone who has not tried it?",
       "How does that compare with your own experience?"
     ]
@@ -6511,7 +6511,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What could be done to improve that?",
+      "What is the strongest argument against your view?",
       "How does that affect people around you?",
       "What would you say to someone who disagrees?"
     ]
@@ -6527,7 +6527,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Can you give a specific example?",
+      "Who else needs to agree?",
       "What would you say to someone who disagrees?",
       "How does that affect people around you?"
     ]
@@ -6543,7 +6543,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
+      "What evidence supports your opinion?",
       "Why do you think that is the case?",
       "What is a common misunderstanding about that?"
     ]
@@ -6559,7 +6559,7 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that affect people around you?",
+      "What is the strongest argument against your view?",
       "What could be done to improve that?",
       "Which part matters most to you, and why?"
     ]
@@ -6576,9 +6576,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that affect people around you?",
-      "What is a common misunderstanding about that?",
-      "Which part matters most to you, and why?"
+      "Which technology has changed your relationships most, and in what way?",
+      "When does online contact feel less real than meeting in person?",
+      "How could people use technology to strengthen local friendships?"
     ]
   },
   {
@@ -6593,9 +6593,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
-      "Which part matters most to you, and why?",
-      "What made you choose that example?"
+      "Who should pay for university if students do not, and why?",
+      "What would change if university were free for everyone?",
+      "Which courses should receive public money first?"
     ]
   },
   {
@@ -6610,9 +6610,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part matters most to you, and why?",
-      "What made you choose that example?",
-      "How does that compare with your own experience?"
+      "What was the moment you realised your plans had to change?",
+      "How did you explain the change to the people affected?",
+      "What did that experience teach you about making plans?"
     ]
   },
   {
@@ -6627,9 +6627,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What made you choose that example?",
-      "How does that compare with your own experience?",
-      "What would you say to someone who disagrees?"
+      "Which advantage of a large city matters most to you, and which disadvantage would you find hardest to live with?",
+      "How does living in a large city change the way people treat strangers?",
+      "What could city planners do to reduce the disadvantages without losing the advantages?"
     ]
   },
   {
@@ -6644,9 +6644,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that compare with your own experience?",
-      "What would you say to someone who disagrees?",
-      "Why do you think that is the case?"
+      "Which jobs are unsuitable for working from home, and why?",
+      "How can a team stay close when people work in different places?",
+      "What would you ask an employer before accepting a remote role?"
     ]
   },
   {
@@ -6661,9 +6661,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
-      "Why do you think that is the case?",
-      "What could be done to improve that?"
+      "What is the space used for now, and by whom?",
+      "Which change would make the biggest difference to the people who use it?",
+      "How could the town pay for the improvement without closing the space?"
     ]
   },
   {
@@ -6678,9 +6678,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Why do you think that is the case?",
-      "What could be done to improve that?",
-      "How might that change in the future?"
+      "Which local problems does tourism make worse, and which does it solve?",
+      "How can a community benefit from tourism without losing its identity?",
+      "Should visitors pay a local tax, and what should it fund?"
     ]
   },
   {
@@ -6695,9 +6695,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What could be done to improve that?",
-      "How might that change in the future?",
-      "What is the most important point you have made?"
+      "Which social media platform shapes opinions most in your country, and why?",
+      "How can young people tell reliable information from misleading posts?",
+      "What should schools teach about social media?"
     ]
   },
   {
@@ -6712,9 +6712,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might that change in the future?",
-      "What is the most important point you have made?",
-      "Can you give a specific example?"
+      "What argument finally changed the other person's mind?",
+      "How did you decide when to compromise?",
+      "What would you do differently in a similar situation now?"
     ]
   },
   {
@@ -6729,9 +6729,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the most important point you have made?",
-      "Can you give a specific example?",
-      "What would you say to someone who has not tried it?"
+      "Which group of people would benefit most from spending on public transport?",
+      "What would happen to traffic if the city built more roads instead?",
+      "How could the government balance the needs of drivers and non-drivers?"
     ]
   },
   {
@@ -6746,9 +6746,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
-      "What would you say to someone who has not tried it?",
-      "How does that affect people around you?"
+      "Which part of language learning is easier in a classroom, and which is easier abroad?",
+      "How could a learner create an immersive experience without moving abroad?",
+      "What would you say to someone who cannot afford to study abroad?"
     ]
   },
   {
@@ -6763,9 +6763,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
-      "How does that affect people around you?",
-      "What is a common misunderstanding about that?"
+      "Which abilities are difficult to measure in an exam, and why?",
+      "How could teachers assess progress without relying only on tests?",
+      "What would make an exam fairer for students who feel anxious?"
     ]
   },
   {
@@ -6780,9 +6780,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
-      "What made you choose that example?",
-      "What would you say to someone who disagrees?"
+      "Which character or scene made the strongest impression on you?",
+      "How did your view change after discussing it with someone else?",
+      "What other book or film would you recommend to someone with the same question?"
     ]
   },
   {
@@ -6797,9 +6797,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part matters most to you, and why?",
-      "How does that compare with your own experience?",
-      "Why do you think that is the case?"
+      "Which everyday task has AI already changed for you or people you know?",
+      "What risk of AI worries you most, and why?",
+      "How should people be told when AI is making a decision about them?"
     ]
   },
   {
@@ -6814,9 +6814,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What made you choose that example?",
-      "What would you say to someone who disagrees?",
-      "What could be done to improve that?"
+      "Which environmental cost of a product is hardest for customers to see?",
+      "How could companies be made responsible for the waste they create?",
+      "Should governments or customers have more power to change company behaviour?"
     ]
   },
   {
@@ -6831,9 +6831,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that compare with your own experience?",
-      "Why do you think that is the case?",
-      "How might that change in the future?"
+      "Which part of the tradition has stayed the same, and which has changed?",
+      "Who has benefited most from the change?",
+      "What would you want to keep for the next generation?"
     ]
   },
   {
@@ -6848,9 +6848,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
-      "What could be done to improve that?",
-      "What is the most important point you have made?"
+      "What would young people gain from compulsory volunteering?",
+      "Why might some young people resist it?",
+      "How could a school make volunteering feel useful rather than forced?"
     ]
   },
   {
@@ -6865,9 +6865,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Why do you think that is the case?",
-      "How might that change in the future?",
-      "Can you give a specific example?"
+      "Which details of a public figure's private life are relevant to the public, and which are not?",
+      "How does reporting private lives affect the people around them?",
+      "What rule would you give newspapers about privacy?"
     ]
   },
   {
@@ -6882,9 +6882,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What could be done to improve that?",
-      "What is the most important point you have made?",
-      "What would you say to someone who has not tried it?"
+      "Why will that skill be more important than it is today?",
+      "How could someone start learning that skill now?",
+      "Which jobs would be most affected if people lacked that skill?"
     ]
   },
   {
@@ -6899,9 +6899,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might that change in the future?",
-      "Can you give a specific example?",
-      "How does that affect people around you?"
+      "Who would find a car limit hardest, and what support would they need?",
+      "What would improve public transport enough to make the limit work?",
+      "How could the city measure whether the limit had succeeded?"
     ]
   },
   {
@@ -6916,9 +6916,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the most important point you have made?",
-      "What would you say to someone who has not tried it?",
-      "What is a common misunderstanding about that?"
+      "Which subject works well online, and which needs a classroom?",
+      "How can online students stay motivated without a teacher nearby?",
+      "What would you check before joining an online course?"
     ]
   },
   {
@@ -6933,9 +6933,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
-      "How does that affect people around you?",
-      "Which part matters most to you, and why?"
+      "What are the main costs of renting that buyers do not have?",
+      "How does the choice depend on a person's age or job?",
+      "What advice would you give someone deciding for the first time?"
     ]
   },
   {
@@ -6950,9 +6950,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
-      "What is a common misunderstanding about that?",
-      "What made you choose that example?"
+      "What did each person contribute to the solution?",
+      "What would have happened if one person had not been there?",
+      "How could a team prevent one person from doing all the work?"
     ]
   },
   {
@@ -6967,9 +6967,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How does that affect people around you?",
-      "Which part matters most to you, and why?",
-      "How does that compare with your own experience?"
+      "What is one thing money cannot make easier in daily life?",
+      "How does your answer change for people with very different incomes?",
+      "What would you spend extra money on if you had it tomorrow?"
     ]
   },
   {
@@ -6983,7 +6983,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "How would you explain it to someone who has never seen it?",
       "What is the most important point you have made?",
       "How does that affect people around you?"
     ]
@@ -6999,7 +6999,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What could be done to improve that?",
+      "Which detail matters most, and why?",
       "Can you give a specific example?",
       "What is a common misunderstanding about that?"
     ]
@@ -7015,7 +7015,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might that change in the future?",
+      "How would you explain it to someone who has never seen it?",
       "What would you say to someone who has not tried it?",
       "Which part matters most to you, and why?"
     ]
@@ -7031,7 +7031,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the most important point you have made?",
+      "Which detail matters most, and why?",
       "How does that affect people around you?",
       "What made you choose that example?"
     ]
@@ -7047,7 +7047,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
+      "Which detail matters most, and why?",
       "What is a common misunderstanding about that?",
       "How does that compare with your own experience?"
     ]
@@ -7063,7 +7063,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
+      "How would you explain it to someone who has never seen it?",
       "Which part matters most to you, and why?",
       "What would you say to someone who disagrees?"
     ]
@@ -7079,7 +7079,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that affect people around you?",
+      "Who else needs to agree?",
       "What made you choose that example?",
       "Why do you think that is the case?"
     ]
@@ -7095,7 +7095,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
+      "What is the strongest argument against your view?",
       "How does that compare with your own experience?",
       "What could be done to improve that?"
     ]
@@ -7111,7 +7111,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part matters most to you, and why?",
+      "Who else needs to agree?",
       "What would you say to someone who disagrees?",
       "How might that change in the future?"
     ]
@@ -7127,7 +7127,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What made you choose that example?",
+      "How might this affect different groups?",
       "Why do you think that is the case?",
       "What is the most important point you have made?"
     ]
@@ -7143,7 +7143,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that compare with your own experience?",
+      "Which detail matters most, and why?",
       "What could be done to improve that?",
       "Can you give a specific example?"
     ]
@@ -7159,7 +7159,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
+      "What is the strongest argument against your view?",
       "How might that change in the future?",
       "What would you say to someone who has not tried it?"
     ]
@@ -7175,7 +7175,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What could be done to improve that?",
+      "Which detail matters most, and why?",
       "What would you say to someone who has not tried it?",
       "What made you choose that example?"
     ]
@@ -7191,7 +7191,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might that change in the future?",
+      "How would you explain it to someone who has never seen it?",
       "How does that affect people around you?",
       "How does that compare with your own experience?"
     ]
@@ -7207,7 +7207,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the most important point you have made?",
+      "How has this changed over time?",
       "What is a common misunderstanding about that?",
       "What would you say to someone who disagrees?"
     ]
@@ -7223,7 +7223,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
+      "What evidence supports your opinion?",
       "Which part matters most to you, and why?",
       "Why do you think that is the case?"
     ]
@@ -7239,7 +7239,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
+      "How would you explain it to someone who has never seen it?",
       "What made you choose that example?",
       "What could be done to improve that?"
     ]
@@ -7255,7 +7255,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that affect people around you?",
+      "How might this affect different groups?",
       "How does that compare with your own experience?",
       "How might that change in the future?"
     ]
@@ -7271,7 +7271,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
+      "What is the strongest argument against your view?",
       "What would you say to someone who disagrees?",
       "What is the most important point you have made?"
     ]
@@ -7287,7 +7287,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part matters most to you, and why?",
+      "What is the first step?",
       "Why do you think that is the case?",
       "Can you give a specific example?"
     ]
@@ -7303,7 +7303,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What made you choose that example?",
+      "What is the first step?",
       "What could be done to improve that?",
       "What would you say to someone who has not tried it?"
     ]
@@ -7319,7 +7319,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that compare with your own experience?",
+      "What could go wrong, and how would you prepare?",
       "How might that change in the future?",
       "How does that affect people around you?"
     ]
@@ -7335,7 +7335,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
+      "What evidence supports your opinion?",
       "What is the most important point you have made?",
       "What is a common misunderstanding about that?"
     ]
@@ -7351,7 +7351,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "How might this affect different groups?",
       "Can you give a specific example?",
       "Which part matters most to you, and why?"
     ]
@@ -7367,7 +7367,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How might that change in the future?",
+      "Which detail matters most, and why?",
       "What is a common misunderstanding about that?",
       "Why do you think that is the case?"
     ]
@@ -7383,7 +7383,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the most important point you have made?",
+      "How has this changed over time?",
       "Which part matters most to you, and why?",
       "What could be done to improve that?"
     ]
@@ -7399,7 +7399,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Can you give a specific example?",
+      "How has this changed over time?",
       "What made you choose that example?",
       "How might that change in the future?"
     ]
@@ -7415,7 +7415,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who has not tried it?",
+      "How would you explain it to someone who has never seen it?",
       "How does that compare with your own experience?",
       "What is the most important point you have made?"
     ]
@@ -7431,7 +7431,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that affect people around you?",
+      "How might this affect different groups?",
       "What would you say to someone who disagrees?",
       "Can you give a specific example?"
     ]
@@ -7447,7 +7447,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is a common misunderstanding about that?",
+      "How might this affect different groups?",
       "Why do you think that is the case?",
       "What would you say to someone who has not tried it?"
     ]
@@ -7463,7 +7463,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part matters most to you, and why?",
+      "What evidence supports your opinion?",
       "What could be done to improve that?",
       "How does that affect people around you?"
     ]
@@ -7479,7 +7479,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What made you choose that example?",
+      "What is the first step?",
       "How might that change in the future?",
       "What is a common misunderstanding about that?"
     ]
@@ -7495,7 +7495,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How does that compare with your own experience?",
+      "Who else needs to agree?",
       "What is the most important point you have made?",
       "Which part matters most to you, and why?"
     ]
@@ -7511,7 +7511,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would you say to someone who disagrees?",
+      "What could go wrong, and how would you prepare?",
       "Can you give a specific example?",
       "What made you choose that example?"
     ]
@@ -7527,7 +7527,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Why do you think that is the case?",
+      "How would you explain it to someone who has never seen it?",
       "What would you say to someone who has not tried it?",
       "How does that compare with your own experience?"
     ]
@@ -7544,9 +7544,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
-      "How would you respond to someone who rejects that premise?",
-      "What evidence would change your mind?"
+      "Which group of workers has benefited most from remote work, and which group has been left behind?",
+      "What evidence would show that remote work is changing city life, not just office habits?",
+      "How should companies decide when remote work is appropriate and when it is not?"
     ]
   },
   {
@@ -7561,9 +7561,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
-      "What evidence would change your mind?",
-      "Which consequence of that view matters most, and why?"
+      "Which claim about social media's importance is overstated, and which is underestimated?",
+      "How would you measure attention without relying on platform data?",
+      "What would change if social media were treated as infrastructure rather than media?"
     ]
   },
   {
@@ -7578,9 +7578,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "Which consequence of that view matters most, and why?",
-      "Where does your argument rely on a value judgement?"
+      "Which benefit of tourism is most often overstated, and which cost is most often hidden?",
+      "How should a community decide how much tourism it wants?",
+      "What would a tourism policy look like if residents set the terms?"
     ]
   },
   {
@@ -7595,9 +7595,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
-      "Where does your argument rely on a value judgement?",
-      "What would a critic from another tradition say?"
+      "Which institution is least able to respond to rapid urbanisation, and why?",
+      "What would 'responding in time' look like in housing, transport or planning?",
+      "Which consequence of the gap between growth and governance is most serious?"
     ]
   },
   {
@@ -7612,9 +7612,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
-      "What would a critic from another tradition say?",
-      "How would you distinguish your position from a weaker version of it?"
+      "Which factor behind automation is economic, and which is political?",
+      "Which workers are most exposed, and which are most protected?",
+      "What would a policy response look like if automation were treated as a distribution problem?"
     ]
   },
   {
@@ -7629,9 +7629,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What would a critic from another tradition say?",
-      "How would you distinguish your position from a weaker version of it?",
-      "Which part of your answer is most vulnerable to criticism?"
+      "Which social benefit of higher education is best evidenced, and which is assumed?",
+      "How does higher education reproduce inequality even while expanding access?",
+      "What would a critic from a vocational tradition say, and how would you answer?"
     ]
   },
   {
@@ -7646,9 +7646,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "What does your view imply for institutions, not just individuals?"
+      "Which ethical tension in public health policy is hardest to resolve?",
+      "How should a government balance individual liberty with collective risk?",
+      "What would a fair decision process look like when evidence is uncertain?"
     ]
   },
   {
@@ -7663,9 +7663,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
-      "What does your view imply for institutions, not just individuals?",
-      "How would you test that claim in practice?"
+      "Which kind of advertising strengthens local community, and which erodes it?",
+      "How does advertising shape what people believe a good life looks like?",
+      "What would change if advertising were treated as a public health issue?"
     ]
   },
   {
@@ -7680,9 +7680,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What does your view imply for institutions, not just individuals?",
-      "How would you test that claim in practice?",
-      "What is left out of your account, and why?"
+      "Which part of contemporary life is most shaped by mass media, and which least?",
+      "How has the shift from broadcast to algorithmic media changed that influence?",
+      "What would a media system designed for deliberation look like?"
     ]
   },
   {
@@ -7697,9 +7697,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How would you test that claim in practice?",
-      "What is left out of your account, and why?",
-      "Which tension in the question have you not resolved?"
+      "Which claims about cultural heritage are genuinely important, and which are symbolic?",
+      "How should a society decide what heritage to preserve with public money?",
+      "What would be lost if heritage received less attention?"
     ]
   },
   {
@@ -7714,9 +7714,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What is left out of your account, and why?",
-      "Which tension in the question have you not resolved?",
-      "What would it mean to take the opposing view seriously?"
+      "Which benefit of volunteering is real for the volunteer, and which is overstated?",
+      "When does volunteering replace paid work in a harmful way?",
+      "What would make volunteering more equitable?"
     ]
   },
   {
@@ -7731,9 +7731,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
-      "What would it mean to take the opposing view seriously?",
-      "What is the strongest counterargument to your position?"
+      "Which institution is least prepared for lifelong learning, and why?",
+      "How should credentials change if learning never stops?",
+      "What would a fair system of paid learning leave look like?"
     ]
   },
   {
@@ -7748,9 +7748,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
-      "What is the strongest counterargument to your position?",
-      "Which assumption in your answer deserves closer scrutiny?"
+      "Which factor behind digital privacy loss is commercial, and which is governmental?",
+      "How should consent be redesigned so it means something?",
+      "What would a privacy policy look like if people could audit it?"
     ]
   },
   {
@@ -7765,9 +7765,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
-      "Which assumption in your answer deserves closer scrutiny?",
-      "How would you respond to someone who rejects that premise?"
+      "Which social benefit of consumer culture is real, and which is manufactured?",
+      "How does consumer culture change what people count as progress?",
+      "What would a critic from a sustainability tradition say, and how would you answer?"
     ]
   },
   {
@@ -7782,9 +7782,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
-      "Which consequence of that view matters most, and why?",
-      "What would a critic from another tradition say?"
+      "Which ethical question about immigration is hardest to answer, and why?",
+      "How should a society balance borders with obligations to people who arrive?",
+      "What would a fair immigration process look like if it were designed from scratch?"
     ]
   },
   {
@@ -7799,9 +7799,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "Where does your argument rely on a value judgement?",
-      "How would you distinguish your position from a weaker version of it?"
+      "Which community benefit of renewable energy is most credible, and which is oversold?",
+      "How should communities share the costs and benefits of energy projects?",
+      "What would change if energy policy were judged by local resilience rather than national targets?"
     ]
   },
   {
@@ -7816,9 +7816,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
-      "What would a critic from another tradition say?",
-      "Which part of your answer is most vulnerable to criticism?"
+      "Which aspect of contemporary life is most shaped by public transport, and which least?",
+      "How does transport policy redistribute opportunity?",
+      "What would a transport system designed around care work look like?"
     ]
   },
   {
@@ -7833,9 +7833,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
-      "How would you distinguish your position from a weaker version of it?",
-      "What does your view imply for institutions, not just individuals?"
+      "Which claim about online education is overstated, and which is underestimated?",
+      "What does online education do better than a classroom, and for whom?",
+      "What would a fair evaluation of online education measure?"
     ]
   },
   {
@@ -7850,9 +7850,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a critic from another tradition say?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "How would you test that claim in practice?"
+      "Which benefit of standardised testing is real, and which is a convenience for institutions?",
+      "What does a test fail to capture that teachers can see?",
+      "How would you design an assessment system that kept the benefits and reduced the harm?"
     ]
   },
   {
@@ -7867,9 +7867,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
-      "What does your view imply for institutions, not just individuals?",
-      "What is left out of your account, and why?"
+      "Which form of workplace surveillance is defensible, and which is not?",
+      "How does surveillance change trust between employers and staff?",
+      "What would a law on workplace monitoring need to include?"
     ]
   },
   {
@@ -7884,9 +7884,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
-      "How would you test that claim in practice?",
-      "Which tension in the question have you not resolved?"
+      "Which factor behind fast fashion is driven by consumers, and which by producers?",
+      "How could the true environmental cost be reflected in prices?",
+      "What would a fair transition look like for garment workers?"
     ]
   },
   {
@@ -7901,9 +7901,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What does your view imply for institutions, not just individuals?",
-      "What is left out of your account, and why?",
-      "What would it mean to take the opposing view seriously?"
+      "Which claim about food waste and progress is most misleading?",
+      "Where in the food system is waste hardest to reduce, and why?",
+      "What would a policy do if it treated waste as a design failure rather than a consumer choice?"
     ]
   },
   {
@@ -7918,9 +7918,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you test that claim in practice?",
-      "Which tension in the question have you not resolved?",
-      "What is the strongest counterargument to your position?"
+      "Which ethical question about social housing is most urgent in your city?",
+      "How should a city balance need, dignity and fiscal limits?",
+      "What would a housing policy look like if it treated shelter as infrastructure?"
     ]
   },
   {
@@ -7935,9 +7935,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out of your account, and why?",
-      "What would it mean to take the opposing view seriously?",
-      "Which assumption in your answer deserves closer scrutiny?"
+      "Which effect of youth unemployment on community life is most serious?",
+      "How does long-term unemployment change a young person's relationship with institutions?",
+      "What would a community-based response look like, beyond training schemes?"
     ]
   },
   {
@@ -7952,9 +7952,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
-      "What is the strongest counterargument to your position?",
-      "How would you respond to someone who rejects that premise?"
+      "Which aspect of contemporary life is least prepared for ageing populations?",
+      "How should work, care and housing change together?",
+      "What would a policy do if it treated older people as producers, not only dependants?"
     ]
   },
   {
@@ -7969,9 +7969,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
-      "Which assumption in your answer deserves closer scrutiny?",
-      "What evidence would change your mind?"
+      "Which claim about climate policy's importance is overstated, and which is underestimated?",
+      "How should a government sequence climate action when costs are unevenly felt?",
+      "What would a critic from a development tradition say, and how would you answer?"
     ]
   },
   {
@@ -7986,9 +7986,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
-      "How would you respond to someone who rejects that premise?",
-      "Which consequence of that view matters most, and why?"
+      "Which use of gene editing is most defensible, and which crosses a line?",
+      "How should consent work when changes affect future generations?",
+      "What would regulation look like if it focused on justice rather than safety alone?"
     ]
   },
   {
@@ -8003,9 +8003,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
-      "What evidence would change your mind?",
-      "Where does your argument rely on a value judgement?"
+      "Which institution is least able to respond to AI, and why?",
+      "How should accountability work when AI systems make consequential decisions?",
+      "What would a moratorium on some AI uses achieve, and what would it cost?"
     ]
   },
   {
@@ -8020,9 +8020,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "What would a critic from another tradition say?",
-      "What does your view imply for institutions, not just individuals?"
+      "Which factor behind platform economies most changes the balance of power between workers and platforms?",
+      "How should platform workers be classified, and what follows from that?",
+      "What would a platform economy look like if workers could bargain collectively across borders?"
     ]
   },
   {
@@ -8037,9 +8037,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
-      "How would you distinguish your position from a weaker version of it?",
-      "How would you test that claim in practice?"
+      "Which social benefit of public broadcasting is best evidenced?",
+      "How should public broadcasting be funded without becoming dependent on government?",
+      "What would a critic from a market tradition say, and how would you answer?"
     ]
   },
   {
@@ -8054,9 +8054,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "What is left out of your account, and why?"
+      "Which ethical duty of local journalism is most often neglected?",
+      "How should a local paper balance public interest with the privacy of ordinary people?",
+      "What would local journalism look like if it were funded as a public service?"
     ]
   },
   {
@@ -8071,9 +8071,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What would a critic from another tradition say?",
-      "What does your view imply for institutions, not just individuals?",
-      "Which tension in the question have you not resolved?"
+      "Which community benefit of sports funding is real, and which is assumed?",
+      "How should public money be divided between elite sport and grassroots facilities?",
+      "What would change if sports funding were judged by participation rather than medals?"
     ]
   },
   {
@@ -8088,9 +8088,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
-      "How would you test that claim in practice?",
-      "What would it mean to take the opposing view seriously?"
+      "Which part of cultural life is most dependent on public funding, and why?",
+      "How should a funder decide between excellence and access?",
+      "What would a cultural policy look like if it treated artists as workers?"
     ]
   },
   {
@@ -8105,9 +8105,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
-      "What is left out of your account, and why?",
-      "What is the strongest counterargument to your position?"
+      "Which claim about freedom of expression is overstated, and which is underestimated?",
+      "Where should the limit fall between harmful speech and protected speech?",
+      "What would a critic from a community-protection tradition say, and how would you answer?"
     ]
   },
   {
@@ -8842,9 +8842,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
-      "What would a critic from another tradition say?",
-      "How would you distinguish your position from a weaker version of it?"
+      "Which example best shows moral judgement depending on luck?",
+      "What would a more accurate account of moral luck change about blame?",
+      "Which tradition would reject the idea most strongly, and why?"
     ]
   },
   {
@@ -8859,9 +8859,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a critic from another tradition say?",
-      "How would you distinguish your position from a weaker version of it?",
-      "Which part of your answer is most vulnerable to criticism?"
+      "Which tension in algorithmic governance is hardest to resolve, and why?",
+      "How should accountability be allocated between designers, operators and users?",
+      "What would meaningful contestability look like for an automated decision?"
     ]
   },
   {
@@ -8876,9 +8876,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "What does your view imply for institutions, not just individuals?"
+      "Which harm of the attention economy most justifies public policy?",
+      "How could policy protect attention without treating adults as incapable?",
+      "What would the strongest libertarian objection be, and how would you answer it?"
     ]
   },
   {
@@ -8893,9 +8893,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
-      "What does your view imply for institutions, not just individuals?",
-      "How would you test that claim in practice?"
+      "Which institution's loss of epistemic trust matters most, and why?",
+      "How has the speed of information changed the way trust is built?",
+      "What would a policy to rebuild epistemic trust need to avoid?"
     ]
   },
   {
@@ -8910,9 +8910,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What does your view imply for institutions, not just individuals?",
-      "How would you test that claim in practice?",
-      "What is left out of your account, and why?"
+      "Which kind of cultural borrowing is harmful, and which is not?",
+      "How should intention and power imbalance be weighed against each other?",
+      "What would a critic who sees cultural exchange as mostly positive say?"
     ]
   },
   {
@@ -8927,9 +8927,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you test that claim in practice?",
-      "What is left out of your account, and why?",
-      "Which tension in the question have you not resolved?"
+      "What does restorative justice demand of an offender that punishment does not?",
+      "Which demand on institutions is hardest to justify, and why?",
+      "What would a victim who rejects restorative justice say?"
     ]
   },
   {
@@ -8944,9 +8944,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out of your account, and why?",
-      "Which tension in the question have you not resolved?",
-      "What would it mean to take the opposing view seriously?"
+      "Which obligation to future generations is strongest, and why?",
+      "How should personal responsibility and collective obligation be divided?",
+      "What would a critic who prioritises present needs say?"
     ]
   },
   {
@@ -8961,9 +8961,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
-      "What would it mean to take the opposing view seriously?",
-      "What is the strongest counterargument to your position?"
+      "Which part of the right to be forgotten cannot be solved by better rules?",
+      "How should the right balance individual privacy with public memory?",
+      "What would a critic who prioritises freedom of information say?"
     ]
   },
   {
@@ -8978,9 +8978,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
-      "What is the strongest counterargument to your position?",
-      "Which assumption in your answer deserves closer scrutiny?"
+      "Which misunderstanding of universal basic services is most common?",
+      "What would a more accurate account include that critics usually omit?",
+      "Which objection to universal basic services is strongest?"
     ]
   },
   {
@@ -8995,9 +8995,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
-      "Which assumption in your answer deserves closer scrutiny?",
-      "How would you respond to someone who rejects that premise?"
+      "Which ethical tension in neurotechnology is hardest to resolve, and why?",
+      "How should consent work when neural data can reveal more than the user intends?",
+      "What safeguard would be necessary before commercial use?"
     ]
   },
   {
@@ -9012,9 +9012,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
-      "How would you respond to someone who rejects that premise?",
-      "What evidence would change your mind?"
+      "Which harm from synthetic media most justifies regulation?",
+      "How could policy protect public trust without banning legitimate creative work?",
+      "What would a critic worried about censorship say?"
     ]
   },
   {
@@ -9029,9 +9029,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
-      "What evidence would change your mind?",
-      "Which consequence of that view matters most, and why?"
+      "Which consequence of climate reparations deserves most attention, and why?",
+      "How should responsibility be allocated between states, companies and individuals?",
+      "What would a critic who rejects historical responsibility say?"
     ]
   },
   {
@@ -9046,9 +9046,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "Which consequence of that view matters most, and why?",
-      "Where does your argument rely on a value judgement?"
+      "Which conflict in platform monopolies is deeper than market share?",
+      "How should competition policy address control over infrastructure and data?",
+      "What would a critic who says platforms face strong competition say?"
     ]
   },
   {
@@ -9063,9 +9063,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
-      "Where does your argument rely on a value judgement?",
-      "What would a critic from another tradition say?"
+      "Which civic virtue is most necessary in a democracy, and why?",
+      "How should institutions cultivate civic virtue without indoctrinating citizens?",
+      "What would a critic who prioritises private liberty say?"
     ]
   },
   {
@@ -9080,9 +9080,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would a critic from another tradition say?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "How would you test that claim in practice?"
+      "Which part of the meaning of work is personal, and which is collective?",
+      "How should society respond when paid work no longer provides meaning?",
+      "What would a critic who sees work mainly as a contract say?"
     ]
   },
   {
@@ -9097,9 +9097,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
-      "What does your view imply for institutions, not just individuals?",
-      "What is left out of your account, and why?"
+      "Which assumption about deliberative democracy is most vulnerable?",
+      "How could deliberation be protected from manipulation and unequal voice?",
+      "What would a critic who prefers voting to deliberation say?"
     ]
   },
   {
@@ -9114,9 +9114,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
-      "How would you test that claim in practice?",
-      "Which tension in the question have you not resolved?"
+      "Which misunderstanding of genetic privacy is most consequential?",
+      "How should genetic data be treated differently from other personal data?",
+      "What would a more accurate account mean for family members who share the same genes?"
     ]
   },
   {
@@ -9131,9 +9131,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What does your view imply for institutions, not just individuals?",
-      "What is left out of your account, and why?",
-      "What would it mean to take the opposing view seriously?"
+      "Which ethical tension in autonomous weapons is hardest to resolve, and why?",
+      "How should responsibility be assigned when a machine selects a target?",
+      "What would a critic who says autonomous weapons can be more humane say?"
     ]
   },
   {
@@ -9148,9 +9148,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you test that claim in practice?",
-      "Which tension in the question have you not resolved?",
-      "What is the strongest counterargument to your position?"
+      "Which part of public policy would change most if care ethics shaped it?",
+      "How should care work be valued when it is unpaid or poorly paid?",
+      "What would a critic who prioritises impartial rules say?"
     ]
   },
   {
@@ -9165,9 +9165,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is left out of your account, and why?",
-      "What would it mean to take the opposing view seriously?",
-      "Which assumption in your answer deserves closer scrutiny?"
+      "Which consequence of changing public reason deserves most attention, and why?",
+      "How should public institutions respond when citizens disagree on basic values?",
+      "What would a critic who rejects the ideal of public reason say?"
     ]
   },
   {
@@ -9182,9 +9182,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
-      "What is the strongest counterargument to your position?",
-      "How would you respond to someone who rejects that premise?"
+      "Which conflict over historical memory is deepest in contemporary society?",
+      "How should a society decide which memories to preserve publicly?",
+      "What would a critic who says memory should be left to historians say?"
     ]
   },
   {
@@ -9199,9 +9199,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
-      "Which assumption in your answer deserves closer scrutiny?",
-      "What evidence would change your mind?"
+      "What does language extinction demand of institutions that individual speakers cannot supply?",
+      "Which demand on individuals is reasonable, and which is not?",
+      "What would a critic who sees language loss as unavoidable say?"
     ]
   },
   {
@@ -9216,9 +9216,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
-      "How would you respond to someone who rejects that premise?",
-      "Which consequence of that view matters most, and why?"
+      "Which part of aesthetic value is a personal responsibility, and which is collective?",
+      "How should public funding decide what aesthetic value to support?",
+      "What would a critic who says beauty is entirely subjective say?"
     ]
   },
   {
@@ -9233,9 +9233,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
-      "What evidence would change your mind?",
-      "Where does your argument rely on a value judgement?"
+      "Which assumption about institutional trust is most fragile?",
+      "What can rules do to rebuild trust, and what can they not do?",
+      "What would a critic who says trust is earned by performance, not rules, say?"
     ]
   },
   {
@@ -9250,9 +9250,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
-      "Which consequence of that view matters most, and why?",
-      "What would a critic from another tradition say?"
+      "Which misunderstanding of expertise is most dangerous?",
+      "What would a more accurate account of expertise require from experts and citizens?",
+      "What would a critic who distrusts experts say?"
     ]
   },
   {
@@ -9267,9 +9267,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "Where does your argument rely on a value judgement?",
-      "How would you distinguish your position from a weaker version of it?"
+      "Which tension between free speech and inclusion is hardest to resolve?",
+      "How should a university distinguish protest from suppression?",
+      "What would a critic who prioritises community safety say?"
     ]
   },
   {
@@ -9284,9 +9284,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
-      "What would a critic from another tradition say?",
-      "Which part of your answer is most vulnerable to criticism?"
+      "Which change in intimacy most needs public attention, and why?",
+      "How should policy protect vulnerable people without regulating private life?",
+      "What would a critic who says intimacy should stay outside policy say?"
     ]
   },
   {
@@ -9301,9 +9301,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
-      "How would you distinguish your position from a weaker version of it?",
-      "What does your view imply for institutions, not just individuals?"
+      "Which consequence of changing consumer sovereignty deserves most attention?",
+      "How does consumer choice fail when information and power are unequal?",
+      "What would a critic who trusts markets to correct themselves say?"
     ]
   },
   {
@@ -9318,9 +9318,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
-      "How would you test that claim in practice?",
-      "What would it mean to take the opposing view seriously?"
+      "Which conflict in the tragedy of the commons is deeper than resource scarcity?",
+      "How should communities govern shared resources without heavy enforcement?",
+      "What would a critic who says the tragedy is overstated say?"
     ]
   },
   {
@@ -9335,9 +9335,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
-      "What is left out of your account, and why?",
-      "What is the strongest counterargument to your position?"
+      "What does citizenship demand of individuals that identity alone does not?",
+      "How should institutions recognise multiple identities without fragmenting citizenship?",
+      "What would a critic who prioritises national cohesion say?"
     ]
   },
   {
@@ -9352,9 +9352,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What does your view imply for institutions, not just individuals?",
-      "Which tension in the question have you not resolved?",
-      "Which assumption in your answer deserves closer scrutiny?"
+      "Which part of nostalgia is a personal responsibility, and which is collective?",
+      "How should politics use nostalgia without distorting history?",
+      "What would a critic who says nostalgia is mostly harmless say?"
     ]
   },
   {
@@ -9369,9 +9369,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you test that claim in practice?",
-      "What would it mean to take the opposing view seriously?",
-      "How would you respond to someone who rejects that premise?"
+      "Which ethical problem in storytelling cannot be solved by better rules?",
+      "How should storytellers balance truth with the need to engage an audience?",
+      "What would a critic who says stories should be free of moral limits say?"
     ]
   },
   {
@@ -9386,9 +9386,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What is left out of your account, and why?",
-      "What is the strongest counterargument to your position?",
-      "What evidence would change your mind?"
+      "Which misunderstanding of digital sovereignty is most consequential?",
+      "What would a more accurate account mean for small states and ordinary users?",
+      "What would a critic who favours open borders for data say?"
     ]
   },
   {
@@ -9403,9 +9403,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
-      "Which assumption in your answer deserves closer scrutiny?",
-      "Which consequence of that view matters most, and why?"
+      "Which tension in the purpose of education is hardest to resolve, and why?",
+      "How should schools balance preparation for work with preparation for citizenship?",
+      "What would a critic who prioritises economic productivity say?"
     ]
   },
   {
@@ -9420,9 +9420,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
-      "How would you respond to someone who rejects that premise?",
-      "Where does your argument rely on a value judgement?"
+      "Which part of the moral status of animals most justifies public policy?",
+      "How should policy balance animal welfare with human livelihoods?",
+      "What would a critic who says animal suffering matters less than human needs say?"
     ]
   },
   {
@@ -9437,9 +9437,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
-      "What evidence would change your mind?",
-      "What would a critic from another tradition say?"
+      "Which consequence of the changing distribution of attention deserves most attention?",
+      "How should institutions compete for attention without degrading public discourse?",
+      "What would a critic who says attention is a private matter say?"
     ]
   },
   {
@@ -9454,9 +9454,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
-      "Which consequence of that view matters most, and why?",
-      "How would you distinguish your position from a weaker version of it?"
+      "Which conflict in the future of friendship is deeper than technology?",
+      "How has the meaning of friendship changed with digital contact?",
+      "What would a critic who says friendship is not a public issue say?"
     ]
   },
   {
@@ -9471,9 +9471,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
-      "Where does your argument rely on a value judgement?",
-      "Which part of your answer is most vulnerable to criticism?"
+      "What does the authority of science require of institutions that it does not require of individuals?",
+      "How should scientific authority respond to uncertainty and disagreement?",
+      "What would a critic who distrusts scientific institutions say?"
     ]
   },
   {
@@ -9488,9 +9488,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
-      "What would a critic from another tradition say?",
-      "What does your view imply for institutions, not just individuals?"
+      "Which part of the ethics of prediction is a personal responsibility, and which is collective?",
+      "How should institutions use predictions without treating them as certainties?",
+      "What would a critic who says prediction is too unreliable to govern say?"
     ]
   },
   {
@@ -9505,9 +9505,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
-      "How would you distinguish your position from a weaker version of it?",
-      "How would you test that claim in practice?"
+      "Which assumption about data ownership is most problematic?",
+      "How should data rights be allocated among users, platforms and the public?",
+      "What would a critic who says data cannot be owned like property say?"
     ]
   },
   {
@@ -9522,9 +9522,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
-      "Which part of your answer is most vulnerable to criticism?",
-      "What is left out of your account, and why?"
+      "Which misunderstanding of merit is most damaging?",
+      "What would a more accurate account of merit mean for education and work?",
+      "What would a critic who says merit is mostly luck say?"
     ]
   },
   {
@@ -9538,7 +9538,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you test that claim in practice?",
+      "What would a different perspective notice?",
       "What is the strongest counterargument to your position?",
       "Which consequence of that view matters most, and why?"
     ]
@@ -9554,7 +9554,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out of your account, and why?",
+      "What is left out, and why?",
       "Which assumption in your answer deserves closer scrutiny?",
       "Where does your argument rely on a value judgement?"
     ]
@@ -9570,7 +9570,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
+      "What are the wider implications?",
       "How would you respond to someone who rejects that premise?",
       "What would a critic from another tradition say?"
     ]
@@ -9586,7 +9586,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
+      "What are the wider implications?",
       "What evidence would change your mind?",
       "How would you distinguish your position from a weaker version of it?"
     ]
@@ -9602,7 +9602,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
+      "What would a different perspective notice?",
       "Which consequence of that view matters most, and why?",
       "Which part of your answer is most vulnerable to criticism?"
     ]
@@ -9618,7 +9618,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
+      "Which assumption shapes the way you describe it?",
       "Where does your argument rely on a value judgement?",
       "What does your view imply for institutions, not just individuals?"
     ]
@@ -9634,7 +9634,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
+      "Who bears the cost, and who benefits?",
       "What would a critic from another tradition say?",
       "How would you test that claim in practice?"
     ]
@@ -9650,7 +9650,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
+      "What trade-offs does your proposal involve?",
       "How would you distinguish your position from a weaker version of it?",
       "What is left out of your account, and why?"
     ]
@@ -9666,7 +9666,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
+      "Who bears the cost, and who benefits?",
       "Which part of your answer is most vulnerable to criticism?",
       "Which tension in the question have you not resolved?"
     ]
@@ -9682,7 +9682,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
+      "What is the strongest counterargument to your position?",
       "What does your view imply for institutions, not just individuals?",
       "What would it mean to take the opposing view seriously?"
     ]
@@ -9698,7 +9698,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a critic from another tradition say?",
+      "What would a different perspective notice?",
       "How would you test that claim in practice?",
       "What is the strongest counterargument to your position?"
     ]
@@ -9714,7 +9714,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a critic from another tradition say?",
+      "What would a different perspective notice?",
       "What does your view imply for institutions, not just individuals?",
       "Which tension in the question have you not resolved?"
     ]
@@ -9730,7 +9730,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
+      "What evidence would change your mind?",
       "Which tension in the question have you not resolved?",
       "How would you respond to someone who rejects that premise?"
     ]
@@ -9746,7 +9746,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What does your view imply for institutions, not just individuals?",
+      "What is left out, and why?",
       "What would it mean to take the opposing view seriously?",
       "What evidence would change your mind?"
     ]
@@ -9762,7 +9762,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out of your account, and why?",
+      "What evidence would change your mind?",
       "How would you respond to someone who rejects that premise?",
       "How would you distinguish your position from a weaker version of it?"
     ]
@@ -9778,7 +9778,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
+      "What would a different perspective notice?",
       "What evidence would change your mind?",
       "Which part of your answer is most vulnerable to criticism?"
     ]
@@ -9794,7 +9794,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
+      "Which assumption shapes the way you describe it?",
       "Which consequence of that view matters most, and why?",
       "What does your view imply for institutions, not just individuals?"
     ]
@@ -9810,7 +9810,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
+      "Which assumption shapes the way you describe it?",
       "Where does your argument rely on a value judgement?",
       "How would you test that claim in practice?"
     ]
@@ -9826,7 +9826,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
+      "Who bears the cost, and who benefits?",
       "What would a critic from another tradition say?",
       "What is left out of your account, and why?"
     ]
@@ -9842,7 +9842,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
+      "What are the wider implications?",
       "How would you distinguish your position from a weaker version of it?",
       "Which tension in the question have you not resolved?"
     ]
@@ -9858,7 +9858,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What evidence would change your mind?",
+      "Who bears the cost, and who benefits?",
       "Which part of your answer is most vulnerable to criticism?",
       "What would it mean to take the opposing view seriously?"
     ]
@@ -9874,7 +9874,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which consequence of that view matters most, and why?",
+      "What trade-offs does your proposal involve?",
       "What does your view imply for institutions, not just individuals?",
       "What is the strongest counterargument to your position?"
     ]
@@ -9890,7 +9890,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Where does your argument rely on a value judgement?",
+      "What is left out, and why?",
       "How would you test that claim in practice?",
       "Which assumption in your answer deserves closer scrutiny?"
     ]
@@ -9906,7 +9906,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a critic from another tradition say?",
+      "What is left out, and why?",
       "What is left out of your account, and why?",
       "How would you respond to someone who rejects that premise?"
     ]
@@ -9922,7 +9922,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
+      "Which assumption shapes the way you describe it?",
       "Which tension in the question have you not resolved?",
       "What evidence would change your mind?"
     ]
@@ -9938,7 +9938,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
+      "What are the wider implications?",
       "What is left out of your account, and why?",
       "Which assumption in your answer deserves closer scrutiny?"
     ]
@@ -9954,7 +9954,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What does your view imply for institutions, not just individuals?",
+      "Which assumption shapes the way you describe it?",
       "What is the strongest counterargument to your position?",
       "Where does your argument rely on a value judgement?"
     ]
@@ -9970,7 +9970,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you test that claim in practice?",
+      "What is the strongest counterargument to your position?",
       "Which assumption in your answer deserves closer scrutiny?",
       "What would a critic from another tradition say?"
     ]
@@ -9986,7 +9986,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which tension in the question have you not resolved?",
+      "What is left out, and why?",
       "Which consequence of that view matters most, and why?",
       "How would you test that claim in practice?"
     ]
@@ -10002,7 +10002,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would it mean to take the opposing view seriously?",
+      "What would a different perspective notice?",
       "Where does your argument rely on a value judgement?",
       "What is left out of your account, and why?"
     ]
@@ -10018,7 +10018,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
+      "Who bears the cost, and who benefits?",
       "What would a critic from another tradition say?",
       "Which tension in the question have you not resolved?"
     ]
@@ -10114,7 +10114,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would a critic from another tradition say?",
+      "What evidence would change your mind?",
       "Which tension in the question have you not resolved?",
       "Which consequence of that view matters most, and why?"
     ]
@@ -10130,7 +10130,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you distinguish your position from a weaker version of it?",
+      "Which assumption shapes the way you describe it?",
       "What would it mean to take the opposing view seriously?",
       "Where does your argument rely on a value judgement?"
     ]
@@ -10146,7 +10146,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
+      "What are the wider implications?",
       "What is the strongest counterargument to your position?",
       "What would a critic from another tradition say?"
     ]
@@ -10162,7 +10162,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part of your answer is most vulnerable to criticism?",
+      "What evidence would change your mind?",
       "What would it mean to take the opposing view seriously?",
       "Which consequence of that view matters most, and why?"
     ]
@@ -10178,7 +10178,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you test that claim in practice?",
+      "Which assumption shapes the way you describe it?",
       "How would you respond to someone who rejects that premise?",
       "Which part of your answer is most vulnerable to criticism?"
     ]
@@ -10194,7 +10194,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is left out of your account, and why?",
+      "What are the wider implications?",
       "What evidence would change your mind?",
       "What does your view imply for institutions, not just individuals?"
     ]
@@ -10210,7 +10210,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the strongest counterargument to your position?",
+      "What are the wider implications?",
       "Which part of your answer is most vulnerable to criticism?",
       "How would you respond to someone who rejects that premise?"
     ]
@@ -10226,7 +10226,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption in your answer deserves closer scrutiny?",
+      "What is the strongest counterargument to your position?",
       "What does your view imply for institutions, not just individuals?",
       "What evidence would change your mind?"
     ]
@@ -10242,7 +10242,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "How would you respond to someone who rejects that premise?",
+      "How would you measure success?",
       "How would you test that claim in practice?",
       "Which consequence of that view matters most, and why?"
     ]

@@ -246,7 +246,7 @@
     "follow_ups": [
       "Who is with you on that day?",
       "What do you do in the evening?",
-      "What else could you add?"
+      "What time would your relaxing day start?"
     ]
   },
   {
@@ -270,7 +270,7 @@
     "follow_ups": [
       "What day do you suggest?",
       "What time do you meet?",
-      "What would you change?"
+      "Where would you meet your friend?"
     ]
   },
   {
@@ -292,9 +292,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "What helped you most so far?",
-      "What will you do differently next month?",
-      "Is your main idea clear in the first paragraph?"
+      "What goal did you set, and why did it matter to you?",
+      "What progress have you made so far?",
+      "What will you do differently next month?"
     ]
   },
   {
@@ -316,9 +316,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "What reason will you give?",
-      "When is your new deadline?",
-      "Have you given enough detail or evidence?"
+      "Which reason for the extension would your manager find most convincing, and why?",
+      "What new deadline would you propose, and how would you show that it is realistic?",
+      "Which sentence in your email makes the request sound polite rather than demanding?"
     ]
   },
   {
@@ -340,9 +340,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "How would the city pay for it?",
-      "Who would benefit least?",
-      "What have you left unexplored?"
+      "Which group would benefit most from free public transit, and which group would pay for it?",
+      "What evidence would show that free transit reduces car use rather than just subsidising existing passengers?",
+      "Which objection to free transit is strongest, and how does your essay answer it?"
     ]
   },
   {
@@ -364,9 +364,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which disciplines are most at risk?",
-      "What should artists ask of these tools?",
-      "What is the strongest objection to your main point?"
+      "Which creative discipline is most exposed to AI, and why?",
+      "What should artists demand from AI tools in terms of credit and control?",
+      "Which objection to your synthesis is strongest?"
     ]
   },
   {
@@ -432,9 +432,9 @@
       "Check the spelling of everyday words."
     ],
     "follow_ups": [
-      "What time should your friend come?",
-      "What will you do together?",
-      "What else could you add?"
+      "Which time would work best, and what should your friend bring?",
+      "What would you plan to do together, and why?",
+      "Which detail would your friend need first so they are not confused?"
     ],
     "activity": "personal-message"
   },
@@ -528,7 +528,7 @@
     "follow_ups": [
       "Where are you staying?",
       "What did you do yesterday?",
-      "Which sentence is the most important?"
+      "What will you do before you leave?"
     ]
   },
   {
@@ -621,7 +621,7 @@
     "follow_ups": [
       "How long will you be away?",
       "What should your neighbour do if it rains?",
-      "What else could you add?"
+      "How will your neighbour get the key?"
     ]
   },
   {
@@ -645,7 +645,7 @@
     "follow_ups": [
       "Who was at the door?",
       "How did the story end?",
-      "Which sentence is the most important?"
+      "How did you feel when you opened the door?"
     ]
   },
   {
@@ -667,9 +667,9 @@
       "You started and finished the message politely."
     ],
     "follow_ups": [
-      "What did you order?",
+      "What did you eat at the café?",
       "Would you go back?",
-      "What would you change?"
+      "Who would you take there next time?"
     ]
   },
   {
@@ -693,7 +693,7 @@
     "follow_ups": [
       "Which sport did you choose?",
       "How much experience do you have?",
-      "What else could you add?"
+      "Which day would you like to train?"
     ]
   },
   {
@@ -717,7 +717,7 @@
     "follow_ups": [
       "Which part of town should they live in?",
       "What should they not worry about?",
-      "Which sentence is the most important?"
+      "What should they do first when they arrive?"
     ]
   },
   {
@@ -741,7 +741,7 @@
     "follow_ups": [
       "What will you bring?",
       "What time will you arrive?",
-      "What would you change?"
+      "What would you say if you cannot come?"
     ]
   },
   {
@@ -765,7 +765,7 @@
     "follow_ups": [
       "What does the bag look like?",
       "When did you stay at the hotel?",
-      "What else could you add?"
+      "What is your phone number or email?"
     ]
   },
   {
@@ -787,9 +787,9 @@
       "You started and finished the message politely."
     ],
     "follow_ups": [
-      "Who were you with?",
+      "Which people were with you last weekend?",
       "What did you enjoy most?",
-      "Which sentence is the most important?"
+      "What did you do in the evening?"
     ]
   },
   {
@@ -812,8 +812,8 @@
     ],
     "follow_ups": [
       "What can you do there?",
-      "When is the best time to visit?",
-      "What would you change?"
+      "Which season is best for that place?",
+      "What would make the place better for visitors?"
     ]
   },
   {
@@ -837,7 +837,7 @@
     "follow_ups": [
       "What was the present?",
       "How will you use it?",
-      "What else could you add?"
+      "When will you use the present first?"
     ]
   },
   {
@@ -859,9 +859,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "Which dates suit you?",
-      "What is your current level?",
-      "Is your main idea clear in the first paragraph?"
+      "Which course dates would suit you best, and why?",
+      "What is your current level, and how would you describe it?",
+      "What would you ask about accommodation that the website does not explain?"
     ]
   },
   {
@@ -883,9 +883,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "Which idea works for you?",
-      "What do learners usually get wrong?",
-      "What would a reader ask you?"
+      "Which of your practical ideas would help a beginner most, and why?",
+      "What do learners usually get wrong when they try that idea?",
+      "How would you persuade a reader to try one idea this week?"
     ]
   },
   {
@@ -907,9 +907,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "Which option costs more?",
-      "What would residents accept?",
-      "Have you given enough detail or evidence?"
+      "Which of the two measures would reduce traffic fastest, and which would be fairer?",
+      "What evidence would you use to compare public transport with congestion charges?",
+      "Which counter-argument would a driver raise, and how would your essay answer it?"
     ]
   },
   {
@@ -931,9 +931,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "Who would enjoy it most?",
-      "What did it do badly?",
-      "Is your main idea clear in the first paragraph?"
+      "Which scene or episode would you describe to show what the film is really like?",
+      "Who would enjoy it most, and who should avoid it?",
+      "What would make your recommendation convincing to someone who dislikes the genre?"
     ]
   },
   {
@@ -955,9 +955,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "Which country is highest?",
-      "What might explain the difference?",
-      "What would a reader ask you?"
+      "Which comparison between the four countries is the clearest overview sentence?",
+      "How would you group the countries so the report does not read like a list?",
+      "Which figure deserves the most attention, and why?"
     ]
   },
   {
@@ -979,9 +979,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "Who should pay instead?",
-      "Would the quality of teaching change?",
-      "Have you given enough detail or evidence?"
+      "Which group benefits most from free university, and which group pays for it?",
+      "What evidence would show that free university improves access rather than subsidising wealthy students?",
+      "Which objection to free university is strongest, and how does your essay answer it?"
     ]
   },
   {
@@ -1003,9 +1003,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "Which point is strongest?",
-      "Where do the two sources agree?",
-      "Is your main idea clear in the first paragraph?"
+      "Which harm to productivity is best supported by a concrete example?",
+      "Which benefit of remote work is strongest, and what limits it?",
+      "How would you decide which case is stronger without ignoring the other side?"
     ]
   },
   {
@@ -1027,9 +1027,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "What is the most common objection?",
-      "Which jobs could not do this?",
-      "What would a reader ask you?"
+      "Which objection to flexible hours is most common, and how would you answer it?",
+      "What example would show flexible hours working well in a real team?",
+      "Which condition must a company meet before offering flexible hours?"
     ]
   },
   {
@@ -1051,9 +1051,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "Which change costs least?",
-      "How will you measure success?",
-      "Have you given enough detail or evidence?"
+      "Which current library service is used most, and what evidence would you cite?",
+      "Which of your two changes would cost more, and how would you justify it?",
+      "How would you measure whether the changes improved the library?"
     ]
   },
   {
@@ -1075,9 +1075,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "What do you want the shop to do?",
-      "How will you stay polite?",
-      "Is your main idea clear in the first paragraph?"
+      "What exactly went wrong with the laptop, and when?",
+      "What solution would you ask the shop for?",
+      "Which sentence keeps your complaint firm but polite?"
     ]
   },
   {
@@ -1099,9 +1099,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which perspective convinces you more?",
-      "What evidence would change your mind?",
-      "What have you left unexplored?"
+      "Which example best shows connectivity interrupting deep thought?",
+      "Which perspective on connectivity does your essay treat most fairly?",
+      "What would a sceptic say about your conclusion?"
     ]
   },
   {
@@ -1123,9 +1123,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "How long should the trial last?",
-      "How would you measure productivity?",
-      "What evidence or example would strengthen it?"
+      "Which benefit of a four-day week would your employer find most credible?",
+      "Which risk needs the clearest mitigation in the proposal?",
+      "What would make the trial period easy to evaluate?"
     ]
   },
   {
@@ -1147,9 +1147,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Where should the limit sit?",
-      "Which text is more persuasive?",
-      "What is the strongest objection to your main point?"
+      "Where should the limit between free expression and social cohesion sit, and why?",
+      "Which of the two arguments you read is more persuasive, and what weakens the other?",
+      "What would a reader who prioritises order say about your conclusion?"
     ]
   },
   {
@@ -1171,9 +1171,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "What is its weakest argument?",
-      "Would you recommend it to a beginner?",
-      "What have you left unexplored?"
+      "What is the book's weakest argument, and why?",
+      "How does its style affect its persuasiveness?",
+      "Who would benefit from reading it, and who might be misled?"
     ]
   },
   {
@@ -1195,9 +1195,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which source grew fastest?",
-      "What does the graph leave out?",
-      "What evidence or example would strengthen it?"
+      "Which trend is most important for the next decade, and why?",
+      "What does the data not tell you about energy policy?",
+      "Which recommendation follows most directly from the figures?"
     ]
   },
   {
@@ -1219,9 +1219,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which risk worries you most?",
-      "Who should set the research priorities?",
-      "What is the strongest objection to your main point?"
+      "Which risk of private funding is best supported by an example?",
+      "Which public benefit of private funding is strongest?",
+      "How would you answer someone who says the two risks are equal?"
     ]
   },
   {
@@ -1243,9 +1243,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "How do the causes differ?",
-      "Which source is better supported?",
-      "What have you left unexplored?"
+      "Which cause of urban decline has the clearest example, and why?",
+      "How would you compare the two causes without treating them as equally important?",
+      "What evidence would make you change your mind about which cause matters most?"
     ]
   },
   {
@@ -1267,9 +1267,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "What is the strongest counterargument?",
-      "Who benefits most from each?",
-      "What evidence or example would strengthen it?"
+      "Which argument for space exploration is strongest, and which for ocean research?",
+      "What evidence would you need before deciding where public money should go?",
+      "How would you answer someone who says both fields are equally urgent?"
     ]
   },
   {
@@ -1291,9 +1291,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which change matters most?",
-      "How would you justify the cost?",
-      "What is the strongest objection to your main point?"
+      "Which part of the event most needs changing, and why?",
+      "Which recommendation would be easiest to fund?",
+      "What evidence would show the changes worked?"
     ]
   },
   {
@@ -1315,9 +1315,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "What is the strongest objection?",
-      "How do you answer it?",
-      "What have you left unexplored?"
+      "What does calling internet access a human right add to the argument?",
+      "Which objection to the right is strongest, and how do you answer it?",
+      "What obligation would the right place on governments and companies?"
     ]
   },
   {
@@ -1476,9 +1476,9 @@
       "You started and finished the message politely."
     ],
     "follow_ups": [
-      "What did you order?",
-      "Would you go back?",
-      "What else could you add?"
+      "Which dish or drink would you tell readers to order, and why?",
+      "How would you describe the service without being unfair?",
+      "What would make you go back, or stop you from returning?"
     ]
   },
   {
@@ -1522,9 +1522,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "Which objection do you answer?",
-      "Which club would you join?",
-      "What would a reader ask you?"
+      "Which reason to join would persuade a busy resident, and why?",
+      "Which objection would stop people joining, and how would you answer it?",
+      "What detail about the club would make the invitation feel real rather than generic?"
     ]
   },
   {
@@ -1614,9 +1614,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "What is the strongest counterargument?",
-      "Who would be affected most?",
-      "What have you left unexplored?"
+      "Which group would be most affected by the ban, and how would you address their concerns?",
+      "What evidence would show that the ban improved the centre?",
+      "Which counter-argument is strongest, and how would your column answer it?"
     ]
   },
   {
@@ -1706,9 +1706,9 @@
       "You used linking words such as however, therefore and in addition."
     ],
     "follow_ups": [
-      "When does the change start?",
-      "What must residents do?",
-      "Have you given enough detail or evidence?"
+      "Which detail must residents notice first: the new day, the start date or what they must do?",
+      "How would you explain the change in one short sentence?",
+      "What would you add for residents who miss the old collection day?"
     ]
   },
   {
@@ -5631,9 +5631,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about your plans for next weekend would you check first?",
-      "What could you add about your plans for next weekend to make it clearer?",
-      "What would a reader ask about your plans for next weekend?"
+      "What are you planning to do next weekend?",
+      "What should your friend bring or prepare?",
+      "Which detail helps your friend decide whether to come?"
     ]
   },
   {
@@ -5655,9 +5655,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a hobby you enjoy would you check first?",
-      "What could you add about a hobby you enjoy to make it clearer?",
-      "What would a reader ask about a hobby you enjoy?"
+      "What is the hobby, and how did you start it?",
+      "Why might someone else enjoy it?",
+      "What would a beginner need to begin?"
     ]
   },
   {
@@ -5679,9 +5679,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a damaged product would you check first?",
-      "What could you add about a damaged product to make it clearer?",
-      "What would a reader ask about a damaged product?"
+      "What was damaged, and how did it arrive?",
+      "What do you want the shop to do?",
+      "Which detail proves the problem clearly?"
     ]
   },
   {
@@ -5703,9 +5703,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a surprising discovery at the door would you check first?",
-      "What could you add about a surprising discovery at the door to make it clearer?",
-      "What would a reader ask about a surprising discovery at the door?"
+      "What did the character see when the door opened?",
+      "How did the character react, and why?",
+      "What detail would make the surprise believable?"
     ]
   },
   {
@@ -5727,9 +5727,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a café or restaurant review would you check first?",
-      "What could you add about a café or restaurant review to make it clearer?",
-      "What would a reader ask about a café or restaurant review?"
+      "What did you order, and how was it?",
+      "Who would enjoy this café, and why?",
+      "What would make you go back?"
     ]
   },
   {
@@ -5751,9 +5751,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a farewell lunch invitation would you check first?",
-      "What could you add about a farewell lunch invitation to make it clearer?",
-      "What would a reader ask about a farewell lunch invitation?"
+      "Which details must the email include so colleagues can plan their day?",
+      "How would you make the invitation sound warm without being too informal?",
+      "Which sentence asks for a reply clearly?"
     ]
   },
   {
@@ -5775,9 +5775,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about saving money on everyday shopping would you check first?",
-      "What could you add about saving money on everyday shopping to make it clearer?",
-      "What would a reader ask about saving money on everyday shopping?"
+      "Which of your three ideas saves the most money?",
+      "Which idea is easiest for a busy person to follow?",
+      "What mistake do shoppers often make?"
     ]
   },
   {
@@ -5799,9 +5799,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about advice for a friend before an exam would you check first?",
-      "What could you add about advice for a friend before an exam to make it clearer?",
-      "What would a reader ask about advice for a friend before an exam?"
+      "What is your friend most worried about?",
+      "Which piece of advice would help them most, and why?",
+      "How would you encourage them without making promises you cannot keep?"
     ]
   },
   {
@@ -5823,9 +5823,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a class survey about free-time activities would you check first?",
-      "What could you add about a class survey about free-time activities to make it clearer?",
-      "What would a reader ask about a class survey about free-time activities?"
+      "Which activity was most popular, and which was least popular?",
+      "How would you group the results so the report is easy to follow?",
+      "What recommendation would you make from the survey, and why?"
     ]
   },
   {
@@ -5847,9 +5847,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about asking a teacher for help would you check first?",
-      "What could you add about asking a teacher for help to make it clearer?",
-      "What would a reader ask about asking a teacher for help?"
+      "Which topic did you not understand, and why?",
+      "What kind of help would you like from the teacher?",
+      "When would you be free to meet?"
     ]
   },
   {
@@ -5871,9 +5871,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about public spending on museums and sports facilities would you check first?",
-      "What could you add about public spending on museums and sports facilities to make it clearer?",
-      "What would a reader ask about public spending on museums and sports facilities?"
+      "Which argument for museums is strongest, and which for sports facilities?",
+      "What example would make the comparison concrete rather than abstract?",
+      "How would you answer a reader who says both are equally worth funding?"
     ]
   },
   {
@@ -5895,9 +5895,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about remote work and team performance would you check first?",
-      "What could you add about remote work and team performance to make it clearer?",
-      "What would a reader ask about remote work and team performance?"
+      "Which effect of remote work on your team is best supported by an example?",
+      "Which improvement would be easiest to introduce, and which would need more time?",
+      "How would you measure whether the improvements worked?"
     ]
   },
   {
@@ -5919,9 +5919,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a book or film review would you check first?",
-      "What could you add about a book or film review to make it clearer?",
-      "What would a reader ask about a book or film review?"
+      "Which scene or chapter would you describe to show what the book or film is really like?",
+      "Which reader would get the most from it, and which reader might struggle with it?",
+      "What would make your recommendation persuasive to someone who rarely reads or watches this kind of work?"
     ]
   },
   {
@@ -5943,9 +5943,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about social media and news would you check first?",
-      "What could you add about social media and news to make it clearer?",
-      "What would a reader ask about social media and news?"
+      "Which danger of social media news is best supported by a real example?",
+      "Which benefit is strongest, and what limits it?",
+      "What rule would you give readers for checking a story before sharing it?"
     ]
   },
   {
@@ -5967,9 +5967,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a proposal for a new cycle lane would you check first?",
-      "What could you add about a proposal for a new cycle lane to make it clearer?",
-      "What would a reader ask about a proposal for a new cycle lane?"
+      "Which benefit of the cycle lane would the council find most convincing?",
+      "Which concern from drivers or businesses is strongest, and how does your email answer it?",
+      "What specific detail would make the proposal easy to approve?"
     ]
   },
   {
@@ -5991,9 +5991,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a workplace wellbeing programme would you check first?",
-      "What could you add about a workplace wellbeing programme to make it clearer?",
-      "What would a reader ask about a workplace wellbeing programme?"
+      "Which workplace problem would the programme address first, and why?",
+      "Which of your two actions would show results soonest?",
+      "How would you persuade a manager who thinks wellbeing is a private matter?"
     ]
   },
   {
@@ -6015,9 +6015,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about young people's work habits would you check first?",
-      "What could you add about young people's work habits to make it clearer?",
-      "What would a reader ask about young people's work habits?"
+      "Which criticism of young people's work habits does the article get most wrong, and why?",
+      "What example from your own experience would strengthen your response?",
+      "How would you answer a reader who says young people simply need to work harder?"
     ]
   },
   {
@@ -6039,9 +6039,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about cinema visits from 2019 to 2022 would you check first?",
-      "What could you add about cinema visits from 2019 to 2022 to make it clearer?",
-      "What would a reader ask about cinema visits from 2019 to 2022?"
+      "Which year shows the sharpest change, and what comparison makes that clear?",
+      "What overall trend should the overview state before the detailed figures?",
+      "How would you explain the 2020 drop without guessing at causes?"
     ]
   },
   {
@@ -6063,9 +6063,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about the right to work from home would you check first?",
-      "What could you add about the right to work from home to make it clearer?",
-      "What would a reader ask about the right to work from home?"
+      "Which workers would find remote work hardest, and what should the right include for them?",
+      "What evidence would show that remote work helps rather than harms productivity?",
+      "Which counter-argument from employers is strongest, and how would you answer it?"
     ]
   },
   {
@@ -6087,9 +6087,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about shorter meetings at work would you check first?",
-      "What could you add about shorter meetings at work to make it clearer?",
-      "What would a reader ask about shorter meetings at work?"
+      "Which meeting problem would shorter meetings solve, and which would they not solve?",
+      "What example would show a team benefiting from shorter meetings?",
+      "Which objection from managers is strongest, and how would you answer it?"
     ]
   },
   {
@@ -6571,9 +6571,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
-      "Which linking word did you use, and why?",
-      "What would a reader ask you next?"
+      "What will you do together, and why?",
+      "Where can your friend stay?",
+      "What would make your friend's visit easier?"
     ]
   },
   {
@@ -6595,9 +6595,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
-      "What would a reader ask you next?",
-      "Which sentence would you rewrite, and how?"
+      "Which question about the course is most important for your plans, and why?",
+      "How would you ask about price and timetable in a polite way?",
+      "What would you do if the school offered a level that did not match yours?"
     ]
   },
   {
@@ -6619,9 +6619,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
-      "Which sentence would you rewrite, and how?",
-      "How did you keep the tone right for the reader?"
+      "How long will you be away, and where are you going?",
+      "What exactly do you need your neighbour to do?",
+      "How can your neighbour contact you while you are away?"
     ]
   },
   {
@@ -6643,9 +6643,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
-      "How did you keep the tone right for the reader?",
-      "What detail could you add without going over the word limit?"
+      "Which part of the film would you mention first, and why?",
+      "How would you explain what you did not like without sounding too negative?",
+      "What would make your friend want to watch it, or avoid it?"
     ]
   },
   {
@@ -6667,9 +6667,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
-      "What detail could you add without going over the word limit?",
-      "Which point did you leave out, and why?"
+      "Which membership details matter most to you, and why?",
+      "Which beginner class would suit you, and when?",
+      "What would you ask about prices that the website may not show?"
     ]
   },
   {
@@ -6691,9 +6691,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "What detail could you add without going over the word limit?",
-      "Which point did you leave out, and why?",
-      "How does your opening prepare the reader?"
+      "Which transport advice would help your friend most?",
+      "Where should your friend shop, and why?",
+      "How can your friend meet people in the city?"
     ]
   },
   {
@@ -6715,9 +6715,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "Which point did you leave out, and why?",
-      "How does your opening prepare the reader?",
-      "What is the strongest sentence in your draft?"
+      "Which skill would you choose, and why?",
+      "Which of your ideas would help a beginner most?",
+      "How would someone know they are improving?"
     ]
   },
   {
@@ -6739,9 +6739,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
-      "What is the strongest sentence in your draft?",
-      "Which paragraph carries your main idea?"
+      "Which detail about the place would make visitors want to go?",
+      "What practical advice would you include about when to visit?",
+      "How would you explain why the place is special without using empty adjectives?"
     ]
   },
   {
@@ -6763,9 +6763,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
-      "Which paragraph carries your main idea?",
-      "What example supports your opinion?"
+      "Which advantage of working from home matters most to you?",
+      "Which disadvantage affects new workers most?",
+      "What is your opinion at the end of the article?"
     ]
   },
   {
@@ -6787,9 +6787,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
-      "What example supports your opinion?",
-      "Which linking word did you use, and why?"
+      "What does the project do, and who does it help?",
+      "How can people help without giving money?",
+      "What would a new volunteer need to know first?"
     ]
   },
   {
@@ -6811,9 +6811,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
-      "Which sentence would you rewrite, and how?",
-      "What detail could you add without going over the word limit?"
+      "Which healthy habit is easiest to keep when you are busy?",
+      "What example from your own life supports your advice?",
+      "What would you tell someone who says they have no time?"
     ]
   },
   {
@@ -6835,9 +6835,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
-      "How did you keep the tone right for the reader?",
-      "Which point did you leave out, and why?"
+      "Which festival did you choose, and when does it happen?",
+      "Which events or traditions are part of the festival?",
+      "Why would a visitor enjoy it?"
     ]
   },
   {
@@ -6859,9 +6859,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
-      "What detail could you add without going over the word limit?",
-      "How does your opening prepare the reader?"
+      "What had changed when the character opened the door?",
+      "How did the character find out what had happened?",
+      "What detail would make the change feel real?"
     ]
   },
   {
@@ -6883,9 +6883,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
-      "Which point did you leave out, and why?",
-      "What is the strongest sentence in your draft?"
+      "What problem interrupted the journey?",
+      "How did the character solve the problem?",
+      "How did the journey end?"
     ]
   },
   {
@@ -6907,9 +6907,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "What detail could you add without going over the word limit?",
-      "How does your opening prepare the reader?",
-      "Which paragraph carries your main idea?"
+      "What was the object, and where was it found?",
+      "Why is the object important to the character?",
+      "What does the character do with it?"
     ]
   },
   {
@@ -6931,9 +6931,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "Which point did you leave out, and why?",
-      "What is the strongest sentence in your draft?",
-      "What example supports your opinion?"
+      "Who was the stranger, and what did they need?",
+      "How did you decide what to do?",
+      "What did the experience change for you?"
     ]
   },
   {
@@ -6955,9 +6955,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
-      "Which paragraph carries your main idea?",
-      "Which linking word did you use, and why?"
+      "What was the competition, and how did you prepare?",
+      "What happened when it started?",
+      "What was the result, and how did you feel?"
     ]
   },
   {
@@ -6979,9 +6979,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
-      "What example supports your opinion?",
-      "What would a reader ask you next?"
+      "What lesson did the character learn?",
+      "What happened to teach that lesson?",
+      "Why have they never forgotten it?"
     ]
   },
   {
@@ -7003,9 +7003,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
-      "Which linking word did you use, and why?",
-      "Which sentence would you rewrite, and how?"
+      "What did you eat or drink, and how was it?",
+      "How was the service?",
+      "Would you go back, and why?"
     ]
   },
   {
@@ -7027,9 +7027,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
-      "What would a reader ask you next?",
-      "How did you keep the tone right for the reader?"
+      "What is the book's main subject?",
+      "What did you like best?",
+      "Who might enjoy it, and why?"
     ]
   },
   {
@@ -7051,9 +7051,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
-      "What detail could you add without going over the word limit?",
-      "What is the strongest sentence in your draft?"
+      "What does the app do?",
+      "Which feature works best?",
+      "What could be better?"
     ]
   },
   {
@@ -7075,9 +7075,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
-      "Which point did you leave out, and why?",
-      "Which paragraph carries your main idea?"
+      "Where did you go, and what did you do?",
+      "What was the best part of the day?",
+      "Would you recommend it, and why?"
     ]
   },
   {
@@ -7099,9 +7099,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
-      "How does your opening prepare the reader?",
-      "What example supports your opinion?"
+      "What did you learn on the course?",
+      "What was taught well?",
+      "What could be improved?"
     ]
   },
   {
@@ -7123,9 +7123,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "What detail could you add without going over the word limit?",
-      "What is the strongest sentence in your draft?",
-      "Which linking word did you use, and why?"
+      "What does the shop sell?",
+      "How are the staff?",
+      "Why do you go there instead of another shop?"
     ]
   },
   {
@@ -7147,9 +7147,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "Which point did you leave out, and why?",
-      "Which paragraph carries your main idea?",
-      "What would a reader ask you next?"
+      "What do you need help with?",
+      "When do you need the help?",
+      "Why can you not do it alone?"
     ]
   },
   {
@@ -7171,9 +7171,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
-      "What example supports your opinion?",
-      "Which sentence would you rewrite, and how?"
+      "Which dates do you need, and for how many people?",
+      "Which facilities matter most for the celebration?",
+      "What would you ask about meals?"
     ]
   },
   {
@@ -7195,9 +7195,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
-      "Which linking word did you use, and why?",
-      "How did you keep the tone right for the reader?"
+      "Why would the change help the meeting?",
+      "What new time would you suggest, and why?",
+      "Which sentence makes the suggestion sound considerate?"
     ]
   },
   {
@@ -7219,9 +7219,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
-      "What would a reader ask you next?",
-      "What detail could you add without going over the word limit?"
+      "What happened that made you miss the birthday?",
+      "How would you apologise clearly?",
+      "What would you suggest doing together?"
     ]
   },
   {
@@ -7243,9 +7243,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
-      "Which sentence would you rewrite, and how?",
-      "Which point did you leave out, and why?"
+      "What is the problem, and where is it?",
+      "How does it affect people?",
+      "What solution would you suggest?"
     ]
   },
   {
@@ -7267,9 +7267,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
-      "How did you keep the tone right for the reader?",
-      "How does your opening prepare the reader?"
+      "Where is the place, and what can you do there?",
+      "When is the best time to go, and why?",
+      "What should your friend take with them?"
     ]
   },
   {
@@ -7291,9 +7291,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
-      "How does your opening prepare the reader?",
-      "Which linking word did you use, and why?"
+      "Which example of learning outside the classroom is most useful?",
+      "What can students learn outside that they cannot learn in class?",
+      "What is your conclusion?"
     ]
   },
   {
@@ -7315,9 +7315,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
-      "What is the strongest sentence in your draft?",
-      "What would a reader ask you next?"
+      "Which example shows technology helping study?",
+      "Which example shows a problem with technology and study?",
+      "What is your opinion?"
     ]
   },
   {
@@ -7339,9 +7339,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "What detail could you add without going over the word limit?",
-      "Which paragraph carries your main idea?",
-      "Which sentence would you rewrite, and how?"
+      "Who influenced you, and what did they do?",
+      "Why does their action matter to you?",
+      "What would you say to them now?"
     ]
   },
   {
@@ -7363,9 +7363,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "Which point did you leave out, and why?",
-      "What example supports your opinion?",
-      "How did you keep the tone right for the reader?"
+      "Which benefit of green spaces is strongest?",
+      "Who benefits most from a green space?",
+      "What improvement would you suggest?"
     ]
   },
   {
@@ -7387,9 +7387,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
-      "Which linking word did you use, and why?",
-      "What detail could you add without going over the word limit?"
+      "Which skill should everyone learn, and why?",
+      "How could someone start learning it?",
+      "What would happen if people did not learn it?"
     ]
   },
   {
@@ -7411,9 +7411,9 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
-      "What would a reader ask you next?",
-      "Which point did you leave out, and why?"
+      "What age do you think is best, and why?",
+      "What advantage do older learners have?",
+      "What example supports your view?"
     ]
   },
   {
@@ -7434,7 +7434,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What detail could you add without going over the word limit?",
+      "How did you organise your ideas?",
       "Which linking word did you use, and why?",
       "How does your opening prepare the reader?"
     ]
@@ -7457,7 +7457,7 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "Which point did you leave out, and why?",
+      "How did you keep the tone right for your reader?",
       "What would a reader ask you next?",
       "What is the strongest sentence in your draft?"
     ]
@@ -7572,7 +7572,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
+      "How did you keep the tone right for your reader?",
       "Which sentence would you rewrite, and how?",
       "How does your opening prepare the reader?"
     ]
@@ -7595,7 +7595,7 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
+      "What would someone who disagrees say?",
       "How did you keep the tone right for the reader?",
       "What is the strongest sentence in your draft?"
     ]
@@ -7618,7 +7618,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
+      "How did you organise your ideas?",
       "What detail could you add without going over the word limit?",
       "Which paragraph carries your main idea?"
     ]
@@ -7641,7 +7641,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
+      "Have you given enough detail or evidence?",
       "Which point did you leave out, and why?",
       "What example supports your opinion?"
     ]
@@ -7664,7 +7664,7 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "Which point did you leave out, and why?",
+      "How did you keep the tone right for your reader?",
       "Which sentence would you rewrite, and how?",
       "What example supports your opinion?"
     ]
@@ -7687,7 +7687,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
+      "How did you organise your ideas?",
       "How did you keep the tone right for the reader?",
       "Which linking word did you use, and why?"
     ]
@@ -7710,7 +7710,7 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
+      "Is your main idea clear in the first paragraph?",
       "What detail could you add without going over the word limit?",
       "What would a reader ask you next?"
     ]
@@ -7733,7 +7733,7 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
+      "What would a reader ask you?",
       "Which point did you leave out, and why?",
       "Which sentence would you rewrite, and how?"
     ]
@@ -7756,7 +7756,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
+      "Have you given enough detail or evidence?",
       "How does your opening prepare the reader?",
       "How did you keep the tone right for the reader?"
     ]
@@ -7779,7 +7779,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
+      "How did you organise your ideas?",
       "What is the strongest sentence in your draft?",
       "What detail could you add without going over the word limit?"
     ]
@@ -7802,7 +7802,7 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
+      "Which paragraph needs one more example?",
       "How does your opening prepare the reader?",
       "Which sentence would you rewrite, and how?"
     ]
@@ -7825,7 +7825,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
+      "Which paragraph needs one more example?",
       "What is the strongest sentence in your draft?",
       "How did you keep the tone right for the reader?"
     ]
@@ -7848,7 +7848,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
+      "Have you given enough detail or evidence?",
       "Which paragraph carries your main idea?",
       "What detail could you add without going over the word limit?"
     ]
@@ -7871,7 +7871,7 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
+      "How did you organise your ideas?",
       "What example supports your opinion?",
       "Which point did you leave out, and why?"
     ]
@@ -7894,7 +7894,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
+      "Is your main idea clear in the first paragraph?",
       "What detail could you add without going over the word limit?",
       "Which sentence would you rewrite, and how?"
     ]
@@ -7917,7 +7917,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
+      "What would a reader ask you?",
       "Which point did you leave out, and why?",
       "How did you keep the tone right for the reader?"
     ]
@@ -7940,7 +7940,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
+      "How did you keep the tone right for your reader?",
       "How does your opening prepare the reader?",
       "What detail could you add without going over the word limit?"
     ]
@@ -7963,7 +7963,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
+      "Which sentence is too long, and how would you split it?",
       "What is the strongest sentence in your draft?",
       "Which point did you leave out, and why?"
     ]
@@ -7986,7 +7986,7 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
+      "What would a reader ask you?",
       "Which paragraph carries your main idea?",
       "How does your opening prepare the reader?"
     ]
@@ -8009,7 +8009,7 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
+      "How did you keep the tone right for your reader?",
       "What example supports your opinion?",
       "What is the strongest sentence in your draft?"
     ]
@@ -8032,7 +8032,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
+      "Have you given enough detail or evidence?",
       "Which paragraph carries your main idea?",
       "Which point did you leave out, and why?"
     ]
@@ -8055,7 +8055,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
+      "Which paragraph needs one more example?",
       "What example supports your opinion?",
       "How does your opening prepare the reader?"
     ]
@@ -8078,7 +8078,7 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
+      "Is your main idea clear in the first paragraph?",
       "Which linking word did you use, and why?",
       "What is the strongest sentence in your draft?"
     ]
@@ -8101,7 +8101,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What detail could you add without going over the word limit?",
+      "How did you organise your ideas?",
       "What would a reader ask you next?",
       "Which paragraph carries your main idea?"
     ]
@@ -8124,7 +8124,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
+      "How did you keep the tone right for your reader?",
       "How does your opening prepare the reader?",
       "Which point did you leave out, and why?"
     ]
@@ -8147,7 +8147,7 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
+      "What would a reader ask you?",
       "What is the strongest sentence in your draft?",
       "How does your opening prepare the reader?"
     ]
@@ -8170,7 +8170,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
+      "Which paragraph needs one more example?",
       "Which paragraph carries your main idea?",
       "What is the strongest sentence in your draft?"
     ]
@@ -8193,7 +8193,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
+      "What would a reader ask you?",
       "What example supports your opinion?",
       "Which paragraph carries your main idea?"
     ]
@@ -8216,7 +8216,7 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
+      "Which paragraph needs one more example?",
       "Which linking word did you use, and why?",
       "What example supports your opinion?"
     ]
@@ -8239,7 +8239,7 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
+      "Which linking word shows your main contrast?",
       "What would a reader ask you next?",
       "Which linking word did you use, and why?"
     ]
@@ -8262,7 +8262,7 @@
       "You gave a reason or example for each opinion."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
+      "Have you given enough detail or evidence?",
       "Which linking word did you use, and why?",
       "Which paragraph carries your main idea?"
     ]
@@ -8286,9 +8286,9 @@
       "You stated a clear position in the conclusion."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
-      "Which linking word did you use, and why?",
-      "What would a reader ask you next?"
+      "Which argument for art and culture is strongest, and which for sport?",
+      "What example would show that one kind of funding helps more people?",
+      "How would you answer someone who says the two cannot be compared?"
     ]
   },
   {
@@ -8310,9 +8310,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
-      "What would a reader ask you next?",
-      "Which sentence would you rewrite, and how?"
+      "Which benefit of remote work is best supported by an example?",
+      "Which risk affects new employees most, and why?",
+      "What recommendation would you give a company trying remote work for the first time?"
     ]
   },
   {
@@ -8334,9 +8334,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
-      "Which sentence would you rewrite, and how?",
-      "How did you keep the tone right for the reader?"
+      "Which scene makes the social issue feel real rather than preached?",
+      "What does the film or series do less well, and how does that affect your recommendation?",
+      "Who would benefit most from watching it, and why?"
     ]
   },
   {
@@ -8358,9 +8358,9 @@
       "You made practical recommendations."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
-      "How did you keep the tone right for the reader?",
-      "What detail could you add without going over the word limit?"
+      "Which activity is most common, and which is least common?",
+      "What might explain the pattern without guessing too much?",
+      "Which improvement would be easiest for the community group to organise?"
     ]
   },
   {
@@ -8382,9 +8382,9 @@
       "You matched the tone to the reader."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
-      "What detail could you add without going over the word limit?",
-      "Which point did you leave out, and why?"
+      "Which meeting problem would your change solve first?",
+      "How would you make the trial period easy to review?",
+      "Which sentence in your email makes the request sound practical rather than critical?"
     ]
   },
   {
@@ -8406,9 +8406,9 @@
       "You stated a clear position in the conclusion."
     ],
     "follow_ups": [
-      "What detail could you add without going over the word limit?",
-      "Which point did you leave out, and why?",
-      "How does your opening prepare the reader?"
+      "Which jobs genuinely require a specific degree, and which do not?",
+      "What would students lose if universities focused only on job-related subjects?",
+      "How should students balance employability with subjects they find meaningful?"
     ]
   },
   {
@@ -8430,9 +8430,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "Which point did you leave out, and why?",
-      "How does your opening prepare the reader?",
-      "What is the strongest sentence in your draft?"
+      "Which benefit of tourism is strongest in the place you know?",
+      "Which problem has the clearest example, and who feels it most?",
+      "What would you recommend to balance the two?"
     ]
   },
   {
@@ -8454,9 +8454,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
-      "What is the strongest sentence in your draft?",
-      "Which paragraph carries your main idea?"
+      "Which detail about the food would a reader trust most?",
+      "How would you describe the service so the review stays fair to the staff?",
+      "What would make your verdict on value for money convincing?"
     ]
   },
   {
@@ -8478,9 +8478,9 @@
       "You made practical recommendations."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
-      "Which paragraph carries your main idea?",
-      "What example supports your opinion?"
+      "Which advantage of a four-day week is best supported by evidence?",
+      "Which disadvantage would affect customers most?",
+      "What condition would a company need before trying it?"
     ]
   },
   {
@@ -8502,9 +8502,9 @@
       "You matched the tone to the reader."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
-      "What example supports your opinion?",
-      "Which linking word did you use, and why?"
+      "Which effect of the transport problem is most urgent, and why?",
+      "Which solution would the council find easiest to fund?",
+      "How would you make the request sound reasonable rather than angry?"
     ]
   },
   {
@@ -8526,9 +8526,9 @@
       "You stated a clear position in the conclusion."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
-      "Which sentence would you rewrite, and how?",
-      "What detail could you add without going over the word limit?"
+      "Which group benefits most from free public transport, and which group pays?",
+      "What evidence would show that free transport reduces car use?",
+      "Which objection is strongest, and how does your essay answer it?"
     ]
   },
   {
@@ -8550,9 +8550,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
-      "How did you keep the tone right for the reader?",
-      "Which point did you leave out, and why?"
+      "Which opportunity of technology in learning is best supported by an example?",
+      "Which risk affects learners most, and why?",
+      "What recommendation would you give a teacher using technology for the first time?"
     ]
   },
   {
@@ -8574,9 +8574,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
-      "What detail could you add without going over the word limit?",
-      "How does your opening prepare the reader?"
+      "Which part of the course was most useful, and what evidence supports that?",
+      "How would you describe the teaching without judging the teacher personally?",
+      "Who would benefit most from the course, and who should avoid it?"
     ]
   },
   {
@@ -8598,9 +8598,9 @@
       "You made practical recommendations."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
-      "Which point did you leave out, and why?",
-      "What is the strongest sentence in your draft?"
+      "Which detail shows the event was well organised?",
+      "Which problem had the biggest effect on the result?",
+      "What evidence would show whether the event was worth repeating?"
     ]
   },
   {
@@ -8622,9 +8622,9 @@
       "You matched the tone to the reader."
     ],
     "follow_ups": [
-      "What detail could you add without going over the word limit?",
-      "How does your opening prepare the reader?",
-      "Which paragraph carries your main idea?"
+      "Which reason for the delay would a colleague accept most easily?",
+      "How would your new plan protect the most important deadline?",
+      "Which sentence invites your colleague's view without sounding uncertain?"
     ]
   },
   {
@@ -8646,9 +8646,9 @@
       "You stated a clear position in the conclusion."
     ],
     "follow_ups": [
-      "Which point did you leave out, and why?",
-      "What is the strongest sentence in your draft?",
-      "What example supports your opinion?"
+      "Which everyday example best shows the internet making people less patient?",
+      "Which benefit of fast access is strongest, and what does it hide?",
+      "How would you answer someone who says patience has not changed at all?"
     ]
   },
   {
@@ -8670,9 +8670,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
-      "Which paragraph carries your main idea?",
-      "Which linking word did you use, and why?"
+      "Which benefit of green spaces is best supported by an example?",
+      "Which group benefits most from a new green space, and why?",
+      "Which recommendation would a city find easiest to act on?"
     ]
   },
   {
@@ -8694,9 +8694,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
-      "What example supports your opinion?",
-      "What would a reader ask you next?"
+      "Which idea in the book changed your understanding most?",
+      "What example from the book made that idea convincing?",
+      "Who would benefit from reading it, and who might find it difficult?"
     ]
   },
   {
@@ -8718,9 +8718,9 @@
       "You made practical recommendations."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
-      "Which linking word did you use, and why?",
-      "Which sentence would you rewrite, and how?"
+      "Which reason for leaving is best supported by evidence?",
+      "Which improvement would be cheapest to introduce?",
+      "How would you measure whether the improvements reduced customer loss?"
     ]
   },
   {
@@ -8742,9 +8742,9 @@
       "You matched the tone to the reader."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
-      "What would a reader ask you next?",
-      "How did you keep the tone right for the reader?"
+      "Which problem had the biggest effect on your stay, and why?",
+      "What compensation would be fair, and how would you justify it?",
+      "Which sentence makes the complaint firm without sounding rude?"
     ]
   },
   {
@@ -8766,9 +8766,9 @@
       "You stated a clear position in the conclusion."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
-      "What detail could you add without going over the word limit?",
-      "What is the strongest sentence in your draft?"
+      "Which wellbeing responsibilities belong to employers, and which belong to employees?",
+      "What evidence would show that employer support improves both health and performance?",
+      "Which objection from small businesses is strongest, and how would you answer it?"
     ]
   },
   {
@@ -8790,9 +8790,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
-      "Which point did you leave out, and why?",
-      "Which paragraph carries your main idea?"
+      "What specific action made the biggest difference?",
+      "Which obstacle did the person or group have to overcome?",
+      "What could others learn from their example?"
     ]
   },
   {
@@ -8814,9 +8814,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
-      "How does your opening prepare the reader?",
-      "What example supports your opinion?"
+      "Which part of the organisation worked best, and what showed it?",
+      "Which problem affected the experience most?",
+      "What would make the event worth the cost next time?"
     ]
   },
   {
@@ -8838,9 +8838,9 @@
       "You made practical recommendations."
     ],
     "follow_ups": [
-      "What detail could you add without going over the word limit?",
-      "What is the strongest sentence in your draft?",
-      "Which linking word did you use, and why?"
+      "Which environmental impact is easiest to measure?",
+      "Which change would save the most energy for the least cost?",
+      "How would you persuade people to change habits rather than just equipment?"
     ]
   },
   {
@@ -8862,9 +8862,9 @@
       "You matched the tone to the reader."
     ],
     "follow_ups": [
-      "Which point did you leave out, and why?",
-      "Which paragraph carries your main idea?",
-      "What would a reader ask you next?"
+      "Which question about the schedule matters most for your plans?",
+      "How would you ask about cost and assessment politely in one paragraph?",
+      "What would you do if the provider offered a different level from the one you expected?"
     ]
   },
   {
@@ -8886,9 +8886,9 @@
       "You stated a clear position in the conclusion."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
-      "What example supports your opinion?",
-      "Which sentence would you rewrite, and how?"
+      "Which kind of stress do exams create that other assessments do not?",
+      "Which benefit of exams is strongest, and does it justify the stress?",
+      "What alternative would you propose, and how would it measure ability?"
     ]
   },
   {
@@ -8910,9 +8910,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
-      "Which linking word did you use, and why?",
-      "How did you keep the tone right for the reader?"
+      "Which skill will matter most in the next ten years, and why?",
+      "Which skill is hardest for schools to teach, and why?",
+      "What example would show a young person using that skill in real life?"
     ]
   },
   {
@@ -8934,9 +8934,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
-      "What would a reader ask you next?",
-      "What detail could you add without going over the word limit?"
+      "Which feature makes the app or website most useful?",
+      "Which usability problem frustrated you most, and when did it appear?",
+      "Who would benefit most from it, and who should avoid it?"
     ]
   },
   {
@@ -8958,9 +8958,9 @@
       "You made practical recommendations."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
-      "Which sentence would you rewrite, and how?",
-      "Which point did you leave out, and why?"
+      "Which benefit for the volunteer is best supported by an example?",
+      "Which benefit for the community is easiest to see?",
+      "What would a community group need to make volunteering worthwhile?"
     ]
   },
   {
@@ -8982,9 +8982,9 @@
       "You matched the tone to the reader."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
-      "How did you keep the tone right for the reader?",
-      "How does your opening prepare the reader?"
+      "Which claim in the article do you disagree with most, and why?",
+      "Which personal observation would make your reply more credible?",
+      "How would you answer a reader who says young people simply need to use social media less?"
     ]
   },
   {
@@ -9006,9 +9006,9 @@
       "You stated a clear position in the conclusion."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
-      "How does your opening prepare the reader?",
-      "Which linking word did you use, and why?"
+      "Which advantage of city life is strongest, and which of countryside life?",
+      "What example would show the difference in daily routine?",
+      "How would you answer someone who says the choice depends only on money?"
     ]
   },
   {
@@ -9030,9 +9030,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
-      "What is the strongest sentence in your draft?",
-      "What would a reader ask you next?"
+      "Which barrier to inclusion is most common, and why?",
+      "Which suggestion would make the biggest difference quickly?",
+      "How would you measure whether the workplace became more inclusive?"
     ]
   },
   {
@@ -9053,7 +9053,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What detail could you add without going over the word limit?",
+      "Which sentence is too long, and how would you split it?",
       "Which linking word did you use, and why?",
       "How does your opening prepare the reader?"
     ]
@@ -9076,7 +9076,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which point did you leave out, and why?",
+      "Which paragraph needs one more example?",
       "What would a reader ask you next?",
       "What is the strongest sentence in your draft?"
     ]
@@ -9099,7 +9099,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What detail could you add without going over the word limit?",
+      "Which paragraph needs one more example?",
       "Which paragraph carries your main idea?",
       "Which sentence would you rewrite, and how?"
     ]
@@ -9122,7 +9122,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which point did you leave out, and why?",
+      "How did you keep the tone right for your reader?",
       "What example supports your opinion?",
       "How did you keep the tone right for the reader?"
     ]
@@ -9145,7 +9145,7 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
+      "Which linking word shows your main contrast?",
       "Which linking word did you use, and why?",
       "What detail could you add without going over the word limit?"
     ]
@@ -9168,7 +9168,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
+      "How did you keep the tone right for your reader?",
       "What would a reader ask you next?",
       "Which point did you leave out, and why?"
     ]
@@ -9191,7 +9191,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
+      "Is your main idea clear in the first paragraph?",
       "Which sentence would you rewrite, and how?",
       "How does your opening prepare the reader?"
     ]
@@ -9214,7 +9214,7 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
+      "Have you given enough detail or evidence?",
       "How did you keep the tone right for the reader?",
       "What is the strongest sentence in your draft?"
     ]
@@ -9237,7 +9237,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
+      "What would a reader ask you?",
       "What detail could you add without going over the word limit?",
       "Which paragraph carries your main idea?"
     ]
@@ -9260,7 +9260,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
+      "What would a reader ask you?",
       "Which point did you leave out, and why?",
       "What example supports your opinion?"
     ]
@@ -9283,7 +9283,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which point did you leave out, and why?",
+      "Which sentence is too long, and how would you split it?",
       "Which sentence would you rewrite, and how?",
       "What example supports your opinion?"
     ]
@@ -9306,7 +9306,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
+      "What would someone who disagrees say?",
       "How did you keep the tone right for the reader?",
       "Which linking word did you use, and why?"
     ]
@@ -9329,7 +9329,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
+      "Which sentence is too long, and how would you split it?",
       "Which sentence would you rewrite, and how?",
       "Which paragraph carries your main idea?"
     ]
@@ -9352,7 +9352,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
+      "Have you given enough detail or evidence?",
       "How did you keep the tone right for the reader?",
       "What example supports your opinion?"
     ]
@@ -9375,7 +9375,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
+      "Which paragraph needs one more example?",
       "What detail could you add without going over the word limit?",
       "Which linking word did you use, and why?"
     ]
@@ -9398,7 +9398,7 @@
       "You matched the tone to the reader."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
+      "Which paragraph needs one more example?",
       "Which point did you leave out, and why?",
       "What would a reader ask you next?"
     ]
@@ -9421,7 +9421,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
+      "Which linking word shows your main contrast?",
       "How does your opening prepare the reader?",
       "Which sentence would you rewrite, and how?"
     ]
@@ -9444,7 +9444,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
+      "How did you keep the tone right for your reader?",
       "What is the strongest sentence in your draft?",
       "How did you keep the tone right for the reader?"
     ]
@@ -9467,7 +9467,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
+      "Which linking word shows your main contrast?",
       "Which paragraph carries your main idea?",
       "What detail could you add without going over the word limit?"
     ]
@@ -9490,7 +9490,7 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
+      "Is your main idea clear in the first paragraph?",
       "What example supports your opinion?",
       "Which point did you leave out, and why?"
     ]
@@ -9513,7 +9513,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "How does your opening prepare the reader?",
+      "Which sentence is too long, and how would you split it?",
       "What detail could you add without going over the word limit?",
       "Which sentence would you rewrite, and how?"
     ]
@@ -9536,7 +9536,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
+      "Which sentence is too long, and how would you split it?",
       "Which point did you leave out, and why?",
       "How did you keep the tone right for the reader?"
     ]
@@ -9559,7 +9559,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
+      "How did you organise your ideas?",
       "What detail could you add without going over the word limit?",
       "What would a reader ask you next?"
     ]
@@ -9582,7 +9582,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
+      "Which sentence is too long, and how would you split it?",
       "Which point did you leave out, and why?",
       "Which sentence would you rewrite, and how?"
     ]
@@ -9605,7 +9605,7 @@
       "You made practical recommendations."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
+      "Which linking word shows your main contrast?",
       "How does your opening prepare the reader?",
       "How did you keep the tone right for the reader?"
     ]
@@ -9628,7 +9628,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
+      "What would a reader ask you?",
       "What is the strongest sentence in your draft?",
       "What detail could you add without going over the word limit?"
     ]
@@ -9651,7 +9651,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
+      "How did you organise your ideas?",
       "Which paragraph carries your main idea?",
       "Which point did you leave out, and why?"
     ]
@@ -9674,7 +9674,7 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
+      "Which sentence is too long, and how would you split it?",
       "What example supports your opinion?",
       "How does your opening prepare the reader?"
     ]
@@ -9697,7 +9697,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
+      "How did you keep the tone right for your reader?",
       "Which linking word did you use, and why?",
       "What is the strongest sentence in your draft?"
     ]
@@ -9720,7 +9720,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What detail could you add without going over the word limit?",
+      "Which paragraph needs one more example?",
       "What would a reader ask you next?",
       "Which paragraph carries your main idea?"
     ]
@@ -9743,7 +9743,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What is the strongest sentence in your draft?",
+      "What would a reader ask you?",
       "How does your opening prepare the reader?",
       "Which point did you leave out, and why?"
     ]
@@ -9766,7 +9766,7 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
+      "What would someone who disagrees say?",
       "What is the strongest sentence in your draft?",
       "How does your opening prepare the reader?"
     ]
@@ -9789,7 +9789,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which paragraph carries your main idea?",
+      "Which sentence is too long, and how would you split it?",
       "How does your opening prepare the reader?",
       "What detail could you add without going over the word limit?"
     ]
@@ -9812,7 +9812,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What example supports your opinion?",
+      "What would a reader ask you?",
       "What is the strongest sentence in your draft?",
       "Which point did you leave out, and why?"
     ]
@@ -9835,7 +9835,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which linking word did you use, and why?",
+      "Is your main idea clear in the first paragraph?",
       "Which paragraph carries your main idea?",
       "How does your opening prepare the reader?"
     ]
@@ -9858,7 +9858,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What would a reader ask you next?",
+      "Is your main idea clear in the first paragraph?",
       "What example supports your opinion?",
       "What is the strongest sentence in your draft?"
     ]
@@ -9881,7 +9881,7 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "Which sentence would you rewrite, and how?",
+      "What would someone who disagrees say?",
       "Which linking word did you use, and why?",
       "Which paragraph carries your main idea?"
     ]
@@ -9904,7 +9904,7 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "How did you keep the tone right for the reader?",
+      "How did you organise your ideas?",
       "What would a reader ask you next?",
       "What example supports your opinion?"
     ]
@@ -9928,9 +9928,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
-      "Which link between evidence and conclusion is weakest?",
-      "What would a sceptical reader challenge first?"
+      "Which group benefits most if remote work is treated as a public priority?",
+      "Which perspective on remote work does your essay challenge most directly?",
+      "What would a sceptical employer say about your conclusion?"
     ]
   },
   {
@@ -9952,9 +9952,9 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
-      "What would a sceptical reader challenge first?",
-      "How did you control register and tone?"
+      "Which aim of the proposal is most urgent, and why?",
+      "Which practical step would show results soonest?",
+      "Which risk would the organisation need to manage?"
     ]
   },
   {
@@ -9976,9 +9976,9 @@
       "You made clear recommendations."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
-      "How did you control register and tone?",
-      "Which paragraph could be tightened without losing argument?"
+      "Which impact of tourism is best supported by local evidence?",
+      "Which group in the local area is most affected?",
+      "Which recommendation would the authority find easiest to act on?"
     ]
   },
   {
@@ -10000,9 +10000,9 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
-      "Which paragraph could be tightened without losing argument?",
-      "What evidence would strengthen your position?"
+      "Which argument in the book, film or exhibition is strongest?",
+      "How does its presentation affect the argument?",
+      "Who would benefit most from engaging with it?"
     ]
   },
   {
@@ -10024,9 +10024,9 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
-      "What evidence would strengthen your position?",
-      "Where have you relied on assertion rather than reasoning?"
+      "Which group of workers needs public attention first, and why?",
+      "Which objection from business is strongest, and how do you answer it?",
+      "What specific policy would you ask the newspaper's readers to support?"
     ]
   },
   {
@@ -10048,9 +10048,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
-      "Where have you relied on assertion rather than reasoning?",
-      "How does your conclusion follow from the body?"
+      "Which public benefit of higher education is strongest?",
+      "Which perspective on higher education does your essay treat most fairly?",
+      "What would a critic from vocational training say?"
     ]
   },
   {
@@ -10072,9 +10072,9 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
-      "How does your conclusion follow from the body?",
-      "Which assumption underpins your argument?"
+      "Which public health problem should the organisation address first?",
+      "Which practical step would be easiest to start?",
+      "How would the organisation know the proposal had worked?"
     ]
   },
   {
@@ -10096,9 +10096,9 @@
       "You made clear recommendations."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
-      "Which assumption underpins your argument?",
-      "What would a reader from a different background notice?"
+      "Which impact of advertising is easiest to evidence?",
+      "Which group is most affected by advertising in the local area?",
+      "Which recommendation would balance local business and residents' concerns?"
     ]
   },
   {
@@ -10120,9 +10120,9 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
-      "What would a reader from a different background notice?",
-      "Which distinction would make your argument more precise?"
+      "Which claim about mass media is most convincing?",
+      "How does the work's form shape its argument?",
+      "What would a reader who distrusts the media ask first?"
     ]
   },
   {
@@ -10144,9 +10144,9 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
-      "Which distinction would make your argument more precise?",
-      "Which sentence carries your central claim?"
+      "Which part of cultural heritage needs public attention most, and why?",
+      "Which objection from a taxpayer is strongest, and how do you answer it?",
+      "What specific action would you ask readers to take?"
     ]
   },
   {
@@ -10168,9 +10168,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
-      "Which sentence carries your central claim?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "Which public benefit of volunteering is strongest?",
+      "Which perspective on volunteering does your essay treat most fairly?",
+      "What would a critic who prefers paid work say?"
     ]
   },
   {
@@ -10192,9 +10192,9 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "Which link between evidence and conclusion is weakest?"
+      "Which group would benefit most from the proposal?",
+      "Which practical step would make lifelong learning easier to start?",
+      "Which barrier would the organisation need to address first?"
     ]
   },
   {
@@ -10216,9 +10216,9 @@
       "You made clear recommendations."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
-      "How did you control register and tone?",
-      "What evidence would strengthen your position?"
+      "Which privacy impact is best supported by evidence?",
+      "Which group is most exposed to the impact?",
+      "Which recommendation would be proportionate and enforceable?"
     ]
   },
   {
@@ -10240,9 +10240,9 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
-      "Which paragraph could be tightened without losing argument?",
-      "Where have you relied on assertion rather than reasoning?"
+      "Which argument about consumer culture is strongest?",
+      "How does the work's presentation make that argument persuasive or weak?",
+      "What would a reader from a different income background notice?"
     ]
   },
   {
@@ -10264,9 +10264,9 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
-      "What evidence would strengthen your position?",
-      "How does your conclusion follow from the body?"
+      "Which aspect of immigration needs public attention most, and why?",
+      "Which objection is strongest, and how do you answer it?",
+      "What specific change would you ask readers to support?"
     ]
   },
   {
@@ -10288,9 +10288,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
-      "Where have you relied on assertion rather than reasoning?",
-      "Which assumption underpins your argument?"
+      "Which public benefit of renewable energy is strongest?",
+      "Which perspective on renewable energy does your essay treat most fairly?",
+      "What would a critic worried about cost say?"
     ]
   },
   {
@@ -10312,9 +10312,9 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
-      "How does your conclusion follow from the body?",
-      "What would a reader from a different background notice?"
+      "Which transport problem should the organisation address first?",
+      "Which practical step would improve access soonest?",
+      "How would the organisation measure success?"
     ]
   },
   {
@@ -10336,9 +10336,9 @@
       "You made clear recommendations."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
-      "Which assumption underpins your argument?",
-      "Which distinction would make your argument more precise?"
+      "Which impact of online education is best supported by evidence?",
+      "Which group of learners is most affected?",
+      "Which recommendation would improve quality rather than just access?"
     ]
   },
   {
@@ -10360,9 +10360,9 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
-      "What would a reader from a different background notice?",
-      "Which sentence carries your central claim?"
+      "Which argument about standardised testing is strongest?",
+      "How does the work's presentation affect your judgement?",
+      "What would a teacher who relies on tests say?"
     ]
   },
   {
@@ -10384,9 +10384,9 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
-      "Which distinction would make your argument more precise?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "Which form of surveillance needs public attention first, and why?",
+      "Which objection from employers is strongest, and how do you answer it?",
+      "What legal safeguard would you ask readers to support?"
     ]
   },
   {
@@ -10408,9 +10408,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
-      "Which sentence carries your central claim?",
-      "Which link between evidence and conclusion is weakest?"
+      "Which public cost of fast fashion is strongest?",
+      "Which perspective on fast fashion does your essay treat most fairly?",
+      "What would a critic worried about jobs say?"
     ]
   },
   {
@@ -10432,9 +10432,9 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "What would a sceptical reader challenge first?"
+      "Which stage of food waste should the organisation target first?",
+      "Which practical step would reduce waste soonest?",
+      "Which partner would the organisation need to involve?"
     ]
   },
   {
@@ -10456,9 +10456,9 @@
       "You made clear recommendations."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
-      "Which link between evidence and conclusion is weakest?",
-      "How did you control register and tone?"
+      "Which impact of social housing is best supported by evidence?",
+      "Which group is most affected by the current shortage?",
+      "Which recommendation would be fairest and most feasible?"
     ]
   },
   {
@@ -10480,9 +10480,9 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
-      "What would a sceptical reader challenge first?",
-      "Which paragraph could be tightened without losing argument?"
+      "Which argument about youth unemployment is strongest?",
+      "How does the work's style influence how you judge its argument?",
+      "What would a young person affected by unemployment say?"
     ]
   },
   {
@@ -10504,9 +10504,9 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
-      "What evidence would strengthen your position?",
-      "Which assumption underpins your argument?"
+      "Which aspect of ageing populations needs public attention first, and why?",
+      "Which objection from taxpayers is strongest, and how do you answer it?",
+      "What specific policy would you ask readers to support?"
     ]
   },
   {
@@ -10528,9 +10528,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
-      "Where have you relied on assertion rather than reasoning?",
-      "What would a reader from a different background notice?"
+      "Which public benefit of climate policy is strongest?",
+      "Which perspective on climate policy does your essay treat most fairly?",
+      "What would a critic worried about short-term costs say?"
     ]
   },
   {
@@ -10552,9 +10552,9 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
-      "How does your conclusion follow from the body?",
-      "Which distinction would make your argument more precise?"
+      "Which ethical question about gene editing should the organisation address first?",
+      "Which practical step would build public trust?",
+      "Which safeguard would the proposal need before any trial?"
     ]
   },
   {
@@ -10576,9 +10576,9 @@
       "You made clear recommendations."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
-      "Which assumption underpins your argument?",
-      "Which sentence carries your central claim?"
+      "Which impact of AI is best supported by evidence?",
+      "Which group is most exposed to that impact?",
+      "Which recommendation would make accountability clearer?"
     ]
   },
   {
@@ -10600,9 +10600,9 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
-      "What would a reader from a different background notice?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "Which argument about platform economies is strongest?",
+      "How does the work's form shape your view of platform economies?",
+      "What would a platform worker say about the work's conclusion?"
     ]
   },
   {
@@ -10624,9 +10624,9 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
-      "Which distinction would make your argument more precise?",
-      "Which link between evidence and conclusion is weakest?"
+      "Which public benefit of public broadcasting is strongest?",
+      "Which objection from a commercial broadcaster is strongest, and how do you answer it?",
+      "What funding model would you ask readers to support?"
     ]
   },
   {
@@ -10648,9 +10648,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
-      "Which sentence carries your central claim?",
-      "What would a sceptical reader challenge first?"
+      "Which public benefit of local journalism is strongest?",
+      "Which perspective on local journalism does your essay treat most fairly?",
+      "What would a reader who no longer buys a local paper say?"
     ]
   },
   {
@@ -10672,9 +10672,9 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "How did you control register and tone?"
+      "Which community would gain most from the sports proposal?",
+      "Which practical step would increase participation soonest?",
+      "How would the organisation balance elite and grassroots sport?"
     ]
   },
   {
@@ -10696,9 +10696,9 @@
       "You made clear recommendations."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
-      "Which link between evidence and conclusion is weakest?",
-      "Which paragraph could be tightened without losing argument?"
+      "Which impact of cultural funding is best supported by evidence?",
+      "Which group is most affected by the funding decision?",
+      "Which recommendation would protect both excellence and access?"
     ]
   },
   {
@@ -10720,9 +10720,9 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
-      "What would a sceptical reader challenge first?",
-      "What evidence would strengthen your position?"
+      "Which argument about freedom of expression is strongest?",
+      "How does the work's tone affect how persuasive it feels?",
+      "What would a reader who prioritises community safety say?"
     ]
   },
   {
@@ -10744,9 +10744,9 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
-      "How did you control register and tone?",
-      "Where have you relied on assertion rather than reasoning?"
+      "Which harm from the press needs public attention first, and why?",
+      "Which objection from journalists is strongest, and how do you answer it?",
+      "What safeguard would you ask readers to support?"
     ]
   },
   {
@@ -10768,9 +10768,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
-      "Which paragraph could be tightened without losing argument?",
-      "How does your conclusion follow from the body?"
+      "Which public harm from data harvesting is strongest?",
+      "Which perspective on data harvesting does your essay treat most fairly?",
+      "What would a critic from the technology industry say?"
     ]
   },
   {
@@ -10792,9 +10792,9 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
-      "How does your conclusion follow from the body?",
-      "Which sentence carries your central claim?"
+      "Which problem in gig work should the organisation address first?",
+      "Which practical step would improve security soonest?",
+      "Which group of gig workers is most vulnerable?"
     ]
   },
   {
@@ -10816,9 +10816,9 @@
       "You made clear recommendations."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
-      "Which assumption underpins your argument?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "Which impact of universal basic income is best supported by evidence?",
+      "Which group would be most affected by the policy?",
+      "Which recommendation would make a trial fair and affordable?"
     ]
   },
   {
@@ -10840,9 +10840,9 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
-      "What would a reader from a different background notice?",
-      "Which link between evidence and conclusion is weakest?"
+      "Which argument about prison reform is strongest?",
+      "How does the work's structure affect your judgement of prison reform?",
+      "What would a prison officer say about the work's conclusion?"
     ]
   },
   {
@@ -10864,9 +10864,9 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
-      "Which distinction would make your argument more precise?",
-      "What would a sceptical reader challenge first?"
+      "Which gap in civic education needs public attention first, and why?",
+      "Which objection from schools is strongest, and how do you answer it?",
+      "What civic education reform would you ask readers to back?"
     ]
   },
   {
@@ -10888,9 +10888,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
-      "Which sentence carries your central claim?",
-      "How did you control register and tone?"
+      "Which public benefit of heritage tourism is strongest?",
+      "Which perspective on heritage tourism does your essay treat most fairly?",
+      "What would a local resident worried about overcrowding say?"
     ]
   },
   {
@@ -10912,9 +10912,9 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "Which paragraph could be tightened without losing argument?"
+      "Which cause of antibiotic resistance should the organisation address first?",
+      "Which practical step would reduce misuse soonest?",
+      "Which group would need to support the proposal for it to work?"
     ]
   },
   {
@@ -10981,7 +10981,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
+      "What evidence or example would strengthen it?",
       "Which link between evidence and conclusion is weakest?",
       "What evidence would strengthen your position?"
     ]
@@ -11004,7 +11004,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
+      "How does your conclusion answer the question?",
       "What would a sceptical reader challenge first?",
       "Where have you relied on assertion rather than reasoning?"
     ]
@@ -11027,7 +11027,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
+      "What is the strongest objection to your main point?",
       "How did you control register and tone?",
       "How does your conclusion follow from the body?"
     ]
@@ -11050,7 +11050,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
+      "What is the strongest objection to your main point?",
       "Which paragraph could be tightened without losing argument?",
       "Which assumption underpins your argument?"
     ]
@@ -11073,7 +11073,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
+      "How does your conclusion answer the question?",
       "What evidence would strengthen your position?",
       "What would a reader from a different background notice?"
     ]
@@ -11096,7 +11096,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
+      "Which concession would make your case stronger?",
       "Where have you relied on assertion rather than reasoning?",
       "Which distinction would make your argument more precise?"
     ]
@@ -11303,7 +11303,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
+      "Which concession would make your case stronger?",
       "What evidence would strengthen your position?",
       "Which distinction would make your argument more precise?"
     ]
@@ -11326,7 +11326,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
+      "Which assumption holds your argument together?",
       "Where have you relied on assertion rather than reasoning?",
       "Which sentence carries your central claim?"
     ]
@@ -11395,7 +11395,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
+      "What evidence would a sceptical reader demand?",
       "Which link between evidence and conclusion is weakest?",
       "Which assumption underpins your argument?"
     ]
@@ -11418,7 +11418,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
+      "What is the strongest objection to your main point?",
       "What would a sceptical reader challenge first?",
       "What would a reader from a different background notice?"
     ]
@@ -11441,7 +11441,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
+      "What have you left unexplored?",
       "How did you control register and tone?",
       "Which distinction would make your argument more precise?"
     ]
@@ -11464,7 +11464,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
+      "What evidence would a sceptical reader demand?",
       "Which paragraph could be tightened without losing argument?",
       "Which sentence carries your central claim?"
     ]
@@ -11487,7 +11487,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
+      "What evidence would a sceptical reader demand?",
       "How does your conclusion follow from the body?",
       "How did you control register and tone?"
     ]
@@ -11510,7 +11510,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
+      "Which assumption holds your argument together?",
       "Which assumption underpins your argument?",
       "Which paragraph could be tightened without losing argument?"
     ]
@@ -11533,7 +11533,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
+      "What are the wider implications of your point?",
       "How does your conclusion follow from the body?",
       "What would a sceptical reader challenge first?"
     ]
@@ -11556,7 +11556,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
+      "How does your conclusion answer the question?",
       "Which assumption underpins your argument?",
       "How did you control register and tone?"
     ]
@@ -11579,7 +11579,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
+      "Which concession would make your case stronger?",
       "What would a reader from a different background notice?",
       "Which paragraph could be tightened without losing argument?"
     ]
@@ -11602,7 +11602,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
+      "How does your conclusion answer the question?",
       "Which distinction would make your argument more precise?",
       "What evidence would strengthen your position?"
     ]
@@ -11625,7 +11625,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
+      "What evidence would a sceptical reader demand?",
       "Which sentence carries your central claim?",
       "Where have you relied on assertion rather than reasoning?"
     ]
@@ -11648,7 +11648,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
+      "What are the wider implications of your point?",
       "Where do you acknowledge complexity or a counterargument?",
       "How does your conclusion follow from the body?"
     ]
@@ -11671,7 +11671,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
+      "What evidence would a sceptical reader demand?",
       "How did you control register and tone?",
       "Which sentence carries your central claim?"
     ]
@@ -11694,7 +11694,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
+      "What is the strongest objection to your main point?",
       "Which paragraph could be tightened without losing argument?",
       "Where do you acknowledge complexity or a counterargument?"
     ]
@@ -11717,7 +11717,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
+      "What are the wider implications of your point?",
       "What evidence would strengthen your position?",
       "Which link between evidence and conclusion is weakest?"
     ]
@@ -11740,7 +11740,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
+      "What have you left unexplored?",
       "Where have you relied on assertion rather than reasoning?",
       "What would a sceptical reader challenge first?"
     ]
@@ -11763,7 +11763,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
+      "What evidence or example would strengthen it?",
       "What would a reader from a different background notice?",
       "Where have you relied on assertion rather than reasoning?"
     ]
@@ -11786,7 +11786,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
+      "Which concession would make your case stronger?",
       "Which distinction would make your argument more precise?",
       "How does your conclusion follow from the body?"
     ]
@@ -11809,7 +11809,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
+      "How would you adapt this for a different audience?",
       "What would a reader from a different background notice?",
       "What evidence would strengthen your position?"
     ]
@@ -11832,7 +11832,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
+      "How would you adapt this for a different audience?",
       "Which distinction would make your argument more precise?",
       "Where have you relied on assertion rather than reasoning?"
     ]
@@ -11855,7 +11855,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
+      "What evidence or example would strengthen it?",
       "Which sentence carries your central claim?",
       "How does your conclusion follow from the body?"
     ]
@@ -11878,7 +11878,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
+      "How does your conclusion answer the question?",
       "Where do you acknowledge complexity or a counterargument?",
       "Which assumption underpins your argument?"
     ]
@@ -11901,7 +11901,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
+      "How would you adapt this for a different audience?",
       "Which link between evidence and conclusion is weakest?",
       "What would a reader from a different background notice?"
     ]
@@ -11924,7 +11924,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
+      "What are the wider implications of your point?",
       "What would a sceptical reader challenge first?",
       "Which distinction would make your argument more precise?"
     ]
@@ -11947,7 +11947,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
+      "What have you left unexplored?",
       "What evidence would strengthen your position?",
       "What would a sceptical reader challenge first?"
     ]
@@ -11970,7 +11970,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
+      "How does your conclusion answer the question?",
       "Where have you relied on assertion rather than reasoning?",
       "How did you control register and tone?"
     ]
@@ -11993,7 +11993,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
+      "How does your conclusion answer the question?",
       "How does your conclusion follow from the body?",
       "Which paragraph could be tightened without losing argument?"
     ]
@@ -12016,7 +12016,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
+      "How does your conclusion answer the question?",
       "Which assumption underpins your argument?",
       "What evidence would strengthen your position?"
     ]
@@ -12040,9 +12040,9 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
-      "What would a reader from a different background notice?",
-      "Which distinction would make your argument more precise?"
+      "Which example best shows moral luck creating a contradiction in values?",
+      "Which of the two perspectives explains blame more convincingly?",
+      "What would a reader who rejects moral luck say?"
     ]
   },
   {
@@ -12064,9 +12064,9 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
-      "Which distinction would make your argument more precise?",
-      "Which sentence carries your central claim?"
+      "Which reaction to algorithmic governance is most justified, and why?",
+      "Which example shows the gap between public fear and actual risk?",
+      "What would a measured conclusion need to concede?"
     ]
   },
   {
@@ -12088,9 +12088,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
-      "Which sentence carries your central claim?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "Which claim in the work is best supported by evidence?",
+      "How does the work's cultural position shape its argument?",
+      "What would a critic who sees attention as a private matter say?"
     ]
   },
   {
@@ -12112,9 +12112,9 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "Which link between evidence and conclusion is weakest?"
+      "Which risk to epistemic trust is most urgent, and why?",
+      "Which opportunity could rebuild trust without centralising authority?",
+      "What would make your trust-building recommendation credible to a policy institute?"
     ]
   },
   {
@@ -12136,9 +12136,9 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
-      "Which link between evidence and conclusion is weakest?",
-      "What would a sceptical reader challenge first?"
+      "Which part of the public body's approach is most inadequate, and why?",
+      "What principle should guide a fairer approach?",
+      "Which objection from artists or communities is strongest, and how do you answer it?"
     ]
   },
   {
@@ -12160,9 +12160,9 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
-      "What would a sceptical reader challenge first?",
-      "How did you control register and tone?"
+      "Which contradiction in contemporary values does restorative justice expose?",
+      "Which of the two perspectives on restorative justice is stronger, and why?",
+      "What would a victim who prefers punishment say?"
     ]
   },
   {
@@ -12184,9 +12184,9 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
-      "How did you control register and tone?",
-      "Which paragraph could be tightened without losing argument?"
+      "Which reaction to intergenerational fairness is most justified, and why?",
+      "Which example shows the conflict between present and future needs?",
+      "What would a measured conclusion need to concede to the present generation?"
     ]
   },
   {
@@ -12208,9 +12208,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
-      "Which paragraph could be tightened without losing argument?",
-      "What evidence would strengthen your position?"
+      "Which part of the right to be forgotten does the work defend most convincingly?",
+      "How does the work's evidence connect privacy to public memory?",
+      "What would a critic who prioritises public memory say about the work?"
     ]
   },
   {
@@ -12232,9 +12232,9 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
-      "What evidence would strengthen your position?",
-      "Where have you relied on assertion rather than reasoning?"
+      "Which risk of universal basic services is most serious, and why?",
+      "Which opportunity would improve both security and efficiency?",
+      "What would make your recommendation affordable and fair?"
     ]
   },
   {
@@ -12256,9 +12256,9 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
-      "Where have you relied on assertion rather than reasoning?",
-      "How does your conclusion follow from the body?"
+      "Which part of the public body's approach to neurotechnology is most inadequate?",
+      "What principle should protect mental privacy?",
+      "Which objection from researchers or companies is strongest, and how do you answer it?"
     ]
   },
   {
@@ -12280,9 +12280,9 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
-      "How does your conclusion follow from the body?",
-      "Which assumption underpins your argument?"
+      "Which contradiction in contemporary values does synthetic media expose?",
+      "Which of the two perspectives on synthetic media is stronger, and why?",
+      "What would a reader who prioritises free expression say?"
     ]
   },
   {
@@ -12304,9 +12304,9 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
-      "Which assumption underpins your argument?",
-      "What would a reader from a different background notice?"
+      "Which reaction to climate reparations is most justified, and why?",
+      "Which example shows the difficulty of assigning responsibility?",
+      "What would a measured conclusion need to concede to critics?"
     ]
   },
   {
@@ -12328,9 +12328,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
-      "Which sentence carries your central claim?",
-      "Which link between evidence and conclusion is weakest?"
+      "Which claim about platform power does the work support best?",
+      "How does the work's evidence connect market dominance to cultural influence?",
+      "What would a critic who says platforms face strong competition say about the work?"
     ]
   },
   {
@@ -12352,9 +12352,9 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "What would a sceptical reader challenge first?"
+      "Which risk to civic virtue is most urgent, and why?",
+      "Which opportunity could strengthen civic virtue without coercion?",
+      "What would make your civic-virtue recommendation credible to a policy institute?"
     ]
   },
   {
@@ -12376,9 +12376,9 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
-      "Which link between evidence and conclusion is weakest?",
-      "How did you control register and tone?"
+      "Which part of the public body's approach to the meaning of work is most inadequate?",
+      "What principle should guide policy when paid work no longer provides meaning?",
+      "Which objection from employers is strongest when work loses its meaning, and how do you answer it?"
     ]
   },
   {
@@ -12400,9 +12400,9 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
-      "What would a sceptical reader challenge first?",
-      "Which paragraph could be tightened without losing argument?"
+      "Which contradiction in contemporary values does deliberative democracy expose?",
+      "Which of the two perspectives on deliberation is stronger, and why?",
+      "What would a reader who prefers voting say?"
     ]
   },
   {
@@ -12424,9 +12424,9 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
-      "How did you control register and tone?",
-      "What evidence would strengthen your position?"
+      "Which reaction to genetic privacy is most justified, and why?",
+      "Which example shows the gap between individual consent and family risk?",
+      "What would a measured conclusion need to concede to insurers or researchers?"
     ]
   },
   {
@@ -12448,9 +12448,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
-      "Which paragraph could be tightened without losing argument?",
-      "Where have you relied on assertion rather than reasoning?"
+      "Which ethical claim about autonomous weapons does the work support best?",
+      "How does the work's evidence connect automation to responsibility?",
+      "What would a critic who says autonomous weapons can reduce harm say about the work?"
     ]
   },
   {
@@ -12472,9 +12472,9 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
-      "What evidence would strengthen your position?",
-      "How does your conclusion follow from the body?"
+      "Which risk of ignoring care ethics is most serious, and why?",
+      "Which opportunity would make care work more visible and valued?",
+      "What would make your care-ethics recommendation credible to a policy institute?"
     ]
   },
   {
@@ -12496,9 +12496,9 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
-      "Where have you relied on assertion rather than reasoning?",
-      "Which assumption underpins your argument?"
+      "Which part of the public body's approach to public reason is most inadequate?",
+      "What principle should guide public argument when citizens disagree on basic values?",
+      "Which objection from religious or cultural communities is strongest, and how do you answer it?"
     ]
   },
   {
@@ -12520,9 +12520,9 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
-      "How does your conclusion follow from the body?",
-      "What would a reader from a different background notice?"
+      "Which contradiction in contemporary values does historical memory expose?",
+      "Which of the two perspectives on memory is stronger, and why?",
+      "What would a reader who says memory should be left to historians say?"
     ]
   },
   {
@@ -12544,9 +12544,9 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
-      "Which assumption underpins your argument?",
-      "Which distinction would make your argument more precise?"
+      "Which reaction to language extinction is most justified, and why?",
+      "Which example shows the tension between preservation and adaptation?",
+      "What would a measured conclusion need to concede to speakers who choose a dominant language?"
     ]
   },
   {
@@ -12568,9 +12568,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
-      "What would a reader from a different background notice?",
-      "Which sentence carries your central claim?"
+      "Which claim about aesthetic value does the work support best?",
+      "How does the work's evidence connect beauty to culture?",
+      "What would a critic who says beauty is entirely subjective say about the work?"
     ]
   },
   {
@@ -12592,9 +12592,9 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
-      "Which distinction would make your argument more precise?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "Which risk to institutional trust is most urgent, and why?",
+      "Which opportunity could rebuild trust without demanding deference?",
+      "What would make your trust-repair recommendation credible to a policy institute?"
     ]
   },
   {
@@ -12616,9 +12616,9 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
-      "Which link between evidence and conclusion is weakest?",
-      "Which paragraph could be tightened without losing argument?"
+      "Which part of the public body's approach to expertise is most inadequate?",
+      "What principle should guide the relationship between experts and citizens?",
+      "Which objection from experts is strongest, and how do you answer it?"
     ]
   },
   {
@@ -12640,9 +12640,9 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
-      "What would a sceptical reader challenge first?",
-      "What evidence would strengthen your position?"
+      "Which contradiction in contemporary values does campus free speech expose?",
+      "Which of the two perspectives on campus speech is stronger, and why?",
+      "What would a reader who prioritises a safe campus say?"
     ]
   },
   {
@@ -12664,9 +12664,9 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
-      "How did you control register and tone?",
-      "Where have you relied on assertion rather than reasoning?"
+      "Which reaction to the future of intimacy is most justified, and why?",
+      "Which example shows the tension between protection and privacy?",
+      "What would a measured conclusion need to concede to critics of regulation?"
     ]
   },
   {
@@ -12688,9 +12688,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
-      "Which paragraph could be tightened without losing argument?",
-      "How does your conclusion follow from the body?"
+      "Which claim about consumer sovereignty does the work support best?",
+      "How does the work's evidence connect choice to market power?",
+      "What would a critic who trusts markets to correct themselves say about the work?"
     ]
   },
   {
@@ -12712,9 +12712,9 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
-      "What evidence would strengthen your position?",
-      "Which assumption underpins your argument?"
+      "Which risk in the tragedy of the commons is most urgent, and why?",
+      "Which opportunity could improve collective governance?",
+      "What would make your commons-governance recommendation credible to a policy institute?"
     ]
   },
   {
@@ -12736,9 +12736,9 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
-      "Where have you relied on assertion rather than reasoning?",
-      "What would a reader from a different background notice?"
+      "Which part of the public body's approach to citizenship is most inadequate?",
+      "What principle should guide the recognition of multiple identities?",
+      "Which objection from those who prioritise national cohesion is strongest, and how do you answer it?"
     ]
   },
   {
@@ -12760,9 +12760,9 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
-      "How does your conclusion follow from the body?",
-      "Which distinction would make your argument more precise?"
+      "Which contradiction in contemporary values does nostalgia expose?",
+      "Which of the two perspectives on nostalgia is stronger, and why?",
+      "What would a reader who says nostalgia is mostly harmless say?"
     ]
   },
   {
@@ -12784,9 +12784,9 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
-      "Which assumption underpins your argument?",
-      "Which sentence carries your central claim?"
+      "Which reaction to the ethics of storytelling is most justified, and why?",
+      "Which example shows the tension between truth and engagement?",
+      "What would a measured conclusion need to concede to storytellers?"
     ]
   },
   {
@@ -12808,9 +12808,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
-      "What would a reader from a different background notice?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "Which claim about digital sovereignty does the work support best?",
+      "How does the work's evidence connect data control to state power?",
+      "What would a critic who favours open data borders say about the work?"
     ]
   },
   {
@@ -12832,9 +12832,9 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
-      "Which distinction would make your argument more precise?",
-      "Which link between evidence and conclusion is weakest?"
+      "Which risk of a narrow purpose of education is most serious, and why?",
+      "Which opportunity would balance work and citizenship?",
+      "What would make your education recommendation credible to a policy institute?"
     ]
   },
   {
@@ -12856,9 +12856,9 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
-      "Which sentence carries your central claim?",
-      "What would a sceptical reader challenge first?"
+      "Which part of the public body's approach to animal welfare is most inadequate?",
+      "What principle should guide policy when animal and human interests conflict?",
+      "Which objection from farmers or researchers is strongest, and how do you answer it?"
     ]
   },
   {
@@ -12880,9 +12880,9 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "How did you control register and tone?"
+      "Which contradiction in contemporary values does the distribution of attention expose?",
+      "Which of the two perspectives on attention is stronger, and why?",
+      "What would a reader who says attention is a private matter say?"
     ]
   },
   {
@@ -12904,9 +12904,9 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
-      "How did you control register and tone?",
-      "How does your conclusion follow from the body?"
+      "Which reaction to the future of friendship is most justified, and why?",
+      "Which example shows how digital contact has changed friendship?",
+      "What would a measured conclusion need to concede to those who see no crisis?"
     ]
   },
   {
@@ -12928,9 +12928,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
-      "Which paragraph could be tightened without losing argument?",
-      "Which assumption underpins your argument?"
+      "Which claim about scientific authority does the work support best?",
+      "How does the work's evidence connect expertise to public trust?",
+      "What would a critic who distrusts scientific institutions say about the work?"
     ]
   },
   {
@@ -12952,9 +12952,9 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
-      "What evidence would strengthen your position?",
-      "What would a reader from a different background notice?"
+      "Which risk in the ethics of prediction is most urgent, and why?",
+      "Which opportunity could make prediction more accountable?",
+      "What would make your prediction-oversight recommendation credible to a policy institute?"
     ]
   },
   {
@@ -12976,9 +12976,9 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
-      "Where have you relied on assertion rather than reasoning?",
-      "Which distinction would make your argument more precise?"
+      "Which part of the public body's approach to data ownership is most inadequate?",
+      "What principle should guide the allocation of data rights?",
+      "Which objection from technology companies is strongest, and how do you answer it?"
     ]
   },
   {
@@ -13000,9 +13000,9 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
-      "How does your conclusion follow from the body?",
-      "Which sentence carries your central claim?"
+      "Which contradiction in contemporary values does merit expose?",
+      "Which of the two perspectives on merit is stronger, and why?",
+      "What would a reader who says merit is mostly luck say?"
     ]
   },
   {
@@ -13024,9 +13024,9 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
-      "Which assumption underpins your argument?",
-      "Where do you acknowledge complexity or a counterargument?"
+      "Which reaction to the limits of empathy is most justified, and why?",
+      "Which example shows empathy failing or succeeding in public life?",
+      "What would a measured conclusion need to concede to critics of empathy?"
     ]
   },
   {
@@ -13048,9 +13048,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
-      "What would a reader from a different background notice?",
-      "Which link between evidence and conclusion is weakest?"
+      "Which claim about humour does the work support best?",
+      "How does the work's evidence connect comedy to harm?",
+      "What would a critic who says humour should have no limits say about the work?"
     ]
   },
   {
@@ -13072,9 +13072,9 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
-      "Which distinction would make your argument more precise?",
-      "What would a sceptical reader challenge first?"
+      "Which risk in the politics of memory is most urgent, and why?",
+      "Which opportunity could make public memory more inclusive?",
+      "What would make your memory-policy recommendation credible to a policy institute?"
     ]
   },
   {
@@ -13096,9 +13096,9 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
-      "Which sentence carries your central claim?",
-      "How did you control register and tone?"
+      "Which part of the public body's approach to progress is most inadequate?",
+      "What principle should guide a fairer idea of progress?",
+      "Which objection from economic growth advocates is strongest, and how do you answer it?"
     ]
   },
   {
@@ -13120,9 +13120,9 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
-      "Where do you acknowledge complexity or a counterargument?",
-      "Which paragraph could be tightened without losing argument?"
+      "Which contradiction in contemporary values does the common good expose?",
+      "Which of the two perspectives on the common good is stronger, and why?",
+      "What would a reader who prioritises individual liberty say?"
     ]
   },
   {
@@ -13143,7 +13143,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
+      "How would you adapt this for a different audience?",
       "What would a reader from a different background notice?",
       "What would a sceptical reader challenge first?"
     ]
@@ -13166,7 +13166,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
+      "What is the strongest objection to your main point?",
       "Which distinction would make your argument more precise?",
       "How did you control register and tone?"
     ]
@@ -13189,7 +13189,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
+      "Which concession would make your case stronger?",
       "Which sentence carries your central claim?",
       "Which paragraph could be tightened without losing argument?"
     ]
@@ -13212,7 +13212,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
+      "Which concession would make your case stronger?",
       "Where do you acknowledge complexity or a counterargument?",
       "What evidence would strengthen your position?"
     ]
@@ -13235,7 +13235,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
+      "How would you adapt this for a different audience?",
       "Which link between evidence and conclusion is weakest?",
       "Where have you relied on assertion rather than reasoning?"
     ]
@@ -13258,7 +13258,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
+      "Which assumption holds your argument together?",
       "What would a sceptical reader challenge first?",
       "How does your conclusion follow from the body?"
     ]
@@ -13281,7 +13281,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
+      "What have you left unexplored?",
       "Which link between evidence and conclusion is weakest?",
       "What evidence would strengthen your position?"
     ]
@@ -13304,7 +13304,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
+      "What evidence or example would strengthen it?",
       "What would a sceptical reader challenge first?",
       "Where have you relied on assertion rather than reasoning?"
     ]
@@ -13327,7 +13327,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
+      "What evidence or example would strengthen it?",
       "What evidence would strengthen your position?",
       "Which distinction would make your argument more precise?"
     ]
@@ -13350,7 +13350,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
+      "Which concession would make your case stronger?",
       "Where have you relied on assertion rather than reasoning?",
       "Which sentence carries your central claim?"
     ]
@@ -13373,7 +13373,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
+      "Which concession would make your case stronger?",
       "How does your conclusion follow from the body?",
       "Where do you acknowledge complexity or a counterargument?"
     ]
@@ -13396,7 +13396,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
+      "What evidence or example would strengthen it?",
       "Which assumption underpins your argument?",
       "Which link between evidence and conclusion is weakest?"
     ]
@@ -13419,7 +13419,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
+      "What have you left unexplored?",
       "Which link between evidence and conclusion is weakest?",
       "Which assumption underpins your argument?"
     ]
@@ -13442,7 +13442,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
+      "What evidence would a sceptical reader demand?",
       "What would a sceptical reader challenge first?",
       "What would a reader from a different background notice?"
     ]
@@ -13465,7 +13465,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
+      "Which concession would make your case stronger?",
       "How did you control register and tone?",
       "Which distinction would make your argument more precise?"
     ]
@@ -13488,7 +13488,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
+      "How would you adapt this for a different audience?",
       "Which paragraph could be tightened without losing argument?",
       "Which sentence carries your central claim?"
     ]
@@ -13511,7 +13511,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
+      "What evidence or example would strengthen it?",
       "What evidence would strengthen your position?",
       "Where do you acknowledge complexity or a counterargument?"
     ]
@@ -13534,7 +13534,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
+      "How does your conclusion answer the question?",
       "Where have you relied on assertion rather than reasoning?",
       "Which link between evidence and conclusion is weakest?"
     ]
@@ -13557,7 +13557,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
+      "Which concession would make your case stronger?",
       "How did you control register and tone?",
       "Which assumption underpins your argument?"
     ]
@@ -13580,7 +13580,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
+      "What are the wider implications of your point?",
       "Which paragraph could be tightened without losing argument?",
       "What would a reader from a different background notice?"
     ]
@@ -13603,7 +13603,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
+      "Which assumption holds your argument together?",
       "What would a reader from a different background notice?",
       "Which paragraph could be tightened without losing argument?"
     ]
@@ -13626,7 +13626,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
+      "What have you left unexplored?",
       "Which distinction would make your argument more precise?",
       "What evidence would strengthen your position?"
     ]
@@ -13649,7 +13649,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
+      "What are the wider implications of your point?",
       "Which sentence carries your central claim?",
       "Where have you relied on assertion rather than reasoning?"
     ]
@@ -13672,7 +13672,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
+      "How would you adapt this for a different audience?",
       "Where do you acknowledge complexity or a counterargument?",
       "How does your conclusion follow from the body?"
     ]
@@ -13695,7 +13695,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
+      "How would you adapt this for a different audience?",
       "How did you control register and tone?",
       "Which sentence carries your central claim?"
     ]
@@ -13718,7 +13718,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
+      "Which assumption holds your argument together?",
       "Which paragraph could be tightened without losing argument?",
       "Where do you acknowledge complexity or a counterargument?"
     ]
@@ -13741,7 +13741,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
+      "How would you adapt this for a different audience?",
       "What evidence would strengthen your position?",
       "Which link between evidence and conclusion is weakest?"
     ]
@@ -13764,7 +13764,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
+      "Which concession would make your case stronger?",
       "Where have you relied on assertion rather than reasoning?",
       "What would a sceptical reader challenge first?"
     ]
@@ -13787,7 +13787,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
+      "How does your conclusion answer the question?",
       "How does your conclusion follow from the body?",
       "How did you control register and tone?"
     ]
@@ -13810,7 +13810,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
+      "What are the wider implications of your point?",
       "Which assumption underpins your argument?",
       "Which paragraph could be tightened without losing argument?"
     ]
@@ -13833,7 +13833,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
+      "What is the strongest objection to your main point?",
       "How does your conclusion follow from the body?",
       "What would a sceptical reader challenge first?"
     ]
@@ -13856,7 +13856,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
+      "What have you left unexplored?",
       "Which assumption underpins your argument?",
       "How did you control register and tone?"
     ]
@@ -13879,7 +13879,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How did you control register and tone?",
+      "What is the strongest objection to your main point?",
       "Which sentence carries your central claim?",
       "How does your conclusion follow from the body?"
     ]
@@ -13902,7 +13902,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
+      "What have you left unexplored?",
       "Where do you acknowledge complexity or a counterargument?",
       "Which assumption underpins your argument?"
     ]
@@ -13925,7 +13925,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
+      "How does your conclusion answer the question?",
       "Which link between evidence and conclusion is weakest?",
       "What would a reader from a different background notice?"
     ]
@@ -13948,7 +13948,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
+      "What evidence or example would strengthen it?",
       "What would a sceptical reader challenge first?",
       "Which distinction would make your argument more precise?"
     ]
@@ -13971,7 +13971,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which assumption underpins your argument?",
+      "Which concession would make your case stronger?",
       "What evidence would strengthen your position?",
       "What would a sceptical reader challenge first?"
     ]
@@ -13994,7 +13994,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What would a reader from a different background notice?",
+      "What have you left unexplored?",
       "Where have you relied on assertion rather than reasoning?",
       "How did you control register and tone?"
     ]
@@ -14017,7 +14017,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which distinction would make your argument more precise?",
+      "What evidence or example would strengthen it?",
       "How does your conclusion follow from the body?",
       "Which paragraph could be tightened without losing argument?"
     ]
@@ -14040,7 +14040,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which sentence carries your central claim?",
+      "Which assumption holds your argument together?",
       "Which assumption underpins your argument?",
       "What evidence would strengthen your position?"
     ]
@@ -14063,7 +14063,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Where do you acknowledge complexity or a counterargument?",
+      "Which concession would make your case stronger?",
       "What would a reader from a different background notice?",
       "Where have you relied on assertion rather than reasoning?"
     ]
@@ -14086,7 +14086,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
+      "What evidence or example would strengthen it?",
       "Which distinction would make your argument more precise?",
       "How does your conclusion follow from the body?"
     ]
@@ -14109,7 +14109,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which link between evidence and conclusion is weakest?",
+      "What are the wider implications of your point?",
       "What would a reader from a different background notice?",
       "What evidence would strengthen your position?"
     ]
@@ -14132,7 +14132,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What would a sceptical reader challenge first?",
+      "Which assumption holds your argument together?",
       "Which distinction would make your argument more precise?",
       "Where have you relied on assertion rather than reasoning?"
     ]
@@ -14155,7 +14155,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which paragraph could be tightened without losing argument?",
+      "What have you left unexplored?",
       "Which link between evidence and conclusion is weakest?",
       "Which distinction would make your argument more precise?"
     ]
@@ -14178,7 +14178,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What evidence would strengthen your position?",
+      "How does your conclusion answer the question?",
       "What would a sceptical reader challenge first?",
       "Which sentence carries your central claim?"
     ]
@@ -14201,7 +14201,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Where have you relied on assertion rather than reasoning?",
+      "How does your conclusion answer the question?",
       "How did you control register and tone?",
       "Where do you acknowledge complexity or a counterargument?"
     ]
@@ -14224,7 +14224,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How does your conclusion follow from the body?",
+      "How does your conclusion answer the question?",
       "Which paragraph could be tightened without losing argument?",
       "Which link between evidence and conclusion is weakest?"
     ]
