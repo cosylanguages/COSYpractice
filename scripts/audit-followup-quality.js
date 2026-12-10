@@ -9,13 +9,26 @@
  *
  *   node scripts/audit-followup-quality.js
  *   node scripts/audit-followup-quality.js --strict
+ *   node scripts/audit-followup-quality.js --strict --lang=en
  */
 'use strict';
 const fs = require('fs');
 const path = require('path');
 
 const root = path.resolve(__dirname, '..', 'data', 'daily');
-const languages = ['en', 'fr', 'it', 'ru', 'el', 'de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br'];
+const allLanguages = ['en', 'fr', 'it', 'ru', 'el', 'de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br'];
+const langIndex = process.argv.findIndex((arg) => arg === '--lang' || arg.startsWith('--lang='));
+const requested = langIndex === -1
+  ? null
+  : (process.argv[langIndex].includes('=')
+    ? process.argv[langIndex].split('=')[1]
+    : process.argv[langIndex + 1]);
+const languages = requested ? requested.split(',').filter(Boolean) : allLanguages;
+const unknown = languages.filter((lang) => !allLanguages.includes(lang));
+if (unknown.length) {
+  console.error(`Unknown language code(s): ${unknown.join(', ')}`);
+  process.exit(2);
+}
 const strict = process.argv.includes('--strict');
 const norm = (text) => String(text).trim().replace(/\s+/g, ' ').toLowerCase();
 
