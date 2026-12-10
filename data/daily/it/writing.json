@@ -174,7 +174,7 @@
     "follow_ups": [
       "Cosa ti ha colpito di più?",
       "Lo consiglieresti?",
-      "Hai dato abbastanza dettagli o prove?"
+      "La recensione cita abbastanza dettagli del libro o del film?"
     ]
   },
   {
@@ -198,7 +198,7 @@
     "follow_ups": [
       "Quale abitudine vuoi mantenere?",
       "Quanto tempo ci dedichi?",
-      "L'idea principale è chiara già nel primo paragrafo?"
+      "Il paragrafo chiarisce subito l’importanza dell’hobby?"
     ]
   },
   {
@@ -553,7 +553,7 @@
     "follow_ups": [
       "Quali esempi dai?",
       "Quale rete usi di più?",
-      "Hai dato abbastanza dettagli o prove?"
+      "La lettera racconta abbastanza dettagli sui due cambiamenti?"
     ]
   },
   {
@@ -577,7 +577,7 @@
     "follow_ups": [
       "Quali date ti vanno bene?",
       "Qual è il tuo livello attuale?",
-      "L'idea principale è chiara già nel primo paragrafo?"
+      "Il saggio chiarisce subito la tua opinione sui social?"
     ]
   },
   {
@@ -601,7 +601,7 @@
     "follow_ups": [
       "Quale posto proponi?",
       "Chi deve decidere?",
-      "Cosa ti chiederebbe un lettore?"
+      "Cosa chiederebbe un lettore del progetto per l’orto?"
     ]
   },
   {
@@ -625,7 +625,7 @@
     "follow_ups": [
       "Quali rischi vedi?",
       "Quale equilibrio proponi?",
-      "Hai dato abbastanza dettagli o prove?"
+      "L’articolo offre abbastanza esempi sul lavoro da remoto?"
     ]
   },
   {
@@ -5230,9 +5230,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai dato un esempio per ogni argomento?",
-      "Quali connettivi hai usato?"
+      "Qual è il primo punto di vista che presenti parlando della vita professionale?",
+      "Qual è il secondo punto di vista parlando della vita professionale?",
+      "Quale opinione personale dai alla fine parlando della vita professionale?"
     ]
   },
   {
@@ -5254,9 +5254,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai dato un esempio per ogni argomento?",
-      "Hai risposto a un'obiezione?"
+      "Quale aspetto del tuo punto di vista spieghi all’amico parlando degli studi universitari?",
+      "Quale prima domanda fai all’amico parlando degli studi universitari?",
+      "Quale seconda domanda aggiungi parlando degli studi universitari?"
     ]
   },
   {
@@ -5278,9 +5278,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai dato un esempio per ogni argomento?",
-      "Quale paragrafo potresti accorciare?"
+      "Quale problema descrivi per primo parlando della salute quotidiana?",
+      "Quale soluzione proponi parlando della salute quotidiana?",
+      "Quale esempio concreto aggiungi parlando della salute quotidiana?"
     ]
   },
   {
@@ -5302,9 +5302,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai dato un esempio per ogni argomento?",
-      "Il tono è adatto al destinatario?"
+      "Quale messaggio valuti parlando dell’alimentazione?",
+      "Come valuti la presentazione parlando dell’alimentazione?",
+      "A chi consiglieresti un libro, un film o una trasmissione su questo tema: l’alimentazione?"
     ]
   },
   {
@@ -5326,9 +5326,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai dato un esempio per ogni argomento?",
-      "Quale prova rafforzerebbe la tua opinione?"
+      "Qual è il primo punto di vista che presenti parlando dello sport e la salute?",
+      "Qual è il secondo punto di vista parlando dello sport e la salute?",
+      "Quale opinione personale dai alla fine parlando dello sport e la salute?"
     ]
   },
   {
@@ -5350,9 +5350,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai dato un esempio per ogni argomento?",
-      "Hai separato chiaramente le idee?"
+      "Quale aspetto del tuo punto di vista spieghi all’amico parlando dei viaggi?",
+      "Quale prima domanda fai all’amico parlando dei viaggi?",
+      "Quale seconda domanda sui viaggi aggiungi all’amico?"
     ]
   },
   {
@@ -5374,9 +5374,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai dato un esempio per ogni argomento?",
-      "Che cosa ti chiederebbe un lettore?"
+      "Quale problema descrivi per primo parlando del turismo?",
+      "Quale soluzione proponi parlando del turismo?",
+      "Quale esempio concreto aggiungi parlando del turismo?"
     ]
   },
   {
@@ -5398,9 +5398,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai dato un esempio per ogni argomento?",
-      "Che cosa cambieresti nella conclusione?"
+      "Quale messaggio valuti parlando dell’ambiente?",
+      "Come valuti la presentazione parlando dell’ambiente?",
+      "A chi consiglieresti un libro, un film o una trasmissione su questo tema: l’ambiente?"
     ]
   },
   {
@@ -5422,9 +5422,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quali connettivi hai usato?",
-      "Hai risposto a un'obiezione?"
+      "Qual è il primo punto di vista che presenti parlando della raccolta differenziata?",
+      "Qual è il secondo punto di vista parlando della raccolta differenziata?",
+      "Quale opinione personale dai alla fine parlando della raccolta differenziata?"
     ]
   },
   {
@@ -5446,9 +5446,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quali connettivi hai usato?",
-      "Quale paragrafo potresti accorciare?"
+      "Quale aspetto del tuo punto di vista spieghi all’amico parlando dei trasporti?",
+      "Quale prima domanda fai all’amico parlando dei trasporti?",
+      "Quale seconda domanda aggiungi parlando dei trasporti?"
     ]
   },
   {
@@ -5470,9 +5470,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quali connettivi hai usato?",
-      "Il tono è adatto al destinatario?"
+      "Quale problema descrivi per primo parlando della tecnologia?",
+      "Quale soluzione proponi parlando della tecnologia?",
+      "Quale esempio concreto aggiungi parlando della tecnologia?"
     ]
   },
   {
@@ -5494,9 +5494,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quali connettivi hai usato?",
-      "Quale prova rafforzerebbe la tua opinione?"
+      "Quale messaggio valuti parlando dei social network?",
+      "Come valuti la presentazione parlando dei social network?",
+      "A chi consiglieresti un libro, un film o una trasmissione su questo tema: i social network?"
     ]
   },
   {
@@ -5518,9 +5518,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quali connettivi hai usato?",
-      "Hai separato chiaramente le idee?"
+      "Qual è il primo punto di vista che presenti parlando della vita online?",
+      "Qual è il secondo punto di vista parlando della vita online?",
+      "Quale opinione personale dai alla fine parlando della vita online?"
     ]
   },
   {
@@ -5542,9 +5542,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quali connettivi hai usato?",
-      "Che cosa ti chiederebbe un lettore?"
+      "Quale aspetto del tuo punto di vista spieghi all’amico parlando dei media?",
+      "Quale prima domanda fai all’amico parlando dei media?",
+      "Quale seconda domanda aggiungi parlando dei media?"
     ]
   },
   {
@@ -5566,9 +5566,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quali connettivi hai usato?",
-      "Che cosa cambieresti nella conclusione?"
+      "Quale problema descrivi per primo parlando della cultura?",
+      "Quale soluzione proponi parlando della cultura?",
+      "Quale esempio concreto aggiungi parlando della cultura?"
     ]
   },
   {
@@ -5590,9 +5590,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai risposto a un'obiezione?",
-      "Quale paragrafo potresti accorciare?"
+      "Quale messaggio valuti parlando della musica?",
+      "Come valuti la presentazione parlando della musica?",
+      "A chi consiglieresti un libro, un film o una trasmissione su questo tema: la musica?"
     ]
   },
   {
@@ -5614,9 +5614,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai risposto a un'obiezione?",
-      "Il tono è adatto al destinatario?"
+      "Qual è il primo punto di vista che presenti parlando del cinema?",
+      "Qual è il secondo punto di vista parlando del cinema?",
+      "Quale opinione personale dai alla fine parlando del cinema?"
     ]
   },
   {
@@ -5638,9 +5638,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai risposto a un'obiezione?",
-      "Quale prova rafforzerebbe la tua opinione?"
+      "Quale aspetto del tuo punto di vista spieghi all’amico parlando della lettura?",
+      "Quale prima domanda fai all’amico parlando della lettura?",
+      "Quale seconda domanda sulla lettura aggiungi all’amico?"
     ]
   },
   {
@@ -5662,9 +5662,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai risposto a un'obiezione?",
-      "Hai separato chiaramente le idee?"
+      "Quale problema descrivi per primo parlando delle attività del tempo libero?",
+      "Quale soluzione proponi parlando delle attività del tempo libero?",
+      "Quale esempio concreto aggiungi parlando delle attività del tempo libero?"
     ]
   },
   {
@@ -5686,9 +5686,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai risposto a un'obiezione?",
-      "Che cosa ti chiederebbe un lettore?"
+      "Quale messaggio valuti parlando del volontariato?",
+      "Come valuti la presentazione parlando del volontariato?",
+      "A chi consiglieresti un libro, un film o una trasmissione su questo tema: il volontariato?"
     ]
   },
   {
@@ -5710,9 +5710,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai risposto a un'obiezione?",
-      "Che cosa cambieresti nella conclusione?"
+      "Qual è il primo punto di vista che presenti parlando della vita associativa?",
+      "Qual è il secondo punto di vista parlando della vita associativa?",
+      "Quale opinione personale dai alla fine parlando della vita associativa?"
     ]
   },
   {
@@ -5734,9 +5734,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quale paragrafo potresti accorciare?",
-      "Il tono è adatto al destinatario?"
+      "Quale aspetto del tuo punto di vista spieghi all’amico parlando della famiglia?",
+      "Quale prima domanda fai all’amico parlando della famiglia?",
+      "Quale seconda domanda aggiungi parlando della famiglia?"
     ]
   },
   {
@@ -5758,9 +5758,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quale paragrafo potresti accorciare?",
-      "Quale prova rafforzerebbe la tua opinione?"
+      "Quale problema descrivi per primo parlando degli amici?",
+      "Quale soluzione proponi parlando degli amici?",
+      "Quale esempio concreto aggiungi parlando degli amici?"
     ]
   },
   {
@@ -5782,9 +5782,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quale paragrafo potresti accorciare?",
-      "Hai separato chiaramente le idee?"
+      "Quale messaggio valuti parlando della casa?",
+      "Come valuti la presentazione parlando della casa?",
+      "A chi consiglieresti un libro, un film o una trasmissione su questo tema: la casa?"
     ]
   },
   {
@@ -5806,9 +5806,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quale paragrafo potresti accorciare?",
-      "Che cosa ti chiederebbe un lettore?"
+      "Qual è il primo punto di vista che presenti parlando della città?",
+      "Qual è il secondo punto di vista parlando della città?",
+      "Quale opinione personale dai alla fine parlando della città?"
     ]
   },
   {
@@ -5830,9 +5830,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quale paragrafo potresti accorciare?",
-      "Che cosa cambieresti nella conclusione?"
+      "Quale aspetto del tuo punto di vista spieghi all’amico parlando della campagna?",
+      "Quale prima domanda fai all’amico parlando della campagna?",
+      "Quale seconda domanda aggiungi parlando della campagna?"
     ]
   },
   {
@@ -5854,9 +5854,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Il tono è adatto al destinatario?",
-      "Quale prova rafforzerebbe la tua opinione?"
+      "Quale problema descrivi per primo parlando dei soldi?",
+      "Quale soluzione proponi parlando dei soldi?",
+      "Quale esempio concreto aggiungi parlando dei soldi?"
     ]
   },
   {
@@ -5878,9 +5878,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Il tono è adatto al destinatario?",
-      "Hai separato chiaramente le idee?"
+      "Quale messaggio valuti parlando del lavoro?",
+      "Come valuti la presentazione parlando del lavoro?",
+      "A chi consiglieresti un libro, un film o una trasmissione su questo tema: il lavoro?"
     ]
   },
   {
@@ -5902,9 +5902,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Il tono è adatto al destinatario?",
-      "Che cosa ti chiederebbe un lettore?"
+      "Qual è il primo punto di vista che presenti parlando della disoccupazione?",
+      "Qual è il secondo punto di vista parlando della disoccupazione?",
+      "Quale opinione personale dai alla fine parlando della disoccupazione?"
     ]
   },
   {
@@ -5926,9 +5926,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Il tono è adatto al destinatario?",
-      "Che cosa cambieresti nella conclusione?"
+      "Quale aspetto del tuo punto di vista spieghi all’amico parlando della formazione?",
+      "Quale prima domanda fai all’amico parlando della formazione?",
+      "Quale seconda domanda aggiungi parlando della formazione?"
     ]
   },
   {
@@ -5950,9 +5950,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quale prova rafforzerebbe la tua opinione?",
-      "Hai separato chiaramente le idee?"
+      "Quale problema descrivi per primo parlando della scuola?",
+      "Quale soluzione proponi parlando della scuola?",
+      "Quale esempio concreto aggiungi parlando della scuola?"
     ]
   },
   {
@@ -5974,9 +5974,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quale prova rafforzerebbe la tua opinione?",
-      "Che cosa ti chiederebbe un lettore?"
+      "Quale messaggio valuti parlando delle lingue?",
+      "Come valuti la presentazione parlando delle lingue?",
+      "A chi consiglieresti un libro, un film o una trasmissione su questo tema: le lingue?"
     ]
   },
   {
@@ -5998,9 +5998,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Quale prova rafforzerebbe la tua opinione?",
-      "Che cosa cambieresti nella conclusione?"
+      "Qual è il primo punto di vista che presenti parlando dell’immigrazione?",
+      "Qual è il secondo punto di vista parlando dell’immigrazione?",
+      "Quale opinione personale dai alla fine parlando dell’immigrazione?"
     ]
   },
   {
@@ -6022,9 +6022,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai separato chiaramente le idee?",
-      "Che cosa ti chiederebbe un lettore?"
+      "Quale aspetto del tuo punto di vista spieghi all’amico parlando della diversità?",
+      "Quale prima domanda fai all’amico parlando della diversità?",
+      "Quale seconda domanda aggiungi parlando della diversità?"
     ]
   },
   {
@@ -6046,9 +6046,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Hai separato chiaramente le idee?",
-      "Che cosa cambieresti nella conclusione?"
+      "Quale problema descrivi per primo parlando delle tradizioni?",
+      "Quale soluzione proponi parlando delle tradizioni?",
+      "Quale esempio concreto aggiungi parlando delle tradizioni?"
     ]
   },
   {
@@ -6070,9 +6070,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "L'idea principale è chiara già nell'introduzione?",
-      "Che cosa ti chiederebbe un lettore?",
-      "Che cosa cambieresti nella conclusione?"
+      "Quale messaggio valuti parlando delle feste?",
+      "Come valuti la presentazione parlando delle feste?",
+      "A chi consiglieresti un libro, un film o una trasmissione su questo tema: le feste?"
     ]
   },
   {
@@ -6094,9 +6094,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Hai dato un esempio per ogni argomento?",
-      "Quali connettivi hai usato?",
-      "Hai risposto a un'obiezione?"
+      "Qual è il primo punto di vista che presenti parlando della gastronomia?",
+      "Qual è il secondo punto di vista parlando della gastronomia?",
+      "Quale opinione personale dai alla fine parlando della gastronomia?"
     ]
   },
   {
@@ -6118,9 +6118,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Hai dato un esempio per ogni argomento?",
-      "Quali connettivi hai usato?",
-      "Quale paragrafo potresti accorciare?"
+      "Quale aspetto del tuo punto di vista spieghi all’amico parlando del clima?",
+      "Quale prima domanda fai all’amico parlando del clima?",
+      "Quale seconda domanda aggiungi parlando del clima?"
     ]
   },
   {
@@ -6142,9 +6142,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Hai dato un esempio per ogni argomento?",
-      "Quali connettivi hai usato?",
-      "Il tono è adatto al destinatario?"
+      "Quale problema descrivi per primo parlando dell’energia?",
+      "Quale soluzione proponi parlando dell’energia?",
+      "Quale esempio concreto aggiungi parlando dell’energia?"
     ]
   },
   {
@@ -6166,9 +6166,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Hai dato un esempio per ogni argomento?",
-      "Quali connettivi hai usato?",
-      "Quale prova rafforzerebbe la tua opinione?"
+      "Quale messaggio valuti parlando dell’inquinamento?",
+      "Come valuti la presentazione parlando dell’inquinamento?",
+      "A chi consiglieresti un libro, un film o una trasmissione su questo tema: l’inquinamento?"
     ]
   },
   {
@@ -6190,9 +6190,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Hai dato un esempio per ogni argomento?",
-      "Quali connettivi hai usato?",
-      "Hai separato chiaramente le idee?"
+      "Qual è il primo punto di vista che presenti parlando della mobilità?",
+      "Qual è il secondo punto di vista parlando della mobilità?",
+      "Quale opinione personale dai alla fine parlando della mobilità?"
     ]
   },
   {
@@ -6214,9 +6214,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Hai dato un esempio per ogni argomento?",
-      "Quali connettivi hai usato?",
-      "Che cosa ti chiederebbe un lettore?"
+      "Quale aspetto del tuo punto di vista spieghi all’amico parlando del digitale?",
+      "Quale prima domanda fai all’amico parlando del digitale?",
+      "Quale seconda domanda aggiungi parlando del digitale?"
     ]
   },
   {
@@ -6238,9 +6238,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Hai dato un esempio per ogni argomento?",
-      "Quali connettivi hai usato?",
-      "Che cosa cambieresti nella conclusione?"
+      "Quale problema descrivi per primo parlando della pubblicità?",
+      "Quale soluzione proponi parlando della pubblicità?",
+      "Quale esempio concreto aggiungi parlando della pubblicità?"
     ]
   },
   {
@@ -6262,9 +6262,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Hai dato un esempio per ogni argomento?",
-      "Hai risposto a un'obiezione?",
-      "Quale paragrafo potresti accorciare?"
+      "Quale messaggio valuti parlando del consumo?",
+      "Come valuti la presentazione parlando del consumo?",
+      "A chi consiglieresti un libro, un film o una trasmissione su questo tema: il consumo?"
     ]
   },
   {
