@@ -352,9 +352,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie eine Fähigkeit, die Sie gelernt haben und die Ihren Alltag verändert hat in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie eine Fähigkeit, die Sie gelernt haben und die Ihren Alltag verändert hat in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie eine Fähigkeit, die Sie gelernt haben und die Ihren Alltag verändert hat in der Prüfung“: warum dieses Detail wichtig ist."
+      "Welche Fähigkeit war es?",
+      "Wie hast du sie gelernt?",
+      "Was änderte sie im Alltag?"
     ]
   },
   {
@@ -442,9 +442,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Vergleichen Sie, eine Sprache in der Schule und durch einen Auslandsaufenthalt zu lernen in der Prüfung“: welche zwei Seiten Sie vergleichen.",
-      "Im Blick auf „Vergleichen Sie, eine Sprache in der Schule und durch einen Auslandsaufenthalt zu lernen in der Prüfung“: welche Seite stärker ist.",
-      "Im Blick auf „Vergleichen Sie, eine Sprache in der Schule und durch einen Auslandsaufenthalt zu lernen in der Prüfung“: nach welchem Kriterium Sie urteilen."
+      "Was lernt die Schule besser?",
+      "Was lernt das Ausland besser?",
+      "Was würdest du kombinieren?"
     ]
   },
   {
@@ -4085,9 +4085,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema die Gesundheit in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema die Gesundheit in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema die Gesundheit in der Prüfung“: warum es wichtig ist."
+      "Welche Erfahrung prägt dich?",
+      "Welcher Grund ist persönlich?",
+      "Welcher Grund ist gesellschaftlich?"
     ]
   },
   {
@@ -4119,9 +4119,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema der Sport in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema der Sport in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema der Sport in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument für Sport?",
+      "Welches Argument gegen Leistungsdruck?",
+      "Was ist deine Meinung?"
     ]
   },
   {
@@ -4136,9 +4136,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema die Familie in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema die Familie in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema die Familie in der Prüfung“: warum es wichtig ist."
+      "Welche Familienerfahrung prägt dich?",
+      "Welcher Grund ist emotional?",
+      "Welcher Grund ist praktisch?"
     ]
   },
   {
@@ -4170,9 +4170,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema die Arbeit in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Arbeit in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema die Arbeit in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument für flexible Arbeit?",
+      "Welches Arbeitsargument dagegen?",
+      "Wie stehst du zur Arbeitszeit?"
     ]
   },
   {
@@ -4187,9 +4187,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema die Schule in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema die Schule in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema die Schule in der Prüfung“: warum es wichtig ist."
+      "Welche Schulerfahrung prägt dich?",
+      "Welcher Grund betrifft Lehrer?",
+      "Welcher Grund betrifft Schüler?"
     ]
   },
   {
@@ -4221,9 +4221,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema das Studium in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema das Studium in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema das Studium in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument für ein Studium?",
+      "Welches Studienargument dagegen?",
+      "Wie stehst du zum Studium?"
     ]
   },
   {
@@ -4238,9 +4238,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema das Geld in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema das Geld in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema das Geld in der Prüfung“: warum es wichtig ist."
+      "Welche Gelderfahrung prägt dich?",
+      "Welcher Grund betrifft Sparen?",
+      "Welcher Grund betrifft Ausgeben?"
     ]
   },
   {
@@ -4272,9 +4272,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema die Stadt in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Stadt in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema die Stadt in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument für Stadtleben?",
+      "Welches Stadtargument dagegen?",
+      "Wie stehst du zum Stadtleben?"
     ]
   },
   {
@@ -4289,9 +4289,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema das Dorf in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema das Dorf in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema das Dorf in der Prüfung“: warum es wichtig ist."
+      "Welche Dorferfahrung prägt dich?",
+      "Welcher Grund betrifft Nähe?",
+      "Welcher Grund betrifft Arbeit?"
     ]
   },
   {
@@ -4323,9 +4323,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema das Wetter in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema das Wetter in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema das Wetter in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument betrifft Gesundheit?",
+      "Welches Argument betrifft Stimmung?",
+      "Wie stehst du zum Wetter?"
     ]
   },
   {
@@ -4340,9 +4340,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema das Klima in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema das Klima in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema das Klima in der Prüfung“: warum es wichtig ist."
+      "Welche Klimaerfahrung prägt dich?",
+      "Welcher Klimagrund ist lokal?",
+      "Welcher Klimagrund ist global?"
     ]
   },
   {
@@ -4374,9 +4374,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema der Urlaub in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema der Urlaub in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema der Urlaub in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument für Urlaub?",
+      "Welches Urlaubsargument dagegen?",
+      "Wie stehst du zum Urlaub?"
     ]
   },
   {
@@ -4391,9 +4391,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema das Hotel in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema das Hotel in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema das Hotel in der Prüfung“: warum es wichtig ist."
+      "Welche Hotelerfahrung prägt dich?",
+      "Welcher Grund betrifft Service?",
+      "Welcher Grund betrifft Preis?"
     ]
   },
   {
@@ -4425,9 +4425,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema die Technik in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Technik in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema die Technik in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument für Technik?",
+      "Welches Argument gegen Abhängigkeit?",
+      "Wie stehst du zur Technik?"
     ]
   },
   {
@@ -4442,9 +4442,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema das Internet in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema das Internet in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema das Internet in der Prüfung“: warum es wichtig ist."
+      "Welche Interneterfahrung prägt dich?",
+      "Welcher Grund betrifft Zugang?",
+      "Welcher Grund betrifft Sicherheit?"
     ]
   },
   {
@@ -4476,9 +4476,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema das Handy in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema das Handy in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema das Handy in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument fürs Handy?",
+      "Welches Argument gegen Dauergebrauch?",
+      "Wie stehst du zum Handy?"
     ]
   },
   {
@@ -4493,9 +4493,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema die Musik in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema die Musik in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema die Musik in der Prüfung“: warum es wichtig ist."
+      "Welche Musikerfahrung prägt dich?",
+      "Welcher Grund betrifft Gefühl?",
+      "Welcher Grund betrifft Gemeinschaft?"
     ]
   },
   {
@@ -4527,9 +4527,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema das Fernsehen in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema das Fernsehen in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema das Fernsehen in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument für Fernsehen?",
+      "Welches Argument gegen Werbung?",
+      "Wie stehst du zum Fernsehen?"
     ]
   },
   {
@@ -4544,9 +4544,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema das Lesen in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema das Lesen in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema das Lesen in der Prüfung“: warum es wichtig ist."
+      "Welche Leseerfahrung prägt dich?",
+      "Welcher Grund betrifft Wissen?",
+      "Welcher Grund betrifft Ruhe?"
     ]
   },
   {
@@ -4578,9 +4578,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema die Feste in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Feste in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema die Feste in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument für Feste?",
+      "Welches Argument gegen Kosten?",
+      "Wie stehst du zu Festen?"
     ]
   },
   {
@@ -4595,9 +4595,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema das Essen in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema das Essen in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema das Essen in der Prüfung“: warum es wichtig ist."
+      "Welche Essenserfahrung prägt dich?",
+      "Welcher Grund betrifft Gesundheit?",
+      "Welcher Grund betrifft Kultur?"
     ]
   },
   {
@@ -4629,9 +4629,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema die Kleidung in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Kleidung in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema die Kleidung in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument für Kleidung?",
+      "Welches Argument gegen Marken?",
+      "Wie stehst du zur Kleidung?"
     ]
   },
   {
@@ -4646,9 +4646,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema das Einkaufen in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema das Einkaufen in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema das Einkaufen in der Prüfung“: warum es wichtig ist."
+      "Welche Einkaufserfahrung prägt dich?",
+      "Welcher Grund betrifft Ladenpreis?",
+      "Welcher Grund betrifft Umwelt?"
     ]
   },
   {
@@ -4680,9 +4680,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema die Bewegung in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Bewegung in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema die Bewegung in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument für Bewegung?",
+      "Welches Argument gegen Leistung?",
+      "Wie stehst du zur Bewegung?"
     ]
   },
   {
@@ -4697,9 +4697,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema der Schlaf in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema der Schlaf in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema der Schlaf in der Prüfung“: warum es wichtig ist."
+      "Welche Schlaf-Erfahrung prägt dich?",
+      "Welcher Schlafgrund betrifft Arbeit?",
+      "Welcher Schlafgrund betrifft Gesundheit?"
     ]
   },
   {
@@ -4731,9 +4731,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema die Freundschaft in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Freundschaft in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema die Freundschaft in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument für Freundschaft?",
+      "Welches Argument gegen Verpflichtung?",
+      "Wie stehst du zur Freundschaft?"
     ]
   },
   {
@@ -4748,9 +4748,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema die Nachbarschaft in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema die Nachbarschaft in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema die Nachbarschaft in der Prüfung“: warum es wichtig ist."
+      "Welche Nachbarschaftserfahrung prägt dich?",
+      "Welcher Grund betrifft Hilfe?",
+      "Welcher Nachbarschaftsgrund betrifft Ruhe?"
     ]
   },
   {
@@ -4782,9 +4782,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema die Politik in der Prüfung“: was das Hauptthema ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Politik in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Diskutieren Sie das Thema die Politik in der Prüfung“: welches Beispiel das zeigt."
+      "Welches Argument für Politik?",
+      "Welches Argument gegen Parteien?",
+      "Wie stehst du zur Politik?"
     ]
   },
   {
@@ -4799,9 +4799,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie das Thema die Bildung in der Prüfung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie das Thema die Bildung in der Prüfung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie das Thema die Bildung in der Prüfung“: warum es wichtig ist."
+      "Welche Bildungserfahrung prägt dich?",
+      "Welcher Grund betrifft Aufstieg?",
+      "Welcher Bildungsgrund betrifft Gemeinschaft?"
     ]
   },
   {
