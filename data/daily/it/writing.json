@@ -174,7 +174,7 @@
     "follow_ups": [
       "Cosa ti ha colpito di più?",
       "Lo consiglieresti?",
-      "La recensione cita abbastanza dettagli del libro o del film?"
+      "Quale dettaglio dell’opera convince di più?"
     ]
   },
   {
@@ -6400,9 +6400,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Qual è il primo passo della guida parlando dei viaggi?",
+      "Da quale consiglio inizierebbe il lettore?",
       "Qual è il secondo passo parlando dei viaggi?",
-      "Come concludi la guida parlando dei viaggi?"
+      "Quale avvertimento lasci alla fine?"
     ]
   },
   {
@@ -6425,7 +6425,7 @@
     "follow_ups": [
       "Quale argomento a favore riassumi parlando del turismo?",
       "Quale argomento contro riassumi parlando del turismo?",
-      "Come concludi il riassunto parlando del turismo?"
+      "Quale equilibrio vuoi lasciare al lettore?"
     ]
   },
   {
@@ -6471,7 +6471,7 @@
     "follow_ups": [
       "Quale opinione spieghi all’amico parlando della raccolta differenziata?",
       "Quale domanda gli fai parlando della raccolta differenziata?",
-      "Come chiudi il messaggio parlando della raccolta differenziata?"
+      "Con quale curiosità chiudi lo scambio?"
     ]
   },
   {
@@ -6515,7 +6515,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Chi discute nella scena parlando della tecnologia?",
+      "Chi sono i due personaggi?",
       "Quale posizione difende la prima persona parlando della tecnologia?",
       "Come finisce la discussione parlando della tecnologia?"
     ]
@@ -6539,7 +6539,7 @@
     ],
     "follow_ups": [
       "Che cosa hai capito di te parlando dei social network?",
-      "Quale episodio racconti nel diario parlando dei social network?",
+      "Quale momento ti ha fatto riflettere?",
       "Come ti senti adesso parlando dei social network?"
     ]
   },
@@ -6676,9 +6676,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Qual è il primo passo della guida parlando della lettura?",
+      "Quale primo passo rende la lettura più facile?",
       "Qual è il secondo passo parlando della lettura?",
-      "Come concludi la guida parlando della lettura?"
+      "Quale suggerimento finale aggiungi?"
     ]
   },
   {
@@ -6701,7 +6701,7 @@
     "follow_ups": [
       "Quale argomento a favore riassumi parlando delle attività del tempo libero?",
       "Quale argomento contro riassumi parlando delle attività del tempo libero?",
-      "Come concludi il riassunto parlando delle attività del tempo libero?"
+      "Quale conclusione vuoi lasciare al lettore?"
     ]
   },
   {
@@ -6747,7 +6747,7 @@
     "follow_ups": [
       "Quale opinione spieghi all’amico parlando della vita associativa?",
       "Quale domanda gli fai parlando della vita associativa?",
-      "Come chiudi il messaggio parlando della vita associativa?"
+      "Cosa chiedi al destinatario alla fine?"
     ]
   },
   {
@@ -6791,7 +6791,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Chi discute nella scena parlando degli amici?",
+      "Chi prende la parola per primo?",
       "Quale posizione difende la prima persona parlando degli amici?",
       "Come finisce la discussione parlando degli amici?"
     ]
@@ -6815,7 +6815,7 @@
     ],
     "follow_ups": [
       "Che cosa hai capito di te parlando della casa?",
-      "Quale episodio racconti nel diario parlando della casa?",
+      "Quale ricordo della casa racconti?",
       "Come ti senti adesso parlando della casa?"
     ]
   },
@@ -6952,9 +6952,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Qual è il primo passo della guida parlando della formazione?",
+      "Quale primo passo rende la formazione più facile?",
       "Qual è il secondo passo parlando della formazione?",
-      "Come concludi la guida parlando della formazione?"
+      "Quale consiglio finale aggiungi?"
     ]
   },
   {
@@ -6977,7 +6977,7 @@
     "follow_ups": [
       "Quale argomento a favore riassumi parlando della scuola?",
       "Quale argomento contro riassumi parlando della scuola?",
-      "Come concludi il riassunto parlando della scuola?"
+      "Quale idea finale vuoi lasciare?"
     ]
   },
   {
@@ -7023,7 +7023,7 @@
     "follow_ups": [
       "Quale opinione spieghi all’amico parlando dell’immigrazione?",
       "Quale domanda gli fai parlando dell’immigrazione?",
-      "Come chiudi il messaggio parlando dell’immigrazione?"
+      "Quale appello lanci in chiusura?"
     ]
   },
   {
@@ -7067,7 +7067,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Chi discute nella scena parlando delle tradizioni?",
+      "Quali due voci si confrontano?",
       "Quale posizione difende la prima persona parlando delle tradizioni?",
       "Come finisce la discussione parlando delle tradizioni?"
     ]
@@ -7091,7 +7091,7 @@
     ],
     "follow_ups": [
       "Che cosa hai capito di te parlando delle feste?",
-      "Quale episodio racconti nel diario parlando delle feste?",
+      "Quale ricordo di una ricorrenza racconti?",
       "Come ti senti adesso parlando delle feste?"
     ]
   },
@@ -7228,9 +7228,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Qual è il primo passo della guida parlando del digitale?",
+      "Quale consiglio iniziale daresti?",
       "Qual è il secondo passo parlando del digitale?",
-      "Come concludi la guida parlando del digitale?"
+      "Quale regola finale aggiungi?"
     ]
   },
   {
@@ -7253,7 +7253,7 @@
     "follow_ups": [
       "Quale argomento a favore riassumi parlando della pubblicità?",
       "Quale argomento contro riassumi parlando della pubblicità?",
-      "Come concludi il riassunto parlando della pubblicità?"
+      "Quale messaggio finale vuoi lasciare?"
     ]
   },
   {
@@ -7299,7 +7299,7 @@
     "follow_ups": [
       "Quale opinione spieghi all’amico parlando del tempo libero?",
       "Quale domanda gli fai parlando del tempo libero?",
-      "Come chiudi il messaggio parlando del tempo libero?"
+      "Quale proposta fai in chiusura?"
     ]
   },
   {
@@ -7343,7 +7343,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Chi discute nella scena parlando dello stress?",
+      "Chi sono le due persone?",
       "Quale posizione difende la prima persona parlando dello stress?",
       "Come finisce la discussione parlando dello stress?"
     ]
