@@ -461,7 +461,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Que expectativa mudou?",
-      "Que desvantagem escondida?",
+      "Que desvantagem está escondida?",
       "Que grupo prefere o escritório?"
     ]
   },
@@ -498,7 +498,7 @@
     "follow_ups": [
       "Que língua ganha sem falantes?",
       "Que política protege sem isolar?",
-      "Que papel da escola?"
+      "Que papel tem a escola?"
     ]
   },
   {
@@ -516,7 +516,7 @@
     "follow_ups": [
       "Que interesse comercial fere?",
       "Que língua minoritária defende?",
-      "Que exceção artística?"
+      "Que exceção artística faria sentido?"
     ]
   },
   {
@@ -550,9 +550,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Que perda pragmática?",
-      "Que ganho de acesso?",
-      "Que limite da máquina?"
+      "Que perda pragmática existe?",
+      "Que ganho de acesso existe?",
+      "Que limite tem a máquina?"
     ]
   },
   {
@@ -568,9 +568,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Que perda pedagógica?",
-      "Que aluno sem acesso?",
-      "Que modelo misto?"
+      "Que perda pedagógica existe?",
+      "Que aluno fica sem acesso?",
+      "Que modelo misto proporia?"
     ]
   },
   {
@@ -809,7 +809,7 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que exceção para artistas locais?",
+      "Que exceção faria sentido para artistas locais?",
       "Quem paga a manutenção?",
       "Que espaço vigiado surge?"
     ]
@@ -860,9 +860,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que currículo escondido?",
+      "Que currículo está escondido?",
       "Que aluno desiste?",
-      "Que avaliação alternativa?"
+      "Que avaliação alternativa proporia?"
     ]
   },
   {
@@ -916,7 +916,7 @@
     "follow_ups": [
       "Que receita cobre o custo?",
       "Que grupo ganha mais?",
-      "Que risco de desperdício?"
+      "Que risco de desperdício existe?"
     ]
   },
   {
@@ -1405,7 +1405,7 @@
     "follow_ups": [
       "Que dano justifica regra?",
       "Que liberdade limita?",
-      "Que tribunal independente?"
+      "Que tribunal independente deveria decidir?"
     ]
   },
   {
@@ -1420,9 +1420,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Que princípio de igualdade?",
-      "Que objeção fiscal?",
-      "Que transição?"
+      "Que princípio de igualdade está em jogo?",
+      "Que objeção fiscal se levanta?",
+      "Que transição está em causa?"
     ]
   },
   {
