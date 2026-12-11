@@ -4440,9 +4440,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie einen Tagebucheintrag zum Thema die Stadt“: was Sie verstanden haben.",
-      "Für Ihren Text zu „Schreiben Sie einen Tagebucheintrag zum Thema die Stadt“: was Sie gefühlt haben.",
-      "Für Ihren Text zu „Schreiben Sie einen Tagebucheintrag zum Thema die Stadt“: was sich in Ihrer Sicht geändert hat."
+      "Was ist heute in der Stadt passiert?",
+      "Wen haben Sie getroffen?",
+      "Wie war Ihre Stimmung?"
     ]
   },
   {
@@ -4463,9 +4463,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Beschreiben Sie, wie sich das Thema das Dorf in Ihrem Leben verändert hat“: was Sie beschreiben.",
-      "Für Ihren Text zu „Beschreiben Sie, wie sich das Thema das Dorf in Ihrem Leben verändert hat“: welches Detail Sie einbauen.",
-      "Für Ihren Text zu „Beschreiben Sie, wie sich das Thema das Dorf in Ihrem Leben verändert hat“: warum es wichtig ist."
+      "Was hat sich im Dorf verändert?",
+      "Wie war es früher?",
+      "Was vermissen Sie?"
     ]
   },
   {
@@ -4486,9 +4486,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Erzählen Sie eine Geschichte zum Thema die Umwelt“: was Sie erzählen.",
-      "Für Ihren Text zu „Erzählen Sie eine Geschichte zum Thema die Umwelt“: welchen Moment Sie hervorheben.",
-      "Für Ihren Text zu „Erzählen Sie eine Geschichte zum Thema die Umwelt“: wie Sie enden."
+      "Was geschah in der Natur?",
+      "Wer war betroffen?",
+      "Was würden Sie jetzt anders tun?"
     ]
   },
   {
@@ -4509,9 +4509,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Text zum Thema das Wetter für die Nachbarn“: welche Information Sie geben.",
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Text zum Thema das Wetter für die Nachbarn“: an wen Sie sich wenden.",
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Text zum Thema das Wetter für die Nachbarn“: welches Beispiel Sie ergänzen."
+      "Wie wird das Wetter morgen?",
+      "Welche Warnungen gibt es?",
+      "Was sollten die Nachbarn tun?"
     ]
   },
   {
@@ -4532,9 +4532,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie einen Text, um Freunde für das Thema das Klima zu gewinnen“: welche Position Sie vertreten.",
-      "Für Ihren Text zu „Schreiben Sie einen Text, um Freunde für das Thema das Klima zu gewinnen“: welches Argument Sie entwickeln.",
-      "Für Ihren Text zu „Schreiben Sie einen Text, um Freunde für das Thema das Klima zu gewinnen“: welchen Einwand Sie beantworten."
+      "Welches Argument überzeugt?",
+      "Welches Beispiel nennen Sie?",
+      "Was fordern Sie?"
     ]
   },
   {
@@ -4555,9 +4555,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Erklären Sie das Thema die Reise mit einem Beispiel“: welche Ursache Sie erklären.",
-      "Für Ihren Text zu „Erklären Sie das Thema die Reise mit einem Beispiel“: welche Folge Sie zeigen.",
-      "Für Ihren Text zu „Erklären Sie das Thema die Reise mit einem Beispiel“: welches Beispiel Sie nutzen."
+      "Was ist das Beispiel?",
+      "Warum ist Reisen wichtig?",
+      "Was lernen Sie dabei?"
     ]
   },
   {
@@ -4578,9 +4578,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine kurze Anleitung zum Thema der Urlaub“: was der erste Schritt ist.",
-      "Für Ihren Text zu „Schreiben Sie eine kurze Anleitung zum Thema der Urlaub“: was der zweite Schritt ist.",
-      "Für Ihren Text zu „Schreiben Sie eine kurze Anleitung zum Thema der Urlaub“: welchen Tipp Sie ergänzen."
+      "Welche Schritte planen Sie?",
+      "Was buchen Sie zuerst?",
+      "Worauf müssen Sie achten?"
     ]
   },
   {
@@ -4601,9 +4601,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Fassen Sie zwei Meinungen zum Thema das Hotel zusammen“: was der Kernpunkt ist.",
-      "Für Ihren Text zu „Fassen Sie zwei Meinungen zum Thema das Hotel zusammen“: was die Schwäche ist.",
-      "Für Ihren Text zu „Fassen Sie zwei Meinungen zum Thema das Hotel zusammen“: was das Fazit ist."
+      "Welche Ansichten gibt es?",
+      "Welche ist positiv?",
+      "Welche ist negativ?"
     ]
   },
   {
@@ -4624,9 +4624,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine kurze Bewertung zum Thema der Verkehr“: was die Stärken sind.",
-      "Für Ihren Text zu „Schreiben Sie eine kurze Bewertung zum Thema der Verkehr“: was die Schwächen sind.",
-      "Für Ihren Text zu „Schreiben Sie eine kurze Bewertung zum Thema der Verkehr“: wem Sie es empfehlen."
+      "Was ist gut am Verkehr?",
+      "Was sollte besser werden?",
+      "Wen betrifft das?"
     ]
   },
   {
@@ -4647,9 +4647,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine Nachricht an einen Freund zum Thema die Technik“: was Ihre Meinung ist.",
-      "Für Ihren Text zu „Schreiben Sie eine Nachricht an einen Freund zum Thema die Technik“: was Sie vorschlagen.",
-      "Für Ihren Text zu „Schreiben Sie eine Nachricht an einen Freund zum Thema die Technik“: welche Frage Sie stellen."
+      "Was ist Ihre Meinung zu Technik?",
+      "Welche Technik meinen Sie?",
+      "Was fragt Ihr Freund?"
     ]
   },
   {
@@ -4670,9 +4670,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine formelle E-Mail zum Thema das Internet“: was die Bitte ist.",
-      "Für Ihren Text zu „Schreiben Sie eine formelle E-Mail zum Thema das Internet“: wie Sie sie begründen.",
-      "Für Ihren Text zu „Schreiben Sie eine formelle E-Mail zum Thema das Internet“: welches Ergebnis Sie erwarten."
+      "Zu welchem Thema?",
+      "Welche Frist setzen Sie?",
+      "Welche Antwort erhoffen Sie sich?"
     ]
   },
   {
@@ -4693,9 +4693,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine kurze Szene zum Thema die sozialen Medien“: wer diskutiert.",
-      "Für Ihren Text zu „Schreiben Sie eine kurze Szene zum Thema die sozialen Medien“: welche Positionen sie haben.",
-      "Für Ihren Text zu „Schreiben Sie eine kurze Szene zum Thema die sozialen Medien“: wie die Szene endet."
+      "Wer diskutiert?",
+      "Was ist der Streitpunkt?",
+      "Was lernen die beiden?"
     ]
   },
   {
@@ -4716,9 +4716,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie einen Tagebucheintrag zum Thema das Handy“: was Sie verstanden haben.",
-      "Für Ihren Text zu „Schreiben Sie einen Tagebucheintrag zum Thema das Handy“: was Sie gefühlt haben.",
-      "Für Ihren Text zu „Schreiben Sie einen Tagebucheintrag zum Thema das Handy“: was sich in Ihrer Sicht geändert hat."
+      "Was haben Sie heute mit dem Handy gemacht?",
+      "Was hat Sie gestört?",
+      "Wie war Ihr Abend?"
     ]
   },
   {
@@ -4739,9 +4739,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Beschreiben Sie, wie sich das Thema die Musik in Ihrem Leben verändert hat“: was Sie beschreiben.",
-      "Für Ihren Text zu „Beschreiben Sie, wie sich das Thema die Musik in Ihrem Leben verändert hat“: welches Detail Sie einbauen.",
-      "Für Ihren Text zu „Beschreiben Sie, wie sich das Thema die Musik in Ihrem Leben verändert hat“: warum es wichtig ist."
+      "Wie hat sich Ihre Musik verändert?",
+      "Welche Musik hören Sie heute?",
+      "Was fehlt Ihnen heute?"
     ]
   },
   {
@@ -4762,9 +4762,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Erzählen Sie eine Geschichte zum Thema das Kino“: was Sie erzählen.",
-      "Für Ihren Text zu „Erzählen Sie eine Geschichte zum Thema das Kino“: welchen Moment Sie hervorheben.",
-      "Für Ihren Text zu „Erzählen Sie eine Geschichte zum Thema das Kino“: wie Sie enden."
+      "Was ist im Kino passiert?",
+      "Wer saß neben Ihnen?",
+      "Was hat Ihnen der Film gezeigt?"
     ]
   },
   {
@@ -4785,9 +4785,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Text zum Thema das Fernsehen für die Nachbarn“: welche Information Sie geben.",
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Text zum Thema das Fernsehen für die Nachbarn“: an wen Sie sich wenden.",
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Text zum Thema das Fernsehen für die Nachbarn“: welches Beispiel Sie ergänzen."
+      "Welche Programme gibt es?",
+      "Wann laufen sie?",
+      "Für wen sind sie geeignet?"
     ]
   },
   {
@@ -4808,9 +4808,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie einen Text, um Freunde für das Thema das Lesen zu gewinnen“: welche Position Sie vertreten.",
-      "Für Ihren Text zu „Schreiben Sie einen Text, um Freunde für das Thema das Lesen zu gewinnen“: welches Argument Sie entwickeln.",
-      "Für Ihren Text zu „Schreiben Sie einen Text, um Freunde für das Thema das Lesen zu gewinnen“: welchen Einwand Sie beantworten."
+      "Warum lohnt sich Lesen?",
+      "Was ist Ihr bestes Beispiel?",
+      "Wen wollen Sie überzeugen?"
     ]
   },
   {
@@ -4831,9 +4831,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Erklären Sie das Thema die Kultur mit einem Beispiel“: welche Ursache Sie erklären.",
-      "Für Ihren Text zu „Erklären Sie das Thema die Kultur mit einem Beispiel“: welche Folge Sie zeigen.",
-      "Für Ihren Text zu „Erklären Sie das Thema die Kultur mit einem Beispiel“: welches Beispiel Sie nutzen."
+      "Nennen Sie ein Beispiel.",
+      "Warum lohnt sich Kultur?",
+      "Was bedeutet sie für Sie?"
     ]
   },
   {
@@ -4854,9 +4854,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine kurze Anleitung zum Thema die Feste“: was der erste Schritt ist.",
-      "Für Ihren Text zu „Schreiben Sie eine kurze Anleitung zum Thema die Feste“: was der zweite Schritt ist.",
-      "Für Ihren Text zu „Schreiben Sie eine kurze Anleitung zum Thema die Feste“: welchen Tipp Sie ergänzen."
+      "Welche Schritte braucht die Vorbereitung?",
+      "Wer hilft bei der Vorbereitung?",
+      "Was darf nicht fehlen?"
     ]
   },
   {
@@ -4877,9 +4877,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Fassen Sie zwei Meinungen zum Thema das Essen zusammen“: was der Kernpunkt ist.",
-      "Für Ihren Text zu „Fassen Sie zwei Meinungen zum Thema das Essen zusammen“: was die Schwäche ist.",
-      "Für Ihren Text zu „Fassen Sie zwei Meinungen zum Thema das Essen zusammen“: was das Fazit ist."
+      "Welche Meinungen hören Sie?",
+      "Was essen die Leute gern?",
+      "Welcher Meinung stimmen Sie zu?"
     ]
   },
   {
