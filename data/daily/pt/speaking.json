@@ -496,9 +496,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Em profundidade, em «A globalização ameaça mais línguas do que liga os seus falantes no exame»: qual é a sua opinião.",
-      "Em profundidade, em «A globalização ameaça mais línguas do que liga os seus falantes no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «A globalização ameaça mais línguas do que liga os seus falantes no exame»: o que diria o adversário."
+      "Que língua ganha sem falantes?",
+      "Que política protege sem isolar?",
+      "Que papel da escola?"
     ]
   },
   {
@@ -568,9 +568,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Em profundidade, em «Uma universidade quer substituir as aulas presenciais por vídeos online no exame»: qual é a mensagem principal.",
-      "Em profundidade, em «Uma universidade quer substituir as aulas presenciais por vídeos online no exame»: que exemplo dará.",
-      "Em profundidade, em «Uma universidade quer substituir as aulas presenciais por vídeos online no exame»: porque é importante."
+      "Que perda pedagógica?",
+      "Que aluno sem acesso?",
+      "Que modelo misto?"
     ]
   },
   {
@@ -1369,9 +1369,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Em profundidade, em «Como podem as cidades tornar os transportes públicos tão atrativos que as pessoas deixem o carro em no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Como podem as cidades tornar os transportes públicos tão atrativos que as pessoas deixem o carro em no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Como podem as cidades tornar os transportes públicos tão atrativos que as pessoas deixem o carro em no exame»: o que diria o adversário."
+      "Que incentivo muda hábitos?",
+      "Que grupo resiste?",
+      "Que receita financia?"
     ]
   },
   {
@@ -1386,9 +1386,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Em profundidade, em «Analisa se o uso crescente da inteligência artificial no trabalho vai criar empregos mais valiosos no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analisa se o uso crescente da inteligência artificial no trabalho vai criar empregos mais valiosos no exame»: que consequência vê.",
-      "Em profundidade, em «Analisa se o uso crescente da inteligência artificial no trabalho vai criar empregos mais valiosos no exame»: que prova o demonstra."
+      "Que tarefa desaparece?",
+      "Que competência valoriza?",
+      "Quem negocia a transição?"
     ]
   },
   {
@@ -1403,9 +1403,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Em profundidade, em «Em que medida devem os Estados regular os conteúdos que as redes sociais recomendam aos seus no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Em que medida devem os Estados regular os conteúdos que as redes sociais recomendam aos seus no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Em que medida devem os Estados regular os conteúdos que as redes sociais recomendam aos seus no exame»: o que diria o adversário."
+      "Que dano justifica regra?",
+      "Que liberdade limita?",
+      "Que tribunal independente?"
     ]
   },
   {
@@ -7036,9 +7036,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «a saúde» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «a saúde» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «a saúde» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa estrutural?",
+      "Que consequência invisível?",
+      "Que meta de prevenção?"
     ]
   },
   {
@@ -7053,9 +7053,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «a alimentação» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «a alimentação» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «a alimentação» no exame»: o que diria o adversário."
+      "Que valor de saúde colide?",
+      "Que valor cultural resiste?",
+      "Que acordo alimentar?"
     ]
   },
   {
@@ -7070,9 +7070,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o desporto» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o desporto» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o desporto» no exame»: o que diria o adversário."
+      "Que regra desportiva?",
+      "Que abuso evitar?",
+      "Que duração testar?"
     ]
   },
   {
@@ -7087,9 +7087,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «a família» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «a família» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «a família» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa económica?",
+      "Que consequência afetiva?",
+      "Que apoio familiar?"
     ]
   },
   {
@@ -7104,9 +7104,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «os amigos» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «os amigos» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «os amigos» no exame»: o que diria o adversário."
+      "Que lealdade colide?",
+      "Que autonomia exige?",
+      "Que limite?"
     ]
   },
   {
@@ -7121,9 +7121,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o trabalho» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o trabalho» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o trabalho» no exame»: o que diria o adversário."
+      "Que medida protege?",
+      "Que efeito colateral?",
+      "Que prazo testa?"
     ]
   },
   {
@@ -7138,9 +7138,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «a escola» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «a escola» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «a escola» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa institucional?",
+      "Que consequência silenciosa?",
+      "Que sinal de melhoria?"
     ]
   },
   {
@@ -7155,9 +7155,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «a formação» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «a formação» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «a formação» no exame»: o que diria o adversário."
+      "Que meritocracia colide?",
+      "Que igualdade exige?",
+      "Que acordo?"
     ]
   },
   {
@@ -7172,9 +7172,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «os estudos» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «os estudos» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «os estudos» no exame»: o que diria o adversário."
+      "Que acesso melhora?",
+      "Que custo esconde?",
+      "Que critério revê?"
     ]
   },
   {
@@ -7189,9 +7189,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «o dinheiro» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «o dinheiro» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «o dinheiro» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa cultural?",
+      "Que efeito na poupança?",
+      "Que educação financeira?"
     ]
   },
   {
@@ -7206,9 +7206,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «a habitação» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «a habitação» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «a habitação» no exame»: o que diria o adversário."
+      "Que propriedade colide?",
+      "Que direito à cidade?",
+      "Que regra de arrendamento?"
     ]
   },
   {
@@ -7223,9 +7223,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a cidade» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a cidade» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a cidade» no exame»: o que diria o adversário."
+      "Que medida reduz?",
+      "Que efeito no comércio?",
+      "Que prazo avaliar?"
     ]
   },
   {
@@ -7240,9 +7240,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «a aldeia» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «a aldeia» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «a aldeia» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa demográfica?",
+      "Que consequência comunitária?",
+      "Que serviço resta?"
     ]
   },
   {
@@ -7257,9 +7257,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «o ambiente» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «o ambiente» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «o ambiente» no exame»: o que diria o adversário."
+      "Que progresso colide?",
+      "Que responsabilidade exige?",
+      "Que tratado local?"
     ]
   },
   {
@@ -7291,9 +7291,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «o clima» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «o clima» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «o clima» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa global?",
+      "Que consequência local?",
+      "Que adaptação urgente?"
     ]
   },
   {
@@ -7308,9 +7308,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «as viagens» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «as viagens» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «as viagens» no exame»: o que diria o adversário."
+      "Que abertura colide?",
+      "Que identidade protege?",
+      "Que regra de visita?"
     ]
   },
   {
@@ -7325,9 +7325,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «as férias» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «as férias» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «as férias» no exame»: o que diria o adversário."
+      "Que proteção laboral?",
+      "Que efeito na época alta?",
+      "Que prazo rever?"
     ]
   },
   {
@@ -7342,9 +7342,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «o hotel» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «o hotel» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «o hotel» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa do turismo?",
+      "Que consequência no bairro?",
+      "Que balanço hoteleiro?"
     ]
   },
   {
@@ -7359,9 +7359,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «os transportes» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «os transportes» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «os transportes» no exame»: o que diria o adversário."
+      "Que liberdade colide?",
+      "Que acesso equitativo?",
+      "Que pacto de mobilidade?"
     ]
   },
   {
@@ -7376,9 +7376,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a tecnologia» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a tecnologia» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a tecnologia» no exame»: o que diria o adversário."
+      "Que regra de IA?",
+      "Que erro punir?",
+      "Que auditoria exigir?"
     ]
   },
   {
@@ -7393,9 +7393,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «a internet» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «a internet» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «a internet» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa da fragmentação?",
+      "Que consequência na democracia?",
+      "Que balanço digital?"
     ]
   },
   {
@@ -7410,9 +7410,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «as redes sociais» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «as redes sociais» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «as redes sociais» no exame»: o que diria o adversário."
+      "Que expressão colide?",
+      "Que proteção exige?",
+      "Que dever da plataforma?"
     ]
   },
   {
@@ -7427,9 +7427,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o telemóvel» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o telemóvel» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o telemóvel» no exame»: o que diria o adversário."
+      "Que regra escolar?",
+      "Que efeito na atenção?",
+      "Que exceção admitir?"
     ]
   },
   {
@@ -7444,9 +7444,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «a música» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «a música» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «a música» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa da homogeneização?",
+      "Que consequência para artistas?",
+      "Que balanço sonoro?"
     ]
   },
   {
@@ -7461,9 +7461,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «o cinema» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «o cinema» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «o cinema» no exame»: o que diria o adversário."
+      "Que acesso colide?",
+      "Que autoria protege?",
+      "Que janela de exibição?"
     ]
   },
   {
@@ -7478,9 +7478,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a televisão» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a televisão» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a televisão» no exame»: o que diria o adversário."
+      "Que regra de publicidade?",
+      "Que efeito nas crianças?",
+      "Que exceção cultural?"
     ]
   },
   {
@@ -7495,9 +7495,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «a leitura» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «a leitura» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «a leitura» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa do declínio?",
+      "Que consequência cívica?",
+      "Que balanço leitor?"
     ]
   },
   {
@@ -7512,9 +7512,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «a cultura» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «a cultura» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «a cultura» no exame»: o que diria o adversário."
+      "Que tradição colide?",
+      "Que criação protege?",
+      "Que financiamento?"
     ]
   },
   {
@@ -7529,9 +7529,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «as festas» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «as festas» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «as festas» no exame»: o que diria o adversário."
+      "Que regra de ruído?",
+      "Que efeito na vizinhança?",
+      "Que exceção local?"
     ]
   },
   {
@@ -7546,9 +7546,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «a comida» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «a comida» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «a comida» numa breve exposição no exame»: que prova o demonstra."
+      "Que elo da cadeia falha?",
+      "Que consequência no solo?",
+      "Que balanço alimentar?"
     ]
   },
   {
@@ -7563,9 +7563,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «a cozinha» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «a cozinha» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «a cozinha» no exame»: o que diria o adversário."
+      "Que saber colide?",
+      "Que higiene exige?",
+      "Que formação?"
     ]
   },
   {
@@ -7597,9 +7597,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «as compras» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «as compras» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «as compras» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa do consumo?",
+      "Que consequência na cidade?",
+      "Que balanço comercial?"
     ]
   },
   {
@@ -7614,9 +7614,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «o tempo livre» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «o tempo livre» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «o tempo livre» no exame»: o que diria o adversário."
+      "Que produtividade colide?",
+      "Que descanso exige?",
+      "Que direito ao ócio?"
     ]
   },
   {
@@ -7631,9 +7631,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o exercício» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o exercício» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o exercício» no exame»: o que diria o adversário."
+      "Que regra médica?",
+      "Que efeito no coração?",
+      "Que acompanhamento?"
     ]
   },
   {
@@ -7648,9 +7648,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «o sono» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «o sono» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «o sono» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa urbana?",
+      "Que consequência cognitiva?",
+      "Que balanço do sono?"
     ]
   },
   {
@@ -7665,9 +7665,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «o stress» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «o stress» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «o stress» no exame»: o que diria o adversário."
+      "Que desempenho colide?",
+      "Que saúde exige?",
+      "Que dever da empresa?"
     ]
   },
   {
@@ -7682,9 +7682,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a amizade» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a amizade» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a amizade» no exame»: o que diria o adversário."
+      "Que regra de escola?",
+      "Que efeito no isolamento?",
+      "Que apoio comunitário?"
     ]
   },
   {
@@ -7699,9 +7699,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise o tema «o bairro» numa breve exposição no exame»: que causa é mais importante.",
-      "Em profundidade, em «Analise o tema «o bairro» numa breve exposição no exame»: que consequência vê.",
-      "Em profundidade, em «Analise o tema «o bairro» numa breve exposição no exame»: que prova o demonstra."
+      "Que causa da segregação?",
+      "Que efeito na mistura social?",
+      "Que balanço local?"
     ]
   },
   {
@@ -7716,9 +7716,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Que valores em conflito revela o tema «o voluntariado» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Que valores em conflito revela o tema «o voluntariado» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Que valores em conflito revela o tema «o voluntariado» no exame»: o que diria o adversário."
+      "Que obrigação colide?",
+      "Que liberdade protege?",
+      "Que reconhecimento?"
     ]
   },
   {
