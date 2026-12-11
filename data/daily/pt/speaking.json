@@ -70,9 +70,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Apresente-se»: que pergunta fará.",
-      "Sobre «Apresente-se»: o que responderá.",
-      "Sobre «Apresente-se»: o que o surpreendeu."
+      "Como se chama?",
+      "Onde vive?",
+      "O que gosta de fazer?"
     ],
     "activity": "interview"
   },
@@ -87,9 +87,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Diga cinco objetos da sua sala e a cor de cada um»: o que vai descrever.",
-      "Sobre «Diga cinco objetos da sua sala e a cor de cada um»: que detalhe se destaca.",
-      "Sobre «Diga cinco objetos da sua sala e a cor de cada um»: porque esse detalhe importa."
+      "Qual é o objeto maior?",
+      "De que cor é a parede?",
+      "O que falta na sala?"
     ],
     "activity": "describe"
   },
@@ -104,9 +104,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Fale da sua família»: o que vai descrever.",
-      "Sobre «Fale da sua família»: que detalhe se destaca.",
-      "Sobre «Fale da sua família»: porque esse detalhe importa."
+      "Quantos irmãos tem?",
+      "Onde vive a sua família?",
+      "Com quem fala mais?"
     ],
     "activity": "describe"
   },
@@ -121,9 +121,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «O que come e o que bebe ao pequeno-almoço»: o que vai descrever.",
-      "Sobre «O que come e o que bebe ao pequeno-almoço»: que detalhe se destaca.",
-      "Sobre «O que come e o que bebe ao pequeno-almoço»: porque esse detalhe importa."
+      "A que horas toma o pequeno-almoço?",
+      "Prefere café ou chá?",
+      "Come fruta de manhã?"
     ],
     "activity": "describe"
   },
@@ -138,9 +138,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «A que horas se levanta, quando começa a trabalhar ou a estudar e quando se deita»: o que vai descrever.",
-      "Sobre «A que horas se levanta, quando começa a trabalhar ou a estudar e quando se deita»: que detalhe se destaca.",
-      "Sobre «A que horas se levanta, quando começa a trabalhar ou a estudar e quando se deita»: porque esse detalhe importa."
+      "Que horas marca o despertador?",
+      "Quanto tempo demora a chegar?",
+      "O que faz depois do jantar?"
     ],
     "activity": "describe"
   },
@@ -155,9 +155,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Está num café»: o que vai descrever.",
-      "Sobre «Está num café»: que detalhe se destaca.",
-      "Sobre «Está num café»: porque esse detalhe importa."
+      "Que café pede?",
+      "Quer comer algo doce?",
+      "Paga em dinheiro ou cartão?"
     ],
     "activity": "describe"
   },
@@ -172,9 +172,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Como está o tempo hoje e o que está a vestir»: o que vai descrever.",
-      "Sobre «Como está o tempo hoje e o que está a vestir»: que detalhe se destaca.",
-      "Sobre «Como está o tempo hoje e o que está a vestir»: porque esse detalhe importa."
+      "Está frio hoje?",
+      "Que casaco veste?",
+      "Vai sair mais tarde?"
     ],
     "activity": "describe"
   },
@@ -189,9 +189,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Diga os números de 1 a 10 e depois o preço de três coisas que comprou esta semana»: o que vai descrever.",
-      "Sobre «Diga os números de 1 a 10 e depois o preço de três coisas que comprou esta semana»: que detalhe se destaca.",
-      "Sobre «Diga os números de 1 a 10 e depois o preço de três coisas que comprou esta semana»: porque esse detalhe importa."
+      "Quanto custou a última compra?",
+      "O que comprou mais barato?",
+      "Quanto gastou no total?"
     ],
     "activity": "describe"
   },
@@ -639,9 +639,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Olhe à sua volta na sala onde está»: qual é o tema principal.",
-      "Sobre «Olhe à sua volta na sala onde está»: que outros pontos vê.",
-      "Sobre «Olhe à sua volta na sala onde está»: que exemplo o mostra."
+      "Qual é o objeto mais útil?",
+      "Onde está a janela?",
+      "O que mudaria no espaço?"
     ]
   },
   {
@@ -656,9 +656,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Descreva o seu lugar preferido em casa»: o que vai descrever.",
-      "Sobre «Descreva o seu lugar preferido em casa»: que detalhe se destaca.",
-      "Sobre «Descreva o seu lugar preferido em casa»: porque esse detalhe importa."
+      "Onde fica esse lugar?",
+      "Com quem vai lá?",
+      "O que faz para relaxar?"
     ]
   },
   {
@@ -673,9 +673,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Nomeie o máximo de coisas que conseguir que existem numa cozinha»: que ideias tem.",
-      "Sobre «Nomeie o máximo de coisas que conseguir que existem numa cozinha»: que ideia é mais prática.",
-      "Sobre «Nomeie o máximo de coisas que conseguir que existem numa cozinha»: quem beneficia."
+      "Qual é o utensílio mais usado?",
+      "O que guarda no frigorífico?",
+      "Quem cozinha em casa?"
     ]
   },
   {
@@ -949,9 +949,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Olha para duas formas de ir ao trabalho»: que dois lados vai comparar.",
-      "Sobre «Olha para duas formas de ir ao trabalho»: que lado é mais forte.",
-      "Sobre «Olha para duas formas de ir ao trabalho»: com que critério julga."
+      "Quanto tempo demora de autocarro?",
+      "Qual é mais barato?",
+      "Com que tempo escolhe a bicicleta?"
     ]
   },
   {
@@ -1015,9 +1015,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Onde vive»: o que vai descrever.",
-      "Sobre «Onde vive»: que detalhe se destaca.",
-      "Sobre «Onde vive»: porque esse detalhe importa."
+      "Quantos andares tem?",
+      "Como é a cozinha?",
+      "O que vê da janela?"
     ],
     "activity": "describe"
   },
@@ -1031,9 +1031,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Está numa loja»: o que vai descrever.",
-      "Sobre «Está numa loja»: que detalhe se destaca.",
-      "Sobre «Está numa loja»: porque esse detalhe importa."
+      "Quanto custa o pão?",
+      "Tem maçãs doces?",
+      "Aceita cartão?"
     ],
     "activity": "describe"
   },
@@ -1083,9 +1083,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Conte como é a sua manhã»: o que aconteceu.",
-      "Sobre «Conte como é a sua manhã»: quem estava consigo.",
-      "Sobre «Conte como é a sua manhã»: como se sentiu."
+      "Quem prepara o pequeno-almoço?",
+      "Quanto tempo tem de manhã?",
+      "O que faz antes de sair?"
     ]
   },
   {
@@ -1149,9 +1149,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Descreve o teu quarto»: o que vai descrever.",
-      "Sobre «Descreve o teu quarto»: que detalhe se destaca.",
-      "Sobre «Descreve o teu quarto»: porque esse detalhe importa."
+      "Onde está a cama?",
+      "Que objeto é mais antigo?",
+      "O que gostaria de mudar?"
     ],
     "activity": "describe"
   },
@@ -1165,9 +1165,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Fala-me do teu melhor amigo»: o que vai descrever.",
-      "Sobre «Fala-me do teu melhor amigo»: que detalhe se destaca.",
-      "Sobre «Fala-me do teu melhor amigo»: porque esse detalhe importa."
+      "Onde se conheceram?",
+      "O que costumam fazer?",
+      "Com que frequência se veem?"
     ],
     "activity": "describe"
   },
@@ -1181,9 +1181,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Estás na estação de comboios»: o que dirá ao interlocutor.",
-      "Sobre «Estás na estação de comboios»: que pergunta fará.",
-      "Sobre «Estás na estação de comboios»: como chegarão a acordo."
+      "Quanto custa o bilhete?",
+      "Há comboio direto?",
+      "Onde é a plataforma?"
     ],
     "activity": "role-play"
   },
@@ -1199,9 +1199,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Sobre «Conta-me o teu último aniversário»: o que aconteceu.",
-      "Sobre «Conta-me o teu último aniversário»: quem estava consigo.",
-      "Sobre «Conta-me o teu último aniversário»: como se sentiu."
+      "Onde foi a festa?",
+      "Que prenda recebeu?",
+      "Quem organizou?"
     ]
   },
   {
@@ -1503,9 +1503,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Quais são as razões mais importantes sobre o tema «a alimentação»»: que causa é mais importante.",
-      "Sobre «Quais são as razões mais importantes sobre o tema «a alimentação»»: que consequência vê.",
-      "Sobre «Quais são as razões mais importantes sobre o tema «a alimentação»»: que prova o demonstra."
+      "Porque escolhe certos alimentos?",
+      "Que refeição é mais importante?",
+      "Onde compra comida?"
     ]
   },
   {
