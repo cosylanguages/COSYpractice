@@ -3460,9 +3460,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Vergleichen Sie zwei Meinungen zum Thema die Familie“: welche zwei Seiten Sie vergleichen.",
-      "Bei „Vergleichen Sie zwei Meinungen zum Thema die Familie“: welche Seite stärker ist.",
-      "Bei „Vergleichen Sie zwei Meinungen zum Thema die Familie“: nach welchem Kriterium Sie urteilen."
+      "Welche Meinung haben Sie?",
+      "Worin unterscheiden sich die Meinungen?",
+      "Was würden Sie ändern?"
     ]
   },
   {
@@ -3476,9 +3476,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Manche sagen, das Thema die Freunde ist sehr wichtig“: was Ihre Meinung ist.",
-      "Bei „Manche sagen, das Thema die Freunde ist sehr wichtig“: welches Argument am stärksten ist.",
-      "Bei „Manche sagen, das Thema die Freunde ist sehr wichtig“: was der Gegner sagen würde."
+      "Was ist Ihnen an Freunden wichtig?",
+      "Wie oft sehen Sie Ihre Freunde?",
+      "Was stört Sie manchmal?"
     ]
   },
   {
@@ -3492,9 +3492,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Erzählen Sie eine Geschichte zum Thema die Arbeit“: was passiert ist.",
-      "Bei „Erzählen Sie eine Geschichte zum Thema die Arbeit“: wer dabei war.",
-      "Bei „Erzählen Sie eine Geschichte zum Thema die Arbeit“: wie Sie sich gefühlt haben."
+      "In welchem Betrieb haben Sie gearbeitet?",
+      "Wofür waren Sie zuständig?",
+      "Was würden Sie anders machen?"
     ]
   },
   {
@@ -3508,9 +3508,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Sie möchten jemanden zum Thema die Schule überzeugen“: was Sie zum Gesprächspartner sagen.",
-      "Bei „Sie möchten jemanden zum Thema die Schule überzeugen“: welche Frage Sie stellen.",
-      "Bei „Sie möchten jemanden zum Thema die Schule überzeugen“: wie Sie sich einigen."
+      "Was ist Ihr stärkstes Argument?",
+      "Wen möchten Sie überzeugen?",
+      "Was sagen Sie zu Einwänden?"
     ]
   },
   {
@@ -3524,9 +3524,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Sie haben ein Problem zum Thema die Ausbildung“: was das Problem ist.",
-      "Bei „Sie haben ein Problem zum Thema die Ausbildung“: was Sie vorschlagen.",
-      "Bei „Sie haben ein Problem zum Thema die Ausbildung“: was der erste Schritt ist."
+      "Worum geht es bei der Ausbildung?",
+      "Wen fragen Sie um Rat?",
+      "Was tun Sie als Erstes?"
     ]
   },
   {
@@ -3540,9 +3540,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Stellen Sie drei Fragen zum Thema das Studium“: welche Frage Sie stellen.",
-      "Bei „Stellen Sie drei Fragen zum Thema das Studium“: was Sie antworten.",
-      "Bei „Stellen Sie drei Fragen zum Thema das Studium“: was Sie überrascht hat."
+      "Warum haben Sie dieses Fach gewählt?",
+      "Wie lange dauert das Studium?",
+      "Was möchten Sie danach machen?"
     ]
   },
   {
@@ -3556,9 +3556,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Planen Sie etwas zum Thema das Geld“: was Sie zuerst tun.",
-      "Bei „Planen Sie etwas zum Thema das Geld“: was Sie brauchen.",
-      "Bei „Planen Sie etwas zum Thema das Geld“: wie Sie den Plan prüfen."
+      "Für welches Ziel sparen Sie?",
+      "Wie viel Geld brauchen Sie?",
+      "Wann wollen Sie es schaffen?"
     ]
   },
   {
@@ -3572,9 +3572,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Präsentieren Sie Ihre Meinung zum Thema die Wohnung“: was die Kernaussage ist.",
-      "Bei „Präsentieren Sie Ihre Meinung zum Thema die Wohnung“: welches Beispiel Sie geben.",
-      "Bei „Präsentieren Sie Ihre Meinung zum Thema die Wohnung“: warum es wichtig ist."
+      "Warum gefällt Ihnen die Wohnung?",
+      "Was gefällt Ihnen weniger?",
+      "Was würden Sie in der Wohnung ändern?"
     ]
   },
   {
@@ -3588,9 +3588,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Nennen Sie drei Probleme zum Thema die Stadt“: was das Hauptthema ist.",
-      "Bei „Nennen Sie drei Probleme zum Thema die Stadt“: welche weiteren Punkte Sie sehen.",
-      "Bei „Nennen Sie drei Probleme zum Thema die Stadt“: welches Beispiel das zeigt."
+      "Was ist das dringendste Problem?",
+      "Wer ist betroffen?",
+      "Was empfehlen Sie der Stadt?"
     ]
   },
   {
@@ -3604,9 +3604,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Nennen Sie fünf Ideen zum Thema das Dorf“: welche Ideen Sie haben.",
-      "Bei „Nennen Sie fünf Ideen zum Thema das Dorf“: welche Idee am praktischsten ist.",
-      "Bei „Nennen Sie fünf Ideen zum Thema das Dorf“: wer davon profitiert."
+      "Welche Idee gefällt Ihnen?",
+      "Warum diese Idee?",
+      "Was bräuchten Sie dafür?"
     ]
   },
   {
@@ -3620,9 +3620,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Was sind die wichtigsten Gründe zum Thema die Umwelt“: welche Ursache am wichtigsten ist.",
-      "Bei „Was sind die wichtigsten Gründe zum Thema die Umwelt“: welche Folge Sie sehen.",
-      "Bei „Was sind die wichtigsten Gründe zum Thema die Umwelt“: welcher Beleg das zeigt."
+      "Was ist der wichtigste Grund?",
+      "Was machen Sie persönlich?",
+      "Wer sollte handeln?"
     ]
   },
   {
@@ -3636,9 +3636,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Beschreiben Sie Ihre Erfahrung zum Thema das Wetter“: was Sie beschreiben werden.",
-      "Bei „Beschreiben Sie Ihre Erfahrung zum Thema das Wetter“: welches Detail hervorsticht.",
-      "Bei „Beschreiben Sie Ihre Erfahrung zum Thema das Wetter“: warum dieses Detail wichtig ist."
+      "Welche Jahreszeit ist anders als früher?",
+      "Was machen Sie bei extremem Wetter?",
+      "Wie informieren Sie sich?"
     ]
   },
   {
@@ -3652,9 +3652,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Vergleichen Sie zwei Meinungen zum Thema das Klima“: welche zwei Seiten Sie vergleichen.",
-      "Bei „Vergleichen Sie zwei Meinungen zum Thema das Klima“: welche Seite stärker ist.",
-      "Bei „Vergleichen Sie zwei Meinungen zum Thema das Klima“: nach welchem Kriterium Sie urteilen."
+      "Welche Meinung finden Sie besser?",
+      "Warum diese Meinung?",
+      "Was müsste sich ändern?"
     ]
   },
   {
@@ -3668,9 +3668,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Manche sagen, das Thema die Reise ist sehr wichtig“: was Ihre Meinung ist.",
-      "Bei „Manche sagen, das Thema die Reise ist sehr wichtig“: welches Argument am stärksten ist.",
-      "Bei „Manche sagen, das Thema die Reise ist sehr wichtig“: was der Gegner sagen würde."
+      "Warum reisen Sie gern?",
+      "Wohin würden Sie gern fahren?",
+      "Was ist Ihnen beim Reisen wichtig?"
     ]
   },
   {
@@ -3684,9 +3684,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Erzählen Sie eine Geschichte zum Thema der Urlaub“: was passiert ist.",
-      "Bei „Erzählen Sie eine Geschichte zum Thema der Urlaub“: wer dabei war.",
-      "Bei „Erzählen Sie eine Geschichte zum Thema der Urlaub“: wie Sie sich gefühlt haben."
+      "Wo waren Sie?",
+      "Wer war mit Ihnen dort?",
+      "Was würden Sie wieder machen?"
     ]
   },
   {
@@ -3700,9 +3700,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Sie möchten jemanden zum Thema das Hotel überzeugen“: was Sie zum Gesprächspartner sagen.",
-      "Bei „Sie möchten jemanden zum Thema das Hotel überzeugen“: welche Frage Sie stellen.",
-      "Bei „Sie möchten jemanden zum Thema das Hotel überzeugen“: wie Sie sich einigen."
+      "Für welches Hotel werben Sie?",
+      "Was ist Ihr bestes Argument?",
+      "Was kostet das Zimmer?"
     ]
   },
   {
@@ -3716,9 +3716,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Sie haben ein Problem zum Thema der Verkehr“: was das Problem ist.",
-      "Bei „Sie haben ein Problem zum Thema der Verkehr“: was Sie vorschlagen.",
-      "Bei „Sie haben ein Problem zum Thema der Verkehr“: was der erste Schritt ist."
+      "Worum geht es beim Verkehr?",
+      "Wie fahren Sie sonst?",
+      "Was machen Sie zuerst?"
     ]
   },
   {
@@ -3732,9 +3732,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Stellen Sie drei Fragen zum Thema die Technik“: welche Frage Sie stellen.",
-      "Bei „Stellen Sie drei Fragen zum Thema die Technik“: was Sie antworten.",
-      "Bei „Stellen Sie drei Fragen zum Thema die Technik“: was Sie überrascht hat."
+      "Welche Geräte benutzen Sie täglich?",
+      "Welches davon brauchen Sie am meisten?",
+      "Was möchten Sie lernen?"
     ]
   },
   {
@@ -3748,9 +3748,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Planen Sie etwas zum Thema das Internet“: was Sie zuerst tun.",
-      "Bei „Planen Sie etwas zum Thema das Internet“: was Sie brauchen.",
-      "Bei „Planen Sie etwas zum Thema das Internet“: wie Sie den Plan prüfen."
+      "Was möchten Sie online machen?",
+      "Welche Geräte brauchen Sie?",
+      "Wann haben Sie Zeit?"
     ]
   },
   {
@@ -3764,9 +3764,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Präsentieren Sie Ihre Meinung zum Thema die sozialen Medien“: was die Kernaussage ist.",
-      "Bei „Präsentieren Sie Ihre Meinung zum Thema die sozialen Medien“: welches Beispiel Sie geben.",
-      "Bei „Präsentieren Sie Ihre Meinung zum Thema die sozialen Medien“: warum es wichtig ist."
+      "Welche App nutzen Sie am häufigsten?",
+      "Was gefällt Ihnen daran?",
+      "Was nervt Sie daran?"
     ]
   },
   {
