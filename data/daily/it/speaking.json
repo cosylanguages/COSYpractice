@@ -7156,7 +7156,7 @@
   },
   {
     "id": "it:speaking:b2g33",
-    "prompt": "Formula tre domande critiche su l'immigrazione. A quale è più difficile rispondere?",
+    "prompt": "Formula tre domande critiche sull'immigrazione. A quale è più difficile rispondere?",
     "topic": "l'immigrazione",
     "level": "B2",
     "curated": true,
@@ -8677,7 +8677,7 @@
   },
   {
     "id": "it:speaking:c1g33",
-    "prompt": "Formula tre domande di ricerca su l'immigrazione. Quale metodo permetterebbe di rispondervi?",
+    "prompt": "Formula tre domande di ricerca sull'immigrazione. Quale metodo permetterebbe di rispondervi?",
     "topic": "l'immigrazione",
     "level": "C1",
     "curated": true,
@@ -10180,7 +10180,7 @@
   },
   {
     "id": "it:speaking:c2g33",
-    "prompt": "Formula tre ipotesi rivali su l'immigrazione. Quale osservazione permetterebbe di distinguerle?",
+    "prompt": "Formula tre ipotesi rivali sull'immigrazione. Quale osservazione permetterebbe di distinguerle?",
     "topic": "l'immigrazione",
     "level": "C2",
     "curated": true,

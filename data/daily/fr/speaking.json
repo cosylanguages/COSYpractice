@@ -8192,7 +8192,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quelle tension sociale les voyages révèle-t-elle ?",
-      "Quel exemple illustre cette tension autour de les voyages ?",
+      "Quel exemple illustre cette tension autour des voyages ?",
       "Comment cette tension sur les voyages pourrait-elle être apaisée ?"
     ]
   },
@@ -8245,9 +8245,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle dimension individuelle de le recyclage décrivez-vous ?",
-      "Quelle dimension collective de le recyclage décrivez-vous ?",
-      "Comment articuler ces deux dimensions de le recyclage ?"
+      "Quelle dimension individuelle du recyclage décrivez-vous ?",
+      "Quelle dimension collective du recyclage décrivez-vous ?",
+      "Comment articuler ces deux dimensions du recyclage ?"
     ]
   },
   {
@@ -8335,9 +8335,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle dimension individuelle de les médias décrivez-vous ?",
-      "Quelle dimension collective de les médias décrivez-vous ?",
-      "Comment articuler ces deux dimensions de les médias ?"
+      "Quelle dimension individuelle des médias décrivez-vous ?",
+      "Quelle dimension collective des médias décrivez-vous ?",
+      "Comment articuler ces deux dimensions des médias ?"
     ]
   },
   {
@@ -8425,9 +8425,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle dimension individuelle de les loisirs décrivez-vous ?",
-      "Quelle dimension collective de les loisirs décrivez-vous ?",
-      "Comment articuler ces deux dimensions de les loisirs ?"
+      "Quelle dimension individuelle des loisirs décrivez-vous ?",
+      "Quelle dimension collective des loisirs décrivez-vous ?",
+      "Comment articuler ces deux dimensions des loisirs ?"
     ]
   },
   {
@@ -8581,9 +8581,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle distinction avez-vous découverte dans cet épisode de les voyages ?",
+      "Quelle distinction avez-vous découverte dans cet épisode des voyages ?",
       "Quel angle mort votre récit sur les voyages laisse-t-il ?",
-      "Quels effets non prévus de les voyages faudrait-il surveiller ?"
+      "Quels effets non prévus des voyages faudrait-il surveiller ?"
     ]
   },
   {
@@ -8600,7 +8600,7 @@
     "follow_ups": [
       "Quelle concession sur le tourisme serait acceptable, et à quel prix ?",
       "Quelles valeurs sous-tendent votre position sur le tourisme ?",
-      "Quels effets non prévus de le tourisme faudrait-il surveiller ?"
+      "Quels effets non prévus du tourisme faudrait-il surveiller ?"
     ]
   },
   {
@@ -8683,8 +8683,8 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel paradoxe de les réseaux sociaux est le plus difficile à expliquer ?",
-      "Quel angle mort votre analyse de les réseaux sociaux laisse-t-il ?",
+      "Quel paradoxe des réseaux sociaux est le plus difficile à expliquer ?",
+      "Quel angle mort votre analyse des réseaux sociaux laisse-t-il ?",
       "Quel exemple affaiblit votre thèse sur les réseaux sociaux ?"
     ]
   },
@@ -8804,7 +8804,7 @@
     "follow_ups": [
       "Quelle concession sur les loisirs serait acceptable, et à quel prix ?",
       "Quelles valeurs sous-tendent votre position sur les loisirs ?",
-      "Quels effets non prévus de les loisirs faudrait-il surveiller ?"
+      "Quels effets non prévus des loisirs faudrait-il surveiller ?"
     ]
   },
   {
@@ -8860,7 +8860,7 @@
   },
   {
     "id": "fr:speaking:c1g23",
-    "prompt": "Présentez une analyse critique de les amis. Quelles conclusions sont solides, et lesquelles restent spéculatives ?",
+    "prompt": "Présentez une analyse critique des amis. Quelles conclusions sont solides, et lesquelles restent spéculatives ?",
     "topic": "les amis",
     "level": "C1",
     "curated": true,
@@ -8872,7 +8872,7 @@
     "follow_ups": [
       "Quelle conclusion sur les amis est solide ?",
       "Quelle conclusion sur les amis reste spéculative ?",
-      "Quelle objection à votre analyse de les amis est la plus difficile à réfuter ?"
+      "Quelle objection à votre analyse des amis est la plus difficile à réfuter ?"
     ]
   },
   {
@@ -8887,8 +8887,8 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel paradoxe de le logement est le plus difficile à expliquer ?",
-      "Quel angle mort votre analyse de le logement laisse-t-il ?",
+      "Quel paradoxe du logement est le plus difficile à expliquer ?",
+      "Quel angle mort votre analyse du logement laisse-t-il ?",
       "Quel exemple affaiblit votre thèse sur le logement ?"
     ]
   },
@@ -8955,8 +8955,8 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle valeur oppose les deux conceptions de le travail ?",
-      "Quelle objection à votre comparaison de le travail est la plus difficile à réfuter ?",
+      "Quelle valeur oppose les deux conceptions du travail ?",
+      "Quelle objection à votre comparaison du travail est la plus difficile à réfuter ?",
       "Quel exemple affaiblit votre thèse sur le travail ?"
     ]
   },
@@ -9064,7 +9064,7 @@
   },
   {
     "id": "fr:speaking:c1g35",
-    "prompt": "Présentez une analyse critique de les traditions. Quelles conclusions sont solides, et lesquelles restent spéculatives ?",
+    "prompt": "Présentez une analyse critique des traditions. Quelles conclusions sont solides, et lesquelles restent spéculatives ?",
     "topic": "les traditions",
     "level": "C1",
     "curated": true,
@@ -9076,7 +9076,7 @@
     "follow_ups": [
       "Quelle conclusion sur les traditions est solide ?",
       "Quelle conclusion sur les traditions reste spéculative ?",
-      "Quelle objection à votre analyse de les traditions est la plus difficile à réfuter ?"
+      "Quelle objection à votre analyse des traditions est la plus difficile à réfuter ?"
     ]
   },
   {
@@ -9091,8 +9091,8 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel paradoxe de les fêtes est le plus difficile à expliquer ?",
-      "Quel angle mort votre analyse de les fêtes laisse-t-il ?",
+      "Quel paradoxe des fêtes est le plus difficile à expliquer ?",
+      "Quel angle mort votre analyse des fêtes laisse-t-il ?",
       "Quel exemple affaiblit votre thèse sur les fêtes ?"
     ]
   },
@@ -9193,9 +9193,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle distinction avez-vous découverte dans cet épisode de le numérique ?",
+      "Quelle distinction avez-vous découverte dans cet épisode du numérique ?",
       "Quel angle mort votre récit sur le numérique laisse-t-il ?",
-      "Quels effets non prévus de le numérique faudrait-il surveiller ?"
+      "Quels effets non prévus du numérique faudrait-il surveiller ?"
     ]
   },
   {
@@ -9282,7 +9282,7 @@
     "follow_ups": [
       "Quelle problématique sur les études supérieures construisez-vous ?",
       "Pourquoi cette problématique sur les études supérieures résiste-t-elle à une réponse simple ?",
-      "Quelle tension interne à les études supérieures révèle-t-elle ?"
+      "Quelle tension interne aux études supérieures révèle-t-elle ?"
     ]
   },
   {
@@ -9334,9 +9334,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle interprétation originale de le sport et la santé proposez-vous ?",
-      "Quelle première objection à votre interprétation de le sport et la santé testez-vous ?",
-      "Quelle seconde objection à votre interprétation de le sport et la santé testez-vous ?"
+      "Quelle interprétation originale du sport et la santé proposez-vous ?",
+      "Quelle première objection à votre interprétation du sport et la santé testez-vous ?",
+      "Quelle seconde objection à votre interprétation du sport et la santé testez-vous ?"
     ]
   },
   {
@@ -9372,7 +9372,7 @@
     "follow_ups": [
       "Quelle problématique sur le tourisme construisez-vous ?",
       "Pourquoi cette problématique sur le tourisme résiste-t-elle à une réponse simple ?",
-      "Quelle tension interne à le tourisme révèle-t-elle ?"
+      "Quelle tension interne au tourisme révèle-t-elle ?"
     ]
   },
   {
@@ -9424,9 +9424,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle interprétation originale de les transports proposez-vous ?",
-      "Quelle première objection à votre interprétation de les transports testez-vous ?",
-      "Quelle seconde objection à votre interprétation de les transports testez-vous ?"
+      "Quelle interprétation originale des transports proposez-vous ?",
+      "Quelle première objection à votre interprétation des transports testez-vous ?",
+      "Quelle seconde objection à votre interprétation des transports testez-vous ?"
     ]
   },
   {
@@ -9462,7 +9462,7 @@
     "follow_ups": [
       "Quelle problématique sur les réseaux sociaux construisez-vous ?",
       "Pourquoi cette problématique sur les réseaux sociaux résiste-t-elle à une réponse simple ?",
-      "Quelle tension interne à les réseaux sociaux révèle-t-elle ?"
+      "Quelle tension interne aux réseaux sociaux révèle-t-elle ?"
     ]
   },
   {
@@ -9552,7 +9552,7 @@
     "follow_ups": [
       "Quelle problématique sur le cinéma construisez-vous ?",
       "Pourquoi cette problématique sur le cinéma résiste-t-elle à une réponse simple ?",
-      "Quelle tension interne à le cinéma révèle-t-elle ?"
+      "Quelle tension interne au cinéma révèle-t-elle ?"
     ]
   },
   {
@@ -9604,9 +9604,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle interprétation originale de le bénévolat proposez-vous ?",
-      "Quelle première objection à votre interprétation de le bénévolat testez-vous ?",
-      "Quelle seconde objection à votre interprétation de le bénévolat testez-vous ?"
+      "Quelle interprétation originale du bénévolat proposez-vous ?",
+      "Quelle première objection à votre interprétation du bénévolat testez-vous ?",
+      "Quelle seconde objection à votre interprétation du bénévolat testez-vous ?"
     ]
   },
   {
@@ -9837,7 +9837,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quel intérêt sert le discours dominant sur les études supérieures ?",
-      "Où votre analyse de les études supérieures dépend-elle d’une contingence historique ?",
+      "Où votre analyse des études supérieures dépend-elle d’une contingence historique ?",
       "Quelle preuve serait décisive dans le débat sur les études supérieures ?"
     ]
   },
@@ -9905,7 +9905,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quel cadre sur les voyages votre expérience a-t-elle ébranlé ?",
-      "Qu’avez-vous reconstruit après cette expérience de les voyages ?",
+      "Qu’avez-vous reconstruit après cette expérience des voyages ?",
       "Quelle objection morale votre récit sur les voyages soulève-t-il ?"
     ]
   },
@@ -10006,9 +10006,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle aporie de les réseaux sociaux est la plus difficile à vivre ?",
-      "Comment une société peut-elle vivre avec cette aporie de les réseaux sociaux ?",
-      "Quelle objection morale cette aporie de les réseaux sociaux soulève-t-elle ?"
+      "Quelle aporie des réseaux sociaux est la plus difficile à vivre ?",
+      "Comment une société peut-elle vivre avec cette aporie des réseaux sociaux ?",
+      "Quelle objection morale cette aporie des réseaux sociaux soulève-t-elle ?"
     ]
   },
   {
@@ -10041,7 +10041,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quel intérêt sert le discours dominant sur les médias ?",
-      "Où votre analyse de les médias dépend-elle d’une contingence historique ?",
+      "Où votre analyse des médias dépend-elle d’une contingence historique ?",
       "Quelle preuve serait décisive dans le débat sur les médias ?"
     ]
   },
@@ -10143,7 +10143,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quel effet pervers de votre réforme sur le bénévolat faut-il prévenir ?",
-      "À quelle condition votre réforme de le bénévolat serait-elle réversible ?",
+      "À quelle condition votre réforme du bénévolat serait-elle réversible ?",
       "Qu’est-ce qui vous empêcherait de conclure définitivement sur le bénévolat ?"
     ]
   },
@@ -10210,9 +10210,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle aporie de le logement est la plus difficile à vivre ?",
-      "Comment une société peut-elle vivre avec cette aporie de le logement ?",
-      "Quelle objection morale cette aporie de le logement soulève-t-elle ?"
+      "Quelle aporie du logement est la plus difficile à vivre ?",
+      "Comment une société peut-elle vivre avec cette aporie du logement ?",
+      "Quelle objection morale cette aporie du logement soulève-t-elle ?"
     ]
   },
   {
@@ -10278,9 +10278,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Qu’apporte la première tradition de le travail que l’autre ignore ?",
-      "Qu’apporte la seconde tradition de le travail ?",
-      "Quelle conséquence inattendue de votre comparaison de le travail assumez-vous ?"
+      "Qu’apporte la première tradition du travail que l’autre ignore ?",
+      "Qu’apporte la seconde tradition du travail ?",
+      "Quelle conséquence inattendue de votre comparaison du travail assumez-vous ?"
     ]
   },
   {
@@ -10347,7 +10347,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quel effet pervers de votre réforme sur les langues faut-il prévenir ?",
-      "À quelle condition votre réforme de les langues serait-elle réversible ?",
+      "À quelle condition votre réforme des langues serait-elle réversible ?",
       "Qu’est-ce qui vous empêcherait de conclure définitivement sur les langues ?"
     ]
   },
@@ -10414,9 +10414,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle aporie de les fêtes est la plus difficile à vivre ?",
-      "Comment une société peut-elle vivre avec cette aporie de les fêtes ?",
-      "Quelle objection morale cette aporie de les fêtes soulève-t-elle ?"
+      "Quelle aporie des fêtes est la plus difficile à vivre ?",
+      "Comment une société peut-elle vivre avec cette aporie des fêtes ?",
+      "Quelle objection morale cette aporie des fêtes soulève-t-elle ?"
     ]
   },
   {
@@ -10449,7 +10449,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quel intérêt sert le discours dominant sur le climat ?",
-      "Où votre analyse de le climat dépend-elle d’une contingence historique ?",
+      "Où votre analyse du climat dépend-elle d’une contingence historique ?",
       "Quelle preuve serait décisive dans le débat sur le climat ?"
     ]
   },
@@ -10517,7 +10517,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quel cadre sur le numérique votre expérience a-t-elle ébranlé ?",
-      "Qu’avez-vous reconstruit après cette expérience de le numérique ?",
+      "Qu’avez-vous reconstruit après cette expérience du numérique ?",
       "Quelle objection morale votre récit sur le numérique soulève-t-il ?"
     ]
   },

@@ -6587,7 +6587,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Welche Verkehrs-Nebenwirkung droht?",
+      "Welche Nebenwirkung im Verkehr droht?",
       "Wer ist vom Verkehr betroffen?",
       "Wie mildern Sie die Verkehrsfolgen?"
     ]
@@ -6653,7 +6653,7 @@
     "follow_ups": [
       "Warum macht das Handy frei und abhängig?",
       "Warum verbindet und trennt es?",
-      "Wie erklären Sie diese Handy-Paradoxie?"
+      "Wie erklären Sie diese Paradoxie des Handys?"
     ]
   },
   {
@@ -6779,7 +6779,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Welche Koch-Nebenwirkung droht?",
+      "Welche Nebenwirkung beim Kochen droht?",
       "Wer leidet unter der Kochlösung?",
       "Wie mildern Sie die Kochfolgen?"
     ]
@@ -6845,7 +6845,7 @@
     "follow_ups": [
       "Warum macht Sport gesund und krank?",
       "Warum motiviert und quält die App?",
-      "Wie erklären Sie diese Bewegungs-Paradoxie?"
+      "Wie erklären Sie diese Paradoxie der Bewegung?"
     ]
   },
   {
@@ -6971,7 +6971,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Welche Sprach-Nebenwirkung droht?",
+      "Welche Nebenwirkung für die Sprache droht?",
       "Wer leidet unter der Sprachlösung?",
       "Wie mildern Sie die Sprachfolgen?"
     ]
@@ -7862,7 +7862,7 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Welche Ausbildungs-Nebenwirkung verhindern Sie?",
+      "Welche Nebenwirkung in der Ausbildung verhindern Sie?",
       "Wer trägt die Kosten?",
       "Wie prüfen Sie den Erfolg?"
     ]
@@ -8054,7 +8054,7 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Welche Verkehrs-Nebenwirkung verhindern Sie?",
+      "Welche Nebenwirkung im Verkehr verhindern Sie?",
       "Wer trägt die Verkehrskosten?",
       "Wie prüfen Sie den Verkehrserfolg?"
     ]
@@ -8120,7 +8120,7 @@
     "follow_ups": [
       "Warum macht das Handy nah und einsam?",
       "Warum beschleunigt und lähmt es?",
-      "Wie erklären Sie diese Handy-Paradoxie ohne Vereinfachung?"
+      "Wie erklären Sie diese Paradoxie des Handys ohne Vereinfachung?"
     ]
   },
   {
@@ -8246,7 +8246,7 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Welche Koch-Nebenwirkung verhindern Sie?",
+      "Welche Nebenwirkung beim Kochen verhindern Sie?",
       "Wer trägt die Kochkosten?",
       "Wie prüfen Sie den Kocherfolg?"
     ]
@@ -8312,7 +8312,7 @@
     "follow_ups": [
       "Warum macht Sport gesund und verletzt?",
       "Warum motiviert und quält die Fitness-App?",
-      "Wie erklären Sie diese Sport-Paradoxie ohne Vereinfachung?"
+      "Wie erklären Sie diese Paradoxie des Sports ohne Vereinfachung?"
     ]
   },
   {
@@ -8438,7 +8438,7 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Welche Sprach-Nebenwirkung verhindern Sie?",
+      "Welche Nebenwirkung für die Sprache verhindern Sie?",
       "Wer trägt die Sprachkosten?",
       "Wie prüfen Sie den Spracherfolg?"
     ]
@@ -9346,7 +9346,7 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Welche Reform-Nebenwirkung verhindern Sie?",
+      "Welche Nebenwirkung der Reform verhindern Sie?",
       "Wer trägt die Reformkosten?",
       "Wie prüfen Sie die Reform?"
     ]
@@ -9538,7 +9538,7 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Welche Verkehrsreform-Nebenwirkung verhindern Sie?",
+      "Welche Nebenwirkung der Verkehrsreform verhindern Sie?",
       "Wer trägt die Verkehrsreformkosten?",
       "Wie prüfen Sie die Verkehrsreform?"
     ]
@@ -9730,7 +9730,7 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Welche Kochreform-Nebenwirkung verhindern Sie?",
+      "Welche Nebenwirkung der Kochreform verhindern Sie?",
       "Wer trägt die Kochreformkosten?",
       "Wie prüfen Sie die Kochreform?"
     ]
@@ -9922,7 +9922,7 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Welche Sprachreform-Nebenwirkung verhindern Sie?",
+      "Welche Nebenwirkung der Sprachreform verhindern Sie?",
       "Wer trägt die Sprachreformkosten?",
       "Wie prüfen Sie die Sprachreform?"
     ]

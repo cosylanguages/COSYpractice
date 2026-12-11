@@ -7031,7 +7031,7 @@
   },
   {
     "id": "fr:writing:b1e12",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite de les réseaux sociaux. Évaluez son message et sa présentation.",
+    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite des réseaux sociaux. Évaluez son message et sa présentation.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7223,7 +7223,7 @@
   },
   {
     "id": "fr:writing:b1e20",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite de le bénévolat. Évaluez son message et sa présentation.",
+    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite du bénévolat. Évaluez son message et sa présentation.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7319,7 +7319,7 @@
   },
   {
     "id": "fr:writing:b1e24",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite de le logement. Évaluez son message et sa présentation.",
+    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite du logement. Évaluez son message et sa présentation.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7415,7 +7415,7 @@
   },
   {
     "id": "fr:writing:b1e28",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite de le travail. Évaluez son message et sa présentation.",
+    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite du travail. Évaluez son message et sa présentation.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7511,7 +7511,7 @@
   },
   {
     "id": "fr:writing:b1e32",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite de les langues. Évaluez son message et sa présentation.",
+    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite des langues. Évaluez son message et sa présentation.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -10722,7 +10722,7 @@
     ],
     "follow_ups": [
       "Quel fait sur le tourisme distinguez-vous ?",
-      "Quelle interprétation de le tourisme discutez-vous ?",
+      "Quelle interprétation du tourisme discutez-vous ?",
       "Quelle prise de position sur le tourisme assumez-vous ?"
     ]
   },
@@ -10841,7 +10841,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel diagnostic de les réseaux sociaux formulez-vous ?",
+      "Quel diagnostic des réseaux sociaux formulez-vous ?",
       "Quel scénario pour les réseaux sociaux envisagez-vous ?",
       "Quelle recommandation prioritaire sur les réseaux sociaux proposez-vous ?"
     ]
@@ -11010,7 +11010,7 @@
     ],
     "follow_ups": [
       "Quel fait sur les loisirs distinguez-vous ?",
-      "Quelle interprétation de les loisirs discutez-vous ?",
+      "Quelle interprétation des loisirs discutez-vous ?",
       "Quelle prise de position sur les loisirs assumez-vous ?"
     ]
   },
@@ -11033,7 +11033,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel diagnostic de le bénévolat formulez-vous ?",
+      "Quel diagnostic du bénévolat formulez-vous ?",
       "Quel scénario pour le bénévolat envisagez-vous ?",
       "Quelle recommandation prioritaire sur le bénévolat proposez-vous ?"
     ]
@@ -11106,7 +11106,7 @@
     ],
     "follow_ups": [
       "Quel fait sur les amis distinguez-vous ?",
-      "Quelle interprétation de les amis discutez-vous ?",
+      "Quelle interprétation des amis discutez-vous ?",
       "Quelle prise de position sur les amis assumez-vous ?"
     ]
   },
@@ -11129,7 +11129,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel diagnostic de le logement formulez-vous ?",
+      "Quel diagnostic du logement formulez-vous ?",
       "Quel scénario pour le logement envisagez-vous ?",
       "Quelle recommandation prioritaire sur le logement proposez-vous ?"
     ]
@@ -11225,7 +11225,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel diagnostic de le travail formulez-vous ?",
+      "Quel diagnostic du travail formulez-vous ?",
       "Quel scénario pour le travail envisagez-vous ?",
       "Quelle recommandation prioritaire sur le travail proposez-vous ?"
     ]
@@ -11364,9 +11364,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel mécanisme de le sport et la santé expliquez-vous d’abord ?",
-      "Quel effet systémique de le sport et la santé montrez-vous ?",
-      "Quelle limite de votre explication de le sport et la santé reconnaissez-vous ?"
+      "Quel mécanisme du sport et la santé expliquez-vous d’abord ?",
+      "Quel effet systémique du sport et la santé montrez-vous ?",
+      "Quelle limite de votre explication du sport et la santé reconnaissez-vous ?"
     ]
   },
   {
@@ -11387,7 +11387,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel critère d’évaluation de les voyages retenez-vous ?",
+      "Quel critère d’évaluation des voyages retenez-vous ?",
       "Quel indicateur mesurerait les voyages ?",
       "Quel risque de votre protocole sur les voyages faut-il prévenir ?"
     ]
@@ -11640,9 +11640,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel mécanisme de le cinéma expliquez-vous d’abord ?",
-      "Quel effet systémique de le cinéma montrez-vous ?",
-      "Quelle limite de votre explication de le cinéma reconnaissez-vous ?"
+      "Quel mécanisme du cinéma expliquez-vous d’abord ?",
+      "Quel effet systémique du cinéma montrez-vous ?",
+      "Quelle limite de votre explication du cinéma reconnaissez-vous ?"
     ]
   },
   {
@@ -11711,7 +11711,7 @@
     "follow_ups": [
       "Quelle position existante sur le bénévolat situez-vous ?",
       "Quel critère fonde votre jugement sur le bénévolat ?",
-      "Quelle limite de votre critique de le bénévolat reconnaissez-vous ?"
+      "Quelle limite de votre critique du bénévolat reconnaissez-vous ?"
     ]
   },
   {
@@ -11894,7 +11894,7 @@
     ],
     "follow_ups": [
       "Quelle thèse défendez-vous sur le travail ?",
-      "Quelle meilleure objection à le travail intégrez-vous ?",
+      "Quelle meilleure objection au travail intégrez-vous ?",
       "Quel cas concret rend votre thèse sur le travail plus crédible ?"
     ]
   },
@@ -11916,9 +11916,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel mécanisme de le chômage expliquez-vous d’abord ?",
-      "Quel effet systémique de le chômage montrez-vous ?",
-      "Quelle limite de votre explication de le chômage reconnaissez-vous ?"
+      "Quel mécanisme du chômage expliquez-vous d’abord ?",
+      "Quel effet systémique du chômage montrez-vous ?",
+      "Quelle limite de votre explication du chômage reconnaissez-vous ?"
     ]
   },
   {
@@ -11987,7 +11987,7 @@
     "follow_ups": [
       "Quelle position existante sur les langues situez-vous ?",
       "Quel critère fonde votre jugement sur les langues ?",
-      "Quelle limite de votre critique de les langues reconnaissez-vous ?"
+      "Quelle limite de votre critique des langues reconnaissez-vous ?"
     ]
   },
   {
@@ -12215,7 +12215,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel critère d’évaluation de le numérique retenez-vous ?",
+      "Quel critère d’évaluation du numérique retenez-vous ?",
       "Quel indicateur mesurerait le numérique ?",
       "Quel risque de votre protocole sur le numérique faut-il prévenir ?"
     ]
@@ -12522,8 +12522,8 @@
     ],
     "follow_ups": [
       "Quel présupposé de la thèse dominante sur le tourisme évaluez-vous ?",
-      "Quelle reformulation de le tourisme proposez-vous ?",
-      "Quelle limite de votre reformulation de le tourisme reconnaissez-vous ?"
+      "Quelle reformulation du tourisme proposez-vous ?",
+      "Quelle limite de votre reformulation du tourisme reconnaissez-vous ?"
     ]
   },
   {
@@ -12642,8 +12642,8 @@
     ],
     "follow_ups": [
       "Quel premier scénario pour les réseaux sociaux élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario de les réseaux sociaux possible ?",
-      "Quel risque éthique ce scénario de les réseaux sociaux comporte-t-il ?"
+      "Quelles conditions rendraient ce scénario des réseaux sociaux possible ?",
+      "Quel risque éthique ce scénario des réseaux sociaux comporte-t-il ?"
     ]
   },
   {
@@ -12810,8 +12810,8 @@
     ],
     "follow_ups": [
       "Quel présupposé de la thèse dominante sur les loisirs évaluez-vous ?",
-      "Quelle reformulation de les loisirs proposez-vous ?",
-      "Quelle limite de votre reformulation de les loisirs reconnaissez-vous ?"
+      "Quelle reformulation des loisirs proposez-vous ?",
+      "Quelle limite de votre reformulation des loisirs reconnaissez-vous ?"
     ]
   },
   {
@@ -12834,8 +12834,8 @@
     ],
     "follow_ups": [
       "Quel premier scénario pour le bénévolat élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario de le bénévolat possible ?",
-      "Quel risque éthique ce scénario de le bénévolat comporte-t-il ?"
+      "Quelles conditions rendraient ce scénario du bénévolat possible ?",
+      "Quel risque éthique ce scénario du bénévolat comporte-t-il ?"
     ]
   },
   {
@@ -12906,8 +12906,8 @@
     ],
     "follow_ups": [
       "Quel présupposé de la thèse dominante sur les amis évaluez-vous ?",
-      "Quelle reformulation de les amis proposez-vous ?",
-      "Quelle limite de votre reformulation de les amis reconnaissez-vous ?"
+      "Quelle reformulation des amis proposez-vous ?",
+      "Quelle limite de votre reformulation des amis reconnaissez-vous ?"
     ]
   },
   {
@@ -12930,8 +12930,8 @@
     ],
     "follow_ups": [
       "Quel premier scénario pour le logement élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario de le logement possible ?",
-      "Quel risque éthique ce scénario de le logement comporte-t-il ?"
+      "Quelles conditions rendraient ce scénario du logement possible ?",
+      "Quel risque éthique ce scénario du logement comporte-t-il ?"
     ]
   },
   {
@@ -13026,8 +13026,8 @@
     ],
     "follow_ups": [
       "Quel premier scénario pour le travail élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario de le travail possible ?",
-      "Quel risque éthique ce scénario de le travail comporte-t-il ?"
+      "Quelles conditions rendraient ce scénario du travail possible ?",
+      "Quel risque éthique ce scénario du travail comporte-t-il ?"
     ]
   },
   {
@@ -13122,8 +13122,8 @@
     ],
     "follow_ups": [
       "Quel premier scénario pour les langues élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario de les langues possible ?",
-      "Quel risque éthique ce scénario de les langues comporte-t-il ?"
+      "Quelles conditions rendraient ce scénario des langues possible ?",
+      "Quel risque éthique ce scénario des langues comporte-t-il ?"
     ]
   },
   {
@@ -13261,8 +13261,8 @@
     ],
     "follow_ups": [
       "Quel mécanisme de rétroaction caractérise le sport et la santé ?",
-      "Pourquoi une explication simple de le sport et la santé serait-elle trompeuse ?",
-      "Quel effet de rétroaction de le sport et la santé est le plus difficile à saisir ?"
+      "Pourquoi une explication simple du sport et la santé serait-elle trompeuse ?",
+      "Quel effet de rétroaction du sport et la santé est le plus difficile à saisir ?"
     ]
   },
   {
@@ -13283,7 +13283,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel critère d’évaluation de les voyages justifiez-vous ?",
+      "Quel critère d’évaluation des voyages justifiez-vous ?",
       "Quelle limite de ce critère sur les voyages exposez-vous ?",
       "Comment testeriez-vous ce cadre sur un voyage réel ?"
     ]
@@ -13376,7 +13376,7 @@
     ],
     "follow_ups": [
       "Quelle position minoritaire défendez-vous sur les transports ?",
-      "Quelle objection institutionnelle à les transports anticipez-vous ?",
+      "Quelle objection institutionnelle aux transports anticipez-vous ?",
       "Quelle réponse opposez-vous à l’objection institutionnelle sur les transports ?"
     ]
   },
@@ -13537,8 +13537,8 @@
     ],
     "follow_ups": [
       "Quel mécanisme de rétroaction caractérise le cinéma ?",
-      "Pourquoi une explication simple de le cinéma serait-elle trompeuse ?",
-      "Quel effet de rétroaction de le cinéma est le plus difficile à saisir ?"
+      "Pourquoi une explication simple du cinéma serait-elle trompeuse ?",
+      "Quel effet de rétroaction du cinéma est le plus difficile à saisir ?"
     ]
   },
   {
@@ -13605,7 +13605,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle interprétation concurrente de le bénévolat situez-vous ?",
+      "Quelle interprétation concurrente du bénévolat situez-vous ?",
       "Quelle thèse sur le bénévolat défendez-vous dans ce paysage ?",
       "Quel contre-argument votre analyse néglige-t-elle ?"
     ]
@@ -13789,7 +13789,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle meilleure objection à le travail sert de moteur à votre essai ?",
+      "Quelle meilleure objection au travail sert de moteur à votre essai ?",
       "Comment votre thèse sur le travail se transforme-t-elle face à cette objection ?",
       "Quel exemple rend votre essai sur le travail convaincant ?"
     ]
@@ -13813,8 +13813,8 @@
     ],
     "follow_ups": [
       "Quel mécanisme de rétroaction caractérise le chômage ?",
-      "Pourquoi une explication simple de le chômage serait-elle trompeuse ?",
-      "Quel effet de rétroaction de le chômage est le plus difficile à saisir ?"
+      "Pourquoi une explication simple du chômage serait-elle trompeuse ?",
+      "Quel effet de rétroaction du chômage est le plus difficile à saisir ?"
     ]
   },
   {
@@ -13881,7 +13881,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle interprétation concurrente de les langues situez-vous ?",
+      "Quelle interprétation concurrente des langues situez-vous ?",
       "Quelle thèse sur les langues défendez-vous dans ce paysage ?",
       "Quel point aveugle votre analyse reconnaît-elle ?"
     ]
@@ -14111,7 +14111,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel critère d’évaluation de le numérique justifiez-vous ?",
+      "Quel critère d’évaluation du numérique justifiez-vous ?",
       "Quelle limite de ce critère sur le numérique exposez-vous ?",
       "Comment testeriez-vous ce cadre sur un service numérique réel ?"
     ]
@@ -14204,7 +14204,7 @@
     ],
     "follow_ups": [
       "Quelle position minoritaire défendez-vous sur le sommeil ?",
-      "Quelle objection institutionnelle à le sommeil anticipez-vous ?",
+      "Quelle objection institutionnelle au sommeil anticipez-vous ?",
       "Comment répondez-vous à cette objection sur le sommeil ?"
     ]
   },
