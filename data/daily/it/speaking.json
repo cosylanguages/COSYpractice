@@ -256,7 +256,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Cosa mangi di solito a colazione?",
-      "Cosa bevi a colazione?",
+      "Quale bevanda preferisci al mattino?",
       "Fai colazione a casa o al bar?"
     ],
     "activity": "describe"
@@ -306,7 +306,7 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Che tempo fa oggi?",
+      "Com’è il cielo in questo momento?",
       "Cosa indossi con questo tempo?",
       "Ti piace questo tipo di giornata?"
     ],
@@ -1251,7 +1251,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "A che ora ti alzi durante la settimana?",
-      "Cosa fai la mattina?",
+      "Come inizi la mattina?",
       "Cosa fai di solito la sera?"
     ],
     "activity": "describe"
@@ -1267,7 +1267,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Dove si trova la tua città?",
-      "Cosa si può visitare?",
+      "Quale luogo consiglieresti a un visitatore?",
       "Cosa ti piace di più della tua città?"
     ],
     "activity": "present"
@@ -1589,7 +1589,7 @@
     "follow_ups": [
       "Come si chiama il tuo migliore amico?",
       "Quanti anni ha il tuo migliore amico?",
-      "Cosa fate insieme?"
+      "Come passate il tempo insieme?"
     ],
     "activity": "describe"
   },
@@ -1908,7 +1908,7 @@
     "speak_seconds": 50,
     "follow_ups": [
       "Quante persone ci sono nella tua famiglia oggi?",
-      "Con chi parli più spesso?",
+      "Chi chiami quando hai bisogno di parlare?",
       "Che cosa fanno i tuoi familiari?"
     ]
   },
@@ -1955,8 +1955,8 @@
     "prep_seconds": 15,
     "speak_seconds": 50,
     "follow_ups": [
-      "Quante stanze ci sono in casa tua?",
-      "Qual è la tua stanza preferita?",
+      "Quanto è grande la tua casa?",
+      "In quale stanza passi più tempo?",
       "Perché ti piace quella stanza?"
     ]
   },
@@ -2004,7 +2004,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Cosa indossi oggi?",
-      "Di che colore sono i tuoi vestiti?",
+      "Quale colore porti più spesso?",
       "Qual è il tuo colore preferito?"
     ]
   },
@@ -2035,7 +2035,7 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Cosa ordini al bar per colazione?",
+      "Cosa scegli per la pausa?",
       "Quanto costa il tè?",
       "Come chiedi il conto?"
     ]
@@ -2131,9 +2131,9 @@
     "prep_seconds": 15,
     "speak_seconds": 55,
     "follow_ups": [
-      "Cosa farai sabato?",
+      "Come passerai il sabato?",
       "Cosa farai domenica?",
-      "Con chi ti vedrai?"
+      "Chi sarà con te nel fine settimana?"
     ]
   },
   {
@@ -2147,7 +2147,7 @@
     "prep_seconds": 15,
     "speak_seconds": 55,
     "follow_ups": [
-      "Dove vai nella serata libera?",
+      "Dove ti piace passare il tempo libero?",
       "Con chi vai?",
       "Cosa porti con te per la serata?"
     ]
@@ -2213,7 +2213,7 @@
     "follow_ups": [
       "Quale negozio frequenti spesso?",
       "Cosa compri in questo negozio?",
-      "Perché ti piace?"
+      "Cosa rende quel negozio speciale?"
     ]
   },
   {
@@ -2243,7 +2243,7 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Qual è la tua app preferita?",
+      "Quale app usi più spesso?",
       "Quando usi questa app?",
       "Perché ti piace questa app?"
     ]
@@ -2260,8 +2260,8 @@
     "speak_seconds": 50,
     "follow_ups": [
       "Che regalo vuoi comprare per il tuo amico?",
-      "Dove lo compri?",
-      "Perché è un bel regalo?"
+      "In quale negozio cerchi il regalo?",
+      "Cosa rende quel regalo adatto al tuo amico?"
     ]
   },
   {
@@ -2277,7 +2277,7 @@
     "follow_ups": [
       "Chi lavora al mercato, e come sono i venditori?",
       "Che cosa compri di solito tu, e per quale pasto?",
-      "Come cambia il mercato nel fine settimana?"
+      "Qual è la differenza tra un giorno feriale e il sabato al mercato?"
     ]
   },
   {
@@ -2468,7 +2468,7 @@
     "speak_seconds": 55,
     "follow_ups": [
       "Quale museo hai visitato?",
-      "Cosa ti è piaciuto di più?",
+      "Quale opera o sala ricordi meglio?",
       "Quanto costa il biglietto del museo?"
     ]
   },
@@ -2580,8 +2580,8 @@
     "speak_seconds": 55,
     "follow_ups": [
       "Dove vuoi andare per la tua gita?",
-      "Perché vuoi andarci?",
-      "Cosa farai lì?"
+      "Cosa ti attira di quel posto?",
+      "Quale attività scegli quando arrivi?"
     ]
   },
   {
@@ -2659,7 +2659,7 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Hai un animale domestico?",
+      "Che animale vive con te?",
       "Come si chiama il tuo animale?",
       "Cosa fate insieme tu e il tuo animale?"
     ]
@@ -2691,7 +2691,7 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Cosa compri ancora?",
+      "Cos’altro aggiungi alla spesa?",
       "Vuoi un sacchetto?",
       "Come chiedi se la frutta è fresca?"
     ]
@@ -2740,7 +2740,7 @@
     "speak_seconds": 50,
     "follow_ups": [
       "A cosa ti serve il telefono?",
-      "Quanto lo usi?",
+      "In quali momenti della giornata usi il telefono?",
       "Qual è la tua app preferita sul telefono?"
     ]
   },
@@ -2787,7 +2787,7 @@
     "prep_seconds": 15,
     "speak_seconds": 50,
     "follow_ups": [
-      "Qual è lo sport più popolare nel tuo paese?",
+      "Quale sport seguono più persone da te?",
       "Fai sport con gli amici?",
       "Cosa ti serve per fare sport?"
     ]
@@ -2819,8 +2819,8 @@
     "prep_seconds": 15,
     "speak_seconds": 50,
     "follow_ups": [
-      "Cosa indossi a casa?",
-      "Cosa metti quando esci?",
+      "Come ti vesti quando stai a casa?",
+      "Cosa scegli per uscire?",
       "Dove compri di solito i vestiti?"
     ]
   },
@@ -2835,8 +2835,8 @@
     "prep_seconds": 15,
     "speak_seconds": 50,
     "follow_ups": [
-      "Cosa vendono nel negozio vicino?",
-      "Quanto spesso ci vai?",
+      "Che cosa vendono da te?",
+      "Ogni quanto torni in quel negozio?",
       "Con chi ci vai?"
     ]
   },
@@ -2963,7 +2963,7 @@
     "prep_seconds": 10,
     "speak_seconds": 50,
     "follow_ups": [
-      "Per quante notti sei qui?",
+      "Quanto dura il tuo soggiorno?",
       "Vuoi la colazione?",
       "Come chiedi la password del Wi-Fi?"
     ]
@@ -3011,7 +3011,7 @@
     "prep_seconds": 15,
     "speak_seconds": 55,
     "follow_ups": [
-      "Qual è la differenza tra i due bar?",
+      "Che cosa rende uno dei due più adatto a te?",
       "Quale bar ti piace di più?",
       "Con chi vai in questi bar?"
     ]
@@ -3059,7 +3059,7 @@
     "prep_seconds": 15,
     "speak_seconds": 55,
     "follow_ups": [
-      "Come viaggi più spesso?",
+      "Quale mezzo usi di solito?",
       "Cosa ti piace del treno?",
       "Cosa ti piace dell’autobus?"
     ]
@@ -3092,7 +3092,7 @@
     "speak_seconds": 55,
     "follow_ups": [
       "Vuoi qualcosa per la febbre?",
-      "Quanto costa?",
+      "Serve la ricetta per questo medicinale?",
       "Quante volte al giorno lo prendi?"
     ]
   },
@@ -3108,8 +3108,8 @@
     "speak_seconds": 55,
     "follow_ups": [
       "Quanto costa il biglietto per la mostra?",
-      "Dove è la mostra?",
-      "Quando chiude il museo?"
+      "In quale sala si trova la mostra?",
+      "A che ora chiude oggi il museo?"
     ]
   },
   {
