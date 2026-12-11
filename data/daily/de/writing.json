@@ -240,9 +240,9 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung an Ihre Kursgruppe im schriftlichen Teil“: was Ihre Meinung ist.",
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung an Ihre Kursgruppe im schriftlichen Teil“: was Sie vorschlagen.",
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung an Ihre Kursgruppe im schriftlichen Teil“: welche Frage Sie stellen."
+      "Warum fällt der Unterricht aus?",
+      "Welchen Ersatztermin schlagen Sie vor?",
+      "Wer hat Zeit?"
     ]
   },
   {
@@ -739,9 +739,9 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine kurze Geschichte über einen Tag, an dem alles schiefging“: was Sie erzählen.",
-      "Für Ihren Text zu „Schreiben Sie eine kurze Geschichte über einen Tag, an dem alles schiefging“: welchen Moment Sie hervorheben.",
-      "Für Ihren Text zu „Schreiben Sie eine kurze Geschichte über einen Tag, an dem alles schiefging“: wie Sie enden."
+      "Was ist zuerst schiefgegangen?",
+      "Was haben Sie dann getan?",
+      "Wie endete der Tag?"
     ]
   },
   {
@@ -762,9 +762,9 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an ein Hotel und fragen Sie nach einem Zimmer für zwei Nächte“: was Ihre Meinung ist.",
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an ein Hotel und fragen Sie nach einem Zimmer für zwei Nächte“: was Sie vorschlagen.",
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an ein Hotel und fragen Sie nach einem Zimmer für zwei Nächte“: welche Frage Sie stellen."
+      "Wie viele Nächte brauchen Sie?",
+      "An welchem Datum kommen Sie?",
+      "Was möchten Sie frühstücken?"
     ]
   },
   {
@@ -785,9 +785,9 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine kurze Rezension über ein Café“: was die Stärken sind.",
-      "Für Ihren Text zu „Schreiben Sie eine kurze Rezension über ein Café“: was die Schwächen sind.",
-      "Für Ihren Text zu „Schreiben Sie eine kurze Rezension über ein Café“: wem Sie es empfehlen."
+      "Was haben Sie bestellt?",
+      "Wie war der Service?",
+      "Würden Sie wiederkommen?"
     ]
   },
   {
@@ -808,9 +808,9 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Erklären Sie in fünf Schritten den Weg von Ihrem Zuhause zum nächsten Bahnhof“: was Sie beschreiben.",
-      "Für Ihren Text zu „Erklären Sie in fünf Schritten den Weg von Ihrem Zuhause zum nächsten Bahnhof“: welches Detail Sie einbauen.",
-      "Für Ihren Text zu „Erklären Sie in fünf Schritten den Weg von Ihrem Zuhause zum nächsten Bahnhof“: warum es wichtig ist."
+      "Welche Straße nehmen Sie zuerst?",
+      "Wo biegen Sie links ab?",
+      "Wie lange dauert der Weg?"
     ]
   },
   {
@@ -3132,9 +3132,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an einen Freund zum Thema die Gesundheit im schriftlichen Teil“: was Ihre Meinung ist.",
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an einen Freund zum Thema die Gesundheit im schriftlichen Teil“: was Sie vorschlagen.",
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an einen Freund zum Thema die Gesundheit im schriftlichen Teil“: welche Frage Sie stellen."
+      "Was ist Ihnen passiert?",
+      "Was hat Ihnen geholfen?",
+      "Haben Sie einen Termin?"
     ]
   },
   {
@@ -3156,9 +3156,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung zum Thema die Ernährung für Ihre Nachbarn im schriftlichen Teil“: was Ihre Meinung ist.",
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung zum Thema die Ernährung für Ihre Nachbarn im schriftlichen Teil“: was Sie vorschlagen.",
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung zum Thema die Ernährung für Ihre Nachbarn im schriftlichen Teil“: welche Frage Sie stellen."
+      "Was sollten die Nachbarn wissen?",
+      "Wann findet die Aktion statt?",
+      "Wer organisiert sie?"
     ]
   },
   {
@@ -3180,9 +3180,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Beitrag zum Thema der Sport für die Schulzeitung im schriftlichen Teil“: welche Information Sie geben.",
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Beitrag zum Thema der Sport für die Schulzeitung im schriftlichen Teil“: an wen Sie sich wenden.",
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Beitrag zum Thema der Sport für die Schulzeitung im schriftlichen Teil“: welches Beispiel Sie ergänzen."
+      "Welche Sportart gefällt Ihnen?",
+      "Warum ist Sport wichtig?",
+      "Wer sollte mehr Sport machen?"
     ]
   },
   {
@@ -3204,9 +3204,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Beschreiben Sie zum Thema die Familie eine Situation aus Ihrem Alltag im schriftlichen Teil“: was Sie beschreiben.",
-      "Für Ihren Text zu „Beschreiben Sie zum Thema die Familie eine Situation aus Ihrem Alltag im schriftlichen Teil“: welches Detail Sie einbauen.",
-      "Für Ihren Text zu „Beschreiben Sie zum Thema die Familie eine Situation aus Ihrem Alltag im schriftlichen Teil“: warum es wichtig ist."
+      "Welche Situation beschreiben Sie?",
+      "Wer gehörte dazu?",
+      "Wie hat die Familie reagiert?"
     ]
   },
   {
@@ -3228,9 +3228,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an einen Freund zum Thema die Freunde im schriftlichen Teil“: was Ihre Meinung ist.",
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an einen Freund zum Thema die Freunde im schriftlichen Teil“: was Sie vorschlagen.",
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an einen Freund zum Thema die Freunde im schriftlichen Teil“: welche Frage Sie stellen."
+      "Was haben Sie erlebt?",
+      "Wie geht es Ihrem Freund?",
+      "Wann besuchen Sie ihn?"
     ]
   },
   {
@@ -3252,9 +3252,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung zum Thema die Arbeit für Ihre Nachbarn im schriftlichen Teil“: was Ihre Meinung ist.",
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung zum Thema die Arbeit für Ihre Nachbarn im schriftlichen Teil“: was Sie vorschlagen.",
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung zum Thema die Arbeit für Ihre Nachbarn im schriftlichen Teil“: welche Frage Sie stellen."
+      "Was ist neu?",
+      "Ab wann gilt die Änderung?",
+      "Wen können Sie fragen?"
     ]
   },
   {
@@ -3276,9 +3276,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Beitrag zum Thema die Schule für die Schulzeitung im schriftlichen Teil“: welche Information Sie geben.",
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Beitrag zum Thema die Schule für die Schulzeitung im schriftlichen Teil“: an wen Sie sich wenden.",
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Beitrag zum Thema die Schule für die Schulzeitung im schriftlichen Teil“: welches Beispiel Sie ergänzen."
+      "Was gefällt Ihnen an der Schule?",
+      "Was wünschen Sie sich anders?",
+      "Wer hat entschieden?"
     ]
   },
   {
@@ -3300,9 +3300,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Beschreiben Sie zum Thema die Ausbildung eine Situation aus Ihrem Alltag im schriftlichen Teil“: was Sie beschreiben.",
-      "Für Ihren Text zu „Beschreiben Sie zum Thema die Ausbildung eine Situation aus Ihrem Alltag im schriftlichen Teil“: welches Detail Sie einbauen.",
-      "Für Ihren Text zu „Beschreiben Sie zum Thema die Ausbildung eine Situation aus Ihrem Alltag im schriftlichen Teil“: warum es wichtig ist."
+      "Was ist bei der Ausbildung passiert?",
+      "Wer war beteiligt?",
+      "Was haben Sie dabei erfahren?"
     ]
   },
   {
@@ -3324,9 +3324,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an einen Freund zum Thema das Studium im schriftlichen Teil“: was Ihre Meinung ist.",
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an einen Freund zum Thema das Studium im schriftlichen Teil“: was Sie vorschlagen.",
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an einen Freund zum Thema das Studium im schriftlichen Teil“: welche Frage Sie stellen."
+      "In welchem Fach studieren Sie?",
+      "Wie war Ihre erste Woche?",
+      "Wann treffen wir uns?"
     ]
   },
   {
@@ -3348,9 +3348,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung zum Thema das Geld für Ihre Nachbarn im schriftlichen Teil“: was Ihre Meinung ist.",
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung zum Thema das Geld für Ihre Nachbarn im schriftlichen Teil“: was Sie vorschlagen.",
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung zum Thema das Geld für Ihre Nachbarn im schriftlichen Teil“: welche Frage Sie stellen."
+      "Was sollen die Nachbarn wissen?",
+      "Warum sollten Nachbarn davon wissen?",
+      "Wer hat den Plan gemacht?"
     ]
   },
   {
@@ -3372,9 +3372,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Beitrag zum Thema die Wohnung für die Schulzeitung im schriftlichen Teil“: welche Information Sie geben.",
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Beitrag zum Thema die Wohnung für die Schulzeitung im schriftlichen Teil“: an wen Sie sich wenden.",
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Beitrag zum Thema die Wohnung für die Schulzeitung im schriftlichen Teil“: welches Beispiel Sie ergänzen."
+      "Wie wohnen Sie?",
+      "Was wünschen Sie sich für die Wohnung?",
+      "Was ist der Vorteil?"
     ]
   },
   {
@@ -3396,9 +3396,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Beschreiben Sie zum Thema die Stadt eine Situation aus Ihrem Alltag im schriftlichen Teil“: was Sie beschreiben.",
-      "Für Ihren Text zu „Beschreiben Sie zum Thema die Stadt eine Situation aus Ihrem Alltag im schriftlichen Teil“: welches Detail Sie einbauen.",
-      "Für Ihren Text zu „Beschreiben Sie zum Thema die Stadt eine Situation aus Ihrem Alltag im schriftlichen Teil“: warum es wichtig ist."
+      "Was ist im Stadtviertel passiert?",
+      "In welcher Straße waren Sie?",
+      "Wer hat geholfen?"
     ]
   },
   {
@@ -3420,9 +3420,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an einen Freund zum Thema das Dorf im schriftlichen Teil“: was Ihre Meinung ist.",
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an einen Freund zum Thema das Dorf im schriftlichen Teil“: was Sie vorschlagen.",
-      "Für Ihren Text zu „Schreiben Sie eine E-Mail an einen Freund zum Thema das Dorf im schriftlichen Teil“: welche Frage Sie stellen."
+      "Was haben Sie im Dorf erlebt?",
+      "Wie war das Wetter?",
+      "Was sollten Besucher dort sehen?"
     ]
   },
   {
@@ -3444,9 +3444,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung zum Thema die Umwelt für Ihre Nachbarn im schriftlichen Teil“: was Ihre Meinung ist.",
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung zum Thema die Umwelt für Ihre Nachbarn im schriftlichen Teil“: was Sie vorschlagen.",
-      "Für Ihren Text zu „Schreiben Sie eine Mitteilung zum Thema die Umwelt für Ihre Nachbarn im schriftlichen Teil“: welche Frage Sie stellen."
+      "Welche Aktion planen Sie?",
+      "Wann machen Sie mit?",
+      "Was brauchen die Nachbarn?"
     ]
   },
   {
@@ -3468,9 +3468,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Beitrag zum Thema das Wetter für die Schulzeitung im schriftlichen Teil“: welche Information Sie geben.",
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Beitrag zum Thema das Wetter für die Schulzeitung im schriftlichen Teil“: an wen Sie sich wenden.",
-      "Für Ihren Text zu „Schreiben Sie einen kurzen Beitrag zum Thema das Wetter für die Schulzeitung im schriftlichen Teil“: welches Beispiel Sie ergänzen."
+      "Welches Wetter ist typisch?",
+      "Wie beeinflusst das Wetter den Alltag?",
+      "Was tun Sie bei schlechtem Wetter?"
     ]
   },
   {
