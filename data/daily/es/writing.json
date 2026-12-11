@@ -946,9 +946,9 @@
       "El resumen respeta el límite de palabras."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Resume los principales argumentos a favor y en contra del teletrabajo en unas doscientas veinte»: cuál es el punto principal.",
-      "Con mirada crítica, en tu texto sobre «Resume los principales argumentos a favor y en contra del teletrabajo en unas doscientas veinte»: cuál es la debilidad.",
-      "Con mirada crítica, en tu texto sobre «Resume los principales argumentos a favor y en contra del teletrabajo en unas doscientas veinte»: cuál es la conclusión."
+      "¿Qué argumento económico conservas?",
+      "¿Qué argumento social omites?",
+      "¿Qué evidencia pesarías?"
     ]
   },
   {
@@ -992,9 +992,9 @@
       "El registro y el tono se mantienen constantes."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escribe una reseña crítica de un documental evaluando su argumentación, sus pruebas y su sesgo»: cuáles son los puntos fuertes.",
-      "Con mirada crítica, en tu texto sobre «Escribe una reseña crítica de un documental evaluando su argumentación, sus pruebas y su sesgo»: cuáles son los puntos débiles.",
-      "Con mirada crítica, en tu texto sobre «Escribe una reseña crítica de un documental evaluando su argumentación, sus pruebas y su sesgo»: a quién lo recomiendas."
+      "¿Qué tesis del documental?",
+      "¿Qué documental falta?",
+      "¿Qué sesgo detectas?"
     ]
   },
   {
@@ -13023,9 +13023,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Analice la transformación del tema «la salud» y muestre qué fenómenos quedan invisibles para las categorías disponibles»: qué posición defenderás.",
-      "Con mirada crítica, en tu texto sobre «Analice la transformación del tema «la salud» y muestre qué fenómenos quedan invisibles para las categorías disponibles»: qué argumento desarrollarás.",
-      "Con mirada crítica, en tu texto sobre «Analice la transformación del tema «la salud» y muestre qué fenómenos quedan invisibles para las categorías disponibles»: qué objeción responderás."
+      "¿Qué categoría oculta el malestar?",
+      "¿Qué experiencia no encaja?",
+      "¿Qué saber la nombraría?"
     ]
   },
   {
@@ -13046,9 +13046,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Cuente una experiencia sobre el tema «la alimentación» en la que su juicio dependía de un punto ciego»: qué vas a narrar.",
-      "Con mirada crítica, en tu texto sobre «Cuente una experiencia sobre el tema «la alimentación» en la que su juicio dependía de un punto ciego»: qué momento destacarás.",
-      "Con mirada crítica, en tu texto sobre «Cuente una experiencia sobre el tema «la alimentación» en la que su juicio dependía de un punto ciego»: cómo terminarás."
+      "¿Qué prejuicio de clase tenías?",
+      "¿Qué comida lo rompió?",
+      "¿Qué cambió tu compra?"
     ]
   },
   {
@@ -13069,9 +13069,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Redacte una nota crítica sobre el tema «el deporte»»: cuál es tu opinión.",
-      "Con mirada crítica, en tu texto sobre «Redacte una nota crítica sobre el tema «el deporte»»: qué propondrás.",
-      "Con mirada crítica, en tu texto sobre «Redacte una nota crítica sobre el tema «el deporte»»: qué pregunta harás."
+      "¿Qué récord está probado?",
+      "¿Qué ventaja sigue discutida?",
+      "¿Qué límite es indecidible?"
     ]
   },
   {
@@ -13092,9 +13092,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Redacte un ensayo argumentativo sobre el tema «la familia»»: qué posición defenderás.",
-      "Con mirada crítica, en tu texto sobre «Redacte un ensayo argumentativo sobre el tema «la familia»»: qué argumento desarrollarás.",
-      "Con mirada crítica, en tu texto sobre «Redacte un ensayo argumentativo sobre el tema «la familia»»: qué objeción responderás."
+      "¿Qué objeción familiar fortalece?",
+      "¿Qué deber de cuidado?",
+      "¿Qué límite del cuidado?"
     ]
   },
   {
@@ -13115,9 +13115,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Explique los mecanismos del tema «los amigos» y sus efectos de retroalimentación»: qué causa explicarás.",
-      "Con mirada crítica, en tu texto sobre «Explique los mecanismos del tema «los amigos» y sus efectos de retroalimentación»: qué consecuencia mostrarás.",
-      "Con mirada crítica, en tu texto sobre «Explique los mecanismos del tema «los amigos» y sus efectos de retroalimentación»: qué ejemplo usarás."
+      "¿Qué refuerzo sostiene la amistad?",
+      "¿Por qué una causa lineal falla?",
+      "¿Qué caso la quiebra?"
     ]
   },
   {
@@ -13138,9 +13138,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Diseñe un marco de evaluación sobre el tema «el trabajo»»: qué causa explicarás.",
-      "Con mirada crítica, en tu texto sobre «Diseñe un marco de evaluación sobre el tema «el trabajo»»: qué consecuencia mostrarás.",
-      "Con mirada crítica, en tu texto sobre «Diseñe un marco de evaluación sobre el tema «el trabajo»»: qué ejemplo usarás."
+      "¿Qué criterio de dignidad?",
+      "¿Qué alcance excluye?",
+      "¿Qué dependencia previene?"
     ]
   },
   {
@@ -13161,9 +13161,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Sintetice una controversia sobre el tema «la escuela» y muestre qué separa a los bandos más allá de los desacuerdos fácticos»: cuál es el punto principal.",
-      "Con mirada crítica, en tu texto sobre «Sintetice una controversia sobre el tema «la escuela» y muestre qué separa a los bandos más allá de los desacuerdos fácticos»: cuál es la debilidad.",
-      "Con mirada crítica, en tu texto sobre «Sintetice una controversia sobre el tema «la escuela» y muestre qué separa a los bandos más allá de los desacuerdos fácticos»: cuál es la conclusión."
+      "¿Qué hecho escolar comparten?",
+      "¿Qué valor educativo separa?",
+      "¿Qué acuerdo escolar mínimo?"
     ]
   },
   {
@@ -13184,9 +13184,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba una crítica profunda sobre el tema «la formación»»: cuáles son los puntos fuertes.",
-      "Con mirada crítica, en tu texto sobre «Escriba una crítica profunda sobre el tema «la formación»»: cuáles son los puntos débiles.",
-      "Con mirada crítica, en tu texto sobre «Escriba una crítica profunda sobre el tema «la formación»»: a quién lo recomiendas."
+      "¿Qué interpretación rival?",
+      "¿Qué tesis formativa?",
+      "¿Qué evidencia formativa falta?"
     ]
   },
   {
@@ -13207,9 +13207,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba a un amigo sobre el tema «los estudios»»: cuál es tu opinión.",
-      "Con mirada crítica, en tu texto sobre «Escriba a un amigo sobre el tema «los estudios»»: qué propondrás.",
-      "Con mirada crítica, en tu texto sobre «Escriba a un amigo sobre el tema «los estudios»»: qué pregunta harás."
+      "¿Qué convicción académica cambió?",
+      "¿Qué lectura la movió?",
+      "¿Qué incertidumbre académica?"
     ]
   },
   {
@@ -13230,9 +13230,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Dirija un mensaje formal sobre el tema «el dinero» a una institución»: cuál es la petición.",
-      "Con mirada crítica, en tu texto sobre «Dirija un mensaje formal sobre el tema «el dinero» a una institución»: cómo la justificarás.",
-      "Con mirada crítica, en tu texto sobre «Dirija un mensaje formal sobre el tema «el dinero» a una institución»: qué resultado esperas."
+      "¿Qué política minoritaria?",
+      "¿Qué objeción fiscal anticipas?",
+      "¿Qué dato distributivo?"
     ]
   },
   {
@@ -13253,9 +13253,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «la vivienda» oculta un conflicto de valores irreconciliable»: quiénes discuten.",
-      "Con mirada crítica, en tu texto sobre «Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «la vivienda» oculta un conflicto de valores irreconciliable»: qué posiciones tienen.",
-      "Con mirada crítica, en tu texto sobre «Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «la vivienda» oculta un conflicto de valores irreconciliable»: cómo termina la escena."
+      "¿Qué valor esconde la disputa?",
+      "¿Qué factura lo revela?",
+      "¿Qué tregua doméstica?"
     ]
   },
   {
@@ -13276,9 +13276,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba una página de diario sobre el tema «la ciudad»»: qué entendiste.",
-      "Con mirada crítica, en tu texto sobre «Escriba una página de diario sobre el tema «la ciudad»»: qué sentiste.",
-      "Con mirada crítica, en tu texto sobre «Escriba una página de diario sobre el tema «la ciudad»»: qué cambió en tu visión."
+      "¿Qué certeza urbana abandonaste?",
+      "¿Qué idea protegía?",
+      "¿Qué plaza te corrigió?"
     ]
   },
   {
@@ -13299,9 +13299,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Analice la transformación del tema «el pueblo» y muestre qué fenómenos quedan invisibles para las categorías disponibles»: qué posición defenderás.",
-      "Con mirada crítica, en tu texto sobre «Analice la transformación del tema «el pueblo» y muestre qué fenómenos quedan invisibles para las categorías disponibles»: qué argumento desarrollarás.",
-      "Con mirada crítica, en tu texto sobre «Analice la transformación del tema «el pueblo» y muestre qué fenómenos quedan invisibles para las categorías disponibles»: qué objeción responderás."
+      "¿Qué categoría urbana oculta el pueblo?",
+      "¿Qué fenómeno rural invisible?",
+      "¿Qué disciplina lo vería?"
     ]
   },
   {
@@ -13322,9 +13322,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Cuente una experiencia sobre el tema «el medio ambiente» en la que su juicio dependía de un punto ciego»: qué vas a narrar.",
-      "Con mirada crítica, en tu texto sobre «Cuente una experiencia sobre el tema «el medio ambiente» en la que su juicio dependía de un punto ciego»: qué momento destacarás.",
-      "Con mirada crítica, en tu texto sobre «Cuente una experiencia sobre el tema «el medio ambiente» en la que su juicio dependía de un punto ciego»: cómo terminarás."
+      "¿Qué punto ciego ecológico?",
+      "¿Qué verano lo reveló?",
+      "¿Qué costumbre cambió?"
     ]
   },
   {
@@ -13345,9 +13345,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Redacte una nota crítica sobre el tema «el tiempo»»: cuál es tu opinión.",
-      "Con mirada crítica, en tu texto sobre «Redacte una nota crítica sobre el tema «el tiempo»»: qué propondrás.",
-      "Con mirada crítica, en tu texto sobre «Redacte una nota crítica sobre el tema «el tiempo»»: qué pregunta harás."
+      "¿Qué horario está probado?",
+      "¿Qué jornada sigue discutida?",
+      "¿Qué prisa es indecidible?"
     ]
   },
   {
@@ -13368,9 +13368,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Redacte un ensayo argumentativo sobre el tema «el clima»»: qué posición defenderás.",
-      "Con mirada crítica, en tu texto sobre «Redacte un ensayo argumentativo sobre el tema «el clima»»: qué argumento desarrollarás.",
-      "Con mirada crítica, en tu texto sobre «Redacte un ensayo argumentativo sobre el tema «el clima»»: qué objeción responderás."
+      "¿Qué objeción climática fortalece?",
+      "¿Qué deber intergeneracional?",
+      "¿Qué límite climático?"
     ]
   },
   {
@@ -13391,9 +13391,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Explique los mecanismos del tema «los viajes» y sus efectos de retroalimentación»: qué causa explicarás.",
-      "Con mirada crítica, en tu texto sobre «Explique los mecanismos del tema «los viajes» y sus efectos de retroalimentación»: qué consecuencia mostrarás.",
-      "Con mirada crítica, en tu texto sobre «Explique los mecanismos del tema «los viajes» y sus efectos de retroalimentación»: qué ejemplo usarás."
+      "¿Qué bucle produce el turismo?",
+      "¿Por qué un bucle turístico lineal falla?",
+      "¿Qué destino la quiebra?"
     ]
   },
   {
@@ -13414,9 +13414,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Diseñe un marco de evaluación sobre el tema «las vacaciones»»: qué causa explicarás.",
-      "Con mirada crítica, en tu texto sobre «Diseñe un marco de evaluación sobre el tema «las vacaciones»»: qué consecuencia mostrarás.",
-      "Con mirada crítica, en tu texto sobre «Diseñe un marco de evaluación sobre el tema «las vacaciones»»: qué ejemplo usarás."
+      "¿Qué criterio de descanso?",
+      "¿Qué viaje excluye?",
+      "¿Qué explotación previene?"
     ]
   },
   {
@@ -13437,9 +13437,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Sintetice una controversia sobre el tema «el hotel» y muestre qué separa a los bandos más allá de los desacuerdos fácticos»: cuál es el punto principal.",
-      "Con mirada crítica, en tu texto sobre «Sintetice una controversia sobre el tema «el hotel» y muestre qué separa a los bandos más allá de los desacuerdos fácticos»: cuál es la debilidad.",
-      "Con mirada crítica, en tu texto sobre «Sintetice una controversia sobre el tema «el hotel» y muestre qué separa a los bandos más allá de los desacuerdos fácticos»: cuál es la conclusión."
+      "¿Qué hecho hotelero comparten?",
+      "¿Qué interés vecinal separa?",
+      "¿Qué tregua hotelera?"
     ]
   },
   {
@@ -13460,9 +13460,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba una crítica profunda sobre el tema «el transporte»»: cuáles son los puntos fuertes.",
-      "Con mirada crítica, en tu texto sobre «Escriba una crítica profunda sobre el tema «el transporte»»: cuáles son los puntos débiles.",
-      "Con mirada crítica, en tu texto sobre «Escriba una crítica profunda sobre el tema «el transporte»»: a quién lo recomiendas."
+      "¿Qué interpretación rival del bus?",
+      "¿Qué tesis de movilidad?",
+      "¿Qué uso del bus falta?"
     ]
   },
   {
@@ -13483,9 +13483,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba a un amigo sobre el tema «la tecnología»»: cuál es tu opinión.",
-      "Con mirada crítica, en tu texto sobre «Escriba a un amigo sobre el tema «la tecnología»»: qué propondrás.",
-      "Con mirada crítica, en tu texto sobre «Escriba a un amigo sobre el tema «la tecnología»»: qué pregunta harás."
+      "¿Qué convicción digital cambió?",
+      "¿Qué algoritmo la movió?",
+      "¿Qué incertidumbre tecnológica?"
     ]
   },
   {
@@ -13506,9 +13506,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Dirija un mensaje formal sobre el tema «internet» a una institución»: cuál es la petición.",
-      "Con mirada crítica, en tu texto sobre «Dirija un mensaje formal sobre el tema «internet» a una institución»: cómo la justificarás.",
-      "Con mirada crítica, en tu texto sobre «Dirija un mensaje formal sobre el tema «internet» a una institución»: qué resultado esperas."
+      "¿Qué acceso minoritario defiendes?",
+      "¿Qué objeción de compañía anticipas?",
+      "¿Qué dato de cobertura?"
     ]
   },
   {
@@ -13529,9 +13529,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «las redes sociales» oculta un conflicto de valores irreconciliable»: quiénes discuten.",
-      "Con mirada crítica, en tu texto sobre «Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «las redes sociales» oculta un conflicto de valores irreconciliable»: qué posiciones tienen.",
-      "Con mirada crítica, en tu texto sobre «Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «las redes sociales» oculta un conflicto de valores irreconciliable»: cómo termina la escena."
+      "¿Qué valor esconde el like?",
+      "¿Qué pantalla lo revela?",
+      "¿Qué tregua digital llega?"
     ]
   },
   {
@@ -13552,9 +13552,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba una página de diario sobre el tema «el móvil»»: qué entendiste.",
-      "Con mirada crítica, en tu texto sobre «Escriba una página de diario sobre el tema «el móvil»»: qué sentiste.",
-      "Con mirada crítica, en tu texto sobre «Escriba una página de diario sobre el tema «el móvil»»: qué cambió en tu visión."
+      "¿Qué certeza sobre la presencia dejaste?",
+      "¿Qué idea de presencia protegía?",
+      "¿Qué silencio te corrigió?"
     ]
   },
   {
@@ -13575,9 +13575,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Analice la transformación del tema «la música» y muestre qué fenómenos quedan invisibles para las categorías disponibles»: qué posición defenderás.",
-      "Con mirada crítica, en tu texto sobre «Analice la transformación del tema «la música» y muestre qué fenómenos quedan invisibles para las categorías disponibles»: qué argumento desarrollarás.",
-      "Con mirada crítica, en tu texto sobre «Analice la transformación del tema «la música» y muestre qué fenómenos quedan invisibles para las categorías disponibles»: qué objeción responderás."
+      "¿Qué categoría oculta la escucha musical?",
+      "¿Qué práctica sonora no encaja?",
+      "¿Qué oído la nombraría?"
     ]
   },
   {
@@ -13598,9 +13598,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Cuente una experiencia sobre el tema «el cine» en la que su juicio dependía de un punto ciego»: qué vas a narrar.",
-      "Con mirada crítica, en tu texto sobre «Cuente una experiencia sobre el tema «el cine» en la que su juicio dependía de un punto ciego»: qué momento destacarás.",
-      "Con mirada crítica, en tu texto sobre «Cuente una experiencia sobre el tema «el cine» en la que su juicio dependía de un punto ciego»: cómo terminarás."
+      "¿Qué prejuicio de autor tenías?",
+      "¿Qué documental lo rompió?",
+      "¿Qué oficio aprendiste?"
     ]
   },
   {
@@ -13621,9 +13621,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Redacte una nota crítica sobre el tema «la televisión»»: cuál es tu opinión.",
-      "Con mirada crítica, en tu texto sobre «Redacte una nota crítica sobre el tema «la televisión»»: qué propondrás.",
-      "Con mirada crítica, en tu texto sobre «Redacte una nota crítica sobre el tema «la televisión»»: qué pregunta harás."
+      "¿Qué audiencia está probada?",
+      "¿Qué dato de audiencia sigue discutido?",
+      "¿Qué influencia es indecidible?"
     ]
   },
   {
@@ -13644,9 +13644,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Redacte un ensayo argumentativo sobre el tema «la lectura»»: qué posición defenderás.",
-      "Con mirada crítica, en tu texto sobre «Redacte un ensayo argumentativo sobre el tema «la lectura»»: qué argumento desarrollarás.",
-      "Con mirada crítica, en tu texto sobre «Redacte un ensayo argumentativo sobre el tema «la lectura»»: qué objeción responderás."
+      "¿Qué objeción lectora fortalece?",
+      "¿Qué deber cultural?",
+      "¿Qué límite de la lectura?"
     ]
   },
   {
@@ -13667,9 +13667,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Explique los mecanismos del tema «la cultura» y sus efectos de retroalimentación»: qué causa explicarás.",
-      "Con mirada crítica, en tu texto sobre «Explique los mecanismos del tema «la cultura» y sus efectos de retroalimentación»: qué consecuencia mostrarás.",
-      "Con mirada crítica, en tu texto sobre «Explique los mecanismos del tema «la cultura» y sus efectos de retroalimentación»: qué ejemplo usarás."
+      "¿Qué bucle produce la industria cultural?",
+      "¿Por qué una cadena cultural lineal falla?",
+      "¿Qué obra la quiebra?"
     ]
   },
   {
@@ -13690,9 +13690,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Diseñe un marco de evaluación sobre el tema «las fiestas»»: qué causa explicarás.",
-      "Con mirada crítica, en tu texto sobre «Diseñe un marco de evaluación sobre el tema «las fiestas»»: qué consecuencia mostrarás.",
-      "Con mirada crítica, en tu texto sobre «Diseñe un marco de evaluación sobre el tema «las fiestas»»: qué ejemplo usarás."
+      "¿Qué criterio de hospitalidad?",
+      "¿Qué invitado excluye?",
+      "¿Qué ruido previene?"
     ]
   },
   {
@@ -13713,9 +13713,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Sintetice una controversia sobre el tema «la comida» y muestre qué separa a los bandos más allá de los desacuerdos fácticos»: cuál es el punto principal.",
-      "Con mirada crítica, en tu texto sobre «Sintetice una controversia sobre el tema «la comida» y muestre qué separa a los bandos más allá de los desacuerdos fácticos»: cuál es la debilidad.",
-      "Con mirada crítica, en tu texto sobre «Sintetice una controversia sobre el tema «la comida» y muestre qué separa a los bandos más allá de los desacuerdos fácticos»: cuál es la conclusión."
+      "¿Qué hecho comparten cocinero y nutricionista?",
+      "¿Qué interés sanitario separa?",
+      "¿Qué tregua alimentaria?"
     ]
   },
   {
@@ -13736,9 +13736,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba una crítica profunda sobre el tema «la cocina»»: cuáles son los puntos fuertes.",
-      "Con mirada crítica, en tu texto sobre «Escriba una crítica profunda sobre el tema «la cocina»»: cuáles son los puntos débiles.",
-      "Con mirada crítica, en tu texto sobre «Escriba una crítica profunda sobre el tema «la cocina»»: a quién lo recomiendas."
+      "¿Qué interpretación rival de la cocina?",
+      "¿Qué tesis culinaria?",
+      "¿Qué evidencia de origen falta?"
     ]
   },
   {
@@ -13782,9 +13782,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Dirija un mensaje formal sobre el tema «las compras» a una institución»: cuál es la petición.",
-      "Con mirada crítica, en tu texto sobre «Dirija un mensaje formal sobre el tema «las compras» a una institución»: cómo la justificarás.",
-      "Con mirada crítica, en tu texto sobre «Dirija un mensaje formal sobre el tema «las compras» a una institución»: qué resultado esperas."
+      "¿Qué consumo minoritario defiendes?",
+      "¿Qué objeción de cadena anticipas?",
+      "¿Qué huella de compra?"
     ]
   },
   {
@@ -13805,9 +13805,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «el tiempo libre» oculta un conflicto de valores irreconciliable»: quiénes discuten.",
-      "Con mirada crítica, en tu texto sobre «Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «el tiempo libre» oculta un conflicto de valores irreconciliable»: qué posiciones tienen.",
-      "Con mirada crítica, en tu texto sobre «Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «el tiempo libre» oculta un conflicto de valores irreconciliable»: cómo termina la escena."
+      "¿Qué valor esconde la agenda?",
+      "¿Qué horario lo revela?",
+      "¿Qué tregua familiar?"
     ]
   },
   {
@@ -13828,9 +13828,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba una página de diario sobre el tema «el ejercicio»»: qué entendiste.",
-      "Con mirada crítica, en tu texto sobre «Escriba una página de diario sobre el tema «el ejercicio»»: qué sentiste.",
-      "Con mirada crítica, en tu texto sobre «Escriba una página de diario sobre el tema «el ejercicio»»: qué cambió en tu visión."
+      "¿Qué certeza sobre tu fuerza dejaste?",
+      "¿Qué idea de fuerza protegía?",
+      "¿Qué lesión te corrigió?"
     ]
   },
   {
@@ -13851,9 +13851,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Analice la transformación del tema «el sueño» y muestre qué fenómenos quedan invisibles para las categorías disponibles»: qué posición defenderás.",
-      "Con mirada crítica, en tu texto sobre «Analice la transformación del tema «el sueño» y muestre qué fenómenos quedan invisibles para las categorías disponibles»: qué argumento desarrollarás.",
-      "Con mirada crítica, en tu texto sobre «Analice la transformación del tema «el sueño» y muestre qué fenómenos quedan invisibles para las categorías disponibles»: qué objeción responderás."
+      "¿Qué categoría oculta el insomnio crónico?",
+      "¿Qué noche no encaja?",
+      "¿Qué clínica la nombraría?"
     ]
   },
   {
@@ -13874,9 +13874,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Cuente una experiencia sobre el tema «el estrés» en la que su juicio dependía de un punto ciego»: qué vas a narrar.",
-      "Con mirada crítica, en tu texto sobre «Cuente una experiencia sobre el tema «el estrés» en la que su juicio dependía de un punto ciego»: qué momento destacarás.",
-      "Con mirada crítica, en tu texto sobre «Cuente una experiencia sobre el tema «el estrés» en la que su juicio dependía de un punto ciego»: cómo terminarás."
+      "¿Qué punto ciego sobre tu límite?",
+      "¿Qué agotamiento lo reveló?",
+      "¿Qué frontera mantienes?"
     ]
   },
   {
@@ -13897,9 +13897,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Redacte una nota crítica sobre el tema «la amistad»»: cuál es tu opinión.",
-      "Con mirada crítica, en tu texto sobre «Redacte una nota crítica sobre el tema «la amistad»»: qué propondrás.",
-      "Con mirada crítica, en tu texto sobre «Redacte una nota crítica sobre el tema «la amistad»»: qué pregunta harás."
+      "¿Qué lealtad está probada?",
+      "¿Qué distancia sigue discutida?",
+      "¿Qué cuidado es indecidible?"
     ]
   },
   {
@@ -13920,9 +13920,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Redacte un ensayo argumentativo sobre el tema «el barrio»»: qué posición defenderás.",
-      "Con mirada crítica, en tu texto sobre «Redacte un ensayo argumentativo sobre el tema «el barrio»»: qué argumento desarrollarás.",
-      "Con mirada crítica, en tu texto sobre «Redacte un ensayo argumentativo sobre el tema «el barrio»»: qué objeción responderás."
+      "¿Qué objeción vecinal fortalece?",
+      "¿Qué deber de barrio?",
+      "¿Qué límite de la comunidad?"
     ]
   },
   {
@@ -13943,9 +13943,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Explique los mecanismos del tema «el voluntariado» y sus efectos de retroalimentación»: qué causa explicarás.",
-      "Con mirada crítica, en tu texto sobre «Explique los mecanismos del tema «el voluntariado» y sus efectos de retroalimentación»: qué consecuencia mostrarás.",
-      "Con mirada crítica, en tu texto sobre «Explique los mecanismos del tema «el voluntariado» y sus efectos de retroalimentación»: qué ejemplo usarás."
+      "¿Qué bucle produce la ayuda?",
+      "¿Por qué una causa lineal solidaria falla?",
+      "¿Qué asociación la quiebra?"
     ]
   },
   {
@@ -13966,9 +13966,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Diseñe un marco de evaluación sobre el tema «la política»»: qué causa explicarás.",
-      "Con mirada crítica, en tu texto sobre «Diseñe un marco de evaluación sobre el tema «la política»»: qué consecuencia mostrarás.",
-      "Con mirada crítica, en tu texto sobre «Diseñe un marco de evaluación sobre el tema «la política»»: qué ejemplo usarás."
+      "¿Qué criterio de representación?",
+      "¿Qué ciudadano excluye?",
+      "¿Qué captura previene?"
     ]
   },
   {
@@ -13989,9 +13989,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Sintetice una controversia sobre el tema «la educación» y muestre qué separa a los bandos más allá de los desacuerdos fácticos»: cuál es el punto principal.",
-      "Con mirada crítica, en tu texto sobre «Sintetice una controversia sobre el tema «la educación» y muestre qué separa a los bandos más allá de los desacuerdos fácticos»: cuál es la debilidad.",
-      "Con mirada crítica, en tu texto sobre «Sintetice una controversia sobre el tema «la educación» y muestre qué separa a los bandos más allá de los desacuerdos fácticos»: cuál es la conclusión."
+      "¿Qué hecho comparten docente y familia?",
+      "¿Qué interés laboral separa?",
+      "¿Qué tregua educativa?"
     ]
   },
   {
@@ -14012,9 +14012,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba una crítica profunda sobre el tema «la lengua»»: cuáles son los puntos fuertes.",
-      "Con mirada crítica, en tu texto sobre «Escriba una crítica profunda sobre el tema «la lengua»»: cuáles son los puntos débiles.",
-      "Con mirada crítica, en tu texto sobre «Escriba una crítica profunda sobre el tema «la lengua»»: a quién lo recomiendas."
+      "¿Qué interpretación rival de la norma?",
+      "¿Qué tesis dialectal?",
+      "¿Qué variedad falta?"
     ]
   },
   {
@@ -14035,9 +14035,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba a un amigo sobre el tema «la migración»»: cuál es tu opinión.",
-      "Con mirada crítica, en tu texto sobre «Escriba a un amigo sobre el tema «la migración»»: qué propondrás.",
-      "Con mirada crítica, en tu texto sobre «Escriba a un amigo sobre el tema «la migración»»: qué pregunta harás."
+      "¿Qué convicción sobre la frontera cambió?",
+      "¿Qué encuentro la movió?",
+      "¿Qué incertidumbre mantienes?"
     ]
   },
   {
@@ -14058,9 +14058,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Dirija un mensaje formal sobre el tema «la diversidad» a una institución»: cuál es la petición.",
-      "Con mirada crítica, en tu texto sobre «Dirija un mensaje formal sobre el tema «la diversidad» a una institución»: cómo la justificarás.",
-      "Con mirada crítica, en tu texto sobre «Dirija un mensaje formal sobre el tema «la diversidad» a una institución»: qué resultado esperas."
+      "¿Qué inclusión minoritaria defiendes?",
+      "¿Qué objeción de empresa anticipas?",
+      "¿Qué evidencia de barrera?"
     ]
   },
   {
@@ -14081,9 +14081,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «la tradición» oculta un conflicto de valores irreconciliable»: quiénes discuten.",
-      "Con mirada crítica, en tu texto sobre «Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «la tradición» oculta un conflicto de valores irreconciliable»: qué posiciones tienen.",
-      "Con mirada crítica, en tu texto sobre «Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «la tradición» oculta un conflicto de valores irreconciliable»: cómo termina la escena."
+      "¿Qué valor esconde el rito?",
+      "¿Qué símbolo lo revela?",
+      "¿Qué tregua generacional?"
     ]
   },
   {
@@ -14104,9 +14104,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "Con mirada crítica, en tu texto sobre «Escriba una página de diario sobre el tema «el equilibrio vida-trabajo»»: qué entendiste.",
-      "Con mirada crítica, en tu texto sobre «Escriba una página de diario sobre el tema «el equilibrio vida-trabajo»»: qué sentiste.",
-      "Con mirada crítica, en tu texto sobre «Escriba una página de diario sobre el tema «el equilibrio vida-trabajo»»: qué cambió en tu visión."
+      "¿Qué certeza sobre el éxito dejaste?",
+      "¿Qué idea de ambición protegía?",
+      "¿Qué domingo te corrigió?"
     ]
   }
 ]
