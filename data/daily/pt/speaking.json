@@ -741,9 +741,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Relativamente a «É melhor aprender sozinho ou com outras pessoas»: qual é a sua opinião.",
-      "Relativamente a «É melhor aprender sozinho ou com outras pessoas»: qual é o argumento mais forte.",
-      "Relativamente a «É melhor aprender sozinho ou com outras pessoas»: o que diria o adversário."
+      "Como aprendeu essa competência?",
+      "Que papel teve o professor?",
+      "Que erro evitaria?"
     ]
   },
   {
@@ -775,9 +775,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Relativamente a «Sugira cinco formas de tornar a sua rua ou o seu bairro mais agradável»: que ideias tem.",
-      "Relativamente a «Sugira cinco formas de tornar a sua rua ou o seu bairro mais agradável»: que ideia é mais prática.",
-      "Relativamente a «Sugira cinco formas de tornar a sua rua ou o seu bairro mais agradável»: quem beneficia."
+      "Quem devia decidir as mudanças?",
+      "Quanto custaria?",
+      "Qual ideia teria mais apoio?"
     ]
   },
   {
@@ -983,9 +983,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Relativamente a «Jogo de papéis: tem de dizer a um vizinho que a música dele está demasiado alta à noite»: o que dirá ao interlocutor.",
-      "Relativamente a «Jogo de papéis: tem de dizer a um vizinho que a música dele está demasiado alta à noite»: que pergunta fará.",
-      "Relativamente a «Jogo de papéis: tem de dizer a um vizinho que a música dele está demasiado alta à noite»: como chegarão a acordo."
+      "Que resposta espera do vizinho?",
+      "E se ele não baixar o volume?",
+      "Como manter a boa relação?"
     ]
   },
   {
@@ -1352,9 +1352,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Relativamente a «Jogo de papéis: queres devolver um telemóvel com defeito à loja»: o que dirá ao interlocutor.",
-      "Relativamente a «Jogo de papéis: queres devolver um telemóvel com defeito à loja»: que pergunta fará.",
-      "Relativamente a «Jogo de papéis: queres devolver um telemóvel com defeito à loja»: como chegarão a acordo."
+      "Que prova de compra leva?",
+      "Quanto tempo tem para devolver?",
+      "E se recusarem a troca?"
     ]
   },
   {
@@ -1471,9 +1471,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Relativamente a «Pensa num livro, filme ou jogo que adoravas em criança»: o que aconteceu.",
-      "Relativamente a «Pensa num livro, filme ou jogo que adoravas em criança»: quem estava consigo.",
-      "Relativamente a «Pensa num livro, filme ou jogo que adoravas em criança»: como se sentiu."
+      "A quem o contaria hoje?",
+      "Que cena recorda melhor?",
+      "Porque marcou a sua infância?"
     ]
   },
   {
@@ -4915,9 +4915,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Analise duas razões sobre o tema «a alimentação»»: que causa é mais importante.",
-      "Relativamente a «Analise duas razões sobre o tema «a alimentação»»: que consequência vê.",
-      "Relativamente a «Analise duas razões sobre o tema «a alimentação»»: que prova o demonstra."
+      "Que hábito mudou na sua rotina?",
+      "Quem influencia as escolhas alimentares?",
+      "O que custa mais manter?"
     ]
   },
   {
@@ -4931,9 +4931,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva uma experiência sobre o tema «o desporto»»: o que vai descrever.",
-      "Relativamente a «Descreva uma experiência sobre o tema «o desporto»»: que detalhe se destaca.",
-      "Relativamente a «Descreva uma experiência sobre o tema «o desporto»»: porque esse detalhe importa."
+      "Que obstáculo superou?",
+      "Quem o incentivou?",
+      "Que conselho daria a um iniciante?"
     ]
   },
   {
@@ -4947,9 +4947,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Compare duas opiniões sobre o tema «a família»»: que dois lados vai comparar.",
-      "Relativamente a «Compare duas opiniões sobre o tema «a família»»: que lado é mais forte.",
-      "Relativamente a «Compare duas opiniões sobre o tema «a família»»: com que critério julga."
+      "Que valor familiar é mais importante?",
+      "Como se resolve um desacordo?",
+      "O que mudou entre gerações?"
     ]
   },
   {
@@ -4963,9 +4963,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «os amigos»»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «os amigos»»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «os amigos»»: o que diria o adversário."
+      "Que gesto fortalece uma amizade?",
+      "Quando é preciso dizer não?",
+      "Como reparar uma rutura?"
     ]
   },
   {
@@ -4979,9 +4979,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Conte uma história sobre o tema «o trabalho»»: o que aconteceu.",
-      "Relativamente a «Conte uma história sobre o tema «o trabalho»»: quem estava consigo.",
-      "Relativamente a «Conte uma história sobre o tema «o trabalho»»: como se sentiu."
+      "Que decisão mudou tudo?",
+      "Quem o apoiou nesse momento?",
+      "O que aprendeu sobre si?"
     ]
   },
   {
@@ -4995,9 +4995,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Quer convencer alguém sobre o tema «a escola»»: o que dirá ao interlocutor.",
-      "Relativamente a «Quer convencer alguém sobre o tema «a escola»»: que pergunta fará.",
-      "Relativamente a «Quer convencer alguém sobre o tema «a escola»»: como chegarão a acordo."
+      "Que objeção espera ouvir?",
+      "Que exemplo concreto pode contar?",
+      "Como fecharia o acordo?"
     ]
   },
   {
@@ -5011,9 +5011,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Tem um problema sobre o tema «a formação»»: qual é o problema.",
-      "Relativamente a «Tem um problema sobre o tema «a formação»»: o que propõe.",
-      "Relativamente a «Tem um problema sobre o tema «a formação»»: qual é o primeiro passo."
+      "Que formação escolheria primeiro?",
+      "Quanto tempo seria necessário?",
+      "Quem devia pagar?"
     ]
   },
   {
@@ -5027,9 +5027,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Formule três perguntas sobre o tema «os estudos»»: que pergunta fará.",
-      "Relativamente a «Formule três perguntas sobre o tema «os estudos»»: o que responderá.",
-      "Relativamente a «Formule três perguntas sobre o tema «os estudos»»: o que o surpreendeu."
+      "O que quer descobrir com elas?",
+      "A quem as faria?",
+      "Que resposta o surpreenderia?"
     ]
   },
   {
@@ -5043,9 +5043,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Planeie um projeto sobre o tema «o dinheiro»»: o que fará primeiro.",
-      "Relativamente a «Planeie um projeto sobre o tema «o dinheiro»»: do que precisará.",
-      "Relativamente a «Planeie um projeto sobre o tema «o dinheiro»»: como verificará o plano."
+      "Quanto precisa poupar?",
+      "Que risco existe?",
+      "Que sinal mostraria progresso?"
     ]
   },
   {
@@ -5059,9 +5059,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente a sua posição sobre o tema «a habitação»»: qual é a mensagem principal.",
-      "Relativamente a «Apresente a sua posição sobre o tema «a habitação»»: que exemplo dará.",
-      "Relativamente a «Apresente a sua posição sobre o tema «a habitação»»: porque é importante."
+      "Que bairro escolheria?",
+      "Que objeção responderia?",
+      "Que melhoria defende primeiro?"
     ]
   },
   {
@@ -5075,9 +5075,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Diga três desafios sobre o tema «a cidade»»: qual é o tema principal.",
-      "Relativamente a «Diga três desafios sobre o tema «a cidade»»: que outros pontos vê.",
-      "Relativamente a «Diga três desafios sobre o tema «a cidade»»: que exemplo o mostra."
+      "Que zona tem mais urgência?",
+      "Quem devia liderar?",
+      "Que melhoria é mais barata?"
     ]
   },
   {
@@ -5091,9 +5091,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Reúna cinco ideias sobre o tema «a aldeia»»: que ideias tem.",
-      "Relativamente a «Reúna cinco ideias sobre o tema «a aldeia»»: que ideia é mais prática.",
-      "Relativamente a «Reúna cinco ideias sobre o tema «a aldeia»»: quem beneficia."
+      "Que ideia já existe?",
+      "Quem a poderia liderar?",
+      "O que falta para começar?"
     ]
   },
   {
@@ -5107,9 +5107,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Analise duas razões sobre o tema «o ambiente»»: que causa é mais importante.",
-      "Relativamente a «Analise duas razões sobre o tema «o ambiente»»: que consequência vê.",
-      "Relativamente a «Analise duas razões sobre o tema «o ambiente»»: que prova o demonstra."
+      "Que mudança viu no seu bairro?",
+      "Quem devia proteger o ambiente?",
+      "O que cada pessoa pode fazer?"
     ]
   },
   {
@@ -5123,9 +5123,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva uma experiência sobre o tema «o tempo»»: o que vai descrever.",
-      "Relativamente a «Descreva uma experiência sobre o tema «o tempo»»: que detalhe se destaca.",
-      "Relativamente a «Descreva uma experiência sobre o tema «o tempo»»: porque esse detalhe importa."
+      "Que mês prefere?",
+      "Como se prepara para o frio?",
+      "O que mudou no seu guarda-roupa?"
     ]
   },
   {
@@ -5139,9 +5139,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Compare duas opiniões sobre o tema «o clima»»: que dois lados vai comparar.",
-      "Relativamente a «Compare duas opiniões sobre o tema «o clima»»: que lado é mais forte.",
-      "Relativamente a «Compare duas opiniões sobre o tema «o clima»»: com que critério julga."
+      "Que desastre natural recorda?",
+      "Como a comunidade reagiu?",
+      "O que devia mudar na prevenção?"
     ]
   },
   {
@@ -5155,9 +5155,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «as viagens»»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «as viagens»»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «as viagens»»: o que diria o adversário."
+      "Que destino recomenda?",
+      "Viajar sozinho ou acompanhado?",
+      "Que imprevisto já viveu?"
     ]
   },
   {
@@ -5171,9 +5171,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Conte uma história sobre o tema «as férias»»: o que aconteceu.",
-      "Relativamente a «Conte uma história sobre o tema «as férias»»: quem estava consigo.",
-      "Relativamente a «Conte uma história sobre o tema «as férias»»: como se sentiu."
+      "Que paisagem ficou na memória?",
+      "Que gasto foi maior?",
+      "Que conselho daria a quem vai?"
     ]
   },
   {
@@ -5187,9 +5187,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Quer convencer alguém sobre o tema «o hotel»»: o que dirá ao interlocutor.",
-      "Relativamente a «Quer convencer alguém sobre o tema «o hotel»»: que pergunta fará.",
-      "Relativamente a «Quer convencer alguém sobre o tema «o hotel»»: como chegarão a acordo."
+      "Que quarto prefere?",
+      "Que detalhe justifica o preço?",
+      "Como reagiria a um problema?"
     ]
   },
   {
@@ -5203,9 +5203,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Tem um problema sobre o tema «os transportes»»: qual é o problema.",
-      "Relativamente a «Tem um problema sobre o tema «os transportes»»: o que propõe.",
-      "Relativamente a «Tem um problema sobre o tema «os transportes»»: qual é o primeiro passo."
+      "Que alternativa usaria?",
+      "Quanto tempo pouparia?",
+      "Quem devia pagar a mudança?"
     ]
   },
   {
@@ -5219,9 +5219,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Formule três perguntas sobre o tema «a tecnologia»»: que pergunta fará.",
-      "Relativamente a «Formule três perguntas sobre o tema «a tecnologia»»: o que responderá.",
-      "Relativamente a «Formule três perguntas sobre o tema «a tecnologia»»: o que o surpreendeu."
+      "Que tarefa diária passou a fazer no telemóvel?",
+      "Que função raramente usa?",
+      "Como protege os seus dados?"
     ]
   },
   {
@@ -5235,9 +5235,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Planeie um projeto sobre o tema «a internet»»: o que fará primeiro.",
-      "Relativamente a «Planeie um projeto sobre o tema «a internet»»: do que precisará.",
-      "Relativamente a «Planeie um projeto sobre o tema «a internet»»: como verificará o plano."
+      "Que serviço precisaria?",
+      "Quanto custaria por mês?",
+      "Que pessoa poderia ajudar?"
     ]
   },
   {
@@ -5251,9 +5251,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente a sua posição sobre o tema «as redes sociais»»: qual é a mensagem principal.",
-      "Relativamente a «Apresente a sua posição sobre o tema «as redes sociais»»: que exemplo dará.",
-      "Relativamente a «Apresente a sua posição sobre o tema «as redes sociais»»: porque é importante."
+      "Quantas horas passa por dia?",
+      "Que conta fechou no último ano?",
+      "Como reage a comentários rudes?"
     ]
   },
   {
@@ -5267,9 +5267,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Diga três desafios sobre o tema «o telemóvel»»: qual é o tema principal.",
-      "Relativamente a «Diga três desafios sobre o tema «o telemóvel»»: que outros pontos vê.",
-      "Relativamente a «Diga três desafios sobre o tema «o telemóvel»»: que exemplo o mostra."
+      "Onde o usa menos?",
+      "Que regra aplica?",
+      "O que mudaria no aparelho?"
     ]
   },
   {
@@ -5283,9 +5283,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Reúna cinco ideias sobre o tema «a música»»: que ideias tem.",
-      "Relativamente a «Reúna cinco ideias sobre o tema «a música»»: que ideia é mais prática.",
-      "Relativamente a «Reúna cinco ideias sobre o tema «a música»»: quem beneficia."
+      "Que música o anima de manhã?",
+      "Que concerto recorda?",
+      "Como descobre novos artistas?"
     ]
   },
   {
@@ -5299,9 +5299,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Analise duas razões sobre o tema «o cinema»»: que causa é mais importante.",
-      "Relativamente a «Analise duas razões sobre o tema «o cinema»»: que consequência vê.",
-      "Relativamente a «Analise duas razões sobre o tema «o cinema»»: que prova o demonstra."
+      "Que história o surpreendeu?",
+      "Como escolhe a sessão?",
+      "Vale a pena o preço do bilhete?"
     ]
   },
   {
@@ -5315,9 +5315,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva uma experiência sobre o tema «a televisão»»: o que vai descrever.",
-      "Relativamente a «Descreva uma experiência sobre o tema «a televisão»»: que detalhe se destaca.",
-      "Relativamente a «Descreva uma experiência sobre o tema «a televisão»»: porque esse detalhe importa."
+      "Que documentário viu?",
+      "Como evita passar horas a ver?",
+      "Que canal pagaria?"
     ]
   },
   {
@@ -5331,9 +5331,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Compare duas opiniões sobre o tema «a leitura»»: que dois lados vai comparar.",
-      "Relativamente a «Compare duas opiniões sobre o tema «a leitura»»: que lado é mais forte.",
-      "Relativamente a «Compare duas opiniões sobre o tema «a leitura»»: com que critério julga."
+      "Que livro está a ler?",
+      "Onde lê melhor?",
+      "Que autor recomenda?"
     ]
   },
   {
@@ -5347,9 +5347,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «a cultura»»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «a cultura»»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «a cultura»»: o que diria o adversário."
+      "Que evento cultural prefere?",
+      "Quanto pagaria?",
+      "Como atrairia mais público?"
     ]
   },
   {
@@ -5363,9 +5363,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Conte uma história sobre o tema «as festas»»: o que aconteceu.",
-      "Relativamente a «Conte uma história sobre o tema «as festas»»: quem estava consigo.",
-      "Relativamente a «Conte uma história sobre o tema «as festas»»: como se sentiu."
+      "Como prepara a casa?",
+      "Que convidado nunca falta?",
+      "O que tornaria a festa melhor?"
     ]
   },
   {
@@ -5379,9 +5379,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Quer convencer alguém sobre o tema «a comida»»: o que dirá ao interlocutor.",
-      "Relativamente a «Quer convencer alguém sobre o tema «a comida»»: que pergunta fará.",
-      "Relativamente a «Quer convencer alguém sobre o tema «a comida»»: como chegarão a acordo."
+      "Que sabor combina com isso?",
+      "Como adaptaria para visitas?",
+      "Que erro evita ao cozinhar?"
     ]
   },
   {
@@ -5395,9 +5395,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Tem um problema sobre o tema «a cozinha»»: qual é o problema.",
-      "Relativamente a «Tem um problema sobre o tema «a cozinha»»: o que propõe.",
-      "Relativamente a «Tem um problema sobre o tema «a cozinha»»: qual é o primeiro passo."
+      "Que receita sabe fazer?",
+      "Que utensílio falta?",
+      "Como pouparia tempo?"
     ]
   },
   {
@@ -5427,9 +5427,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Planeie um projeto sobre o tema «as compras»»: o que fará primeiro.",
-      "Relativamente a «Planeie um projeto sobre o tema «as compras»»: do que precisará.",
-      "Relativamente a «Planeie um projeto sobre o tema «as compras»»: como verificará o plano."
+      "Como compara os preços?",
+      "Que compra se arrependeu?",
+      "Prefere loja física ou online?"
     ]
   },
   {
@@ -5443,9 +5443,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente a sua posição sobre o tema «o tempo livre»»: qual é a mensagem principal.",
-      "Relativamente a «Apresente a sua posição sobre o tema «o tempo livre»»: que exemplo dará.",
-      "Relativamente a «Apresente a sua posição sobre o tema «o tempo livre»»: porque é importante."
+      "Quantas horas tem?",
+      "O que faz primeiro?",
+      "Que atividade experimentaria?"
     ]
   },
   {
@@ -5459,9 +5459,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Diga três desafios sobre o tema «o exercício»»: qual é o tema principal.",
-      "Relativamente a «Diga três desafios sobre o tema «o exercício»»: que outros pontos vê.",
-      "Relativamente a «Diga três desafios sobre o tema «o exercício»»: que exemplo o mostra."
+      "Como começou a treinar?",
+      "Que resultados notou?",
+      "O que faria num dia cansado?"
     ]
   },
   {
@@ -5491,9 +5491,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Analise duas razões sobre o tema «o stress»»: que causa é mais importante.",
-      "Relativamente a «Analise duas razões sobre o tema «o stress»»: que consequência vê.",
-      "Relativamente a «Analise duas razões sobre o tema «o stress»»: que prova o demonstra."
+      "Em que momento aperta mais?",
+      "Que pausa experimentou?",
+      "Como sabe que está melhor?"
     ]
   },
   {
@@ -5507,9 +5507,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva uma experiência sobre o tema «a amizade»»: o que vai descrever.",
-      "Relativamente a «Descreva uma experiência sobre o tema «a amizade»»: que detalhe se destaca.",
-      "Relativamente a «Descreva uma experiência sobre o tema «a amizade»»: porque esse detalhe importa."
+      "Como se conheceram?",
+      "O que testou a relação?",
+      "Que gesto nunca esqueceu?"
     ]
   },
   {
@@ -5523,9 +5523,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Compare duas opiniões sobre o tema «o bairro»»: que dois lados vai comparar.",
-      "Relativamente a «Compare duas opiniões sobre o tema «o bairro»»: que lado é mais forte.",
-      "Relativamente a «Compare duas opiniões sobre o tema «o bairro»»: com que critério julga."
+      "Que edifício mudaria?",
+      "Que vizinho ajuda mais?",
+      "Como melhorar a segurança à noite?"
     ]
   },
   {
@@ -5539,9 +5539,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «o voluntariado»»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «o voluntariado»»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «o voluntariado»»: o que diria o adversário."
+      "Que problema social o preocupa?",
+      "Que tarefa faria num sábado?",
+      "Que organização admira?"
     ]
   },
   {
@@ -5555,9 +5555,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Conte uma história sobre o tema «a política»»: o que aconteceu.",
-      "Relativamente a «Conte uma história sobre o tema «a política»»: quem estava consigo.",
-      "Relativamente a «Conte uma história sobre o tema «a política»»: como se sentiu."
+      "Que medida o marcou?",
+      "Como se informa?",
+      "O que mudaria na participação?"
     ]
   },
   {
@@ -5571,9 +5571,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Quer convencer alguém sobre o tema «a educação»»: o que dirá ao interlocutor.",
-      "Relativamente a «Quer convencer alguém sobre o tema «a educação»»: que pergunta fará.",
-      "Relativamente a «Quer convencer alguém sobre o tema «a educação»»: como chegarão a acordo."
+      "Que professor recorda?",
+      "O que mudaria na escola?",
+      "Quem devia decidir o currículo?"
     ]
   },
   {
@@ -5587,9 +5587,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Tem um problema sobre o tema «a língua»»: qual é o problema.",
-      "Relativamente a «Tem um problema sobre o tema «a língua»»: o que propõe.",
-      "Relativamente a «Tem um problema sobre o tema «a língua»»: qual é o primeiro passo."
+      "Que dificuldade sente?",
+      "Como pratica fora da aula?",
+      "Que variedade prefere?"
     ]
   },
   {
@@ -5603,9 +5603,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Formule três perguntas sobre o tema «a migração»»: que pergunta fará.",
-      "Relativamente a «Formule três perguntas sobre o tema «a migração»»: o que responderá.",
-      "Relativamente a «Formule três perguntas sobre o tema «a migração»»: o que o surpreendeu."
+      "Que pergunta faria primeiro?",
+      "Que apoio é mais urgente?",
+      "Como manter laços com a origem?"
     ]
   },
   {
