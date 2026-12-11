@@ -5439,7 +5439,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What do you do first after you wake up?",
-      "What helps you start the day well?",
+      "What part of your morning feels easiest?",
       "What would you change about your morning, and why?"
     ]
   },
@@ -5490,7 +5490,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What is in the meal, and who usually makes it?",
-      "When do you usually eat it?",
+      "Who do you usually eat this meal with?",
       "Why do you enjoy it more than other meals?"
     ]
   },
@@ -5711,7 +5711,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "What kind of public transport do you use most?",
-      "What is good about it?",
+      "Which route is most reliable?",
       "What would you improve, and why?"
     ]
   },
@@ -5728,7 +5728,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What healthy habit do you have?",
-      "How did you start it?",
+      "What first made you try this habit?",
       "What makes it easy or difficult to keep?"
     ]
   },
@@ -5881,7 +5881,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Which celebration do you remember?",
-      "What made it special?",
+      "Which detail of the celebration do you remember most clearly?",
       "Who was there, and what did you do together?"
     ]
   },
@@ -5932,7 +5932,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What is your hobby?",
-      "How did you become interested in it?",
+      "What first attracted you to this hobby?",
       "What do you enjoy most about it?"
     ]
   },
@@ -5966,7 +5966,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What choice did you have to make?",
-      "What were the options?",
+      "Which choice seemed safer at the time?",
       "Why did you choose the option you did?"
     ]
   },
@@ -5983,7 +5983,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Which piece of technology do you use every day?",
-      "What would life be like without it?",
+      "How would your day change if it disappeared?",
       "How could you use it less?"
     ]
   },
@@ -7320,7 +7320,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What question would you ask, and who would you ask?",
-      "How would you collect the data?",
+      "Who would you ask first, and why?",
       "What might make the results misleading?"
     ]
   },
@@ -7384,7 +7384,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Which cause of stress is most common at work or study?",
-      "Which cause can people control most easily?",
+      "What small change would reduce this stress most?",
       "What could an employer or school change?"
     ]
   },
@@ -7465,7 +7465,7 @@
     "follow_ups": [
       "What decision did you have to explain?",
       "How would you present the reasons?",
-      "How would you answer criticism?"
+      "Which criticism would you answer first?"
     ]
   },
   {
@@ -9571,7 +9571,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What situation made the attention economy visible to you?",
-      "What did it reveal about the people involved?",
+      "What did the situation show about their priorities?",
       "What would a critic who sees attention as a private choice say?"
     ]
   },
@@ -9619,7 +9619,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What decision shaped by restorative justice are you describing?",
-      "What did it reveal about responsibility?",
+      "What did the decision show about who accepted responsibility?",
       "What would a critic who prefers punishment say?"
     ]
   },
@@ -9683,7 +9683,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "What would you ask first about neurotechnology?",
-      "How would you avoid drawing premature conclusions?",
+      "Which result would make you pause the inquiry?",
       "Which ethical risk should the inquiry examine most closely?"
     ]
   },
