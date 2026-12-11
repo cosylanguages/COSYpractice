@@ -758,9 +758,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "En cuanto a «Piensa en una tienda que conoces bien»: qué causa es la más importante.",
-      "En cuanto a «Piensa en una tienda que conoces bien»: qué consecuencia ves.",
-      "En cuanto a «Piensa en una tienda que conoces bien»: qué prueba lo demuestra."
+      "¿Qué producto está a la altura de los ojos?",
+      "¿Qué música empuja a comprar?",
+      "¿Qué pasillo evitas?"
     ]
   },
   {
@@ -843,9 +843,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "En cuanto a «Algunos dicen que la vida moderna deja muy poco tiempo libre»: cuál es tu opinión.",
-      "En cuanto a «Algunos dicen que la vida moderna deja muy poco tiempo libre»: cuál es el argumento más fuerte.",
-      "En cuanto a «Algunos dicen que la vida moderna deja muy poco tiempo libre»: qué diría el contrario."
+      "¿Qué tarde desaparece?",
+      "¿Qué desplazamiento pesa?",
+      "¿Qué ocio recortas?"
     ]
   },
   {
@@ -1352,9 +1352,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "En cuanto a «Piensa en un anuncio que hayas visto hace poco»: qué causa es la más importante.",
-      "En cuanto a «Piensa en un anuncio que hayas visto hace poco»: qué consecuencia ves.",
-      "En cuanto a «Piensa en un anuncio que hayas visto hace poco»: qué prueba lo demuestra."
+      "¿Qué emoción promete?",
+      "¿Qué dato omite?",
+      "¿Qué público queda fuera?"
     ]
   },
   {
@@ -1471,9 +1471,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "En cuanto a «Describe un día que disfrutaste recientemente»: qué vas a describir.",
-      "En cuanto a «Describe un día que disfrutaste recientemente»: qué detalle destaca.",
-      "En cuanto a «Describe un día que disfrutaste recientemente»: por qué ese detalle importa."
+      "¿Qué desayuno recuerdas?",
+      "¿Qué compañía lo mejoró?",
+      "¿Qué paseo hiciste?"
     ]
   },
   {
@@ -6299,9 +6299,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Formule cinco hipótesis sobre el tema «la salud»»: qué ideas tienes.",
-      "En cuanto a «Formule cinco hipótesis sobre el tema «la salud»»: qué idea es más práctica.",
-      "En cuanto a «Formule cinco hipótesis sobre el tema «la salud»»: quién se beneficia."
+      "¿Qué barrera de acceso explica?",
+      "¿Qué hábito preventivo pesa?",
+      "¿Qué dato confirmaría?"
     ]
   },
   {
@@ -6315,9 +6315,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Analice las causas del tema «la alimentación»»: qué causa es la más importante.",
-      "En cuanto a «Analice las causas del tema «la alimentación»»: qué consecuencia ves.",
-      "En cuanto a «Analice las causas del tema «la alimentación»»: qué prueba lo demuestra."
+      "¿Qué precio oculto influye?",
+      "¿Qué publicidad engaña?",
+      "¿Qué tradición se ignora?"
     ]
   },
   {
@@ -6331,9 +6331,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa el cambio del tema «el deporte»»: qué vas a describir.",
-      "En cuanto a «Describa el cambio del tema «el deporte»»: qué detalle destaca.",
-      "En cuanto a «Describa el cambio del tema «el deporte»»: por qué ese detalle importa."
+      "¿Qué deporte ganó espacio?",
+      "¿Qué costumbre permanece?",
+      "¿Qué cuerpo cambió?"
     ]
   },
   {
@@ -6347,9 +6347,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Compare dos posiciones sobre el tema «la familia»»: qué dos lados vas a comparar.",
-      "En cuanto a «Compare dos posiciones sobre el tema «la familia»»: qué lado es más fuerte.",
-      "En cuanto a «Compare dos posiciones sobre el tema «la familia»»: con qué criterio lo juzgas."
+      "¿Qué deber colisiona?",
+      "¿Qué libertad pesa?",
+      "¿Qué modelo familiar surge?"
     ]
   },
   {
@@ -6363,9 +6363,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Debata: ¿el tema «los amigos» es más una oportunidad o un riesgo»: cuál es tu opinión.",
-      "En cuanto a «Debata: ¿el tema «los amigos» es más una oportunidad o un riesgo»: cuál es el argumento más fuerte.",
-      "En cuanto a «Debata: ¿el tema «los amigos» es más una oportunidad o un riesgo»: qué diría el contrario."
+      "¿Qué apoyo tiene un precio?",
+      "¿Qué riesgo de dependencia?",
+      "¿Qué límite sano?"
     ]
   },
   {
@@ -6379,9 +6379,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Cuente una experiencia sobre el tema «el trabajo» que cambió su visión»: qué pasó.",
-      "En cuanto a «Cuente una experiencia sobre el tema «el trabajo» que cambió su visión»: quién estaba contigo.",
-      "En cuanto a «Cuente una experiencia sobre el tema «el trabajo» que cambió su visión»: cómo te sentiste."
+      "¿Qué jefe cambió tu rumbo?",
+      "¿Qué error te enseñó?",
+      "¿Qué valor defendiste?"
     ]
   },
   {
@@ -6395,9 +6395,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Negocie sobre el tema «la escuela» con alguien que tiene otros intereses»: qué dirás a tu interlocutor.",
-      "En cuanto a «Negocie sobre el tema «la escuela» con alguien que tiene otros intereses»: qué pregunta harás.",
-      "En cuanto a «Negocie sobre el tema «la escuela» con alguien que tiene otros intereses»: cómo llegaréis a un acuerdo."
+      "¿Qué horario cede?",
+      "¿Qué recurso comparte?",
+      "¿Qué garantía pide?"
     ]
   },
   {
@@ -6411,9 +6411,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Diseñe una solución sobre el tema «la formación»»: cuál es el problema.",
-      "En cuanto a «Diseñe una solución sobre el tema «la formación»»: qué propones.",
-      "En cuanto a «Diseñe una solución sobre el tema «la formación»»: cuál es el primer paso."
+      "¿Qué módulo práctico añades?",
+      "¿Qué efecto secundario prevés?",
+      "¿Quién evalúa?"
     ]
   },
   {
@@ -6427,9 +6427,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Formule tres preguntas de investigación sobre el tema «los estudios»»: qué pregunta harás.",
-      "En cuanto a «Formule tres preguntas de investigación sobre el tema «los estudios»»: qué responderás.",
-      "En cuanto a «Formule tres preguntas de investigación sobre el tema «los estudios»»: qué te sorprendió."
+      "¿Qué método compararía grupos?",
+      "¿Qué variable confunde?",
+      "¿Qué ética aplica?"
     ]
   },
   {
@@ -6443,9 +6443,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Diseñe una estrategia sobre el tema «el dinero»»: qué harás primero.",
-      "En cuanto a «Diseñe una estrategia sobre el tema «el dinero»»: qué necesitarás.",
-      "En cuanto a «Diseñe una estrategia sobre el tema «el dinero»»: cómo comprobarás el plan."
+      "¿Qué gasto priorizas?",
+      "¿Qué ahorro exige?",
+      "¿Qué riesgo toleras?"
     ]
   },
   {
@@ -6459,9 +6459,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Presente un análisis crítico sobre el tema «la vivienda»»: cuál es el mensaje principal.",
-      "En cuanto a «Presente un análisis crítico sobre el tema «la vivienda»»: qué ejemplo darás.",
-      "En cuanto a «Presente un análisis crítico sobre el tema «la vivienda»»: por qué es importante."
+      "¿Qué conclusión es segura?",
+      "¿Qué dato falta?",
+      "¿Qué grupo distorsiona?"
     ]
   },
   {
@@ -6475,9 +6475,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Señale tres paradojas sobre el tema «la ciudad»»: cuál es el tema principal.",
-      "En cuanto a «Señale tres paradojas sobre el tema «la ciudad»»: qué otros puntos ves.",
-      "En cuanto a «Señale tres paradojas sobre el tema «la ciudad»»: qué ejemplo lo muestra."
+      "¿Por qué más plazas atraen coches?",
+      "¿Cómo la seguridad aísla?",
+      "¿Por qué el centro se vacía?"
     ]
   },
   {
@@ -6491,9 +6491,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Formule cinco hipótesis sobre el tema «el pueblo»»: qué ideas tienes.",
-      "En cuanto a «Formule cinco hipótesis sobre el tema «el pueblo»»: qué idea es más práctica.",
-      "En cuanto a «Formule cinco hipótesis sobre el tema «el pueblo»»: quién se beneficia."
+      "¿Qué servicio frena el éxodo?",
+      "¿Qué remesa sostiene?",
+      "¿Qué censo lo verificaría?"
     ]
   },
   {
@@ -6507,9 +6507,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Analice las causas del tema «el medio ambiente»»: qué causa es la más importante.",
-      "En cuanto a «Analice las causas del tema «el medio ambiente»»: qué consecuencia ves.",
-      "En cuanto a «Analice las causas del tema «el medio ambiente»»: qué prueba lo demuestra."
+      "¿Qué subvención perversa?",
+      "¿Qué consumo invisible?",
+      "¿Qué causa natural se culpa?"
     ]
   },
   {
@@ -6523,9 +6523,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa el cambio del tema «el tiempo»»: qué vas a describir.",
-      "En cuanto a «Describa el cambio del tema «el tiempo»»: qué detalle destaca.",
-      "En cuanto a «Describa el cambio del tema «el tiempo»»: por qué ese detalle importa."
+      "¿Qué espera desapareció?",
+      "¿Qué prisa llegó?",
+      "¿Qué ritmo permanece?"
     ]
   },
   {
@@ -6539,9 +6539,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Compare dos posiciones sobre el tema «el clima»»: qué dos lados vas a comparar.",
-      "En cuanto a «Compare dos posiciones sobre el tema «el clima»»: qué lado es más fuerte.",
-      "En cuanto a «Compare dos posiciones sobre el tema «el clima»»: con qué criterio lo juzgas."
+      "¿Qué responsabilidad individual?",
+      "¿Qué deber estatal?",
+      "¿Qué valor choca?"
     ]
   },
   {
@@ -6555,9 +6555,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Debata: ¿el tema «los viajes» es más una oportunidad o un riesgo»: cuál es tu opinión.",
-      "En cuanto a «Debata: ¿el tema «los viajes» es más una oportunidad o un riesgo»: cuál es el argumento más fuerte.",
-      "En cuanto a «Debata: ¿el tema «los viajes» es más una oportunidad o un riesgo»: qué diría el contrario."
+      "¿Qué encuentro enriquece?",
+      "¿Qué huella pesa?",
+      "¿Qué turismo imita?"
     ]
   },
   {
@@ -6571,9 +6571,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Cuente una experiencia sobre el tema «las vacaciones» que cambió su visión»: qué pasó.",
-      "En cuanto a «Cuente una experiencia sobre el tema «las vacaciones» que cambió su visión»: quién estaba contigo.",
-      "En cuanto a «Cuente una experiencia sobre el tema «las vacaciones» que cambió su visión»: cómo te sentiste."
+      "¿Qué viaje te cambió?",
+      "¿Qué imprevisto enseñó?",
+      "¿Qué prejuicio cayó?"
     ]
   },
   {
@@ -6587,9 +6587,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Negocie sobre el tema «el hotel» con alguien que tiene otros intereses»: qué dirás a tu interlocutor.",
-      "En cuanto a «Negocie sobre el tema «el hotel» con alguien que tiene otros intereses»: qué pregunta harás.",
-      "En cuanto a «Negocie sobre el tema «el hotel» con alguien que tiene otros intereses»: cómo llegaréis a un acuerdo."
+      "¿Qué precio cede?",
+      "¿Qué servicio exige?",
+      "¿Qué cancelación pacta?"
     ]
   },
   {
@@ -6603,9 +6603,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Diseñe una solución sobre el tema «el transporte»»: cuál es el problema.",
-      "En cuanto a «Diseñe una solución sobre el tema «el transporte»»: qué propones.",
-      "En cuanto a «Diseñe una solución sobre el tema «el transporte»»: cuál es el primer paso."
+      "¿Qué frecuencia añades?",
+      "¿Qué efecto en comercio?",
+      "¿Qué barrera eliminas?"
     ]
   },
   {
@@ -6619,9 +6619,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Formule tres preguntas de investigación sobre el tema «la tecnología»»: qué pregunta harás.",
-      "En cuanto a «Formule tres preguntas de investigación sobre el tema «la tecnología»»: qué responderás.",
-      "En cuanto a «Formule tres preguntas de investigación sobre el tema «la tecnología»»: qué te sorprendió."
+      "¿Qué método mide adopción?",
+      "¿Qué sesgo de edad?",
+      "¿Qué consentimiento falta?"
     ]
   },
   {
@@ -6635,9 +6635,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Diseñe una estrategia sobre el tema «internet»»: qué harás primero.",
-      "En cuanto a «Diseñe una estrategia sobre el tema «internet»»: qué necesitarás.",
-      "En cuanto a «Diseñe una estrategia sobre el tema «internet»»: cómo comprobarás el plan."
+      "¿Qué prioridad de acceso?",
+      "¿Qué inversión exige?",
+      "¿Qué daño colateral aceptas?"
     ]
   },
   {
@@ -6651,9 +6651,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Presente un análisis crítico sobre el tema «las redes sociales»»: cuál es el mensaje principal.",
-      "En cuanto a «Presente un análisis crítico sobre el tema «las redes sociales»»: qué ejemplo darás.",
-      "En cuanto a «Presente un análisis crítico sobre el tema «las redes sociales»»: por qué es importante."
+      "¿Qué conclusión resiste?",
+      "¿Qué prueba es provisional?",
+      "¿Qué voz falta en la muestra?"
     ]
   },
   {
@@ -6667,9 +6667,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Señale tres paradojas sobre el tema «el móvil»»: cuál es el tema principal.",
-      "En cuanto a «Señale tres paradojas sobre el tema «el móvil»»: qué otros puntos ves.",
-      "En cuanto a «Señale tres paradojas sobre el tema «el móvil»»: qué ejemplo lo muestra."
+      "¿Por qué más conexión cansa?",
+      "¿Cómo la memoria externalizada falla?",
+      "¿Por qué elegir paraliza?"
     ]
   },
   {
@@ -6683,9 +6683,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Formule cinco hipótesis sobre el tema «la música»»: qué ideas tienes.",
-      "En cuanto a «Formule cinco hipótesis sobre el tema «la música»»: qué idea es más práctica.",
-      "En cuanto a «Formule cinco hipótesis sobre el tema «la música»»: quién se beneficia."
+      "¿Qué algoritmo homogeneiza?",
+      "¿Qué escena local resiste?",
+      "¿Qué lista lo desmentiría?"
     ]
   },
   {
@@ -6715,9 +6715,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa el cambio del tema «la televisión»»: qué vas a describir.",
-      "En cuanto a «Describa el cambio del tema «la televisión»»: qué detalle destaca.",
-      "En cuanto a «Describa el cambio del tema «la televisión»»: por qué ese detalle importa."
+      "¿Qué formato desapareció?",
+      "¿Qué hábito permanece?",
+      "¿Qué poder cambió?"
     ]
   },
   {
@@ -6731,9 +6731,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Compare dos posiciones sobre el tema «la lectura»»: qué dos lados vas a comparar.",
-      "En cuanto a «Compare dos posiciones sobre el tema «la lectura»»: qué lado es más fuerte.",
-      "En cuanto a «Compare dos posiciones sobre el tema «la lectura»»: con qué criterio lo juzgas."
+      "¿Qué valor utilitario?",
+      "¿Qué valor estético?",
+      "¿Qué lector olvidan?"
     ]
   },
   {
@@ -6747,9 +6747,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Debata: ¿el tema «la cultura» es más una oportunidad o un riesgo»: cuál es tu opinión.",
-      "En cuanto a «Debata: ¿el tema «la cultura» es más una oportunidad o un riesgo»: cuál es el argumento más fuerte.",
-      "En cuanto a «Debata: ¿el tema «la cultura» es más una oportunidad o un riesgo»: qué diría el contrario."
+      "¿Qué acceso democratiza?",
+      "¿Qué mercado absorbe?",
+      "¿Qué límite cultural?"
     ]
   },
   {
@@ -6763,9 +6763,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Cuente una experiencia sobre el tema «las fiestas» que cambió su visión»: qué pasó.",
-      "En cuanto a «Cuente una experiencia sobre el tema «las fiestas» que cambió su visión»: quién estaba contigo.",
-      "En cuanto a «Cuente una experiencia sobre el tema «las fiestas» que cambió su visión»: cómo te sentiste."
+      "¿Qué fiesta te incomodó?",
+      "¿Qué norma aprendiste?",
+      "¿Qué recuerdo queda?"
     ]
   },
   {
@@ -6779,9 +6779,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Negocie sobre el tema «la comida» con alguien que tiene otros intereses»: qué dirás a tu interlocutor.",
-      "En cuanto a «Negocie sobre el tema «la comida» con alguien que tiene otros intereses»: qué pregunta harás.",
-      "En cuanto a «Negocie sobre el tema «la comida» con alguien que tiene otros intereses»: cómo llegaréis a un acuerdo."
+      "¿Qué producto cede?",
+      "¿Qué precio sostiene?",
+      "¿Qué etiqueta exige?"
     ]
   },
   {
@@ -6795,9 +6795,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Diseñe una solución sobre el tema «la cocina»»: cuál es el problema.",
-      "En cuanto a «Diseñe una solución sobre el tema «la cocina»»: qué propones.",
-      "En cuanto a «Diseñe una solución sobre el tema «la cocina»»: cuál es el primer paso."
+      "¿Qué desperdicio evitas?",
+      "¿Qué coste esconde?",
+      "¿Quién forma al personal?"
     ]
   },
   {
@@ -6811,9 +6811,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Formule tres preguntas de investigación sobre el tema «la ropa»»: qué pregunta harás.",
-      "En cuanto a «Formule tres preguntas de investigación sobre el tema «la ropa»»: qué responderás.",
-      "En cuanto a «Formule tres preguntas de investigación sobre el tema «la ropa»»: qué te sorprendió."
+      "¿Qué método mide consumo?",
+      "¿Qué sesgo de género?",
+      "¿Qué anonimato protege?"
     ]
   },
   {
@@ -6827,9 +6827,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Diseñe una estrategia sobre el tema «las compras»»: qué harás primero.",
-      "En cuanto a «Diseñe una estrategia sobre el tema «las compras»»: qué necesitarás.",
-      "En cuanto a «Diseñe una estrategia sobre el tema «las compras»»: cómo comprobarás el plan."
+      "¿Qué compra recortas?",
+      "¿Qué reparación priorizas?",
+      "¿Qué publicidad rechazas?"
     ]
   },
   {
@@ -6843,9 +6843,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Presente un análisis crítico sobre el tema «el tiempo libre»»: cuál es el mensaje principal.",
-      "En cuanto a «Presente un análisis crítico sobre el tema «el tiempo libre»»: qué ejemplo darás.",
-      "En cuanto a «Presente un análisis crítico sobre el tema «el tiempo libre»»: por qué es importante."
+      "¿Qué conclusión es firme?",
+      "¿Qué supuesto es frágil?",
+      "¿Qué clase tiene menos ocio?"
     ]
   },
   {
@@ -6859,9 +6859,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Señale tres paradojas sobre el tema «el ejercicio»»: cuál es el tema principal.",
-      "En cuanto a «Señale tres paradojas sobre el tema «el ejercicio»»: qué otros puntos ves.",
-      "En cuanto a «Señale tres paradojas sobre el tema «el ejercicio»»: qué ejemplo lo muestra."
+      "¿Por qué el gimnasio esclaviza?",
+      "¿Cómo la métrica quita placer?",
+      "¿Por qué descansar culpa?"
     ]
   },
   {
@@ -6875,9 +6875,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Formule cinco hipótesis sobre el tema «el sueño»»: qué ideas tienes.",
-      "En cuanto a «Formule cinco hipótesis sobre el tema «el sueño»»: qué idea es más práctica.",
-      "En cuanto a «Formule cinco hipótesis sobre el tema «el sueño»»: quién se beneficia."
+      "¿Qué horario escolar explica?",
+      "¿Qué pantalla retrasa?",
+      "¿Qué diario lo probaría?"
     ]
   },
   {
@@ -6891,9 +6891,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Analice las causas del tema «el estrés»»: qué causa es la más importante.",
-      "En cuanto a «Analice las causas del tema «el estrés»»: qué consecuencia ves.",
-      "En cuanto a «Analice las causas del tema «el estrés»»: qué prueba lo demuestra."
+      "¿Qué jefe invisibiliza?",
+      "¿Qué vivienda pesa?",
+      "¿Qué causa genética se exagera?"
     ]
   },
   {
@@ -6907,9 +6907,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa el cambio del tema «la amistad»»: qué vas a describir.",
-      "En cuanto a «Describa el cambio del tema «la amistad»»: qué detalle destaca.",
-      "En cuanto a «Describa el cambio del tema «la amistad»»: por qué ese detalle importa."
+      "¿Qué amistad virtual surgió?",
+      "¿Qué cuidado permanece?",
+      "¿Qué distancia creció?"
     ]
   },
   {
@@ -6923,9 +6923,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Compare dos posiciones sobre el tema «el barrio»»: qué dos lados vas a comparar.",
-      "En cuanto a «Compare dos posiciones sobre el tema «el barrio»»: qué lado es más fuerte.",
-      "En cuanto a «Compare dos posiciones sobre el tema «el barrio»»: con qué criterio lo juzgas."
+      "¿Qué comunidad defiende?",
+      "¿Qué propiedad exige?",
+      "¿Qué inquilino olvidan?"
     ]
   },
   {
@@ -6939,9 +6939,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Debata: ¿el tema «el voluntariado» es más una oportunidad o un riesgo»: cuál es tu opinión.",
-      "En cuanto a «Debata: ¿el tema «el voluntariado» es más una oportunidad o un riesgo»: cuál es el argumento más fuerte.",
-      "En cuanto a «Debata: ¿el tema «el voluntariado» es más una oportunidad o un riesgo»: qué diría el contrario."
+      "¿Qué ayuda empodera?",
+      "¿Qué dependencia crea?",
+      "¿Qué límite institucional?"
     ]
   },
   {
@@ -6955,9 +6955,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «la política»: qué pasó.",
-      "En cuanto a «la política»: quién estaba contigo.",
-      "En cuanto a «la política»: cómo te sentiste."
+      "¿Qué campaña te marcó?",
+      "¿Qué promesa falló?",
+      "¿Qué aprendizaje cívico?"
     ]
   },
   {
@@ -6971,9 +6971,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «la educación»: qué dirás a tu interlocutor.",
-      "En cuanto a «la educación»: qué pregunta harás.",
-      "En cuanto a «la educación»: cómo llegaréis a un acuerdo."
+      "¿Qué ratio cede?",
+      "¿Qué aula comparte?",
+      "¿Qué evaluación pacta?"
     ]
   },
   {
@@ -6987,9 +6987,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «la lengua»: cuál es el problema.",
-      "En cuanto a «la lengua»: qué propones.",
-      "En cuanto a «la lengua»: cuál es el primer paso."
+      "¿Qué variedad proteges?",
+      "¿Qué coste escolar?",
+      "¿Quién decide la norma?"
     ]
   },
   {
@@ -7003,9 +7003,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «la migración»: qué pregunta harás.",
-      "En cuanto a «la migración»: qué responderás.",
-      "En cuanto a «la migración»: qué te sorprendió."
+      "¿Qué método sigue familias?",
+      "¿Qué sesgo de retorno?",
+      "¿Qué ética protege?"
     ]
   },
   {
@@ -7019,9 +7019,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «la diversidad»: qué harás primero.",
-      "En cuanto a «la diversidad»: qué necesitarás.",
-      "En cuanto a «la diversidad»: cómo comprobarás el plan."
+      "¿Qué barrera derribas primero?",
+      "¿Qué resistencia prevés?",
+      "¿Qué indicador mides?"
     ]
   },
   {
