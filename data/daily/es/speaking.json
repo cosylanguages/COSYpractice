@@ -514,9 +514,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Con mirada crítica, en «¿En qué medida debe el Estado regular por ley el lenguaje de la publicidad en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «¿En qué medida debe el Estado regular por ley el lenguaje de la publicidad en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «¿En qué medida debe el Estado regular por ley el lenguaje de la publicidad en el examen»: qué diría el contrario."
+      "¿Qué exageración prohibirías?",
+      "¿Qué libertad creativa defiendes?",
+      "¿Quién vigila la norma?"
     ]
   },
   {
@@ -550,9 +550,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Con mirada crítica, en «Evalúa la idea de que la traducción automática hará pronto innecesario aprender idiomas en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Evalúa la idea de que la traducción automática hará pronto innecesario aprender idiomas en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Evalúa la idea de que la traducción automática hará pronto innecesario aprender idiomas en el examen»: qué diría el contrario."
+      "¿Qué pierde una máquina?",
+      "¿Qué gana el bilingüe?",
+      "¿Qué lengua se salva?"
     ]
   },
   {
@@ -1403,9 +1403,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Con mirada crítica, en «Analiza si el uso creciente de la inteligencia artificial en el trabajo creará empleos más valiosos en el examen»: qué causa es la más importante.",
-      "Con mirada crítica, en «Analiza si el uso creciente de la inteligencia artificial en el trabajo creará empleos más valiosos en el examen»: qué consecuencia ves.",
-      "Con mirada crítica, en «Analiza si el uso creciente de la inteligencia artificial en el trabajo creará empleos más valiosos en el examen»: qué prueba lo demuestra."
+      "¿Qué tarea se vuelve valiosa?",
+      "¿Qué empleo desaparece?",
+      "¿Qué formación responde?"
     ]
   },
   {
@@ -8486,9 +8486,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la salud» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la salud» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la salud» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de normalidad sanitaria?",
+      "¿Qué autoridad médica se cuestiona?",
+      "¿Qué epistemología de la salud?"
     ]
   },
   {
@@ -8503,9 +8503,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «la alimentación» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «la alimentación» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «la alimentación» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué precio y dieta chocan?",
+      "¿Qué encuesta alimentaria falta?",
+      "¿Qué trade-off nutricional?"
     ]
   },
   {
@@ -8520,9 +8520,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el deporte» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el deporte» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el deporte» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura del cuerpo deportivo?",
+      "¿Qué objeción atlética la limita?",
+      "¿Qué contraejemplo olímpico?"
     ]
   },
   {
@@ -8537,9 +8537,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la familia» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la familia» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la familia» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de parentesco familiar?",
+      "¿Qué autoridad doméstica se cuestiona?",
+      "¿Qué modelo de familia alternativo?"
     ]
   },
   {
@@ -8554,9 +8554,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «los amigos» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «los amigos» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «los amigos» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué autonomía y lealtad amistosa chocan?",
+      "¿Qué evidencia de amistad falta?",
+      "¿Qué dilema de amistad persiste?"
     ]
   },
   {
@@ -8571,9 +8571,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el trabajo» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el trabajo» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el trabajo» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura del mérito laboral?",
+      "¿Qué objeción sindical la limita?",
+      "¿Qué contraejemplo de oficina?"
     ]
   },
   {
@@ -8588,9 +8588,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la escuela» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la escuela» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la escuela» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de evaluación escolar?",
+      "¿Qué autoridad docente se cuestiona?",
+      "¿Qué escuela democrática alternativa?"
     ]
   },
   {
@@ -8605,9 +8605,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «la formación» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «la formación» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «la formación» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué empleo y formación chocan?",
+      "¿Qué dato de mercado falta?",
+      "¿Qué dilema formativo persiste?"
     ]
   },
   {
@@ -8622,9 +8622,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «los estudios» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «los estudios» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «los estudios» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura de la excelencia académica?",
+      "¿Qué objeción estudiantil la limita?",
+      "¿Qué contraejemplo universitario?"
     ]
   },
   {
@@ -8639,9 +8639,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el dinero» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el dinero» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el dinero» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto del valor monetario?",
+      "¿Qué autoridad financiera se cuestiona?",
+      "¿Qué economía del cuidado alternativa?"
     ]
   },
   {
@@ -8656,9 +8656,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «la vivienda» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «la vivienda» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «la vivienda» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué propiedad y derecho a techo chocan?",
+      "¿Qué evidencia de alquiler falta?",
+      "¿Qué dilema habitacional persiste?"
     ]
   },
   {
@@ -8673,9 +8673,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la ciudad» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la ciudad» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la ciudad» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura del espacio público?",
+      "¿Qué objeción vecinal la limita?",
+      "¿Qué contraejemplo de plaza?"
     ]
   },
   {
@@ -8690,9 +8690,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el pueblo» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el pueblo» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el pueblo» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de progreso rural?",
+      "¿Qué autoridad municipal se cuestiona?",
+      "¿Qué ruralidad cooperativa alternativa?"
     ]
   },
   {
@@ -8707,9 +8707,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «el medio ambiente» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «el medio ambiente» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «el medio ambiente» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué crecimiento y límite ecológico chocan?",
+      "¿Qué dato de emisiones falta?",
+      "¿Qué dilema ambiental persiste?"
     ]
   },
   {
@@ -8724,9 +8724,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el tiempo» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el tiempo» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el tiempo» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura de la espera temporal?",
+      "¿Qué objeción de productividad la limita?",
+      "¿Qué contraejemplo de cola?"
     ]
   },
   {
@@ -8741,9 +8741,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el clima» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el clima» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el clima» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de responsabilidad climática?",
+      "¿Qué autoridad internacional se cuestiona?",
+      "¿Qué justicia intergeneracional alternativa?"
     ]
   },
   {
@@ -8758,9 +8758,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «los viajes» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «los viajes» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «los viajes» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué libertad y huella turística chocan?",
+      "¿Qué evidencia de destino falta?",
+      "¿Qué dilema viajero persiste?"
     ]
   },
   {
@@ -8775,9 +8775,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «las vacaciones» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «las vacaciones» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «las vacaciones» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura del descanso vacacional?",
+      "¿Qué objeción laboral la limita?",
+      "¿Qué contraejemplo de agosto?"
     ]
   },
   {
@@ -8792,9 +8792,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el hotel» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el hotel» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el hotel» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de hospitalidad hotelera?",
+      "¿Qué autoridad turística se cuestiona?",
+      "¿Qué turismo comunitario alternativo?"
     ]
   },
   {
@@ -8809,9 +8809,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «el transporte» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «el transporte» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «el transporte» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué movilidad y territorio chocan?",
+      "¿Qué dato de tráfico falta?",
+      "¿Qué dilema de transporte persiste?"
     ]
   },
   {
@@ -8826,9 +8826,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la tecnología» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la tecnología» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la tecnología» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura de la técnica digital?",
+      "¿Qué objeción ética la limita?",
+      "¿Qué contraejemplo de algoritmo?"
     ]
   },
   {
@@ -8843,9 +8843,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «internet» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «internet» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «internet» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de acceso?",
+      "¿Qué autoridad de red?",
+      "¿Qué internet común?"
     ]
   },
   {
@@ -8860,9 +8860,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «las redes sociales» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «las redes sociales» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «las redes sociales» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué conexión y soledad chocan?",
+      "¿Qué dato de uso falta?",
+      "¿Qué dilema de plataforma?"
     ]
   },
   {
@@ -8877,9 +8877,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el móvil» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el móvil» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el móvil» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura del gesto?",
+      "¿Qué objeción de atención la limita?",
+      "¿Qué contraejemplo de mesa?"
     ]
   },
   {
@@ -8894,9 +8894,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la música» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la música» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la música» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de autoría?",
+      "¿Qué autoridad sonora?",
+      "¿Qué música común?"
     ]
   },
   {
@@ -8911,9 +8911,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «el cine» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «el cine» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «el cine» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué autor y mercado chocan?",
+      "¿Qué evidencia de sala falta?",
+      "¿Qué dilema de pantalla?"
     ]
   },
   {
@@ -8928,9 +8928,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la televisión» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la televisión» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la televisión» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura del directo?",
+      "¿Qué objeción de archivo la limita?",
+      "¿Qué contraejemplo de serie?"
     ]
   },
   {
@@ -8945,9 +8945,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la lectura» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la lectura» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la lectura» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de alfabetización?",
+      "¿Qué autoridad lectora?",
+      "¿Qué lectura común?"
     ]
   },
   {
@@ -8962,9 +8962,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «la cultura» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «la cultura» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «la cultura» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué patrimonio y cambio chocan?",
+      "¿Qué dato de público falta?",
+      "¿Qué dilema de museo?"
     ]
   },
   {
@@ -8979,9 +8979,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «las fiestas» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «las fiestas» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «las fiestas» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura del rito?",
+      "¿Qué objeción de ruido la limita?",
+      "¿Qué contraejemplo de calle?"
     ]
   },
   {
@@ -8996,9 +8996,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la comida» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la comida» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la comida» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de naturalidad?",
+      "¿Qué autoridad nutricional?",
+      "¿Qué dieta común?"
     ]
   },
   {
@@ -9013,9 +9013,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «la cocina» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «la cocina» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «la cocina» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué tradición y ciencia chocan?",
+      "¿Qué evidencia de sabor falta?",
+      "¿Qué dilema de receta?"
     ]
   },
   {
@@ -9030,9 +9030,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la ropa» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la ropa» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la ropa» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura del uniforme?",
+      "¿Qué objeción de género la limita?",
+      "¿Qué contraejemplo de taller?"
     ]
   },
   {
@@ -9047,9 +9047,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «las compras» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «las compras» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «las compras» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de elección?",
+      "¿Qué autoridad del precio?",
+      "¿Qué compra común?"
     ]
   },
   {
@@ -9064,9 +9064,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «el tiempo libre» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «el tiempo libre» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «el tiempo libre» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué ocio y mérito chocan?",
+      "¿Qué dato de género falta?",
+      "¿Qué dilema de agenda?"
     ]
   },
   {
@@ -9081,9 +9081,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el ejercicio» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el ejercicio» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «el ejercicio» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura del esfuerzo?",
+      "¿Qué objeción de lesión la limita?",
+      "¿Qué contraejemplo de maratón?"
     ]
   },
   {
@@ -9098,9 +9098,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el sueño» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el sueño» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el sueño» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de productividad?",
+      "¿Qué autoridad del horario?",
+      "¿Qué descanso común?"
     ]
   },
   {
@@ -9115,9 +9115,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «el estrés» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «el estrés» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «el estrés» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué rendimiento y salud chocan?",
+      "¿Qué evidencia de oficina falta?",
+      "¿Qué dilema de baja?"
     ]
   },
   {
@@ -9132,9 +9132,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la amistad» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la amistad» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la amistad» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura del cuidado?",
+      "¿Qué objeción de control la limita?",
+      "¿Qué contraejemplo de distancia?"
     ]
   },
   {
@@ -9149,9 +9149,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el barrio» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el barrio» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «el barrio» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de comunidad?",
+      "¿Qué autoridad municipal?",
+      "¿Qué barrio común?"
     ]
   },
   {
@@ -9166,9 +9166,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «el voluntariado» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «el voluntariado» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «el voluntariado» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué ayuda y dignidad chocan?",
+      "¿Qué dato asociativo falta?",
+      "¿Qué dilema de dependencia?"
     ]
   },
   {
@@ -9183,9 +9183,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la política» y póngala a prueba con dos objeciones en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la política» y póngala a prueba con dos objeciones en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Proponga una interpretación original del tema «la política» y póngala a prueba con dos objeciones en el examen»: qué diría el contrario."
+      "¿Qué lectura del pacto?",
+      "¿Qué objeción de representación la limita?",
+      "¿Qué contraejemplo municipal?"
     ]
   },
   {
@@ -9200,9 +9200,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la educación» en el examen»: qué harás primero.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la educación» en el examen»: qué necesitarás.",
-      "Con mirada crítica, en «Cuestione los fundamentos del tema «la educación» en el examen»: cómo comprobarás el plan."
+      "¿Qué supuesto de mérito escolar?",
+      "¿Qué autoridad evaluadora?",
+      "¿Qué educación común?"
     ]
   },
   {
@@ -9217,9 +9217,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule un problema sobre el tema «la lengua» y muestre por qué no admite una respuesta simple en el examen»: cuál es el problema.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «la lengua» y muestre por qué no admite una respuesta simple en el examen»: qué propones.",
-      "Con mirada crítica, en «Formule un problema sobre el tema «la lengua» y muestre por qué no admite una respuesta simple en el examen»: cuál es el primer paso."
+      "¿Por qué norma y variedad chocan?",
+      "¿Qué evidencia dialectal falta?",
+      "¿Qué dilema de escuela?"
     ]
   },
   {
