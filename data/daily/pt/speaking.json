@@ -2191,9 +2191,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «a migração»: que pergunta fará.",
-      "Sobre «a migração»: o que responderá.",
-      "Sobre «a migração»: o que o surpreendeu."
+      "De onde veio?",
+      "Porque escolheu este país?",
+      "O que sente falta?"
     ]
   },
   {
@@ -2207,9 +2207,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «a diversidade»: o que fará primeiro.",
-      "Sobre «a diversidade»: do que precisará.",
-      "Sobre «a diversidade»: como verificará o plano."
+      "Que atividade organiza?",
+      "Quem convida?",
+      "Onde será?"
     ]
   },
   {
@@ -2223,9 +2223,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «a tradição»: qual é a mensagem principal.",
-      "Sobre «a tradição»: que exemplo dará.",
-      "Sobre «a tradição»: porque é importante."
+      "Que tradição mantém?",
+      "Quem lhe ensinou?",
+      "Como passa aos filhos?"
     ]
   },
   {
@@ -2239,9 +2239,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «o equilíbrio trabalho-vida»: qual é o tema principal.",
-      "Sobre «o equilíbrio trabalho-vida»: que outros pontos vê.",
-      "Sobre «o equilíbrio trabalho-vida»: que exemplo o mostra."
+      "Quantas horas trabalha?",
+      "Quando descansa?",
+      "O que faz no fim de semana?"
     ]
   },
   {
@@ -2255,9 +2255,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «o futuro»: que ideias tem.",
-      "Sobre «o futuro»: que ideia é mais prática.",
-      "Sobre «o futuro»: quem beneficia."
+      "O que quer mudar?",
+      "Onde se vê daqui a cinco anos?",
+      "Quem o ajuda?"
     ]
   },
   {
@@ -2271,9 +2271,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «a felicidade»: que causa é mais importante.",
-      "Sobre «a felicidade»: que consequência vê.",
-      "Sobre «a felicidade»: que prova o demonstra."
+      "O que o faz feliz?",
+      "Com quem partilha?",
+      "O que precisa para ser feliz?"
     ]
   },
   {
@@ -2287,9 +2287,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Descreva a sua experiência sobre o tema «a saúde»»: o que vai descrever.",
-      "Sobre «Descreva a sua experiência sobre o tema «a saúde»»: que detalhe se destaca.",
-      "Sobre «Descreva a sua experiência sobre o tema «a saúde»»: porque esse detalhe importa."
+      "Como cuida da saúde?",
+      "Que médico consulta?",
+      "O que mudou nos últimos anos?"
     ]
   },
   {
@@ -2303,9 +2303,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Compare dois exemplos sobre o tema «a alimentação»»: que dois lados vai comparar.",
-      "Sobre «Compare dois exemplos sobre o tema «a alimentação»»: que lado é mais forte.",
-      "Sobre «Compare dois exemplos sobre o tema «a alimentação»»: com que critério julga."
+      "Que prato prefere?",
+      "Cozinha em casa ou come fora?",
+      "Que comida evita?"
     ]
   },
   {
@@ -2319,9 +2319,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «O que pensa sobre o tema «o desporto»»: qual é a sua opinião.",
-      "Sobre «O que pensa sobre o tema «o desporto»»: qual é o argumento mais forte.",
-      "Sobre «O que pensa sobre o tema «o desporto»»: o que diria o adversário."
+      "Que desporto vê?",
+      "Porque gosta desse desporto?",
+      "Quem pratica consigo?"
     ]
   },
   {
@@ -2335,9 +2335,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Conte uma história curta sobre o tema «a família»»: o que aconteceu.",
-      "Sobre «Conte uma história curta sobre o tema «a família»»: quem estava consigo.",
-      "Sobre «Conte uma história curta sobre o tema «a família»»: como se sentiu."
+      "O que aconteceu?",
+      "Quem estava presente?",
+      "Como terminou?"
     ]
   },
   {
@@ -2351,9 +2351,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Quer propor algo sobre o tema «os amigos»»: o que dirá ao interlocutor.",
-      "Sobre «Quer propor algo sobre o tema «os amigos»»: que pergunta fará.",
-      "Sobre «Quer propor algo sobre o tema «os amigos»»: como chegarão a acordo."
+      "Que encontro sugere?",
+      "Onde se encontram?",
+      "A que horas?"
     ]
   },
   {
@@ -2367,9 +2367,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Tem um problema sobre o tema «o trabalho»»: qual é o problema.",
-      "Sobre «Tem um problema sobre o tema «o trabalho»»: o que propõe.",
-      "Sobre «Tem um problema sobre o tema «o trabalho»»: qual é o primeiro passo."
+      "O que correu mal?",
+      "Com quem falou?",
+      "O que aprendeu?"
     ]
   },
   {
@@ -2383,9 +2383,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Faça três perguntas sobre o tema «a escola»»: que pergunta fará.",
-      "Sobre «Faça três perguntas sobre o tema «a escola»»: o que responderá.",
-      "Sobre «Faça três perguntas sobre o tema «a escola»»: o que o surpreendeu."
+      "Que idade tinha?",
+      "Qual era a sua disciplina favorita?",
+      "Quem era o professor?"
     ]
   },
   {
@@ -2399,9 +2399,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Planeie algo sobre o tema «a formação»»: o que fará primeiro.",
-      "Sobre «Planeie algo sobre o tema «a formação»»: do que precisará.",
-      "Sobre «Planeie algo sobre o tema «a formação»»: como verificará o plano."
+      "Que formação procura?",
+      "Quantas horas por semana?",
+      "Onde se inscreve?"
     ]
   },
   {
@@ -2415,9 +2415,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Apresente a sua opinião sobre o tema «os estudos»»: qual é a mensagem principal.",
-      "Sobre «Apresente a sua opinião sobre o tema «os estudos»»: que exemplo dará.",
-      "Sobre «Apresente a sua opinião sobre o tema «os estudos»»: porque é importante."
+      "O que estuda agora?",
+      "Porque escolheu esse curso?",
+      "O que quer fazer depois?"
     ]
   },
   {
@@ -2431,9 +2431,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Diga três coisas sobre o tema «o dinheiro»»: qual é o tema principal.",
-      "Sobre «Diga três coisas sobre o tema «o dinheiro»»: que outros pontos vê.",
-      "Sobre «Diga três coisas sobre o tema «o dinheiro»»: que exemplo o mostra."
+      "Quanto ganha por mês?",
+      "Em que gasta mais?",
+      "O que poupa?"
     ]
   },
   {
@@ -2447,9 +2447,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Diga cinco ideias sobre o tema «a habitação»»: que ideias tem.",
-      "Sobre «Diga cinco ideias sobre o tema «a habitação»»: que ideia é mais prática.",
-      "Sobre «Diga cinco ideias sobre o tema «a habitação»»: quem beneficia."
+      "Que casa ideal?",
+      "Onde quer viver?",
+      "Quem vive consigo?"
     ]
   },
   {
@@ -2463,9 +2463,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Quais são as razões mais importantes sobre o tema «a cidade»»: que causa é mais importante.",
-      "Sobre «Quais são as razões mais importantes sobre o tema «a cidade»»: que consequência vê.",
-      "Sobre «Quais são as razões mais importantes sobre o tema «a cidade»»: que prova o demonstra."
+      "O que há na cidade?",
+      "Que problema enfrenta?",
+      "Como melhorar?"
     ]
   },
   {
@@ -2479,9 +2479,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Descreva a sua experiência sobre o tema «a aldeia»»: o que vai descrever.",
-      "Sobre «Descreva a sua experiência sobre o tema «a aldeia»»: que detalhe se destaca.",
-      "Sobre «Descreva a sua experiência sobre o tema «a aldeia»»: porque esse detalhe importa."
+      "Como era a aldeia?",
+      "Quem ainda vive lá?",
+      "O que recorda?"
     ]
   },
   {
@@ -2495,9 +2495,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Compare dois exemplos sobre o tema «o ambiente»»: que dois lados vai comparar.",
-      "Sobre «Compare dois exemplos sobre o tema «o ambiente»»: que lado é mais forte.",
-      "Sobre «Compare dois exemplos sobre o tema «o ambiente»»: com que critério julga."
+      "Qual lugar é mais limpo?",
+      "O que faz para ajudar?",
+      "Quem polui mais?"
     ]
   },
   {
