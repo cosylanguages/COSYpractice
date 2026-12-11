@@ -809,9 +809,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «¿Deberían los espacios públicos quedarse sin publicidad»: cuál es tu opinión.",
-      "Con mirada crítica, en «¿Deberían los espacios públicos quedarse sin publicidad»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «¿Deberían los espacios públicos quedarse sin publicidad»: qué diría el contrario."
+      "¿Qué atención compra el anuncio?",
+      "¿Qué espacio cívico se pierde?",
+      "¿Qué publicidad sí permitirías?"
     ]
   },
   {
@@ -860,9 +860,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «La escuela premia las notas más que la curiosidad»: qué causa es la más importante.",
-      "Con mirada crítica, en «La escuela premia las notas más que la curiosidad»: qué consecuencia ves.",
-      "Con mirada crítica, en «La escuela premia las notas más que la curiosidad»: qué prueba lo demuestra."
+      "¿Qué conducta premia la nota?",
+      "¿Qué curiosidad se apaga?",
+      "¿Qué evaluación cambiarías?"
     ]
   },
   {
@@ -1437,9 +1437,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Con mirada crítica, en «Presenta argumentos a favor o en contra de eliminar las tasas universitarias»: cuál es el mensaje principal.",
-      "Con mirada crítica, en «Presenta argumentos a favor o en contra de eliminar las tasas universitarias»: qué ejemplo darás.",
-      "Con mirada crítica, en «Presenta argumentos a favor o en contra de eliminar las tasas universitarias»: por qué es importante."
+      "¿Qué acceso protege la gratuidad?",
+      "¿Qué calidad teme el contribuyente?",
+      "¿Qué temor fiscal respondes?"
     ]
   },
   {
@@ -9233,9 +9233,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule cinco conjeturas sobre el tema «la salud»»: qué ideas tienes.",
-      "Con mirada crítica, en «Formule cinco conjeturas sobre el tema «la salud»»: qué idea es más práctica.",
-      "Con mirada crítica, en «Formule cinco conjeturas sobre el tema «la salud»»: quién se beneficia."
+      "¿Qué conjetura sobre soledad?",
+      "¿Qué estudio la pondría a prueba?",
+      "¿Qué interés la financia?"
     ]
   },
   {
@@ -9249,9 +9249,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Analice la genealogía de los discursos sobre el tema «la alimentación»»: qué causa es la más importante.",
-      "Con mirada crítica, en «Analice la genealogía de los discursos sobre el tema «la alimentación»»: qué consecuencia ves.",
-      "Con mirada crítica, en «Analice la genealogía de los discursos sobre el tema «la alimentación»»: qué prueba lo demuestra."
+      "¿Qué discurso dietético nace?",
+      "¿Qué industria lo impulsa?",
+      "¿Qué voz queda fuera?"
     ]
   },
   {
@@ -9265,9 +9265,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Describa las paradojas del tema «el deporte» en su sociedad»: qué vas a describir.",
-      "Con mirada crítica, en «Describa las paradojas del tema «el deporte» en su sociedad»: qué detalle destaca.",
-      "Con mirada crítica, en «Describa las paradojas del tema «el deporte» en su sociedad»: por qué ese detalle importa."
+      "¿Por qué el deporte une y excluye?",
+      "¿Cómo la salud produce lesión?",
+      "¿Por qué el récord esclaviza?"
     ]
   },
   {
@@ -9281,9 +9281,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Compare dos tradiciones intelectuales sobre el tema «la familia»»: qué dos lados vas a comparar.",
-      "Con mirada crítica, en «Compare dos tradiciones intelectuales sobre el tema «la familia»»: qué lado es más fuerte.",
-      "Con mirada crítica, en «Compare dos tradiciones intelectuales sobre el tema «la familia»»: con qué criterio lo juzgas."
+      "¿Qué aporta la tradición sociológica?",
+      "¿Qué ignora el enfoque económico?",
+      "¿Qué falta en ambas?"
     ]
   },
   {
@@ -9297,9 +9297,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en ««los amigos»: ¿emancipación o nueva forma de control»: cuál es tu opinión.",
-      "Con mirada crítica, en ««los amigos»: ¿emancipación o nueva forma de control»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en ««los amigos»: ¿emancipación o nueva forma de control»: qué diría el contrario."
+      "¿Qué control se llama cuidado?",
+      "¿Qué emancipación se llama egoísmo?",
+      "¿Qué término cambiarías?"
     ]
   },
   {
@@ -9313,9 +9313,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuente una experiencia sobre el tema «el trabajo» que sacudió un marco que daba por evidente»: qué pasó.",
-      "Con mirada crítica, en «Cuente una experiencia sobre el tema «el trabajo» que sacudió un marco que daba por evidente»: quién estaba contigo.",
-      "Con mirada crítica, en «Cuente una experiencia sobre el tema «el trabajo» que sacudió un marco que daba por evidente»: cómo te sentiste."
+      "¿Qué marco laboral se rompió?",
+      "¿Qué supuesto tuyo cayó?",
+      "¿Qué reconstruiste?"
     ]
   },
   {
@@ -9329,9 +9329,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Negocie sobre el tema «la escuela» en un conflicto donde cada parte invoca un principio legítimo»: qué dirás a tu interlocutor.",
-      "Con mirada crítica, en «Negocie sobre el tema «la escuela» en un conflicto donde cada parte invoca un principio legítimo»: qué pregunta harás.",
-      "Con mirada crítica, en «Negocie sobre el tema «la escuela» en un conflicto donde cada parte invoca un principio legítimo»: cómo llegaréis a un acuerdo."
+      "¿Qué principio docente invocas?",
+      "¿Qué principio familiar choca?",
+      "¿Qué salida legítima?"
     ]
   },
   {
@@ -9345,9 +9345,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Diseñe una reforma sobre el tema «la formación»»: cuál es el problema.",
-      "Con mirada crítica, en «Diseñe una reforma sobre el tema «la formación»»: qué propones.",
-      "Con mirada crítica, en «Diseñe una reforma sobre el tema «la formación»»: cuál es el primer paso."
+      "¿Qué efecto perverso prevés?",
+      "¿Qué condición la haría reversible?",
+      "¿Quién la evalúa?"
     ]
   },
   {
@@ -9361,9 +9361,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule tres hipótesis rivales sobre el tema «los estudios»»: qué pregunta harás.",
-      "Con mirada crítica, en «Formule tres hipótesis rivales sobre el tema «los estudios»»: qué responderás.",
-      "Con mirada crítica, en «Formule tres hipótesis rivales sobre el tema «los estudios»»: qué te sorprendió."
+      "¿Qué observación las distingue?",
+      "¿Qué covariable distorsiona?",
+      "¿Qué experimento diseñarías?"
     ]
   },
   {
@@ -9377,9 +9377,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Elabore una estrategia sobre el tema «el dinero»»: qué harás primero.",
-      "Con mirada crítica, en «Elabore una estrategia sobre el tema «el dinero»»: qué necesitarás.",
-      "Con mirada crítica, en «Elabore una estrategia sobre el tema «el dinero»»: cómo comprobarás el plan."
+      "¿Qué sacrificio impones?",
+      "¿Cómo lo justificas?",
+      "¿Qué grupo compensas?"
     ]
   },
   {
@@ -9393,9 +9393,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Presente una tesis contraintuitiva sobre el tema «la vivienda»»: cuál es el mensaje principal.",
-      "Con mirada crítica, en «Presente una tesis contraintuitiva sobre el tema «la vivienda»»: qué ejemplo darás.",
-      "Con mirada crítica, en «Presente una tesis contraintuitiva sobre el tema «la vivienda»»: por qué es importante."
+      "¿Qué tesis contra la propiedad?",
+      "¿Qué límite la debilita?",
+      "¿Qué prueba la sostiene?"
     ]
   },
   {
@@ -9409,9 +9409,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Señale tres aporías del tema «la ciudad»»: cuál es el tema principal.",
-      "Con mirada crítica, en «Señale tres aporías del tema «la ciudad»»: qué otros puntos ves.",
-      "Con mirada crítica, en «Señale tres aporías del tema «la ciudad»»: qué ejemplo lo muestra."
+      "¿Por qué la densidad aísla?",
+      "¿Cómo la seguridad excluye?",
+      "¿Qué convivencia inventar?"
     ]
   },
   {
@@ -9425,9 +9425,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule cinco conjeturas sobre el tema «el pueblo»»: qué ideas tienes.",
-      "Con mirada crítica, en «Formule cinco conjeturas sobre el tema «el pueblo»»: qué idea es más práctica.",
-      "Con mirada crítica, en «Formule cinco conjeturas sobre el tema «el pueblo»»: quién se beneficia."
+      "¿Qué conjetura sobre remesas?",
+      "¿Qué censo la probaría?",
+      "¿Qué fondo la paga?"
     ]
   },
   {
@@ -9441,9 +9441,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Analice la genealogía de los discursos sobre el tema «el medio ambiente»»: qué causa es la más importante.",
-      "Con mirada crítica, en «Analice la genealogía de los discursos sobre el tema «el medio ambiente»»: qué consecuencia ves.",
-      "Con mirada crítica, en «Analice la genealogía de los discursos sobre el tema «el medio ambiente»»: qué prueba lo demuestra."
+      "¿Qué discurso de culpa nace?",
+      "¿Qué empresa lo difunde?",
+      "¿Qué comunidad queda fuera?"
     ]
   },
   {
@@ -9457,9 +9457,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Describa las paradojas del tema «el tiempo» en su sociedad»: qué vas a describir.",
-      "Con mirada crítica, en «Describa las paradojas del tema «el tiempo» en su sociedad»: qué detalle destaca.",
-      "Con mirada crítica, en «Describa las paradojas del tema «el tiempo» en su sociedad»: por qué ese detalle importa."
+      "¿Por qué la prisa ahorra tiempo y lo gasta?",
+      "¿Cómo la agenda libera y encadena?",
+      "¿Qué pausa sostiene?"
     ]
   },
   {
@@ -9473,9 +9473,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Compare dos tradiciones intelectuales sobre el tema «el clima»»: qué dos lados vas a comparar.",
-      "Con mirada crítica, en «Compare dos tradiciones intelectuales sobre el tema «el clima»»: qué lado es más fuerte.",
-      "Con mirada crítica, en «Compare dos tradiciones intelectuales sobre el tema «el clima»»: con qué criterio lo juzgas."
+      "¿Qué aporta la economía climática?",
+      "¿Qué ignora la ética?",
+      "¿Qué puente falta?"
     ]
   },
   {
@@ -9489,9 +9489,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en ««los viajes»: ¿emancipación o nueva forma de control»: cuál es tu opinión.",
-      "Con mirada crítica, en ««los viajes»: ¿emancipación o nueva forma de control»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en ««los viajes»: ¿emancipación o nueva forma de control»: qué diría el contrario."
+      "¿Qué control se llama descubrimiento?",
+      "¿Qué huida se llama libertad?",
+      "¿Qué palabra sustituirías?"
     ]
   },
   {
@@ -9505,9 +9505,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuente una experiencia sobre el tema «las vacaciones» que sacudió un marco que daba por evidente»: qué pasó.",
-      "Con mirada crítica, en «Cuente una experiencia sobre el tema «las vacaciones» que sacudió un marco que daba por evidente»: quién estaba contigo.",
-      "Con mirada crítica, en «Cuente una experiencia sobre el tema «las vacaciones» que sacudió un marco que daba por evidente»: cómo te sentiste."
+      "¿Qué marco de descanso se rompió?",
+      "¿Qué idea de descanso cayó?",
+      "¿Qué plan reconstruiste?"
     ]
   },
   {
@@ -9521,9 +9521,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Negocie sobre el tema «el hotel» en un conflicto donde cada parte invoca un principio legítimo»: qué dirás a tu interlocutor.",
-      "Con mirada crítica, en «Negocie sobre el tema «el hotel» en un conflicto donde cada parte invoca un principio legítimo»: qué pregunta harás.",
-      "Con mirada crítica, en «Negocie sobre el tema «el hotel» en un conflicto donde cada parte invoca un principio legítimo»: cómo llegaréis a un acuerdo."
+      "¿Qué principio hotelero invocas?",
+      "¿Qué principio vecinal choca?",
+      "¿Qué acuerdo legítimo?"
     ]
   },
   {
@@ -9537,9 +9537,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Diseñe una reforma sobre el tema «el transporte»»: cuál es el problema.",
-      "Con mirada crítica, en «Diseñe una reforma sobre el tema «el transporte»»: qué propones.",
-      "Con mirada crítica, en «Diseñe una reforma sobre el tema «el transporte»»: cuál es el primer paso."
+      "¿Qué efecto perverso del bus?",
+      "¿Qué reversibilidad exiges?",
+      "¿Qué municipio evalúa?"
     ]
   },
   {
@@ -9553,9 +9553,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule tres hipótesis rivales sobre el tema «la tecnología»»: qué pregunta harás.",
-      "Con mirada crítica, en «Formule tres hipótesis rivales sobre el tema «la tecnología»»: qué responderás.",
-      "Con mirada crítica, en «Formule tres hipótesis rivales sobre el tema «la tecnología»»: qué te sorprendió."
+      "¿Qué dato las separa?",
+      "¿Qué sesgo de adopción?",
+      "¿Qué ensayo diseñarías?"
     ]
   },
   {
@@ -9569,9 +9569,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Elabore una estrategia sobre el tema «internet»»: qué harás primero.",
-      "Con mirada crítica, en «Elabore una estrategia sobre el tema «internet»»: qué necesitarás.",
-      "Con mirada crítica, en «Elabore una estrategia sobre el tema «internet»»: cómo comprobarás el plan."
+      "¿Qué sacrificio de anonimato?",
+      "¿Cómo justificas el anonimato?",
+      "¿Qué usuario compensas?"
     ]
   },
   {
@@ -9585,9 +9585,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Presente una tesis contraintuitiva sobre el tema «las redes sociales»»: cuál es el mensaje principal.",
-      "Con mirada crítica, en «Presente una tesis contraintuitiva sobre el tema «las redes sociales»»: qué ejemplo darás.",
-      "Con mirada crítica, en «Presente una tesis contraintuitiva sobre el tema «las redes sociales»»: por qué es importante."
+      "¿Qué tesis contra la conexión?",
+      "¿Qué límite de la conexión?",
+      "¿Qué prueba de soledad?"
     ]
   },
   {
@@ -9601,9 +9601,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Señale tres aporías del tema «el móvil»»: cuál es el tema principal.",
-      "Con mirada crítica, en «Señale tres aporías del tema «el móvil»»: qué otros puntos ves.",
-      "Con mirada crítica, en «Señale tres aporías del tema «el móvil»»: qué ejemplo lo muestra."
+      "¿Por qué la presencia remota ausenta?",
+      "¿Cómo la aplicación libera y vigila?",
+      "¿Qué convivencia digital inventar?"
     ]
   },
   {
@@ -9617,9 +9617,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule cinco conjeturas sobre el tema «la música»»: qué ideas tienes.",
-      "Con mirada crítica, en «Formule cinco conjeturas sobre el tema «la música»»: qué idea es más práctica.",
-      "Con mirada crítica, en «Formule cinco conjeturas sobre el tema «la música»»: quién se beneficia."
+      "¿Qué conjetura sobre escucha?",
+      "¿Qué catálogo la probaría?",
+      "¿Qué sello la financia?"
     ]
   },
   {
@@ -9649,9 +9649,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Describa las paradojas del tema «la televisión» en su sociedad»: qué vas a describir.",
-      "Con mirada crítica, en «Describa las paradojas del tema «la televisión» en su sociedad»: qué detalle destaca.",
-      "Con mirada crítica, en «Describa las paradojas del tema «la televisión» en su sociedad»: por qué ese detalle importa."
+      "¿Por qué la variedad cansa?",
+      "¿Cómo la cercanía distancia?",
+      "¿Qué pausa televisiva sostiene?"
     ]
   },
   {
@@ -9665,9 +9665,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Compare dos tradiciones intelectuales sobre el tema «la lectura»»: qué dos lados vas a comparar.",
-      "Con mirada crítica, en «Compare dos tradiciones intelectuales sobre el tema «la lectura»»: qué lado es más fuerte.",
-      "Con mirada crítica, en «Compare dos tradiciones intelectuales sobre el tema «la lectura»»: con qué criterio lo juzgas."
+      "¿Qué aporta la hermenéutica?",
+      "¿Qué ignora la neurociencia?",
+      "¿Qué lector falta en ambas?"
     ]
   },
   {
@@ -9681,9 +9681,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en ««la cultura»: ¿emancipación o nueva forma de control»: cuál es tu opinión.",
-      "Con mirada crítica, en ««la cultura»: ¿emancipación o nueva forma de control»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en ««la cultura»: ¿emancipación o nueva forma de control»: qué diría el contrario."
+      "¿Qué mercado se llama diversidad?",
+      "¿Qué censura se llama cuidado?",
+      "¿Qué palabra cultural cambiarías?"
     ]
   },
   {
@@ -9697,9 +9697,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuente una experiencia sobre el tema «las fiestas» que sacudió un marco que daba por evidente»: qué pasó.",
-      "Con mirada crítica, en «Cuente una experiencia sobre el tema «las fiestas» que sacudió un marco que daba por evidente»: quién estaba contigo.",
-      "Con mirada crítica, en «Cuente una experiencia sobre el tema «las fiestas» que sacudió un marco que daba por evidente»: cómo te sentiste."
+      "¿Qué marco festivo se rompió?",
+      "¿Qué idea de comunidad cayó?",
+      "¿Qué fiesta reconstruiste?"
     ]
   },
   {
@@ -9713,9 +9713,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Negocie sobre el tema «la comida» en un conflicto donde cada parte invoca un principio legítimo»: qué dirás a tu interlocutor.",
-      "Con mirada crítica, en «Negocie sobre el tema «la comida» en un conflicto donde cada parte invoca un principio legítimo»: qué pregunta harás.",
-      "Con mirada crítica, en «Negocie sobre el tema «la comida» en un conflicto donde cada parte invoca un principio legítimo»: cómo llegaréis a un acuerdo."
+      "¿Qué principio nutricional invocas?",
+      "¿Qué principio cultural choca?",
+      "¿Qué acuerdo alimentario?"
     ]
   },
   {
@@ -9729,9 +9729,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Diseñe una reforma sobre el tema «la cocina»»: cuál es el problema.",
-      "Con mirada crítica, en «Diseñe una reforma sobre el tema «la cocina»»: qué propones.",
-      "Con mirada crítica, en «Diseñe una reforma sobre el tema «la cocina»»: cuál es el primer paso."
+      "¿Qué efecto perverso sanitario?",
+      "¿Qué reversibilidad culinaria?",
+      "¿Qué cocina evalúa?"
     ]
   },
   {
@@ -9745,9 +9745,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule tres hipótesis rivales sobre el tema «la ropa»»: qué pregunta harás.",
-      "Con mirada crítica, en «Formule tres hipótesis rivales sobre el tema «la ropa»»: qué responderás.",
-      "Con mirada crítica, en «Formule tres hipótesis rivales sobre el tema «la ropa»»: qué te sorprendió."
+      "¿Qué observación textil las separa?",
+      "¿Qué sesgo de vestuario?",
+      "¿Qué ensayo textil diseñarías?"
     ]
   },
   {
@@ -9761,9 +9761,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Elabore una estrategia sobre el tema «las compras»»: qué harás primero.",
-      "Con mirada crítica, en «Elabore una estrategia sobre el tema «las compras»»: qué necesitarás.",
-      "Con mirada crítica, en «Elabore una estrategia sobre el tema «las compras»»: cómo comprobarás el plan."
+      "¿Qué renuncia de compra?",
+      "¿Cómo justificas el gasto?",
+      "¿Qué barrio compensas?"
     ]
   },
   {
@@ -9777,9 +9777,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Presente una tesis contraintuitiva sobre el tema «el tiempo libre»»: cuál es el mensaje principal.",
-      "Con mirada crítica, en «Presente una tesis contraintuitiva sobre el tema «el tiempo libre»»: qué ejemplo darás.",
-      "Con mirada crítica, en «Presente una tesis contraintuitiva sobre el tema «el tiempo libre»»: por qué es importante."
+      "¿Qué tesis contra el ocio productivo?",
+      "¿Qué límite del ocio?",
+      "¿Qué prueba de aburrimiento?"
     ]
   },
   {
@@ -9793,9 +9793,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Señale tres aporías del tema «el ejercicio»»: cuál es el tema principal.",
-      "Con mirada crítica, en «Señale tres aporías del tema «el ejercicio»»: qué otros puntos ves.",
-      "Con mirada crítica, en «Señale tres aporías del tema «el ejercicio»»: qué ejemplo lo muestra."
+      "¿Por qué el cuerpo se fortalece y rompe?",
+      "¿Cómo la métrica motiva y esclaviza?",
+      "¿Qué descanso sostiene?"
     ]
   },
   {
@@ -9809,9 +9809,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Formule cinco conjeturas sobre el tema «el sueño»»: qué ideas tienes.",
-      "Con mirada crítica, en «Formule cinco conjeturas sobre el tema «el sueño»»: qué idea es más práctica.",
-      "Con mirada crítica, en «Formule cinco conjeturas sobre el tema «el sueño»»: quién se beneficia."
+      "¿Qué conjetura sobre turnos?",
+      "¿Qué diario la probaría?",
+      "¿Qué empresa la financia?"
     ]
   },
   {
@@ -9825,9 +9825,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Analice la genealogía de los discursos sobre el tema «el estrés»»: qué causa es la más importante.",
-      "Con mirada crítica, en «Analice la genealogía de los discursos sobre el tema «el estrés»»: qué consecuencia ves.",
-      "Con mirada crítica, en «Analice la genealogía de los discursos sobre el tema «el estrés»»: qué prueba lo demuestra."
+      "¿Qué discurso de resiliencia nace?",
+      "¿Qué consultora lo vende?",
+      "¿Qué clase queda fuera?"
     ]
   },
   {
@@ -9841,9 +9841,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Describa las paradojas del tema «la amistad» en su sociedad»: qué vas a describir.",
-      "Con mirada crítica, en «Describa las paradojas del tema «la amistad» en su sociedad»: qué detalle destaca.",
-      "Con mirada crítica, en «Describa las paradojas del tema «la amistad» en su sociedad»: por qué ese detalle importa."
+      "¿Por qué la red conecta y aísla?",
+      "¿Cómo la lealtad exige y ahoga?",
+      "¿Qué distancia sostiene?"
     ]
   },
   {
@@ -9857,9 +9857,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Compare dos tradiciones intelectuales sobre el tema «el barrio»»: qué dos lados vas a comparar.",
-      "Con mirada crítica, en «Compare dos tradiciones intelectuales sobre el tema «el barrio»»: qué lado es más fuerte.",
-      "Con mirada crítica, en «Compare dos tradiciones intelectuales sobre el tema «el barrio»»: con qué criterio lo juzgas."
+      "¿Qué aporta la sociología urbana?",
+      "¿Qué ignora el urbanismo de mercado?",
+      "¿Qué vecino falta en ambas?"
     ]
   },
   {
@@ -9873,9 +9873,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en ««el voluntariado»: ¿emancipación o nueva forma de control»: cuál es tu opinión.",
-      "Con mirada crítica, en ««el voluntariado»: ¿emancipación o nueva forma de control»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en ««el voluntariado»: ¿emancipación o nueva forma de control»: qué diría el contrario."
+      "¿Qué control se llama solidaridad?",
+      "¿Qué abandono se llama autonomía?",
+      "¿Qué palabra solidaria cambiarías?"
     ]
   },
   {
@@ -9889,9 +9889,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Cuente una experiencia sobre el tema «la política» que sacudió un marco que daba por evidente»: qué pasó.",
-      "Con mirada crítica, en «Cuente una experiencia sobre el tema «la política» que sacudió un marco que daba por evidente»: quién estaba contigo.",
-      "Con mirada crítica, en «Cuente una experiencia sobre el tema «la política» que sacudió un marco que daba por evidente»: cómo te sentiste."
+      "¿Qué marco partidista se rompió?",
+      "¿Qué idea de poder cayó?",
+      "¿Qué pacto reconstruiste?"
     ]
   },
   {
@@ -9905,9 +9905,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Negocie sobre el tema «la educación» en un conflicto donde cada parte invoca un principio legítimo»: qué dirás a tu interlocutor.",
-      "Con mirada crítica, en «Negocie sobre el tema «la educación» en un conflicto donde cada parte invoca un principio legítimo»: qué pregunta harás.",
-      "Con mirada crítica, en «Negocie sobre el tema «la educación» en un conflicto donde cada parte invoca un principio legítimo»: cómo llegaréis a un acuerdo."
+      "¿Qué principio educativo invocas?",
+      "¿Qué principio laboral choca?",
+      "¿Qué acuerdo educativo?"
     ]
   },
   {
@@ -9921,9 +9921,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Diseñe una reforma sobre el tema «la lengua»»: cuál es el problema.",
-      "Con mirada crítica, en «Diseñe una reforma sobre el tema «la lengua»»: qué propones.",
-      "Con mirada crítica, en «Diseñe una reforma sobre el tema «la lengua»»: cuál es el primer paso."
+      "¿Qué efecto perverso normativo?",
+      "¿Qué reversibilidad lingüística?",
+      "¿Qué academia evalúa?"
     ]
   },
   {
@@ -9937,9 +9937,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «la migración»: qué pregunta harás.",
-      "Con mirada crítica, en «la migración»: qué responderás.",
-      "Con mirada crítica, en «la migración»: qué te sorprendió."
+      "¿Qué serie migratoria las separa?",
+      "¿Qué sesgo de retorno migratorio?",
+      "¿Qué seguimiento diseñarías?"
     ]
   },
   {
@@ -9953,9 +9953,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «la diversidad»: qué harás primero.",
-      "Con mirada crítica, en «la diversidad»: qué necesitarás.",
-      "Con mirada crítica, en «la diversidad»: cómo comprobarás el plan."
+      "¿Qué renuncia de inclusión?",
+      "¿Cómo justificas la cuota?",
+      "¿Qué colectivo compensas?"
     ]
   },
   {
@@ -9969,9 +9969,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «la tradición»: cuál es el mensaje principal.",
-      "Con mirada crítica, en «la tradición»: qué ejemplo darás.",
-      "Con mirada crítica, en «la tradición»: por qué es importante."
+      "¿Qué tesis contra la tradición?",
+      "¿Qué límite de la tradición?",
+      "¿Qué prueba de cambio?"
     ]
   }
 ]
