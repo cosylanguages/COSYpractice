@@ -1823,9 +1823,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Planen Sie etwas zum Thema das Internet“: was Sie zuerst tun.",
-      "Zu „Planen Sie etwas zum Thema das Internet“: was Sie brauchen.",
-      "Zu „Planen Sie etwas zum Thema das Internet“: wie Sie den Plan prüfen."
+      "Wofür nutzen Sie das Internet?",
+      "Wie viel Zeit verbringen Sie online?",
+      "Womit fangen Sie an?"
     ]
   },
   {
@@ -1839,9 +1839,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Präsentieren Sie Ihre Meinung zum Thema die sozialen Medien“: was die Kernaussage ist.",
-      "Zu „Präsentieren Sie Ihre Meinung zum Thema die sozialen Medien“: welches Beispiel Sie geben.",
-      "Zu „Präsentieren Sie Ihre Meinung zum Thema die sozialen Medien“: warum es wichtig ist."
+      "Welche Plattform nutzen Sie?",
+      "Wie oft posten Sie?",
+      "Was ist der Nachteil?"
     ]
   },
   {
@@ -1855,9 +1855,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Nennen Sie drei Dinge zum Thema das Handy“: was das Hauptthema ist.",
-      "Zu „Nennen Sie drei Dinge zum Thema das Handy“: welche weiteren Punkte Sie sehen.",
-      "Zu „Nennen Sie drei Dinge zum Thema das Handy“: welches Beispiel das zeigt."
+      "Welches Handy haben Sie?",
+      "Wofür nutzen Sie es?",
+      "Wie lange nutzen Sie es täglich?"
     ]
   },
   {
@@ -1871,9 +1871,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Nennen Sie fünf Ideen zum Thema die Musik“: welche Ideen Sie haben.",
-      "Zu „Nennen Sie fünf Ideen zum Thema die Musik“: welche Idee am praktischsten ist.",
-      "Zu „Nennen Sie fünf Ideen zum Thema die Musik“: wer davon profitiert."
+      "Welche Musik hören Sie?",
+      "Wann hören Sie Musik?",
+      "Welches Lied mögen Sie?"
     ]
   },
   {
@@ -1887,9 +1887,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Was sind die wichtigsten Gründe zum Thema das Kino“: welche Ursache am wichtigsten ist.",
-      "Zu „Was sind die wichtigsten Gründe zum Thema das Kino“: welche Folge Sie sehen.",
-      "Zu „Was sind die wichtigsten Gründe zum Thema das Kino“: welcher Beleg das zeigt."
+      "Wie oft gehen Sie ins Kino?",
+      "Welchen Film mögen Sie?",
+      "Mit wem gehen Sie?"
     ]
   },
   {
@@ -1903,9 +1903,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Beschreiben Sie Ihre Erfahrung zum Thema das Fernsehen“: was Sie beschreiben werden.",
-      "Zu „Beschreiben Sie Ihre Erfahrung zum Thema das Fernsehen“: welches Detail hervorsticht.",
-      "Zu „Beschreiben Sie Ihre Erfahrung zum Thema das Fernsehen“: warum dieses Detail wichtig ist."
+      "Was sehen Sie im Fernsehen?",
+      "Wie lange sehen Sie fern?",
+      "Welche Sendung mögen Sie?"
     ]
   },
   {
@@ -1919,9 +1919,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Vergleichen Sie zwei Beispiele zum Thema das Lesen“: welche zwei Seiten Sie vergleichen.",
-      "Zu „Vergleichen Sie zwei Beispiele zum Thema das Lesen“: welche Seite stärker ist.",
-      "Zu „Vergleichen Sie zwei Beispiele zum Thema das Lesen“: nach welchem Kriterium Sie urteilen."
+      "Was lesen Sie gern?",
+      "Wann lesen Sie?",
+      "Welches Buch empfehlen Sie?"
     ]
   },
   {
@@ -1935,9 +1935,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Was denken Sie zum Thema die Kultur“: was Ihre Meinung ist.",
-      "Zu „Was denken Sie zum Thema die Kultur“: welches Argument am stärksten ist.",
-      "Zu „Was denken Sie zum Thema die Kultur“: was der Gegner sagen würde."
+      "Welche Kultur mögen Sie?",
+      "Was ist typisch für Ihre Region?",
+      "Feiern Sie gern Feste?"
     ]
   },
   {
@@ -1951,9 +1951,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Erzählen Sie eine kurze Geschichte zum Thema die Feste“: was passiert ist.",
-      "Zu „Erzählen Sie eine kurze Geschichte zum Thema die Feste“: wer dabei war.",
-      "Zu „Erzählen Sie eine kurze Geschichte zum Thema die Feste“: wie Sie sich gefühlt haben."
+      "Welches Fest feiern Sie?",
+      "Was machen Sie dort?",
+      "Wer kommt mit?"
     ]
   },
   {
@@ -1967,9 +1967,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Sie möchten etwas zum Thema das Essen vorschlagen“: was Sie zum Gesprächspartner sagen.",
-      "Zu „Sie möchten etwas zum Thema das Essen vorschlagen“: welche Frage Sie stellen.",
-      "Zu „Sie möchten etwas zum Thema das Essen vorschlagen“: wie Sie sich einigen."
+      "Welches Gericht schlagen Sie vor?",
+      "Wer kocht?",
+      "Was brauchen Sie dafür?"
     ]
   },
   {
@@ -1983,9 +1983,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „das Kochen“: was das Problem ist.",
-      "Zu „das Kochen“: was Sie vorschlagen.",
-      "Zu „das Kochen“: was der erste Schritt ist."
+      "Was ist schiefgelaufen?",
+      "Was fehlt Ihnen?",
+      "Wie lösen Sie das?"
     ]
   },
   {
@@ -1999,9 +1999,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Kleidung“: welche Frage Sie stellen.",
-      "Zu „die Kleidung“: was Sie antworten.",
-      "Zu „die Kleidung“: was Sie überrascht hat."
+      "Was tragen Sie gern?",
+      "Wo kaufen Sie Kleidung?",
+      "Was kostet das?"
     ]
   },
   {
@@ -2015,9 +2015,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „das Einkaufen“: was Sie zuerst tun.",
-      "Zu „das Einkaufen“: was Sie brauchen.",
-      "Zu „das Einkaufen“: wie Sie den Plan prüfen."
+      "Was möchten Sie kaufen?",
+      "Wann gehen Sie einkaufen?",
+      "Wie viel Geld nehmen Sie mit?"
     ]
   },
   {
@@ -2031,9 +2031,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Freizeit“: was die Kernaussage ist.",
-      "Zu „die Freizeit“: welches Beispiel Sie geben.",
-      "Zu „die Freizeit“: warum es wichtig ist."
+      "Was machen Sie in der Freizeit?",
+      "Wie viel Freizeit haben Sie?",
+      "Mit wem verbringen Sie sie?"
     ]
   },
   {
@@ -2047,9 +2047,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Bewegung“: was das Hauptthema ist.",
-      "Zu „die Bewegung“: welche weiteren Punkte Sie sehen.",
-      "Zu „die Bewegung“: welches Beispiel das zeigt."
+      "Wie bewegen Sie sich täglich?",
+      "Wie oft gehen Sie spazieren?",
+      "Was ist gut für den Körper?"
     ]
   },
   {
@@ -2063,9 +2063,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „der Schlaf“: welche Ideen Sie haben.",
-      "Zu „der Schlaf“: welche Idee am praktischsten ist.",
-      "Zu „der Schlaf“: wer davon profitiert."
+      "Wie viele Stunden schlafen Sie?",
+      "Was hilft Ihnen beim Einschlafen?",
+      "Wann gehen Sie ins Bett?"
     ]
   },
   {
@@ -2079,9 +2079,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „der Stress“: welche Ursache am wichtigsten ist.",
-      "Zu „der Stress“: welche Folge Sie sehen.",
-      "Zu „der Stress“: welcher Beleg das zeigt."
+      "Was macht Ihnen Stress?",
+      "Wie entspannen Sie sich?",
+      "Wer hilft Ihnen?"
     ]
   },
   {
@@ -2095,9 +2095,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Freundschaft“: was Sie beschreiben werden.",
-      "Zu „die Freundschaft“: welches Detail hervorsticht.",
-      "Zu „die Freundschaft“: warum dieses Detail wichtig ist."
+      "Wer ist Ihr bester Freund?",
+      "Wie oft sehen Sie ihn?",
+      "Was macht eine gute Freundschaft aus?"
     ]
   },
   {
@@ -2111,9 +2111,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Nachbarschaft“: welche zwei Seiten Sie vergleichen.",
-      "Zu „die Nachbarschaft“: welche Seite stärker ist.",
-      "Zu „die Nachbarschaft“: nach welchem Kriterium Sie urteilen."
+      "Wie ist Ihre Nachbarschaft?",
+      "Kennen Sie Ihre Nachbarn?",
+      "Was ist besonders an Ihrer Straße?"
     ]
   },
   {
@@ -2127,9 +2127,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „das Ehrenamt“: was Ihre Meinung ist.",
-      "Zu „das Ehrenamt“: welches Argument am stärksten ist.",
-      "Zu „das Ehrenamt“: was der Gegner sagen würde."
+      "Was ist ein Ehrenamt?",
+      "Haben Sie ein Ehrenamt?",
+      "Warum ist es wichtig?"
     ]
   },
   {
