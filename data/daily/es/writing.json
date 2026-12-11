@@ -1751,9 +1751,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Resuma brevemente lo que sabe sobre el tema «la comida»»: cuál es el punto principal.",
-      "En tu texto sobre «Resuma brevemente lo que sabe sobre el tema «la comida»»: cuál es la debilidad.",
-      "En tu texto sobre «Resuma brevemente lo que sabe sobre el tema «la comida»»: cuál es la conclusión."
+      "¿Qué comida mencionas primero?",
+      "¿Qué plato eliges?",
+      "¿Con qué lo acompañas?"
     ]
   },
   {
@@ -1774,9 +1774,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba una opinión corta sobre el tema «la cocina»»: qué posición defenderás.",
-      "En tu texto sobre «Escriba una opinión corta sobre el tema «la cocina»»: qué argumento desarrollarás.",
-      "En tu texto sobre «Escriba una opinión corta sobre el tema «la cocina»»: qué objeción responderás."
+      "¿Qué te gusta cocinar?",
+      "¿Qué no te sale bien?",
+      "¿Qué utensilio usas más?"
     ]
   },
   {
@@ -1797,9 +1797,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba un mensaje a un amigo sobre el tema «la ropa»»: cuál es tu opinión.",
-      "En tu texto sobre «Escriba un mensaje a un amigo sobre el tema «la ropa»»: qué propondrás.",
-      "En tu texto sobre «Escriba un mensaje a un amigo sobre el tema «la ropa»»: qué pregunta harás."
+      "¿Qué prenda preguntas?",
+      "¿Dónde la compraste?",
+      "¿Qué talla necesitas?"
     ]
   },
   {
@@ -1820,9 +1820,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba un mensaje formal corto sobre el tema «las compras»»: cuál es la petición.",
-      "En tu texto sobre «Escriba un mensaje formal corto sobre el tema «las compras»»: cómo la justificarás.",
-      "En tu texto sobre «Escriba un mensaje formal corto sobre el tema «las compras»»: qué resultado esperas."
+      "¿Qué producto buscas?",
+      "¿Qué datos pides?",
+      "¿Cómo te despides?"
     ]
   },
   {
@@ -1843,9 +1843,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba una escena corta sobre el tema «el tiempo libre»»: quiénes discuten.",
-      "En tu texto sobre «Escriba una escena corta sobre el tema «el tiempo libre»»: qué posiciones tienen.",
-      "En tu texto sobre «Escriba una escena corta sobre el tema «el tiempo libre»»: cómo termina la escena."
+      "¿Quién propone el plan?",
+      "¿Qué prefieren hacer?",
+      "¿Cómo quedan?"
     ]
   },
   {
@@ -1866,9 +1866,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba una entrada de diario sobre el tema «el ejercicio»»: qué entendiste.",
-      "En tu texto sobre «Escriba una entrada de diario sobre el tema «el ejercicio»»: qué sentiste.",
-      "En tu texto sobre «Escriba una entrada de diario sobre el tema «el ejercicio»»: qué cambió en tu visión."
+      "¿Qué ejercicio hiciste?",
+      "¿Cómo te sentiste después?",
+      "¿Qué harás mañana?"
     ]
   },
   {
@@ -1889,9 +1889,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Describa su experiencia sobre el tema «el sueño»»: qué vas a describir.",
-      "En tu texto sobre «Describa su experiencia sobre el tema «el sueño»»: qué detalle incluirás.",
-      "En tu texto sobre «Describa su experiencia sobre el tema «el sueño»»: por qué es importante."
+      "¿Duermes bien entre semana?",
+      "¿Qué te despierta?",
+      "¿Qué cambió en tu descanso?"
     ]
   },
   {
@@ -1912,9 +1912,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Cuente una historia corta sobre el tema «el estrés»»: qué vas a narrar.",
-      "En tu texto sobre «Cuente una historia corta sobre el tema «el estrés»»: qué momento destacarás.",
-      "En tu texto sobre «Cuente una historia corta sobre el tema «el estrés»»: cómo terminarás."
+      "¿Qué te preocupaba?",
+      "¿A quién llamaste?",
+      "¿Cómo te calmarte?"
     ]
   },
   {
@@ -1935,9 +1935,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba un texto corto sobre el tema «la amistad» para su clase»: qué información darás.",
-      "En tu texto sobre «Escriba un texto corto sobre el tema «la amistad» para su clase»: a quién te diriges.",
-      "En tu texto sobre «Escriba un texto corto sobre el tema «la amistad» para su clase»: qué ejemplo añadirás."
+      "¿Qué recuerdo de amistad cuentas?",
+      "¿Qué cualidad destacas?",
+      "¿Qué consejo incluyes?"
     ]
   },
   {
@@ -1958,9 +1958,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba un texto corto sobre el tema «el barrio»»: qué posición defenderás.",
-      "En tu texto sobre «Escriba un texto corto sobre el tema «el barrio»»: qué argumento desarrollarás.",
-      "En tu texto sobre «Escriba un texto corto sobre el tema «el barrio»»: qué objeción responderás."
+      "¿Qué lugar te gusta?",
+      "¿Qué servicio falta?",
+      "¿Qué mejorarías del barrio?"
     ]
   },
   {
@@ -1981,9 +1981,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «el voluntariado»: qué causa explicarás.",
-      "En tu texto sobre «el voluntariado»: qué consecuencia mostrarás.",
-      "En tu texto sobre «el voluntariado»: qué ejemplo usarás."
+      "¿Qué voluntariado describes?",
+      "¿A quién ayuda?",
+      "¿Qué caso concreto mencionas?"
     ]
   },
   {
@@ -2004,9 +2004,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «la política»: cuál es el primer paso.",
-      "En tu texto sobre «la política»: cuál es el segundo paso.",
-      "En tu texto sobre «la política»: qué consejo añadirás."
+      "¿Qué paso das primero?",
+      "¿A quién consultas?",
+      "¿Cómo decides?"
     ]
   },
   {
@@ -2027,9 +2027,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «la educación»: cuál es el punto principal.",
-      "En tu texto sobre «la educación»: cuál es la debilidad.",
-      "En tu texto sobre «la educación»: cuál es la conclusión."
+      "¿Qué idea general resumes?",
+      "¿Qué ejemplo escolar das?",
+      "¿Qué cierre escribes?"
     ]
   },
   {
@@ -2050,9 +2050,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «la lengua»: qué posición defenderás.",
-      "En tu texto sobre «la lengua»: qué argumento desarrollarás.",
-      "En tu texto sobre «la lengua»: qué objeción responderás."
+      "¿Qué lengua aprendes?",
+      "¿Qué te atrae de ella?",
+      "¿Qué te cuesta?"
     ]
   },
   {
@@ -2073,9 +2073,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «la migración»: cuál es tu opinión.",
-      "En tu texto sobre «la migración»: qué propondrás.",
-      "En tu texto sobre «la migración»: qué pregunta harás."
+      "¿A quién escribes?",
+      "¿Qué duda planteas?",
+      "¿Qué ayuda ofreces?"
     ]
   },
   {
@@ -2096,9 +2096,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «la diversidad»: cuál es la petición.",
-      "En tu texto sobre «la diversidad»: cómo la justificarás.",
-      "En tu texto sobre «la diversidad»: qué resultado esperas."
+      "¿Qué datos necesitas?",
+      "¿Qué actividad organizas?",
+      "¿Cómo saludas?"
     ]
   },
   {
@@ -2119,9 +2119,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «la tradición»: quiénes discuten.",
-      "En tu texto sobre «la tradición»: qué posiciones tienen.",
-      "En tu texto sobre «la tradición»: cómo termina la escena."
+      "¿Qué tradición preparan?",
+      "¿Quién no está de acuerdo?",
+      "¿Cómo acaba la conversación?"
     ]
   },
   {
@@ -2142,9 +2142,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «el equilibrio vida-trabajo»: qué entendiste.",
-      "En tu texto sobre «el equilibrio vida-trabajo»: qué sentiste.",
-      "En tu texto sobre «el equilibrio vida-trabajo»: qué cambió en tu visión."
+      "¿A qué hora terminaste?",
+      "¿Qué hiciste para descansar?",
+      "¿Qué cambiarás mañana?"
     ]
   },
   {
@@ -2165,9 +2165,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «el futuro»: qué vas a describir.",
-      "En tu texto sobre «el futuro»: qué detalle incluirás.",
-      "En tu texto sobre «el futuro»: por qué es importante."
+      "¿Qué plan tienes?",
+      "¿Qué te ilusiona?",
+      "¿Qué te inquieta?"
     ]
   },
   {
@@ -2188,9 +2188,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «la felicidad»: qué vas a narrar.",
-      "En tu texto sobre «la felicidad»: qué momento destacarás.",
-      "En tu texto sobre «la felicidad»: cómo terminarás."
+      "¿Qué te hizo feliz?",
+      "¿Con quién compartiste el día?",
+      "¿Cómo recuerdas ese día?"
     ]
   },
   {
