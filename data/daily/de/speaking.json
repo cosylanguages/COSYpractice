@@ -2463,9 +2463,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Was sind die wichtigsten Gründe zum Thema die Stadt“: welche Ursache am wichtigsten ist.",
-      "Zu „Was sind die wichtigsten Gründe zum Thema die Stadt“: welche Folge Sie sehen.",
-      "Zu „Was sind die wichtigsten Gründe zum Thema die Stadt“: welcher Beleg das zeigt."
+      "Was gefällt Ihnen an der Stadt?",
+      "Was stört Sie?",
+      "Wo wohnen Sie lieber?"
     ]
   },
   {
@@ -2479,9 +2479,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Beschreiben Sie Ihre Erfahrung zum Thema das Dorf“: was Sie beschreiben werden.",
-      "Zu „Beschreiben Sie Ihre Erfahrung zum Thema das Dorf“: welches Detail hervorsticht.",
-      "Zu „Beschreiben Sie Ihre Erfahrung zum Thema das Dorf“: warum dieses Detail wichtig ist."
+      "Welches Dorf kennen Sie?",
+      "Wie viele Menschen leben dort?",
+      "Was kann man dort machen?"
     ]
   },
   {
@@ -2495,9 +2495,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Vergleichen Sie zwei Beispiele zum Thema die Umwelt“: welche zwei Seiten Sie vergleichen.",
-      "Zu „Vergleichen Sie zwei Beispiele zum Thema die Umwelt“: welche Seite stärker ist.",
-      "Zu „Vergleichen Sie zwei Beispiele zum Thema die Umwelt“: nach welchem Kriterium Sie urteilen."
+      "Was ist besser für die Umwelt?",
+      "Was tun Sie selbst?",
+      "Wer sollte mehr tun?"
     ]
   },
   {
@@ -2511,9 +2511,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Was denken Sie zum Thema das Wetter“: was Ihre Meinung ist.",
-      "Zu „Was denken Sie zum Thema das Wetter“: welches Argument am stärksten ist.",
-      "Zu „Was denken Sie zum Thema das Wetter“: was der Gegner sagen würde."
+      "Welches Wetter ist Ihnen lieber?",
+      "Was tun Sie bei Regen?",
+      "Wie ist das Wetter heute?"
     ]
   },
   {
@@ -2527,9 +2527,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Erzählen Sie eine kurze Geschichte zum Thema das Klima“: was passiert ist.",
-      "Zu „Erzählen Sie eine kurze Geschichte zum Thema das Klima“: wer dabei war.",
-      "Zu „Erzählen Sie eine kurze Geschichte zum Thema das Klima“: wie Sie sich gefühlt haben."
+      "Was ist mit dem Klima passiert?",
+      "Wo ist das Klima anders?",
+      "Was hat sich geändert?"
     ]
   },
   {
@@ -2543,9 +2543,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Sie möchten etwas zum Thema die Reise vorschlagen“: was Sie zum Gesprächspartner sagen.",
-      "Zu „Sie möchten etwas zum Thema die Reise vorschlagen“: welche Frage Sie stellen.",
-      "Zu „Sie möchten etwas zum Thema die Reise vorschlagen“: wie Sie sich einigen."
+      "Wohin möchten Sie reisen?",
+      "Wann möchten Sie fahren?",
+      "Wer reist mit Ihnen?"
     ]
   },
   {
@@ -2559,9 +2559,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Sie haben ein Problem zum Thema der Urlaub“: was das Problem ist.",
-      "Zu „Sie haben ein Problem zum Thema der Urlaub“: was Sie vorschlagen.",
-      "Zu „Sie haben ein Problem zum Thema der Urlaub“: was der erste Schritt ist."
+      "Was ist im Urlaub schiefgelaufen?",
+      "Wen rufen Sie an?",
+      "Was tun Sie zuerst?"
     ]
   },
   {
@@ -2575,9 +2575,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Stellen Sie drei Fragen zum Thema das Hotel“: welche Frage Sie stellen.",
-      "Zu „Stellen Sie drei Fragen zum Thema das Hotel“: was Sie antworten.",
-      "Zu „Stellen Sie drei Fragen zum Thema das Hotel“: was Sie überrascht hat."
+      "Wie heißt das Hotel?",
+      "Was kostet die Nacht?",
+      "Gibt es Frühstück?"
     ]
   },
   {
@@ -2591,9 +2591,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Planen Sie etwas zum Thema der Verkehr“: was Sie zuerst tun.",
-      "Zu „Planen Sie etwas zum Thema der Verkehr“: was Sie brauchen.",
-      "Zu „Planen Sie etwas zum Thema der Verkehr“: wie Sie den Plan prüfen."
+      "Wie fahren Sie zur Arbeit?",
+      "Wann ist der Verkehr am schlimmsten?",
+      "Was empfehlen Sie?"
     ]
   },
   {
@@ -2607,9 +2607,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Präsentieren Sie Ihre Meinung zum Thema die Technik“: was die Kernaussage ist.",
-      "Zu „Präsentieren Sie Ihre Meinung zum Thema die Technik“: welches Beispiel Sie geben.",
-      "Zu „Präsentieren Sie Ihre Meinung zum Thema die Technik“: warum es wichtig ist."
+      "Welche Technik nutzen Sie täglich?",
+      "Was ist daran wichtig?",
+      "Was könnte besser sein?"
     ]
   },
   {
@@ -2623,9 +2623,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Nennen Sie drei Dinge zum Thema das Internet“: was das Hauptthema ist.",
-      "Zu „Nennen Sie drei Dinge zum Thema das Internet“: welche weiteren Punkte Sie sehen.",
-      "Zu „Nennen Sie drei Dinge zum Thema das Internet“: welches Beispiel das zeigt."
+      "Wofür brauchen Sie das Internet?",
+      "Wie lange sind Sie online?",
+      "Was nutzen Sie am meisten?"
     ]
   },
   {
@@ -2639,9 +2639,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Nennen Sie fünf Ideen zum Thema die sozialen Medien“: welche Ideen Sie haben.",
-      "Zu „Nennen Sie fünf Ideen zum Thema die sozialen Medien“: welche Idee am praktischsten ist.",
-      "Zu „Nennen Sie fünf Ideen zum Thema die sozialen Medien“: wer davon profitiert."
+      "Welche App nutzen Sie am liebsten?",
+      "Was posten Sie?",
+      "Wie oft sind Sie dort?"
     ]
   },
   {
@@ -2655,9 +2655,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Was sind die wichtigsten Gründe zum Thema das Handy“: welche Ursache am wichtigsten ist.",
-      "Zu „Was sind die wichtigsten Gründe zum Thema das Handy“: welche Folge Sie sehen.",
-      "Zu „Was sind die wichtigsten Gründe zum Thema das Handy“: welcher Beleg das zeigt."
+      "Welches Modell haben Sie?",
+      "Wofür brauchen Sie es?",
+      "Wie lange nutzen Sie es?"
     ]
   },
   {
@@ -2671,9 +2671,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Beschreiben Sie Ihre Erfahrung zum Thema die Musik“: was Sie beschreiben werden.",
-      "Zu „Beschreiben Sie Ihre Erfahrung zum Thema die Musik“: welches Detail hervorsticht.",
-      "Zu „Beschreiben Sie Ihre Erfahrung zum Thema die Musik“: warum dieses Detail wichtig ist."
+      "Welche Musik gefällt Ihnen?",
+      "Wann hören Sie am liebsten Musik?",
+      "Welches Konzert war besonders?"
     ]
   },
   {
@@ -2687,9 +2687,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Vergleichen Sie zwei Beispiele zum Thema das Kino“: welche zwei Seiten Sie vergleichen.",
-      "Zu „Vergleichen Sie zwei Beispiele zum Thema das Kino“: welche Seite stärker ist.",
-      "Zu „Vergleichen Sie zwei Beispiele zum Thema das Kino“: nach welchem Kriterium Sie urteilen."
+      "Welchen Film mögen Sie lieber?",
+      "Warum?",
+      "Mit wem gehen Sie ins Kino?"
     ]
   },
   {
@@ -2703,9 +2703,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Was denken Sie zum Thema das Fernsehen“: was Ihre Meinung ist.",
-      "Zu „Was denken Sie zum Thema das Fernsehen“: welches Argument am stärksten ist.",
-      "Zu „Was denken Sie zum Thema das Fernsehen“: was der Gegner sagen würde."
+      "Was sehen Sie gern?",
+      "Wie oft sehen Sie fern?",
+      "Welche Sendung stört Sie?"
     ]
   },
   {
@@ -2719,9 +2719,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Erzählen Sie eine kurze Geschichte zum Thema das Lesen“: was passiert ist.",
-      "Zu „Erzählen Sie eine kurze Geschichte zum Thema das Lesen“: wer dabei war.",
-      "Zu „Erzählen Sie eine kurze Geschichte zum Thema das Lesen“: wie Sie sich gefühlt haben."
+      "Was haben Sie gelesen?",
+      "Wo haben Sie gelesen?",
+      "Was war spannend?"
     ]
   },
   {
@@ -2735,9 +2735,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Sie möchten etwas zum Thema die Kultur vorschlagen“: was Sie zum Gesprächspartner sagen.",
-      "Zu „Sie möchten etwas zum Thema die Kultur vorschlagen“: welche Frage Sie stellen.",
-      "Zu „Sie möchten etwas zum Thema die Kultur vorschlagen“: wie Sie sich einigen."
+      "Was schlagen Sie für die Kultur vor?",
+      "Wann wollen Sie das machen?",
+      "Wen laden Sie ein?"
     ]
   },
   {
@@ -2751,9 +2751,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Sie haben ein Problem zum Thema die Feste“: was das Problem ist.",
-      "Zu „Sie haben ein Problem zum Thema die Feste“: was Sie vorschlagen.",
-      "Zu „Sie haben ein Problem zum Thema die Feste“: was der erste Schritt ist."
+      "Was ist beim Fest schiefgelaufen?",
+      "Wen fragen Sie?",
+      "Wie können Sie helfen?"
     ]
   },
   {
@@ -2767,9 +2767,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Stellen Sie drei Fragen zum Thema das Essen“: welche Frage Sie stellen.",
-      "Zu „Stellen Sie drei Fragen zum Thema das Essen“: was Sie antworten.",
-      "Zu „Stellen Sie drei Fragen zum Thema das Essen“: was Sie überrascht hat."
+      "Welches Gericht mögen Sie?",
+      "Wo kaufen Sie Lebensmittel?",
+      "Was kostet das Essen?"
     ]
   },
   {
