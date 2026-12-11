@@ -338,7 +338,7 @@
     "follow_ups": [
       "Chi è nella foto?",
       "Dove sono?",
-      "Quale altro dettaglio aggiungi alla presentazione?"
+      "Quale dettaglio personale vuoi includere?"
     ],
     "activity": "describe"
   },
@@ -361,7 +361,7 @@
     "follow_ups": [
       "Quanti anni hai?",
       "Cosa fai nella vita?",
-      "Quale frase del messaggio al vicino è più importante?"
+      "Quale istruzione deve capire subito chi apre la porta?"
     ],
     "activity": "personal-message"
   },
@@ -384,7 +384,7 @@
     "follow_ups": [
       "A che ora comincia la festa?",
       "Cosa portano i tuoi amici?",
-      "Cosa cambieresti nell’invito?"
+      "Quale dettaglio renderà il messaggio più chiaro?"
     ],
     "activity": "personal-message"
   },
@@ -1384,7 +1384,7 @@
     "follow_ups": [
       "Di che colore sono le pareti?",
       "Cosa fai nel soggiorno?",
-      "Cosa vuoi comprare per il soggiorno?"
+      "Cosa manca nella stanza?"
     ]
   },
   {
@@ -1560,7 +1560,7 @@
     "follow_ups": [
       "Cosa cucini?",
       "Chi altro inviti alla cena?",
-      "Cosa deve portare l'amico?"
+      "Quale contributo chiedi a chi viene a cena?"
     ]
   },
   {
@@ -1866,7 +1866,7 @@
       "Hai descritto la stanza preferita."
     ],
     "follow_ups": [
-      "Quante stanze ci sono?",
+      "Come sono organizzati gli spazi?",
       "Qual è la stanza più grande?",
       "Cosa vuoi cambiare in casa tua?"
     ]
@@ -1954,8 +1954,8 @@
       "Hai scritto la nuova ora."
     ],
     "follow_ups": [
-      "Perché sei in ritardo alla riunione?",
-      "A che ora arrivi alla riunione?",
+      "Cosa ti ha trattenuto?",
+      "Quando pensi di arrivare?",
       "Cosa deve fare il collega prima?"
     ]
   },
@@ -1976,7 +1976,7 @@
       "Hai spiegato perché ti piace."
     ],
     "follow_ups": [
-      "Quando la usi?",
+      "In quale momento del giorno la apri?",
       "È gratuita?",
       "Quale app vuoi provare?"
     ]
@@ -1999,8 +1999,8 @@
     ],
     "follow_ups": [
       "Che film guardate?",
-      "Cosa prepari per la serata cinema?",
-      "Chi altro inviti alla serata cinema?"
+      "Cosa offri agli ospiti?",
+      "Chi altro sarà con voi?"
     ]
   },
   {
@@ -2086,7 +2086,7 @@
       "Hai scritto l'ora."
     ],
     "follow_ups": [
-      "Cosa bevi prima di dormire?",
+      "Quale bevanda ti aiuta a rilassarti?",
       "Leggi a letto?",
       "Quante ore dormi?"
     ]
@@ -2241,8 +2241,8 @@
     ],
     "follow_ups": [
       "Cosa hai fatto la mattina?",
-      "Dove sei andato?",
-      "Come ti sei sentito ieri sera?"
+      "Quale luogo ti è rimasto impresso?",
+      "Quale emozione ricordi di quella giornata?"
     ]
   },
   {
@@ -2372,7 +2372,7 @@
       "Hai spiegato come arrivare."
     ],
     "follow_ups": [
-      "Quando ti sei trasferito?",
+      "Da quanto tempo abiti lì?",
       "Com'è la tua casa?",
       "Che autobus arriva da te?"
     ]
@@ -2438,9 +2438,9 @@
       "Hai scritto il contatto."
     ],
     "follow_ups": [
-      "Cosa hai perso?",
-      "Dove l'hai perso?",
-      "Come ti contattano?"
+      "Quale oggetto stai cercando?",
+      "In quale zona l’hai visto l’ultima volta?",
+      "Quale numero lasci per essere contattato?"
     ]
   },
   {
@@ -2484,7 +2484,7 @@
     "follow_ups": [
       "Che corso è?",
       "Perché è utile?",
-      "Quando inizia?"
+      "A che ora comincia il primo incontro?"
     ]
   },
   {
@@ -2614,7 +2614,7 @@
       "Ogni passo inizia con un verbo."
     ],
     "follow_ups": [
-      "Cosa prepari per una colazione semplice?",
+      "Quale piatto scegli per il mattino?",
       "Quali prodotti servono?",
       "Quanto tempo serve per la colazione?"
     ]
@@ -2769,8 +2769,8 @@
     ],
     "follow_ups": [
       "Chi recita?",
-      "Cosa ti è piaciuto?",
-      "A chi lo consigli?"
+      "Quale scena ti è rimasta in mente?",
+      "Chi dovrebbe vederlo?"
     ]
   },
   {
@@ -3076,8 +3076,8 @@
       "Hai scritto cosa fai."
     ],
     "follow_ups": [
-      "Che tempo fa sull’isola?",
-      "Con chi sei sull'isola?",
+      "Che colori vedi intorno a te?",
+      "Chi ti accompagna in questo viaggio?",
       "Cosa farai domani?"
     ]
   },
