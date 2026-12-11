@@ -496,9 +496,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "En profundidad, en «La globalización amenaza más lenguas de las que conecta hablantes en el examen»: qué vas a describir.",
-      "En profundidad, en «La globalización amenaza más lenguas de las que conecta hablantes en el examen»: qué detalle destaca.",
-      "En profundidad, en «La globalización amenaza más lenguas de las que conecta hablantes en el examen»: por qué ese detalle importa."
+      "¿Qué lengua gana hablantes?",
+      "¿Qué comunidad pierde prestigio?",
+      "¿Qué política protege?"
     ]
   },
   {
@@ -568,9 +568,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "En profundidad, en «Una universidad quiere sustituir las clases presenciales por vídeos en línea en el examen»: cuál es el mensaje principal.",
-      "En profundidad, en «Una universidad quiere sustituir las clases presenciales por vídeos en línea en el examen»: qué ejemplo darás.",
-      "En profundidad, en «Una universidad quiere sustituir las clases presenciales por vídeos en línea en el examen»: por qué es importante."
+      "¿Qué pierde el seminario?",
+      "¿Qué gana el alumno remoto?",
+      "¿Qué híbrido defenderías?"
     ]
   },
   {
@@ -1386,9 +1386,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "En profundidad, en «¿Cómo pueden las ciudades hacer el transporte público tan atractivo que la gente deje el coche en en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Cómo pueden las ciudades hacer el transporte público tan atractivo que la gente deje el coche en en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Cómo pueden las ciudades hacer el transporte público tan atractivo que la gente deje el coche en en el examen»: qué diría el contrario."
+      "¿Qué tarifa atrae?",
+      "¿Qué frecuencia convence?",
+      "¿Qué aparcamiento disuade?"
     ]
   },
   {
@@ -1420,9 +1420,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "En profundidad, en «¿Hasta qué punto deberían los Estados regular los contenidos que las redes sociales recomiendan a en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Hasta qué punto deberían los Estados regular los contenidos que las redes sociales recomiendan a en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Hasta qué punto deberían los Estados regular los contenidos que las redes sociales recomiendan a en el examen»: qué diría el contrario."
+      "¿Qué contenido regular?",
+      "¿Qué libertad proteger?",
+      "¿Quién vigila?"
     ]
   },
   {
@@ -7036,9 +7036,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «la salud» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «la salud» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «la salud» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué causa estructural?",
+      "¿Qué consecuencia desigual?",
+      "¿Qué valoración crítica?"
     ]
   },
   {
@@ -7053,9 +7053,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la alimentación» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la alimentación» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la alimentación» en el examen»: qué diría el contrario."
+      "¿Qué valor de tradición?",
+      "¿Qué valor de salud?",
+      "¿Qué dieta equilibrada defiendes?"
     ]
   },
   {
@@ -7070,9 +7070,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «el deporte» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «el deporte» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «el deporte» en el examen»: qué diría el contrario."
+      "¿Qué medida inclusiva?",
+      "¿Qué efecto secundario?",
+      "¿Qué tope de esfuerzo?"
     ]
   },
   {
@@ -7087,9 +7087,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «la familia» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «la familia» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «la familia» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué presión económica familiar?",
+      "¿Qué efecto en el cuidado?",
+      "¿Qué juicio sobre la familia?"
     ]
   },
   {
@@ -7104,9 +7104,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «los amigos» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «los amigos» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «los amigos» en el examen»: qué diría el contrario."
+      "¿Qué valor de lealtad?",
+      "¿Qué valor de autonomía?",
+      "¿Qué tensión resuelves?"
     ]
   },
   {
@@ -7121,9 +7121,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «el trabajo» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «el trabajo» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «el trabajo» en el examen»: qué diría el contrario."
+      "¿Qué política de jornada?",
+      "¿Qué efecto perverso?",
+      "¿Qué garantía exiges?"
     ]
   },
   {
@@ -7138,9 +7138,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «la escuela» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «la escuela» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «la escuela» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué causa curricular?",
+      "¿Qué efecto en la convivencia?",
+      "¿Qué juicio pedagógico?"
     ]
   },
   {
@@ -7155,9 +7155,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la formación» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la formación» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la formación» en el examen»: qué diría el contrario."
+      "¿Qué valor de empleabilidad?",
+      "¿Qué valor de formación?",
+      "¿Qué prioridad formativa?"
     ]
   },
   {
@@ -7172,9 +7172,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «los estudios» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «los estudios» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «los estudios» en el examen»: qué diría el contrario."
+      "¿Qué medida de acceso?",
+      "¿Qué efecto en deuda?",
+      "¿Qué tope de matrícula?"
     ]
   },
   {
@@ -7189,9 +7189,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «el dinero» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «el dinero» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «el dinero» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué norma cultural del dinero?",
+      "¿Qué consecuencia distributiva?",
+      "¿Qué juicio económico?"
     ]
   },
   {
@@ -7206,9 +7206,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la vivienda» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la vivienda» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la vivienda» en el examen»: qué diría el contrario."
+      "¿Qué valor de propiedad?",
+      "¿Qué valor de derecho?",
+      "¿Qué acuerdo de alquiler?"
     ]
   },
   {
@@ -7223,9 +7223,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «la ciudad» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «la ciudad» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «la ciudad» en el examen»: qué diría el contrario."
+      "¿Qué medida urbana?",
+      "¿Qué efecto de expulsión?",
+      "¿Qué derecho a la ciudad?"
     ]
   },
   {
@@ -7240,9 +7240,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «el pueblo» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «el pueblo» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «el pueblo» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué causa del envejecimiento rural?",
+      "¿Qué consecuencia de servicios?",
+      "¿Qué juicio sobre la aldea?"
     ]
   },
   {
@@ -7257,9 +7257,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el medio ambiente» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el medio ambiente» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el medio ambiente» en el examen»: qué diría el contrario."
+      "¿Qué valor de crecimiento?",
+      "¿Qué valor de conservación?",
+      "¿Qué prioridad ambiental?"
     ]
   },
   {
@@ -7274,9 +7274,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «el tiempo» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «el tiempo» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «el tiempo» en el examen»: qué diría el contrario."
+      "¿Qué medida horaria?",
+      "¿Qué efecto en salud?",
+      "¿Qué tope de horas?"
     ]
   },
   {
@@ -7291,9 +7291,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «el clima» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «el clima» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «el clima» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué causa atmosférica?",
+      "¿Qué consecuencia territorial?",
+      "¿Qué juicio sobre el clima extremo?"
     ]
   },
   {
@@ -7308,9 +7308,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «los viajes» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «los viajes» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «los viajes» en el examen»: qué diría el contrario."
+      "¿Qué valor de descubrimiento?",
+      "¿Qué valor de arraigo?",
+      "¿Qué acuerdo viajero?"
     ]
   },
   {
@@ -7325,9 +7325,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «las vacaciones» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «las vacaciones» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «las vacaciones» en el examen»: qué diría el contrario."
+      "¿Qué medida de descanso?",
+      "¿Qué efecto en destinos?",
+      "¿Qué derecho al descanso?"
     ]
   },
   {
@@ -7342,9 +7342,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «el hotel» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «el hotel» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «el hotel» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué causa de precariedad hostelera?",
+      "¿Qué consecuencia en barrios?",
+      "¿Qué juicio sobre el turismo?"
     ]
   },
   {
@@ -7359,9 +7359,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el transporte» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el transporte» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el transporte» en el examen»: qué diría el contrario."
+      "¿Qué valor de movilidad?",
+      "¿Qué valor de proximidad?",
+      "¿Qué acuerdo de tarifas?"
     ]
   },
   {
@@ -7376,9 +7376,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «la tecnología» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «la tecnología» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «la tecnología» en el examen»: qué diría el contrario."
+      "¿Qué medida de alfabetización?",
+      "¿Qué efecto de exclusión?",
+      "¿Qué tope de pantalla?"
     ]
   },
   {
@@ -7393,9 +7393,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «internet» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «internet» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «internet» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué causa de brecha rural?",
+      "¿Qué consecuencia en trámites?",
+      "¿Qué juicio sobre el acceso?"
     ]
   },
   {
@@ -7410,9 +7410,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «las redes sociales» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «las redes sociales» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «las redes sociales» en el examen»: qué diría el contrario."
+      "¿Qué valor de expresión?",
+      "¿Qué valor de privacidad?",
+      "¿Qué regla de moderación?"
     ]
   },
   {
@@ -7427,9 +7427,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «el móvil» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «el móvil» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «el móvil» en el examen»: qué diría el contrario."
+      "¿Qué medida de descanso digital?",
+      "¿Qué efecto en el sueño?",
+      "¿Qué tope de notificaciones?"
     ]
   },
   {
@@ -7444,9 +7444,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «la música» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «la música» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «la música» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué causa de homogeneización sonora?",
+      "¿Qué consecuencia para locales?",
+      "¿Qué juicio sobre el algoritmo?"
     ]
   },
   {
@@ -7478,9 +7478,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «la televisión» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «la televisión» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «la televisión» en el examen»: qué diría el contrario."
+      "¿Qué medida de cuota local?",
+      "¿Qué efecto en creadores?",
+      "¿Qué tope publicitario?"
     ]
   },
   {
@@ -7495,9 +7495,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «la lectura» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «la lectura» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «la lectura» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué causa de abandono lector?",
+      "¿Qué consecuencia democrática?",
+      "¿Qué juicio sobre la lectura?"
     ]
   },
   {
@@ -7512,9 +7512,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la cultura» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la cultura» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la cultura» en el examen»: qué diría el contrario."
+      "¿Qué valor de acceso?",
+      "¿Qué valor de autoría?",
+      "¿Qué regla de financiación?"
     ]
   },
   {
@@ -7529,9 +7529,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «las fiestas» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «las fiestas» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «las fiestas» en el examen»: qué diría el contrario."
+      "¿Qué medida de convivencia?",
+      "¿Qué efecto en la comunidad?",
+      "¿Qué tope de ruido?"
     ]
   },
   {
@@ -7546,9 +7546,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «la comida» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «la comida» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «la comida» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué causa de desperdicio alimentario?",
+      "¿Qué consecuencia en precios?",
+      "¿Qué juicio sobre la dieta?"
     ]
   },
   {
@@ -7563,9 +7563,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la cocina» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la cocina» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «la cocina» en el examen»: qué diría el contrario."
+      "¿Qué valor de tradición culinaria?",
+      "¿Qué valor de innovación?",
+      "¿Qué regla de etiquetado?"
     ]
   },
   {
@@ -7597,9 +7597,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «las compras» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «las compras» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «las compras» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué causa de endeudamiento?",
+      "¿Qué consecuencia en el comercio?",
+      "¿Qué juicio sobre el consumo?"
     ]
   },
   {
@@ -7614,9 +7614,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el tiempo libre» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el tiempo libre» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el tiempo libre» en el examen»: qué diría el contrario."
+      "¿Qué valor de descanso?",
+      "¿Qué valor de productividad?",
+      "¿Qué regla de disponibilidad?"
     ]
   },
   {
@@ -7631,9 +7631,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «el ejercicio» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «el ejercicio» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «el ejercicio» en el examen»: qué diría el contrario."
+      "¿Qué medida de deporte gratuito?",
+      "¿Qué efecto en lesiones?",
+      "¿Qué tope de intensidad?"
     ]
   },
   {
@@ -7648,9 +7648,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «el sueño» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «el sueño» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «el sueño» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué causa de deuda de sueño?",
+      "¿Qué efecto en la jornada?",
+      "¿Qué juicio sobre el descanso?"
     ]
   },
   {
@@ -7665,9 +7665,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el estrés» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el estrés» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el estrés» en el examen»: qué diría el contrario."
+      "¿Qué valor de desconexión?",
+      "¿Qué valor de rendimiento?",
+      "¿Qué regla de urgencias?"
     ]
   },
   {
@@ -7682,9 +7682,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «la amistad» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «la amistad» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «la amistad» en el examen»: qué diría el contrario."
+      "¿Qué medida de comunidad?",
+      "¿Qué efecto en soledad?",
+      "¿Qué tope de pantalla compartida?"
     ]
   },
   {
@@ -7699,9 +7699,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice el tema «el barrio» en una breve exposición en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Analice el tema «el barrio» en una breve exposición en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Analice el tema «el barrio» en una breve exposición en el examen»: qué diría el contrario."
+      "¿Qué causa de segregación urbana?",
+      "¿Qué consecuencia en servicios?",
+      "¿Qué juicio sobre el barrio?"
     ]
   },
   {
@@ -7716,9 +7716,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el voluntariado» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el voluntariado» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el voluntariado» en el examen»: qué diría el contrario."
+      "¿Qué valor de solidaridad?",
+      "¿Qué valor de reciprocidad?",
+      "¿Qué regla de apoyo?"
     ]
   },
   {
@@ -7733,9 +7733,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «la política» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «la política» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «la política» en el examen»: qué diría el contrario."
+      "¿Qué medida de transparencia?",
+      "¿Qué efecto en confianza?",
+      "¿Qué tope de financiación?"
     ]
   },
   {
