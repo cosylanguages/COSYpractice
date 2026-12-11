@@ -217,7 +217,7 @@
     ],
     "follow_ups": [
       "Zur Aufgabe „Informelle E-Mail“: Was ist Ihre Meinung?",
-      "Zur Aufgabe „Informelle E-Mail“: Was schlagen Sie vor?",
+      "Zur Aufgabe „Informelle E-Mail“: Was empfehlen Sie?",
       "Zur Aufgabe „Informelle E-Mail“: Welche Frage stellen Sie?"
     ]
   },
@@ -264,9 +264,9 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Zur Aufgabe „Persönlicher Brief“: Was ist Ihre Meinung?",
-      "Zur Aufgabe „Persönlicher Brief“: Was schlagen Sie vor?",
-      "Zur Aufgabe „Persönlicher Brief“: Welche Frage stellen Sie?"
+      "Zur Aufgabe „Persönlicher Brief“: Wie sehen Sie das?",
+      "Zur Aufgabe „Persönlicher Brief“: Welche Änderung regen Sie an?",
+      "Zur Aufgabe „Persönlicher Brief“: Was möchten Sie genauer wissen?"
     ]
   },
   {
@@ -288,9 +288,9 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Zur Aufgabe „E-Mail an eine Firma“: Was ist Ihre Meinung?",
+      "Zur Aufgabe „E-Mail an eine Firma“: Welche Position vertreten Sie?",
       "Zur Aufgabe „E-Mail an eine Firma“: Was schlagen Sie vor?",
-      "Zur Aufgabe „E-Mail an eine Firma“: Welche Frage stellen Sie?"
+      "Zur Aufgabe „E-Mail an eine Firma“: Welche Rückfrage haben Sie?"
     ]
   },
   {
@@ -312,9 +312,9 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Zur Aufgabe „Erzählung“: Was ist Ihre Meinung?",
-      "Zur Aufgabe „Erzählung“: Was schlagen Sie vor?",
-      "Zur Aufgabe „Erzählung“: Welche Frage stellen Sie?"
+      "Zur Aufgabe „Erzählung“: Was denken Sie darüber?",
+      "Zur Aufgabe „Erzählung“: Welche Lösung schlagen Sie vor?",
+      "Zur Aufgabe „Erzählung“: Was würden Sie nachfragen?"
     ]
   },
   {
@@ -337,7 +337,7 @@
     ],
     "follow_ups": [
       "In dieser Aufgabe „Informelle E-Mail“: Was ist Ihre Meinung?",
-      "In dieser Aufgabe „Informelle E-Mail“: Was schlagen Sie vor?",
+      "In dieser Aufgabe „Informelle E-Mail“: Was empfehlen Sie?",
       "In dieser Aufgabe „Informelle E-Mail“: Welche Frage stellen Sie?"
     ]
   },
@@ -360,9 +360,9 @@
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
     ],
     "follow_ups": [
-      "Zur Aufgabe „Persönliche E-Mail“: Was ist Ihre Meinung?",
-      "Zur Aufgabe „Persönliche E-Mail“: Was schlagen Sie vor?",
-      "Zur Aufgabe „Persönliche E-Mail“: Welche Frage stellen Sie?"
+      "Zur Aufgabe „Persönliche E-Mail“: Wie sehen Sie das?",
+      "Zur Aufgabe „Persönliche E-Mail“: Welche Änderung regen Sie an?",
+      "Zur Aufgabe „Persönliche E-Mail“: Was möchten Sie genauer wissen?"
     ]
   },
   {
@@ -432,9 +432,9 @@
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
     ],
     "follow_ups": [
-      "Zur Aufgabe „Formeller Brief“: Was ist Ihre Meinung?",
+      "Zur Aufgabe „Formeller Brief“: Welche Position vertreten Sie?",
       "Zur Aufgabe „Formeller Brief“: Was schlagen Sie vor?",
-      "Zur Aufgabe „Formeller Brief“: Welche Frage stellen Sie?"
+      "Zur Aufgabe „Formeller Brief“: Welche Rückfrage haben Sie?"
     ]
   },
   {
@@ -528,9 +528,9 @@
       "Register und Ton bleiben durchgehend konstant."
     ],
     "follow_ups": [
-      "In dieser Aufgabe „Formeller Brief“: Was ist Ihre Meinung?",
-      "In dieser Aufgabe „Formeller Brief“: Was schlagen Sie vor?",
-      "In dieser Aufgabe „Formeller Brief“: Welche Frage stellen Sie?"
+      "In dieser Aufgabe „Formeller Brief“: Was denken Sie darüber?",
+      "In dieser Aufgabe „Formeller Brief“: Welche Lösung schlagen Sie vor?",
+      "In dieser Aufgabe „Formeller Brief“: Was würden Sie nachfragen?"
     ]
   },
   {
@@ -11896,9 +11896,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Ernährung“: Was ist Ihre Meinung?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Ernährung“: Was schlagen Sie vor?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Ernährung“: Welche Frage stellen Sie?"
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Ernährung“: Wie sehen Sie das?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Ernährung“: Was empfehlen Sie?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Ernährung“: Was möchten Sie genauer wissen?"
     ]
   },
   {
@@ -11992,9 +11992,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Arbeit“: Was ist Ihre Meinung?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Arbeit“: Was schlagen Sie vor?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Arbeit“: Welche Frage stellen Sie?"
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Arbeit“: Welche Position vertreten Sie?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Arbeit“: Welche Änderung regen Sie an?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Arbeit“: Welche Rückfrage haben Sie?"
     ]
   },
   {
@@ -12088,9 +12088,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Geld“: Was ist Ihre Meinung?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Geld“: Was denken Sie darüber?",
       "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Geld“: Was schlagen Sie vor?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Geld“: Welche Frage stellen Sie?"
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Geld“: Was würden Sie nachfragen?"
     ]
   },
   {
@@ -12185,7 +12185,7 @@
     ],
     "follow_ups": [
       "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Umwelt“: Was ist Ihre Meinung?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Umwelt“: Was schlagen Sie vor?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Umwelt“: Welche Lösung schlagen Sie vor?",
       "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Umwelt“: Welche Frage stellen Sie?"
     ]
   },
@@ -12280,9 +12280,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „der Urlaub“: Was ist Ihre Meinung?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „der Urlaub“: Was schlagen Sie vor?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „der Urlaub“: Welche Frage stellen Sie?"
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „der Urlaub“: Wie sehen Sie das?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „der Urlaub“: Was empfehlen Sie?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „der Urlaub“: Was möchten Sie genauer wissen?"
     ]
   },
   {
@@ -12376,9 +12376,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Internet“: Was ist Ihre Meinung?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Internet“: Was schlagen Sie vor?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Internet“: Welche Frage stellen Sie?"
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Internet“: Welche Position vertreten Sie?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Internet“: Welche Änderung regen Sie an?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Internet“: Welche Rückfrage haben Sie?"
     ]
   },
   {
@@ -12472,9 +12472,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Kino“: Was ist Ihre Meinung?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Kino“: Was denken Sie darüber?",
       "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Kino“: Was schlagen Sie vor?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Kino“: Welche Frage stellen Sie?"
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Kino“: Was würden Sie nachfragen?"
     ]
   },
   {
@@ -12569,7 +12569,7 @@
     ],
     "follow_ups": [
       "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Feste“: Was ist Ihre Meinung?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Feste“: Was schlagen Sie vor?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Feste“: Welche Lösung schlagen Sie vor?",
       "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Feste“: Welche Frage stellen Sie?"
     ]
   },
@@ -12664,9 +12664,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Einkaufen“: Was ist Ihre Meinung?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Einkaufen“: Was schlagen Sie vor?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Einkaufen“: Welche Frage stellen Sie?"
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Einkaufen“: Wie sehen Sie das?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Einkaufen“: Was empfehlen Sie?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „das Einkaufen“: Was möchten Sie genauer wissen?"
     ]
   },
   {
@@ -12760,9 +12760,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „der Stress“: Was ist Ihre Meinung?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „der Stress“: Was schlagen Sie vor?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „der Stress“: Welche Frage stellen Sie?"
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „der Stress“: Welche Position vertreten Sie?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „der Stress“: Welche Änderung regen Sie an?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „der Stress“: Welche Rückfrage haben Sie?"
     ]
   },
   {
@@ -12856,9 +12856,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Politik“: Was ist Ihre Meinung?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Politik“: Was denken Sie darüber?",
       "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Politik“: Was schlagen Sie vor?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Politik“: Welche Frage stellen Sie?"
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Politik“: Was würden Sie nachfragen?"
     ]
   },
   {
@@ -12953,7 +12953,7 @@
     ],
     "follow_ups": [
       "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Vielfalt“: Was ist Ihre Meinung?",
-      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Vielfalt“: Was schlagen Sie vor?",
+      "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Vielfalt“: Welche Lösung schlagen Sie vor?",
       "Im schriftlichen Teil: In Ihrer kritischen Analyse zum Thema „die Vielfalt“: Welche Frage stellen Sie?"
     ]
   },

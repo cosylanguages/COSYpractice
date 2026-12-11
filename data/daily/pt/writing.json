@@ -264,7 +264,7 @@
       "Começaste e terminaste a mensagem com cortesia."
     ],
     "follow_ups": [
-      "Para a tarefa «Email informal»: Qual é a sua opinião?",
+      "Para a tarefa «Email informal»: Qual é a sua posição?",
       "Para a tarefa «Email informal»: O que vai propor?",
       "Para a tarefa «Email informal»: Que pergunta vai fazer?"
     ]
@@ -288,7 +288,7 @@
       "Começaste e terminaste a mensagem com cortesia."
     ],
     "follow_ups": [
-      "Para a tarefa «Reclamação»: Qual é a sua opinião?",
+      "Para a tarefa «Reclamação»: Como vê esta questão?",
       "Para a tarefa «Reclamação»: O que vai propor?",
       "Para a tarefa «Reclamação»: Que pergunta vai fazer?"
     ]
@@ -336,7 +336,7 @@
       "Começaste e terminaste a mensagem com cortesia."
     ],
     "follow_ups": [
-      "Para a tarefa «Agradecimento»: Qual é a sua opinião?",
+      "Para a tarefa «Agradecimento»: O que pensa sobre isto?",
       "Para a tarefa «Agradecimento»: O que vai propor?",
       "Para a tarefa «Agradecimento»: Que pergunta vai fazer?"
     ]
@@ -360,7 +360,7 @@
       "Usaste conectores como no entanto, portanto e além disso."
     ],
     "follow_ups": [
-      "Para a tarefa «Carta pessoal»: Qual é a sua opinião?",
+      "Para a tarefa «Carta pessoal»: Qual é a sua posição?",
       "Para a tarefa «Carta pessoal»: O que vai propor?",
       "Para a tarefa «Carta pessoal»: Que pergunta vai fazer?"
     ]
@@ -408,7 +408,7 @@
       "Usaste conectores como no entanto, portanto e além disso."
     ],
     "follow_ups": [
-      "Para a tarefa «Carta formal»: Qual é a sua opinião?",
+      "Para a tarefa «Carta formal»: Como vê esta questão?",
       "Para a tarefa «Carta formal»: O que vai propor?",
       "Para a tarefa «Carta formal»: Que pergunta vai fazer?"
     ]
@@ -456,7 +456,7 @@
       "Usaste conectores como no entanto, portanto e além disso."
     ],
     "follow_ups": [
-      "Para a tarefa «Texto argumentativo»: O que vai descrever?",
+      "Para a tarefa «Texto argumentativo»: Que detalhes vai incluir?",
       "Para a tarefa «Texto argumentativo»: Que detalhe vai incluir?",
       "Para a tarefa «Texto argumentativo»: Porque é importante?"
     ]
@@ -1061,7 +1061,7 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "No seu texto sobre «a saúde»: O que vai descrever?",
+      "No seu texto sobre «a saúde»: O que vai mostrar primeiro?",
       "No seu texto sobre «a saúde»: Que detalhe vai incluir?",
       "No seu texto sobre «a saúde»: Porque é importante?"
     ]
@@ -3492,7 +3492,7 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Na prova escrita, No seu texto breve sobre «o clima»: O que vai descrever?",
+      "Na prova escrita, No seu texto breve sobre «o clima»: Por onde vai começar a descrição?",
       "Na prova escrita, No seu texto breve sobre «o clima»: Que detalhe vai incluir?",
       "Na prova escrita, No seu texto breve sobre «o clima»: Porque é importante?"
     ]
@@ -13759,7 +13759,7 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Ao analisar «a roupa»: Qual é a sua opinião?",
+      "Ao analisar «a roupa»: O que pensa sobre isto?",
       "Ao analisar «a roupa»: O que vai propor?",
       "Ao analisar «a roupa»: Que pergunta vai fazer?"
     ]

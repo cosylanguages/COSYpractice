@@ -244,9 +244,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Para a tarefa «Descrever uma imagem»: O que vai descrever?",
-      "Para a tarefa «Descrever uma imagem»: Que detalhe se destaca?",
-      "Para a tarefa «Descrever uma imagem»: Porque esse detalhe importa?"
+      "Para a tarefa «Descrever uma imagem»: Por onde vai começar a descrição?",
+      "Para a tarefa «Descrever uma imagem»: Que pormenor fica na memória?",
+      "Para a tarefa «Descrever uma imagem»: Que significado tem esse detalhe?"
     ]
   },
   {
@@ -316,9 +316,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Para a tarefa «Rotinas diárias»: O que vai descrever?",
-      "Para a tarefa «Rotinas diárias»: Que detalhe se destaca?",
-      "Para a tarefa «Rotinas diárias»: Porque esse detalhe importa?"
+      "Para a tarefa «Rotinas diárias»: Que detalhes vai incluir?",
+      "Para a tarefa «Rotinas diárias»: O que chama mais a atenção?",
+      "Para a tarefa «Rotinas diárias»: Porque vale a pena mencioná-lo?"
     ]
   },
   {
@@ -334,9 +334,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Para a tarefa «Narrar e avaliar»: Qual é a sua opinião?",
-      "Para a tarefa «Narrar e avaliar»: Qual é o argumento mais forte?",
-      "Para a tarefa «Narrar e avaliar»: O que diria o adversário?"
+      "Para a tarefa «Narrar e avaliar»: O que pensa sobre isto?",
+      "Para a tarefa «Narrar e avaliar»: Que argumento convence mais?",
+      "Para a tarefa «Narrar e avaliar»: Como responderia a outra parte?"
     ]
   },
   {
@@ -352,9 +352,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Para a tarefa «Monólogo»: O que vai descrever?",
-      "Para a tarefa «Monólogo»: Que detalhe se destaca?",
-      "Para a tarefa «Monólogo»: Porque esse detalhe importa?"
+      "Para a tarefa «Monólogo»: O que vai mostrar primeiro?",
+      "Para a tarefa «Monólogo»: Que detalhe é mais visível?",
+      "Para a tarefa «Monólogo»: O que torna esse detalhe importante?"
     ]
   },
   {
@@ -388,9 +388,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Com mais detalhe, sobre «Concorda»: Qual é a sua opinião?",
-      "No exame, Com mais detalhe, sobre «Concorda»: Qual é o argumento mais forte?",
-      "No exame, Com mais detalhe, sobre «Concorda»: O que diria o adversário?"
+      "No exame, Com mais detalhe, sobre «Concorda»: Qual é a sua posição?",
+      "No exame, Com mais detalhe, sobre «Concorda»: Em que se baseia a sua posição?",
+      "No exame, Com mais detalhe, sobre «Concorda»: Que objeção espera?"
     ]
   },
   {
@@ -406,9 +406,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Para a tarefa «Problema e solução»: Qual é a sua opinião?",
-      "Para a tarefa «Problema e solução»: Qual é o argumento mais forte?",
-      "Para a tarefa «Problema e solução»: O que diria o adversário?"
+      "Para a tarefa «Problema e solução»: Como vê esta questão?",
+      "Para a tarefa «Problema e solução»: Que ponto pesa mais?",
+      "Para a tarefa «Problema e solução»: O que se poderia alegar contra?"
     ]
   },
   {
@@ -586,9 +586,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Para a tarefa «Análise de políticas»: Qual é a sua opinião?",
-      "Para a tarefa «Análise de políticas»: Qual é o argumento mais forte?",
-      "Para a tarefa «Análise de políticas»: O que diria o adversário?"
+      "Para a tarefa «Análise de políticas»: O que pensa sobre isto?",
+      "Para a tarefa «Análise de políticas»: Que argumento convence mais?",
+      "Para a tarefa «Análise de políticas»: Como responderia a outra parte?"
     ]
   },
   {
@@ -604,9 +604,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Para a tarefa «Argumentação matizada»: Qual é a sua opinião?",
-      "Para a tarefa «Argumentação matizada»: Qual é o argumento mais forte?",
-      "Para a tarefa «Argumentação matizada»: O que diria o adversário?"
+      "Para a tarefa «Argumentação matizada»: Qual é a sua posição?",
+      "Para a tarefa «Argumentação matizada»: Em que se baseia a sua posição?",
+      "Para a tarefa «Argumentação matizada»: Que objeção espera?"
     ]
   },
   {
@@ -622,9 +622,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Para a tarefa «Discussão especulativa»: Qual é a sua opinião?",
-      "Para a tarefa «Discussão especulativa»: Qual é o argumento mais forte?",
-      "Para a tarefa «Discussão especulativa»: O que diria o adversário?"
+      "Para a tarefa «Discussão especulativa»: Como vê esta questão?",
+      "Para a tarefa «Discussão especulativa»: Que ponto pesa mais?",
+      "Para a tarefa «Discussão especulativa»: O que se poderia alegar contra?"
     ]
   },
   {
@@ -896,9 +896,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "No exame, Para a tarefa «Síntese e comentário»: Qual é a sua opinião?",
-      "No exame, Para a tarefa «Síntese e comentário»: Qual é o argumento mais forte?",
-      "No exame, Para a tarefa «Síntese e comentário»: O que diria o adversário?"
+      "No exame, Para a tarefa «Síntese e comentário»: O que pensa sobre isto?",
+      "No exame, Para a tarefa «Síntese e comentário»: Que argumento convence mais?",
+      "No exame, Para a tarefa «Síntese e comentário»: Como responderia a outra parte?"
     ]
   },
   {
@@ -932,9 +932,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Para a tarefa «Dar instruções»: Qual é a sua opinião?",
-      "Para a tarefa «Dar instruções»: Qual é o argumento mais forte?",
-      "Para a tarefa «Dar instruções»: O que diria o adversário?"
+      "Para a tarefa «Dar instruções»: Qual é a sua posição?",
+      "Para a tarefa «Dar instruções»: Em que se baseia a sua posição?",
+      "Para a tarefa «Dar instruções»: Que objeção espera?"
     ]
   },
   {
@@ -1049,9 +1049,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "No exame, Em profundidade, sobre «Debata»: Qual é a sua opinião?",
-      "No exame, Em profundidade, sobre «Debata»: Qual é o argumento mais forte?",
-      "No exame, Em profundidade, sobre «Debata»: O que diria o adversário?"
+      "No exame, Em profundidade, sobre «Debata»: Como vê esta questão?",
+      "No exame, Em profundidade, sobre «Debata»: Que ponto pesa mais?",
+      "No exame, Em profundidade, sobre «Debata»: O que se poderia alegar contra?"
     ]
   },
   {
@@ -1216,9 +1216,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Para a tarefa «Contar uma experiência»: Qual é a sua opinião?",
-      "Para a tarefa «Contar uma experiência»: Qual é o argumento mais forte?",
-      "Para a tarefa «Contar uma experiência»: O que diria o adversário?"
+      "Para a tarefa «Contar uma experiência»: O que pensa sobre isto?",
+      "Para a tarefa «Contar uma experiência»: Que argumento convence mais?",
+      "Para a tarefa «Contar uma experiência»: Como responderia a outra parte?"
     ]
   },
   {
@@ -1284,9 +1284,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Para a tarefa «Descrever e interpretar uma imagem»: O que vai descrever?",
-      "Para a tarefa «Descrever e interpretar uma imagem»: Que detalhe se destaca?",
-      "Para a tarefa «Descrever e interpretar uma imagem»: Porque esse detalhe importa?"
+      "Para a tarefa «Descrever e interpretar uma imagem»: Por onde vai começar a descrição?",
+      "Para a tarefa «Descrever e interpretar uma imagem»: Que pormenor fica na memória?",
+      "Para a tarefa «Descrever e interpretar uma imagem»: Que significado tem esse detalhe?"
     ]
   },
   {
@@ -2511,9 +2511,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre o tema «o tempo»: Qual é a sua opinião?",
-      "Sobre o tema «o tempo»: Qual é o argumento mais forte?",
-      "Sobre o tema «o tempo»: O que diria o adversário?"
+      "Sobre o tema «o tempo»: Qual é a sua posição?",
+      "Sobre o tema «o tempo»: Em que se baseia a sua posição?",
+      "Sobre o tema «o tempo»: Que objeção espera?"
     ]
   },
   {
@@ -2784,9 +2784,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Em poucas palavras, sobre «a saúde»: O que vai descrever?",
-      "No exame, Em poucas palavras, sobre «a saúde»: Que detalhe se destaca?",
-      "No exame, Em poucas palavras, sobre «a saúde»: Porque esse detalhe importa?"
+      "No exame, Em poucas palavras, sobre «a saúde»: Que detalhes vai incluir?",
+      "No exame, Em poucas palavras, sobre «a saúde»: O que chama mais a atenção?",
+      "No exame, Em poucas palavras, sobre «a saúde»: Porque vale a pena mencioná-lo?"
     ]
   },
   {
@@ -3022,9 +3022,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Em poucas palavras, sobre «o tempo»: Qual é a sua opinião?",
-      "No exame, Em poucas palavras, sobre «o tempo»: Qual é o argumento mais forte?",
-      "No exame, Em poucas palavras, sobre «o tempo»: O que diria o adversário?"
+      "No exame, Em poucas palavras, sobre «o tempo»: Como vê esta questão?",
+      "No exame, Em poucas palavras, sobre «o tempo»: Que ponto pesa mais?",
+      "No exame, Em poucas palavras, sobre «o tempo»: O que se poderia alegar contra?"
     ]
   },
   {
@@ -3090,9 +3090,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Em poucas palavras, sobre «o hotel»: Qual é a sua opinião?",
-      "No exame, Em poucas palavras, sobre «o hotel»: Qual é o argumento mais forte?",
-      "No exame, Em poucas palavras, sobre «o hotel»: O que diria o adversário?"
+      "No exame, Em poucas palavras, sobre «o hotel»: O que pensa sobre isto?",
+      "No exame, Em poucas palavras, sobre «o hotel»: Que argumento convence mais?",
+      "No exame, Em poucas palavras, sobre «o hotel»: Como responderia a outra parte?"
     ]
   },
   {
@@ -3328,9 +3328,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Em poucas palavras, sobre «a roupa»: O que vai descrever?",
-      "No exame, Em poucas palavras, sobre «a roupa»: Que detalhe se destaca?",
-      "No exame, Em poucas palavras, sobre «a roupa»: Porque esse detalhe importa?"
+      "No exame, Em poucas palavras, sobre «a roupa»: O que vai mostrar primeiro?",
+      "No exame, Em poucas palavras, sobre «a roupa»: Que detalhe é mais visível?",
+      "No exame, Em poucas palavras, sobre «a roupa»: O que torna esse detalhe importante?"
     ]
   },
   {
@@ -4339,9 +4339,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Relativamente ao tema «o tempo»: Qual é a sua opinião?",
-      "No exame, Relativamente ao tema «o tempo»: Qual é o argumento mais forte?",
-      "No exame, Relativamente ao tema «o tempo»: O que diria o adversário?"
+      "No exame, Relativamente ao tema «o tempo»: Qual é a sua posição?",
+      "No exame, Relativamente ao tema «o tempo»: Em que se baseia a sua posição?",
+      "No exame, Relativamente ao tema «o tempo»: Que objeção espera?"
     ]
   },
   {
@@ -4645,9 +4645,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Relativamente ao tema «a roupa»: Qual é a sua opinião?",
-      "No exame, Relativamente ao tema «a roupa»: Qual é o argumento mais forte?",
-      "No exame, Relativamente ao tema «a roupa»: O que diria o adversário?"
+      "No exame, Relativamente ao tema «a roupa»: Como vê esta questão?",
+      "No exame, Relativamente ao tema «a roupa»: Que ponto pesa mais?",
+      "No exame, Relativamente ao tema «a roupa»: O que se poderia alegar contra?"
     ]
   },
   {
@@ -4883,9 +4883,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Relativamente ao tema «a tradição»: O que vai descrever?",
-      "No exame, Relativamente ao tema «a tradição»: Que detalhe se destaca?",
-      "No exame, Relativamente ao tema «a tradição»: Porque esse detalhe importa?"
+      "No exame, Relativamente ao tema «a tradição»: Por onde vai começar a descrição?",
+      "No exame, Relativamente ao tema «a tradição»: Que pormenor fica na memória?",
+      "No exame, Relativamente ao tema «a tradição»: Que significado tem esse detalhe?"
     ]
   },
   {
@@ -5858,9 +5858,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Com mais detalhe, sobre «o tempo»: O que vai descrever?",
-      "No exame, Com mais detalhe, sobre «o tempo»: Que detalhe se destaca?",
-      "No exame, Com mais detalhe, sobre «o tempo»: Porque esse detalhe importa?"
+      "No exame, Com mais detalhe, sobre «o tempo»: Que detalhes vai incluir?",
+      "No exame, Com mais detalhe, sobre «o tempo»: O que chama mais a atenção?",
+      "No exame, Com mais detalhe, sobre «o tempo»: Porque vale a pena mencioná-lo?"
     ]
   },
   {
@@ -6164,9 +6164,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Com mais detalhe, sobre «a roupa»: O que vai descrever?",
-      "No exame, Com mais detalhe, sobre «a roupa»: Que detalhe se destaca?",
-      "No exame, Com mais detalhe, sobre «a roupa»: Porque esse detalhe importa?"
+      "No exame, Com mais detalhe, sobre «a roupa»: O que vai mostrar primeiro?",
+      "No exame, Com mais detalhe, sobre «a roupa»: Que detalhe é mais visível?",
+      "No exame, Com mais detalhe, sobre «a roupa»: O que torna esse detalhe importante?"
     ]
   },
   {
@@ -7580,9 +7580,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Com olhar crítico, sobre «a roupa»: Qual é a sua opinião?",
-      "No exame, Com olhar crítico, sobre «a roupa»: Qual é o argumento mais forte?",
-      "No exame, Com olhar crítico, sobre «a roupa»: O que diria o adversário?"
+      "No exame, Com olhar crítico, sobre «a roupa»: O que pensa sobre isto?",
+      "No exame, Com olhar crítico, sobre «a roupa»: Que argumento convence mais?",
+      "No exame, Com olhar crítico, sobre «a roupa»: Como responderia a outra parte?"
     ]
   },
   {
@@ -7956,9 +7956,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, sobre «o tempo»: O que vai descrever?",
-      "Com olhar crítico, sobre «o tempo»: Que detalhe se destaca?",
-      "Com olhar crítico, sobre «o tempo»: Porque esse detalhe importa?"
+      "Com olhar crítico, sobre «o tempo»: Por onde vai começar a descrição?",
+      "Com olhar crítico, sobre «o tempo»: Que pormenor fica na memória?",
+      "Com olhar crítico, sobre «o tempo»: Que significado tem esse detalhe?"
     ]
   },
   {
@@ -8469,9 +8469,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Em profundidade, sobre «a saúde»: Qual é a sua opinião?",
-      "No exame, Em profundidade, sobre «a saúde»: Qual é o argumento mais forte?",
-      "No exame, Em profundidade, sobre «a saúde»: O que diria o adversário?"
+      "No exame, Em profundidade, sobre «a saúde»: Qual é a sua posição?",
+      "No exame, Em profundidade, sobre «a saúde»: Em que se baseia a sua posição?",
+      "No exame, Em profundidade, sobre «a saúde»: Que objeção espera?"
     ]
   },
   {
@@ -8724,9 +8724,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Em profundidade, sobre «o clima»: Qual é a sua opinião?",
-      "No exame, Em profundidade, sobre «o clima»: Qual é o argumento mais forte?",
-      "No exame, Em profundidade, sobre «o clima»: O que diria o adversário?"
+      "No exame, Em profundidade, sobre «o clima»: Como vê esta questão?",
+      "No exame, Em profundidade, sobre «o clima»: Que ponto pesa mais?",
+      "No exame, Em profundidade, sobre «o clima»: O que se poderia alegar contra?"
     ]
   },
   {
@@ -9081,9 +9081,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "No exame, Em profundidade, sobre «o sono»: Qual é a sua opinião?",
-      "No exame, Em profundidade, sobre «o sono»: Qual é o argumento mais forte?",
-      "No exame, Em profundidade, sobre «o sono»: O que diria o adversário?"
+      "No exame, Em profundidade, sobre «o sono»: O que pensa sobre isto?",
+      "No exame, Em profundidade, sobre «o sono»: Que argumento convence mais?",
+      "No exame, Em profundidade, sobre «o sono»: Como responderia a outra parte?"
     ]
   },
   {

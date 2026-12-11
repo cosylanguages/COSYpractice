@@ -532,9 +532,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Para la tarea «Discurso persuasivo»: ¿Cuál es tu opinión?",
-      "Para la tarea «Discurso persuasivo»: ¿Cuál es el argumento más fuerte?",
-      "Para la tarea «Discurso persuasivo»: ¿Qué diría el contrario?"
+      "Para la tarea «Discurso persuasivo»: ¿Qué piensas sobre esto?",
+      "Para la tarea «Discurso persuasivo»: ¿Qué argumento convence más?",
+      "Para la tarea «Discurso persuasivo»: ¿Cómo respondería la otra parte?"
     ]
   },
   {
@@ -586,9 +586,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Para la tarea «Análisis de políticas»: ¿Cuál es tu opinión?",
-      "Para la tarea «Análisis de políticas»: ¿Cuál es el argumento más fuerte?",
-      "Para la tarea «Análisis de políticas»: ¿Qué diría el contrario?"
+      "Para la tarea «Análisis de políticas»: ¿Cuál es tu posición?",
+      "Para la tarea «Análisis de políticas»: ¿En qué se basa tu posición?",
+      "Para la tarea «Análisis de políticas»: ¿Qué objeción esperas?"
     ]
   },
   {
@@ -604,9 +604,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Para la tarea «Argumentación matizada»: ¿Cuál es tu opinión?",
-      "Para la tarea «Argumentación matizada»: ¿Cuál es el argumento más fuerte?",
-      "Para la tarea «Argumentación matizada»: ¿Qué diría el contrario?"
+      "Para la tarea «Argumentación matizada»: ¿Cómo lo ves?",
+      "Para la tarea «Argumentación matizada»: ¿Qué punto pesa más?",
+      "Para la tarea «Argumentación matizada»: ¿Qué se podría alegar en contra?"
     ]
   },
   {
@@ -878,7 +878,7 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Para la tarea «Describir y valorar una imagen»: ¿Qué vas a describir?",
+      "Para la tarea «Describir y valorar una imagen»: ¿Por dónde empezarás la descripción?",
       "Para la tarea «Describir y valorar una imagen»: ¿Qué detalle destaca?",
       "Para la tarea «Describir y valorar una imagen»: ¿Por qué ese detalle importa?"
     ]
@@ -896,9 +896,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Para la tarea «Valorar y negociar propuestas»: ¿Cuál es tu opinión?",
-      "Para la tarea «Valorar y negociar propuestas»: ¿Cuál es el argumento más fuerte?",
-      "Para la tarea «Valorar y negociar propuestas»: ¿Qué diría el contrario?"
+      "Para la tarea «Valorar y negociar propuestas»: ¿Qué piensas sobre esto?",
+      "Para la tarea «Valorar y negociar propuestas»: ¿Qué argumento convence más?",
+      "Para la tarea «Valorar y negociar propuestas»: ¿Cómo respondería la otra parte?"
     ]
   },
   {
@@ -914,9 +914,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Para la tarea «Opinión y argumentación»: ¿Cuál es tu opinión?",
-      "Para la tarea «Opinión y argumentación»: ¿Cuál es el argumento más fuerte?",
-      "Para la tarea «Opinión y argumentación»: ¿Qué diría el contrario?"
+      "Para la tarea «Opinión y argumentación»: ¿Cuál es tu posición?",
+      "Para la tarea «Opinión y argumentación»: ¿En qué se basa tu posición?",
+      "Para la tarea «Opinión y argumentación»: ¿Qué objeción esperas?"
     ]
   },
   {
@@ -932,9 +932,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Para la tarea «Argumentación compleja»: ¿Cuál es tu opinión?",
-      "Para la tarea «Argumentación compleja»: ¿Cuál es el argumento más fuerte?",
-      "Para la tarea «Argumentación compleja»: ¿Qué diría el contrario?"
+      "Para la tarea «Argumentación compleja»: ¿Cómo lo ves?",
+      "Para la tarea «Argumentación compleja»: ¿Qué punto pesa más?",
+      "Para la tarea «Argumentación compleja»: ¿Qué se podría alegar en contra?"
     ]
   },
   {
@@ -1066,9 +1066,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Para la tarea «Monólogo argumentativo»: ¿Cuál es tu opinión?",
-      "Para la tarea «Monólogo argumentativo»: ¿Cuál es el argumento más fuerte?",
-      "Para la tarea «Monólogo argumentativo»: ¿Qué diría el contrario?"
+      "Para la tarea «Monólogo argumentativo»: ¿Qué piensas sobre esto?",
+      "Para la tarea «Monólogo argumentativo»: ¿Qué argumento convence más?",
+      "Para la tarea «Monólogo argumentativo»: ¿Cómo respondería la otra parte?"
     ]
   },
   {
@@ -1301,7 +1301,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Para la tarea «Describir e interpretar una imagen»: ¿Qué vas a describir?",
+      "Para la tarea «Describir e interpretar una imagen»: ¿Qué detalles incluirás?",
       "Para la tarea «Describir e interpretar una imagen»: ¿Qué detalle destaca?",
       "Para la tarea «Describir e interpretar una imagen»: ¿Por qué ese detalle importa?"
     ]
@@ -4662,9 +4662,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En el examen, Respecto al tema «la ropa»: ¿Cuál es tu opinión?",
-      "En el examen, Respecto al tema «la ropa»: ¿Cuál es el argumento más fuerte?",
-      "En el examen, Respecto al tema «la ropa»: ¿Qué diría el contrario?"
+      "En el examen, Respecto al tema «la ropa»: ¿Cuál es tu posición?",
+      "En el examen, Respecto al tema «la ropa»: ¿En qué se basa tu posición?",
+      "En el examen, Respecto al tema «la ropa»: ¿Qué objeción esperas?"
     ]
   },
   {
@@ -5283,7 +5283,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Respecto al tema «el cine»: ¿Qué causa es la más importante?",
-      "Respecto al tema «el cine»: ¿Qué consecuencia ves?",
+      "Respecto al tema «el cine»: ¿Qué efecto esperas?",
       "Respecto al tema «el cine»: ¿Qué prueba lo demuestra?"
     ]
   },
@@ -6028,9 +6028,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En el examen, Con más detalle, sobre «el cine»: ¿Cuál es tu opinión?",
-      "En el examen, Con más detalle, sobre «el cine»: ¿Cuál es el argumento más fuerte?",
-      "En el examen, Con más detalle, sobre «el cine»: ¿Qué diría el contrario?"
+      "En el examen, Con más detalle, sobre «el cine»: ¿Cómo lo ves?",
+      "En el examen, Con más detalle, sobre «el cine»: ¿Qué punto pesa más?",
+      "En el examen, Con más detalle, sobre «el cine»: ¿Qué se podría alegar en contra?"
     ]
   },
   {
@@ -6147,7 +6147,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En el examen, Con más detalle, sobre «la ropa»: ¿Qué vas a describir?",
+      "En el examen, Con más detalle, sobre «la ropa»: ¿Qué mostrarás primero?",
       "En el examen, Con más detalle, sobre «la ropa»: ¿Qué detalle destaca?",
       "En el examen, Con más detalle, sobre «la ropa»: ¿Por qué ese detalle importa?"
     ]
@@ -6700,7 +6700,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Con más detalle, sobre «el cine»: ¿Qué causa es la más importante?",
-      "Con más detalle, sobre «el cine»: ¿Qué consecuencia ves?",
+      "Con más detalle, sobre «el cine»: ¿Qué cambiaría si funcionara?",
       "Con más detalle, sobre «el cine»: ¿Qué prueba lo demuestra?"
     ]
   },
@@ -7580,9 +7580,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En el examen, Con mirada crítica, sobre «la ropa»: ¿Cuál es tu opinión?",
-      "En el examen, Con mirada crítica, sobre «la ropa»: ¿Cuál es el argumento más fuerte?",
-      "En el examen, Con mirada crítica, sobre «la ropa»: ¿Qué diría el contrario?"
+      "En el examen, Con mirada crítica, sobre «la ropa»: ¿Qué piensas sobre esto?",
+      "En el examen, Con mirada crítica, sobre «la ropa»: ¿Qué argumento convence más?",
+      "En el examen, Con mirada crítica, sobre «la ropa»: ¿Cómo respondería la otra parte?"
     ]
   },
   {
@@ -8150,7 +8150,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Con mirada crítica, sobre «el cine»: ¿Qué causa es la más importante?",
-      "Con mirada crítica, sobre «el cine»: ¿Qué consecuencia ves?",
+      "Con mirada crítica, sobre «el cine»: ¿Qué impacto tendría?",
       "Con mirada crítica, sobre «el cine»: ¿Qué prueba lo demuestra?"
     ]
   },
