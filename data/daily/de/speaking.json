@@ -809,9 +809,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Kritisch zu „Sollten öffentliche Räume frei von Werbung bleiben“: was Ihre Meinung ist.",
-      "Kritisch zu „Sollten öffentliche Räume frei von Werbung bleiben“: welches Argument am stärksten ist.",
-      "Kritisch zu „Sollten öffentliche Räume frei von Werbung bleiben“: was der Gegner sagen würde."
+      "Welche Werbung gehört nicht dorthin?",
+      "Wer entscheidet über Ausnahmen?",
+      "Was gewinnt die Öffentlichkeit?"
     ]
   },
   {
@@ -860,9 +860,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Kritisch zu „Schule belohnt Noten mehr als Neugier“: welche Ursache am wichtigsten ist.",
-      "Kritisch zu „Schule belohnt Noten mehr als Neugier“: welche Folge Sie sehen.",
-      "Kritisch zu „Schule belohnt Noten mehr als Neugier“: welcher Beleg das zeigt."
+      "Was lehrt die Notenlogik?",
+      "Was kostet Neugier?",
+      "Was würden Sie an der Schule ändern?"
     ]
   },
   {
@@ -1403,9 +1403,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Vertritt eine Position für oder gegen kostenlose Studiengebühren“: was die Kernaussage ist.",
-      "Kritisch zu „Vertritt eine Position für oder gegen kostenlose Studiengebühren“: welches Beispiel Sie geben.",
-      "Kritisch zu „Vertritt eine Position für oder gegen kostenlose Studiengebühren“: warum es wichtig ist."
+      "Welche Haltung vertreten Sie?",
+      "Welchen stärksten Einwand nehmen Sie auf?",
+      "Wie entkräften Sie den Einwand?"
     ]
   },
   {
@@ -9234,9 +9234,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Entwickeln Sie fünf Vermutungen zum Thema die Gesundheit“: welche Ideen Sie haben.",
-      "Kritisch zu „Entwickeln Sie fünf Vermutungen zum Thema die Gesundheit“: welche Idee am praktischsten ist.",
-      "Kritisch zu „Entwickeln Sie fünf Vermutungen zum Thema die Gesundheit“: wer davon profitiert."
+      "Welche Gesundheitsvermutung betrifft Prävention?",
+      "Welche betrifft Ungleichheit?",
+      "Welche Gesundheitsvermutung wäre am fruchtbarsten?"
     ]
   },
   {
@@ -9250,9 +9250,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Analysieren Sie die Genealogie der Reden zum Thema die Ernährung“: welche Ursache am wichtigsten ist.",
-      "Kritisch zu „Analysieren Sie die Genealogie der Reden zum Thema die Ernährung“: welche Folge Sie sehen.",
-      "Kritisch zu „Analysieren Sie die Genealogie der Reden zum Thema die Ernährung“: welcher Beleg das zeigt."
+      "Welcher Ernährungsdiskurs dient wem?",
+      "Welcher Ernährungsbegriff wurde verschoben?",
+      "Was verdeckt die Genealogie?"
     ]
   },
   {
@@ -9266,9 +9266,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Beschreiben Sie die Paradoxien zum Thema der Sport in Ihrer Gesellschaft“: was Sie beschreiben werden.",
-      "Kritisch zu „Beschreiben Sie die Paradoxien zum Thema der Sport in Ihrer Gesellschaft“: welches Detail hervorsticht.",
-      "Kritisch zu „Beschreiben Sie die Paradoxien zum Thema der Sport in Ihrer Gesellschaft“: warum dieses Detail wichtig ist."
+      "Warum fördert Sport Gesundheit und Risiko?",
+      "Warum verbindet und trennt Sport?",
+      "Wie bestehen diese Sportparadoxien nebeneinander?"
     ]
   },
   {
@@ -9282,9 +9282,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Vergleichen Sie zwei Denktraditionen zum Thema die Familie“: welche zwei Seiten Sie vergleichen.",
-      "Kritisch zu „Vergleichen Sie zwei Denktraditionen zum Thema die Familie“: welche Seite stärker ist.",
-      "Kritisch zu „Vergleichen Sie zwei Denktraditionen zum Thema die Familie“: nach welchem Kriterium Sie urteilen."
+      "Was leistet Familientradition A?",
+      "Was leistet Familientradition B?",
+      "Was übersieht jede?"
     ]
   },
   {
@@ -9298,9 +9298,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „die Freunde: Emanzipation oder neue Form der Kontrolle“: was Ihre Meinung ist.",
-      "Kritisch zu „die Freunde: Emanzipation oder neue Form der Kontrolle“: welches Argument am stärksten ist.",
-      "Kritisch zu „die Freunde: Emanzipation oder neue Form der Kontrolle“: was der Gegner sagen würde."
+      "Was verschiebt den Freundschaftsbegriff?",
+      "Welche Kontrolle verbirgt sich darin?",
+      "Welche Emanzipation ist möglich?"
     ]
   },
   {
@@ -9314,9 +9314,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Erzählen Sie eine Erfahrung zum Thema die Arbeit, die ein Selbstverständliches erschüttert hat“: was passiert ist.",
-      "Kritisch zu „Erzählen Sie eine Erfahrung zum Thema die Arbeit, die ein Selbstverständliches erschüttert hat“: wer dabei war.",
-      "Kritisch zu „Erzählen Sie eine Erfahrung zum Thema die Arbeit, die ein Selbstverständliches erschüttert hat“: wie Sie sich gefühlt haben."
+      "Welches Selbstverständliche erschütterte die Erfahrung?",
+      "Was erschütterte das Arbeitserlebnis?",
+      "Was folgte für Ihre Arbeitssicht?"
     ]
   },
   {
@@ -9330,9 +9330,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Sie verhandeln zum Thema die Schule in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt“: was Sie zum Gesprächspartner sagen.",
-      "Kritisch zu „Sie verhandeln zum Thema die Schule in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt“: welche Frage Sie stellen.",
-      "Kritisch zu „Sie verhandeln zum Thema die Schule in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt“: wie Sie sich einigen."
+      "Welches legitime Prinzip vertritt Seite A?",
+      "Welches legitime Prinzip vertritt Seite B?",
+      "Welchen Ausgleich schlagen Sie vor?"
     ]
   },
   {
@@ -9346,9 +9346,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Entwerfen Sie eine Reform zum Thema die Ausbildung“: was das Problem ist.",
-      "Kritisch zu „Entwerfen Sie eine Reform zum Thema die Ausbildung“: was Sie vorschlagen.",
-      "Kritisch zu „Entwerfen Sie eine Reform zum Thema die Ausbildung“: was der erste Schritt ist."
+      "Welche Reform-Nebenwirkung verhindern Sie?",
+      "Wer trägt die Reformkosten?",
+      "Wie prüfen Sie die Reform?"
     ]
   },
   {
@@ -9362,9 +9362,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Formulieren Sie drei rivalisierende Hypothesen zum Thema das Studium“: welche Frage Sie stellen.",
-      "Kritisch zu „Formulieren Sie drei rivalisierende Hypothesen zum Thema das Studium“: was Sie antworten.",
-      "Kritisch zu „Formulieren Sie drei rivalisierende Hypothesen zum Thema das Studium“: was Sie überrascht hat."
+      "Welche Studiumshypothese betrifft Zugang?",
+      "Welche Studiumshypothese betrifft Lehre?",
+      "Welche Beobachtung könnte sie widerlegen?"
     ]
   },
   {
@@ -9378,9 +9378,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Entwickeln Sie eine Strategie zum Thema das Geld“: was Sie zuerst tun.",
-      "Kritisch zu „Entwickeln Sie eine Strategie zum Thema das Geld“: was Sie brauchen.",
-      "Kritisch zu „Entwickeln Sie eine Strategie zum Thema das Geld“: wie Sie den Plan prüfen."
+      "Welchen Verzicht verlangt die Geldstrategie?",
+      "Wer trägt es?",
+      "Wie lässt es sich mildern?"
     ]
   },
   {
@@ -9394,9 +9394,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Präsentieren Sie eine kontraintuitive These zum Thema die Wohnung“: was die Kernaussage ist.",
-      "Kritisch zu „Präsentieren Sie eine kontraintuitive These zum Thema die Wohnung“: welches Beispiel Sie geben.",
-      "Kritisch zu „Präsentieren Sie eine kontraintuitive These zum Thema die Wohnung“: warum es wichtig ist."
+      "Welche kontraintuitive Wohnthese vertreten Sie?",
+      "Was spricht für die Wohnthese?",
+      "Wo stößt die Wohnthese an ihre Grenze?"
     ]
   },
   {
@@ -9410,9 +9410,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Benennen Sie drei Aporien zum Thema die Stadt“: was das Hauptthema ist.",
-      "Kritisch zu „Benennen Sie drei Aporien zum Thema die Stadt“: welche weiteren Punkte Sie sehen.",
-      "Kritisch zu „Benennen Sie drei Aporien zum Thema die Stadt“: welches Beispiel das zeigt."
+      "Warum bleibt die Stadtaporie unauflösbar?",
+      "Wer leidet unter ihr?",
+      "Wie kann die Gesellschaft damit leben?"
     ]
   },
   {
@@ -9426,9 +9426,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Entwickeln Sie fünf Vermutungen zum Thema das Dorf“: welche Ideen Sie haben.",
-      "Kritisch zu „Entwickeln Sie fünf Vermutungen zum Thema das Dorf“: welche Idee am praktischsten ist.",
-      "Kritisch zu „Entwickeln Sie fünf Vermutungen zum Thema das Dorf“: wer davon profitiert."
+      "Welche Dorfvermutung betrifft junge Leute?",
+      "Welche Dorfvermutung betrifft Versorgung?",
+      "Welche Dorfvermutung wäre am fruchtbarsten?"
     ]
   },
   {
@@ -9442,9 +9442,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Analysieren Sie die Genealogie der Reden zum Thema die Umwelt“: welche Ursache am wichtigsten ist.",
-      "Kritisch zu „Analysieren Sie die Genealogie der Reden zum Thema die Umwelt“: welche Folge Sie sehen.",
-      "Kritisch zu „Analysieren Sie die Genealogie der Reden zum Thema die Umwelt“: welcher Beleg das zeigt."
+      "Welcher Umweltdiskurs dient wem?",
+      "Welcher Umweltbegriff wurde verschoben?",
+      "Was verdeckt die Umweltgenealogie?"
     ]
   },
   {
@@ -9458,9 +9458,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Beschreiben Sie die Paradoxien zum Thema das Wetter in Ihrer Gesellschaft“: was Sie beschreiben werden.",
-      "Kritisch zu „Beschreiben Sie die Paradoxien zum Thema das Wetter in Ihrer Gesellschaft“: welches Detail hervorsticht.",
-      "Kritisch zu „Beschreiben Sie die Paradoxien zum Thema das Wetter in Ihrer Gesellschaft“: warum dieses Detail wichtig ist."
+      "Warum lieben und fürchten Menschen extremes Wetter?",
+      "Warum warnen und ignorieren sie es?",
+      "Wie bestehen diese Wetterparadoxien nebeneinander?"
     ]
   },
   {
@@ -9474,9 +9474,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Vergleichen Sie zwei Denktraditionen zum Thema das Klima“: welche zwei Seiten Sie vergleichen.",
-      "Kritisch zu „Vergleichen Sie zwei Denktraditionen zum Thema das Klima“: welche Seite stärker ist.",
-      "Kritisch zu „Vergleichen Sie zwei Denktraditionen zum Thema das Klima“: nach welchem Kriterium Sie urteilen."
+      "Was leistet Klimatradition A?",
+      "Was leistet Klimatradition B?",
+      "Was übersieht jede Klimatradition?"
     ]
   },
   {
@@ -9490,9 +9490,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „die Reise: Emanzipation oder neue Form der Kontrolle“: was Ihre Meinung ist.",
-      "Kritisch zu „die Reise: Emanzipation oder neue Form der Kontrolle“: welches Argument am stärksten ist.",
-      "Kritisch zu „die Reise: Emanzipation oder neue Form der Kontrolle“: was der Gegner sagen würde."
+      "Was verschiebt den Reisebegriff heute?",
+      "Welche Reisekontrolle verbirgt sich darin?",
+      "Welche Reiseemanzipation ist möglich?"
     ]
   },
   {
@@ -9506,9 +9506,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Erzählen Sie eine Erfahrung zum Thema der Urlaub, die ein Selbstverständliches erschüttert hat“: was passiert ist.",
-      "Kritisch zu „Erzählen Sie eine Erfahrung zum Thema der Urlaub, die ein Selbstverständliches erschüttert hat“: wer dabei war.",
-      "Kritisch zu „Erzählen Sie eine Erfahrung zum Thema der Urlaub, die ein Selbstverständliches erschüttert hat“: wie Sie sich gefühlt haben."
+      "Welches Selbstverständliche erschütterte der Urlaub?",
+      "Was brachte das Urlaubserlebnis ins Wanken?",
+      "Was folgte für Ihre Urlaubssicht?"
     ]
   },
   {
@@ -9522,9 +9522,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Sie verhandeln zum Thema das Hotel in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt“: was Sie zum Gesprächspartner sagen.",
-      "Kritisch zu „Sie verhandeln zum Thema das Hotel in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt“: welche Frage Sie stellen.",
-      "Kritisch zu „Sie verhandeln zum Thema das Hotel in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt“: wie Sie sich einigen."
+      "Welches legitime Hotelprinzip vertritt Seite A?",
+      "Welches legitime Hotelprinzip vertritt Seite B?",
+      "Welche Hotellösung schlagen Sie vor?"
     ]
   },
   {
@@ -9538,9 +9538,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Entwerfen Sie eine Reform zum Thema der Verkehr“: was das Problem ist.",
-      "Kritisch zu „Entwerfen Sie eine Reform zum Thema der Verkehr“: was Sie vorschlagen.",
-      "Kritisch zu „Entwerfen Sie eine Reform zum Thema der Verkehr“: was der erste Schritt ist."
+      "Welche Verkehrsreform-Nebenwirkung verhindern Sie?",
+      "Wer trägt die Verkehrsreformkosten?",
+      "Wie prüfen Sie die Verkehrsreform?"
     ]
   },
   {
@@ -9554,9 +9554,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Formulieren Sie drei rivalisierende Hypothesen zum Thema die Technik“: welche Frage Sie stellen.",
-      "Kritisch zu „Formulieren Sie drei rivalisierende Hypothesen zum Thema die Technik“: was Sie antworten.",
-      "Kritisch zu „Formulieren Sie drei rivalisierende Hypothesen zum Thema die Technik“: was Sie überrascht hat."
+      "Welche Technikhypothese betrifft Privatsphäre?",
+      "Welche Technikhypothese betrifft Teilhabe?",
+      "Welche Technikbeobachtung könnte sie widerlegen?"
     ]
   },
   {
@@ -9570,9 +9570,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Entwickeln Sie eine Strategie zum Thema das Internet“: was Sie zuerst tun.",
-      "Kritisch zu „Entwickeln Sie eine Strategie zum Thema das Internet“: was Sie brauchen.",
-      "Kritisch zu „Entwickeln Sie eine Strategie zum Thema das Internet“: wie Sie den Plan prüfen."
+      "Welches Opfer verlangt die Internetstrategie?",
+      "Wer trägt das Internetopfer?",
+      "Wie lässt sich das Internetopfer mildern?"
     ]
   },
   {
@@ -9586,9 +9586,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Präsentieren Sie eine kontraintuitive These zum Thema die sozialen Medien“: was die Kernaussage ist.",
-      "Kritisch zu „Präsentieren Sie eine kontraintuitive These zum Thema die sozialen Medien“: welches Beispiel Sie geben.",
-      "Kritisch zu „Präsentieren Sie eine kontraintuitive These zum Thema die sozialen Medien“: warum es wichtig ist."
+      "Welche kontraintuitive Social-Media-These vertreten Sie?",
+      "Was macht die Social-Media-These vertretbar?",
+      "Wo ist die Social-Media-These angreifbar?"
     ]
   },
   {
@@ -9602,9 +9602,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Benennen Sie drei Aporien zum Thema das Handy“: was das Hauptthema ist.",
-      "Kritisch zu „Benennen Sie drei Aporien zum Thema das Handy“: welche weiteren Punkte Sie sehen.",
-      "Kritisch zu „Benennen Sie drei Aporien zum Thema das Handy“: welches Beispiel das zeigt."
+      "Warum bleibt die Handy-Aporie unauflösbar?",
+      "Wer leidet unter der Handy-Aporie?",
+      "Wie kann die Gesellschaft mit der Handy-Aporie leben?"
     ]
   },
   {
@@ -9618,9 +9618,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Entwickeln Sie fünf Vermutungen zum Thema die Musik“: welche Ideen Sie haben.",
-      "Kritisch zu „Entwickeln Sie fünf Vermutungen zum Thema die Musik“: welche Idee am praktischsten ist.",
-      "Kritisch zu „Entwickeln Sie fünf Vermutungen zum Thema die Musik“: wer davon profitiert."
+      "Welche Musikvermutung betrifft Jugend?",
+      "Welche Musikvermutung betrifft Urheber?",
+      "Welche Musikvermutung wäre am fruchtbarsten?"
     ]
   },
   {
@@ -9634,9 +9634,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Analysieren Sie die Genealogie der Reden zum Thema das Kino“: welche Ursache am wichtigsten ist.",
-      "Kritisch zu „Analysieren Sie die Genealogie der Reden zum Thema das Kino“: welche Folge Sie sehen.",
-      "Kritisch zu „Analysieren Sie die Genealogie der Reden zum Thema das Kino“: welcher Beleg das zeigt."
+      "Welcher Kinodiskurs dient wem?",
+      "Welcher Kinobegriff wurde verschoben?",
+      "Was verdeckt die Kinogenealogie?"
     ]
   },
   {
@@ -9650,9 +9650,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Beschreiben Sie die Paradoxien zum Thema das Fernsehen in Ihrer Gesellschaft“: was Sie beschreiben werden.",
-      "Kritisch zu „Beschreiben Sie die Paradoxien zum Thema das Fernsehen in Ihrer Gesellschaft“: welches Detail hervorsticht.",
-      "Kritisch zu „Beschreiben Sie die Paradoxien zum Thema das Fernsehen in Ihrer Gesellschaft“: warum dieses Detail wichtig ist."
+      "Warum bildet und verflacht Fernsehen?",
+      "Warum verbindet und isoliert es?",
+      "Wie bestehen diese Fernsehparadoxien nebeneinander?"
     ]
   },
   {
@@ -9666,9 +9666,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Vergleichen Sie zwei Denktraditionen zum Thema das Lesen“: welche zwei Seiten Sie vergleichen.",
-      "Kritisch zu „Vergleichen Sie zwei Denktraditionen zum Thema das Lesen“: welche Seite stärker ist.",
-      "Kritisch zu „Vergleichen Sie zwei Denktraditionen zum Thema das Lesen“: nach welchem Kriterium Sie urteilen."
+      "Was leistet Lesetradition A?",
+      "Was leistet Lesetradition B?",
+      "Was übersieht jede Lesetradition?"
     ]
   },
   {
@@ -9682,9 +9682,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „die Kultur: Emanzipation oder neue Form der Kontrolle“: was Ihre Meinung ist.",
-      "Kritisch zu „die Kultur: Emanzipation oder neue Form der Kontrolle“: welches Argument am stärksten ist.",
-      "Kritisch zu „die Kultur: Emanzipation oder neue Form der Kontrolle“: was der Gegner sagen würde."
+      "Was verschiebt den Kulturbegriff?",
+      "Welche Kultur-Kontrolle verbirgt sich darin?",
+      "Welche Kultur-Emanzipation ist möglich?"
     ]
   },
   {
@@ -9698,9 +9698,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Erzählen Sie eine Erfahrung zum Thema die Feste, die ein Selbstverständliches erschüttert hat“: was passiert ist.",
-      "Kritisch zu „Erzählen Sie eine Erfahrung zum Thema die Feste, die ein Selbstverständliches erschüttert hat“: wer dabei war.",
-      "Kritisch zu „Erzählen Sie eine Erfahrung zum Thema die Feste, die ein Selbstverständliches erschüttert hat“: wie Sie sich gefühlt haben."
+      "Welches Selbstverständliche erschütterte das Fest?",
+      "Was erschütterte das Festerlebnis?",
+      "Was folgte für Ihre Festsicht?"
     ]
   },
   {
@@ -9714,9 +9714,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Sie verhandeln zum Thema das Essen in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt“: was Sie zum Gesprächspartner sagen.",
-      "Kritisch zu „Sie verhandeln zum Thema das Essen in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt“: welche Frage Sie stellen.",
-      "Kritisch zu „Sie verhandeln zum Thema das Essen in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt“: wie Sie sich einigen."
+      "Welches legitime Essensprinzip vertritt Seite A?",
+      "Welches legitime Essensprinzip vertritt Seite B?",
+      "Welche Essenslösung schlagen Sie vor?"
     ]
   },
   {
@@ -9730,9 +9730,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Entwerfen Sie eine Reform zum Thema das Kochen“: was das Problem ist.",
-      "Kritisch zu „Entwerfen Sie eine Reform zum Thema das Kochen“: was Sie vorschlagen.",
-      "Kritisch zu „Entwerfen Sie eine Reform zum Thema das Kochen“: was der erste Schritt ist."
+      "Welche Kochreform-Nebenwirkung verhindern Sie?",
+      "Wer trägt die Kochreformkosten?",
+      "Wie prüfen Sie die Kochreform?"
     ]
   },
   {
@@ -9746,9 +9746,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Formulieren Sie drei rivalisierende Hypothesen zum Thema die Kleidung“: welche Frage Sie stellen.",
-      "Kritisch zu „Formulieren Sie drei rivalisierende Hypothesen zum Thema die Kleidung“: was Sie antworten.",
-      "Kritisch zu „Formulieren Sie drei rivalisierende Hypothesen zum Thema die Kleidung“: was Sie überrascht hat."
+      "Welche Kleidungshypothese betrifft Herkunft?",
+      "Welche betrifft Preis?",
+      "Welche Kleidungsbeobachtung könnte sie widerlegen?"
     ]
   },
   {
@@ -9762,9 +9762,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Entwickeln Sie eine Strategie zum Thema das Einkaufen“: was Sie zuerst tun.",
-      "Kritisch zu „Entwickeln Sie eine Strategie zum Thema das Einkaufen“: was Sie brauchen.",
-      "Kritisch zu „Entwickeln Sie eine Strategie zum Thema das Einkaufen“: wie Sie den Plan prüfen."
+      "Welchen Verzicht verlangt die Einkaufsstrategie?",
+      "Wer trägt das Einkaufsopfer?",
+      "Wie lässt sich das Einkaufsopfer mildern?"
     ]
   },
   {
@@ -9778,9 +9778,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Präsentieren Sie eine kontraintuitive These zum Thema die Freizeit“: was die Kernaussage ist.",
-      "Kritisch zu „Präsentieren Sie eine kontraintuitive These zum Thema die Freizeit“: welches Beispiel Sie geben.",
-      "Kritisch zu „Präsentieren Sie eine kontraintuitive These zum Thema die Freizeit“: warum es wichtig ist."
+      "Welche kontraintuitive Freizeitthese vertreten Sie?",
+      "Was macht die Freizeitthese vertretbar?",
+      "Wo ist die Freizeitthese angreifbar?"
     ]
   },
   {
@@ -9794,9 +9794,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Benennen Sie drei Aporien zum Thema die Bewegung“: was das Hauptthema ist.",
-      "Kritisch zu „Benennen Sie drei Aporien zum Thema die Bewegung“: welche weiteren Punkte Sie sehen.",
-      "Kritisch zu „Benennen Sie drei Aporien zum Thema die Bewegung“: welches Beispiel das zeigt."
+      "Warum bleibt die Bewegungsaporie unauflösbar?",
+      "Wer leidet unter der Bewegungsaporie?",
+      "Wie kann die Gesellschaft mit der Bewegungsaporie leben?"
     ]
   },
   {
@@ -9810,9 +9810,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Entwickeln Sie fünf Vermutungen zum Thema der Schlaf“: welche Ideen Sie haben.",
-      "Kritisch zu „Entwickeln Sie fünf Vermutungen zum Thema der Schlaf“: welche Idee am praktischsten ist.",
-      "Kritisch zu „Entwickeln Sie fünf Vermutungen zum Thema der Schlaf“: wer davon profitiert."
+      "Welche Schlafvermutung betrifft Schichtarbeit?",
+      "Welche Schlafvermutung betrifft Schule?",
+      "Welche Schlafvermutung wäre am fruchtbarsten?"
     ]
   },
   {
@@ -9826,9 +9826,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Analysieren Sie die Genealogie der Reden zum Thema der Stress“: welche Ursache am wichtigsten ist.",
-      "Kritisch zu „Analysieren Sie die Genealogie der Reden zum Thema der Stress“: welche Folge Sie sehen.",
-      "Kritisch zu „Analysieren Sie die Genealogie der Reden zum Thema der Stress“: welcher Beleg das zeigt."
+      "Welcher Stressdiskurs dient wem?",
+      "Welcher Stressbegriff wurde verschoben?",
+      "Was verdeckt die Stressgenealogie?"
     ]
   },
   {
@@ -9842,9 +9842,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Beschreiben Sie die Paradoxien zum Thema die Freundschaft in Ihrer Gesellschaft“: was Sie beschreiben werden.",
-      "Kritisch zu „Beschreiben Sie die Paradoxien zum Thema die Freundschaft in Ihrer Gesellschaft“: welches Detail hervorsticht.",
-      "Kritisch zu „Beschreiben Sie die Paradoxien zum Thema die Freundschaft in Ihrer Gesellschaft“: warum dieses Detail wichtig ist."
+      "Warum braucht Freundschaft Nähe und Distanz?",
+      "Warum verspricht und fordert sie?",
+      "Wie bestehen diese Freundschaftsparadoxien nebeneinander?"
     ]
   },
   {
@@ -9858,9 +9858,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Vergleichen Sie zwei Denktraditionen zum Thema die Nachbarschaft“: welche zwei Seiten Sie vergleichen.",
-      "Kritisch zu „Vergleichen Sie zwei Denktraditionen zum Thema die Nachbarschaft“: welche Seite stärker ist.",
-      "Kritisch zu „Vergleichen Sie zwei Denktraditionen zum Thema die Nachbarschaft“: nach welchem Kriterium Sie urteilen."
+      "Was leistet Nachbarschaftstradition A?",
+      "Was leistet Nachbarschaftstradition B?",
+      "Was übersieht jede Nachbarschaftstradition?"
     ]
   },
   {
@@ -9874,9 +9874,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „das Ehrenamt: Emanzipation oder neue Form der Kontrolle“: was Ihre Meinung ist.",
-      "Kritisch zu „das Ehrenamt: Emanzipation oder neue Form der Kontrolle“: welches Argument am stärksten ist.",
-      "Kritisch zu „das Ehrenamt: Emanzipation oder neue Form der Kontrolle“: was der Gegner sagen würde."
+      "Was verschiebt den Ehrenamtsbegriff?",
+      "Welche Ehrenamts-Kontrolle verbirgt sich darin?",
+      "Welche Ehrenamts-Emanzipation ist möglich?"
     ]
   },
   {
@@ -9890,9 +9890,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Erzählen Sie eine Erfahrung zum Thema die Politik, die ein Selbstverständliches erschüttert hat“: was passiert ist.",
-      "Kritisch zu „Erzählen Sie eine Erfahrung zum Thema die Politik, die ein Selbstverständliches erschüttert hat“: wer dabei war.",
-      "Kritisch zu „Erzählen Sie eine Erfahrung zum Thema die Politik, die ein Selbstverständliches erschüttert hat“: wie Sie sich gefühlt haben."
+      "Welches Selbstverständliche erschütterte das Politikerlebnis?",
+      "Was erschütterte das Politikerlebnis?",
+      "Was folgte für Ihre Politiksicht?"
     ]
   },
   {
@@ -9906,9 +9906,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Sie verhandeln zum Thema die Bildung in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt“: was Sie zum Gesprächspartner sagen.",
-      "Kritisch zu „Sie verhandeln zum Thema die Bildung in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt“: welche Frage Sie stellen.",
-      "Kritisch zu „Sie verhandeln zum Thema die Bildung in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt“: wie Sie sich einigen."
+      "Welches legitime Bildungsprinzip vertritt Seite A?",
+      "Welches legitime Bildungsprinzip vertritt Seite B?",
+      "Welche Bildungslösung schlagen Sie vor?"
     ]
   },
   {
@@ -9922,9 +9922,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Entwerfen Sie eine Reform zum Thema die Sprache“: was das Problem ist.",
-      "Kritisch zu „Entwerfen Sie eine Reform zum Thema die Sprache“: was Sie vorschlagen.",
-      "Kritisch zu „Entwerfen Sie eine Reform zum Thema die Sprache“: was der erste Schritt ist."
+      "Welche Sprachreform-Nebenwirkung verhindern Sie?",
+      "Wer trägt die Sprachreformkosten?",
+      "Wie prüfen Sie die Sprachreform?"
     ]
   },
   {
@@ -9938,9 +9938,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „die Migration“: welche Frage Sie stellen.",
-      "Kritisch zu „die Migration“: was Sie antworten.",
-      "Kritisch zu „die Migration“: was Sie überrascht hat."
+      "Welche Migrationshypothese betrifft Arbeit?",
+      "Welche Migrationshypothese betrifft Sprache?",
+      "Welche Migrationsbeobachtung könnte sie widerlegen?"
     ]
   },
   {
@@ -9954,9 +9954,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „die Vielfalt“: was Sie zuerst tun.",
-      "Kritisch zu „die Vielfalt“: was Sie brauchen.",
-      "Kritisch zu „die Vielfalt“: wie Sie den Plan prüfen."
+      "Welchen Verzicht verlangt die Vielfaltsstrategie?",
+      "Wer trägt das Vielfaltsopfer?",
+      "Wie lässt sich das Vielfaltsopfer mildern?"
     ]
   },
   {
@@ -9970,9 +9970,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „die Tradition“: was die Kernaussage ist.",
-      "Kritisch zu „die Tradition“: welches Beispiel Sie geben.",
-      "Kritisch zu „die Tradition“: warum es wichtig ist."
+      "Welche kontraintuitive Traditionsthese vertreten Sie?",
+      "Was macht die Traditionsthese vertretbar?",
+      "Wo ist die Traditionsthese angreifbar?"
     ]
   }
 ]
