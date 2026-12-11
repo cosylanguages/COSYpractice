@@ -76,9 +76,9 @@
       "Revisa la ortografía de las palabras cotidianas."
     ],
     "follow_ups": [
-      "En tu texto sobre «Rellena una ficha de inscripción a un curso de español»: cuál es tu opinión.",
-      "En tu texto sobre «Rellena una ficha de inscripción a un curso de español»: qué propondrás.",
-      "En tu texto sobre «Rellena una ficha de inscripción a un curso de español»: qué pregunta harás."
+      "¿Qué dato falta en tu ficha?",
+      "¿Dónde escribiste la nacionalidad?",
+      "¿Revisaste la ortografía?"
     ],
     "activity": "inform"
   },
@@ -99,9 +99,9 @@
       "Revisa la ortografía de las palabras cotidianas."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escribe un mensaje a tu vecino»: cuál es tu opinión.",
-      "En tu texto sobre «Escribe un mensaje a tu vecino»: qué propondrás.",
-      "En tu texto sobre «Escribe un mensaje a tu vecino»: qué pregunta harás."
+      "¿Cómo empiezas el mensaje?",
+      "¿Dónde dices dónde está la llave?",
+      "¿Qué tono usas?"
     ],
     "activity": "personal-message"
   },
@@ -122,9 +122,9 @@
       "Revisa la ortografía de las palabras cotidianas."
     ],
     "follow_ups": [
-      "En tu texto sobre «Estás de vacaciones»: cuál es tu opinión.",
-      "En tu texto sobre «Estás de vacaciones»: qué propondrás.",
-      "En tu texto sobre «Estás de vacaciones»: qué pregunta harás."
+      "¿Qué lugar describes primero?",
+      "¿Qué tiempo mencionas?",
+      "¿Qué frase despide el mensaje?"
     ],
     "activity": "personal-message"
   },
@@ -145,9 +145,9 @@
       "Revisa la ortografía de las palabras cotidianas."
     ],
     "follow_ups": [
-      "En tu texto sobre «Preséntate en cinco frases»: cuál es tu opinión.",
-      "En tu texto sobre «Preséntate en cinco frases»: qué propondrás.",
-      "En tu texto sobre «Preséntate en cinco frases»: qué pregunta harás."
+      "¿Qué frase presenta tu trabajo?",
+      "¿Qué añades sobre tu ciudad?",
+      "¿Qué cierras con tu afición?"
     ],
     "activity": "describe"
   },
@@ -168,9 +168,9 @@
       "Revisa la ortografía de las palabras cotidianas."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escribe una invitación para tu cumpleaños»: cuál es tu opinión.",
-      "En tu texto sobre «Escribe una invitación para tu cumpleaños»: qué propondrás.",
-      "En tu texto sobre «Escribe una invitación para tu cumpleaños»: qué pregunta harás."
+      "¿Qué datos van al principio?",
+      "¿Cómo pides lo que deben traer?",
+      "¿Qué fecha repites?"
     ],
     "activity": "personal-message"
   },
@@ -191,9 +191,9 @@
       "Revisa la ortografía de las palabras cotidianas."
     ],
     "follow_ups": [
-      "En tu texto sobre «Describe a tu familia en cinco frases»: cuál es tu opinión.",
-      "En tu texto sobre «Describe a tu familia en cinco frases»: qué propondrás.",
-      "En tu texto sobre «Describe a tu familia en cinco frases»: qué pregunta harás."
+      "¿A quién describes primero?",
+      "¿Qué verbo usas para su edad?",
+      "¿Qué detalle familiar incluyes?"
     ],
     "activity": "describe"
   },
@@ -647,9 +647,9 @@
       "Revisa la ortografía de las palabras cotidianas."
     ],
     "follow_ups": [
-      "En tu texto sobre «Describe tu habitación en cinco frases»: qué vas a describir.",
-      "En tu texto sobre «Describe tu habitación en cinco frases»: qué detalle incluirás.",
-      "En tu texto sobre «Describe tu habitación en cinco frases»: por qué es importante."
+      "¿Qué mueble nombras primero?",
+      "¿Qué preposición usas para la posición?",
+      "¿Qué color añades?"
     ]
   },
   {
@@ -670,9 +670,9 @@
       "Revisa la ortografía de las palabras cotidianas."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escribe un mensaje a un amigo proponiendo veros esta tarde»: cuál es tu opinión.",
-      "En tu texto sobre «Escribe un mensaje a un amigo proponiendo veros esta tarde»: qué propondrás.",
-      "En tu texto sobre «Escribe un mensaje a un amigo proponiendo veros esta tarde»: qué pregunta harás."
+      "¿Qué hora propones?",
+      "¿Dónde os veis?",
+      "¿Cómo cierras la propuesta?"
     ]
   },
   {
@@ -693,9 +693,9 @@
       "Revisa la ortografía de las palabras cotidianas."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escribe tres frases sobre hoy»: qué entendiste.",
-      "En tu texto sobre «Escribe tres frases sobre hoy»: qué sentiste.",
-      "En tu texto sobre «Escribe tres frases sobre hoy»: qué cambió en tu visión."
+      "¿Qué tiempo verbal usas para hoy?",
+      "¿Qué comida mencionas?",
+      "¿Qué emoción describes?"
     ]
   },
   {
@@ -716,9 +716,9 @@
       "Revisa la ortografía de las palabras cotidianas."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escribe cuatro instrucciones cortas para preparar un té»: cuál es el primer paso.",
-      "En tu texto sobre «Escribe cuatro instrucciones cortas para preparar un té»: cuál es el segundo paso.",
-      "En tu texto sobre «Escribe cuatro instrucciones cortas para preparar un té»: qué consejo añadirás."
+      "¿Qué verbo abre la primera instrucción?",
+      "¿En qué orden escribes los pasos?",
+      "¿Qué detalle haría el té mejor?"
     ]
   },
   {
@@ -1061,9 +1061,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Describa su experiencia sobre el tema «la salud»»: qué vas a describir.",
-      "En tu texto sobre «Describa su experiencia sobre el tema «la salud»»: qué detalle incluirás.",
-      "En tu texto sobre «Describa su experiencia sobre el tema «la salud»»: por qué es importante."
+      "¿Qué experiencia cuentas?",
+      "¿Qué detalle de tu rutina añades?",
+      "¿Qué consejo das al final?"
     ]
   },
   {
@@ -1084,9 +1084,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Cuente una historia corta sobre el tema «la alimentación»»: qué vas a narrar.",
-      "En tu texto sobre «Cuente una historia corta sobre el tema «la alimentación»»: qué momento destacarás.",
-      "En tu texto sobre «Cuente una historia corta sobre el tema «la alimentación»»: cómo terminarás."
+      "¿Quién estaba contigo?",
+      "¿Qué comida era el centro?",
+      "¿Qué ocurre al final?"
     ]
   },
   {
@@ -1107,9 +1107,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba un texto corto sobre el tema «el deporte» para su clase»: qué información darás.",
-      "En tu texto sobre «Escriba un texto corto sobre el tema «el deporte» para su clase»: a quién te diriges.",
-      "En tu texto sobre «Escriba un texto corto sobre el tema «el deporte» para su clase»: qué ejemplo añadirás."
+      "¿Qué deporte explicas?",
+      "¿Para quién escribes?",
+      "¿Qué dato práctico das?"
     ]
   },
   {
@@ -1130,9 +1130,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba un texto corto sobre el tema «la familia»»: qué posición defenderás.",
-      "En tu texto sobre «Escriba un texto corto sobre el tema «la familia»»: qué argumento desarrollarás.",
-      "En tu texto sobre «Escriba un texto corto sobre el tema «la familia»»: qué objeción responderás."
+      "¿Qué ejemplo familiar usas?",
+      "¿Qué razón pones primero?",
+      "¿Qué frase resume tu opinión?"
     ]
   },
   {
@@ -1153,9 +1153,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Explique brevemente el tema «los amigos»»: qué causa explicarás.",
-      "En tu texto sobre «Explique brevemente el tema «los amigos»»: qué consecuencia mostrarás.",
-      "En tu texto sobre «Explique brevemente el tema «los amigos»»: qué ejemplo usarás."
+      "¿Qué ejemplo de amistad das?",
+      "¿Qué causa explicas?",
+      "¿Qué frase resume la idea?"
     ]
   },
   {
@@ -1176,9 +1176,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba tres pasos sencillos sobre el tema «el trabajo»»: cuál es el primer paso.",
-      "En tu texto sobre «Escriba tres pasos sencillos sobre el tema «el trabajo»»: cuál es el segundo paso.",
-      "En tu texto sobre «Escriba tres pasos sencillos sobre el tema «el trabajo»»: qué consejo añadirás."
+      "¿Qué paso va primero?",
+      "¿A quién va dirigido?",
+      "¿Qué consejo añades?"
     ]
   },
   {
@@ -1199,9 +1199,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Resuma brevemente lo que sabe sobre el tema «la escuela»»: cuál es el punto principal.",
-      "En tu texto sobre «Resuma brevemente lo que sabe sobre el tema «la escuela»»: cuál es la debilidad.",
-      "En tu texto sobre «Resuma brevemente lo que sabe sobre el tema «la escuela»»: cuál es la conclusión."
+      "¿Qué idea principal resumes?",
+      "¿Qué ejemplo escolar incluyes?",
+      "¿Qué conclusión escribes?"
     ]
   },
   {
@@ -1222,9 +1222,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba una opinión corta sobre el tema «la formación»»: qué posición defenderás.",
-      "En tu texto sobre «Escriba una opinión corta sobre el tema «la formación»»: qué argumento desarrollarás.",
-      "En tu texto sobre «Escriba una opinión corta sobre el tema «la formación»»: qué objeción responderás."
+      "¿Qué te gusta de formarte?",
+      "¿Qué no te gusta?",
+      "¿Qué ejemplo personal das?"
     ]
   },
   {
@@ -1245,9 +1245,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba un mensaje a un amigo sobre el tema «los estudios»»: cuál es tu opinión.",
-      "En tu texto sobre «Escriba un mensaje a un amigo sobre el tema «los estudios»»: qué propondrás.",
-      "En tu texto sobre «Escriba un mensaje a un amigo sobre el tema «los estudios»»: qué pregunta harás."
+      "¿Qué pregunta haces?",
+      "¿Qué día os veréis?",
+      "¿Cómo saludas al amigo?"
     ]
   },
   {
@@ -1268,9 +1268,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "En tu texto sobre «Escriba un mensaje formal corto sobre el tema «el dinero»»: cuál es la petición.",
-      "En tu texto sobre «Escriba un mensaje formal corto sobre el tema «el dinero»»: cómo la justificarás.",
-      "En tu texto sobre «Escriba un mensaje formal corto sobre el tema «el dinero»»: qué resultado esperas."
+      "¿Qué información pides?",
+      "¿Cómo justificas la petición?",
+      "¿Qué fórmula de despedida usas?"
     ]
   },
   {
