@@ -70,9 +70,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «En em ginnit»: peseurt goulenn a rit?",
-      "Diwar-benn «En em ginnit»: petra a respontit?",
-      "Diwar-benn «En em ginnit»: petra a souezhas ac'hanoc'h?"
+      "E pelec'h emaoc'h o chom?",
+      "Petra a rit er vuhez?",
+      "Petra a blij deoc'h da ober d'an noz?"
     ],
     "activity": "interview"
   },
@@ -87,9 +87,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Anvit pemp traezenn en ho kambr ha livirit pe liv int»: petra eo an tem pennañ?",
-      "Diwar-benn «Anvit pemp traezenn en ho kambr ha livirit pe liv int»: peseurt poentoù all a welit?",
-      "Diwar-benn «Anvit pemp traezenn en ho kambr ha livirit pe liv int»: peseurt skouer a ziskouez se?"
+      "Petra zo war an daol?",
+      "Pe liv eo ar gwele?",
+      "Pelec'h emañ ar gador?"
     ],
     "activity": "identify"
   },
@@ -104,9 +104,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Komzit eus ho familh»: petra a deskrivit?",
-      "Diwar-benn «Komzit eus ho familh»: peseurt munud a weler?",
-      "Diwar-benn «Komzit eus ho familh»: perak eo pouezus ar munud-se?"
+      "Pet den zo en ho familh?",
+      "Petra a ra ho c'hoar?",
+      "Piv eo an hini koshañ?"
     ],
     "activity": "describe"
   },
@@ -121,9 +121,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Petra a zebrit ha petra a evit diouzh ar beure»: petra eo an tem pennañ?",
-      "Diwar-benn «Petra a zebrit ha petra a evit diouzh ar beure»: peseurt poentoù all a welit?",
-      "Diwar-benn «Petra a zebrit ha petra a evit diouzh ar beure»: peseurt skouer a ziskouez se?"
+      "Petra a evit gant ar beure?",
+      "Pelec'h e tebrit?",
+      "Petra a rit goude?"
     ],
     "activity": "identify"
   },
@@ -355,9 +355,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Sellit ouzh ho tro er sal m'emaoc'h»: petra eo an tem pennañ?",
-      "Diwar-benn «Sellit ouzh ho tro er sal m'emaoc'h»: peseurt poentoù all a welit?",
-      "Diwar-benn «Sellit ouzh ho tro er sal m'emaoc'h»: peseurt skouer a ziskouez se?"
+      "Petra welit ouzh ar voger?",
+      "Peseurt traezenn a rit gantañ bemdez?",
+      "Petra a vank en ho sal?"
     ]
   },
   {
@@ -372,9 +372,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Deskrivit ho korn muiañ-karet en ho ti»: petra a deskrivit?",
-      "Diwar-benn «Deskrivit ho korn muiañ-karet en ho ti»: peseurt munud a weler?",
-      "Diwar-benn «Deskrivit ho korn muiañ-karet en ho ti»: perak eo pouezus ar munud-se?"
+      "Petra zo en ho korn muiañ-karet?",
+      "Pegoulz e chomit eno?",
+      "Petra a blij deoc'h ober eno?"
     ]
   },
   {
@@ -524,9 +524,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Anvit tri objed eus ho kambr hag evit da belec'h emaint»: petra eo an tem pennañ?",
-      "Diwar-benn «Anvit tri objed eus ho kambr hag evit da belec'h emaint»: peseurt poentoù all a welit?",
-      "Diwar-benn «Anvit tri objed eus ho kambr hag evit da belec'h emaint»: peseurt skouer a ziskouez se?"
+      "Pelec'h emañ ho sac'h?",
+      "Petra zo war ar gwerenn?",
+      "Pelec'h e lakaat ho alc'hwez?"
     ],
     "activity": "identify"
   },
@@ -541,9 +541,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Diwar-benn «Kontait ur gontadenn verr en amzer-vremañ»: petra a c'hoarvezas?",
-      "Diwar-benn «Kontait ur gontadenn verr en amzer-vremañ»: gant piv e oac'h?",
-      "Diwar-benn «Kontait ur gontadenn verr en amzer-vremañ»: penaos en em santoc'h?"
+      "Piv a zigor an nor?",
+      "Petra a wel?",
+      "Petra a ziviz ober?"
     ],
     "activity": "narrate"
   },
@@ -558,9 +558,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Anviñ a ran pevar tra»: peseurt div gostezenn a geñverit?",
-      "Diwar-benn «Anviñ a ran pevar tra»: peseurt kostezenn a zo kreñvoc'h?",
-      "Diwar-benn «Anviñ a ran pevar tra»: gant peseurt muzul e varnit?"
+      "Pehini eus ar pevar zo disheñvel?",
+      "Perak e soñj deoc'h se?",
+      "Gant pehini ez it d'al labour?"
     ],
     "activity": "compare"
   },
@@ -575,9 +575,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Penaos eo an amzer hiziv»: petra a deskrivit?",
-      "Diwar-benn «Penaos eo an amzer hiziv»: peseurt munud a weler?",
-      "Diwar-benn «Penaos eo an amzer hiziv»: perak eo pouezus ar munud-se?"
+      "Penaos eo an oabl hiziv?",
+      "Petra a wiskit?",
+      "Petra a welit ouzh an oabl?"
     ],
     "activity": "describe"
   },
@@ -809,9 +809,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Sellit ouzh div doare da vont d'al labour»: peseurt div gostezenn a geñverit?",
-      "Diwar-benn «Sellit ouzh div doare da vont d'al labour»: peseurt kostezenn a zo kreñvoc'h?",
-      "Diwar-benn «Sellit ouzh div doare da vont d'al labour»: gant peseurt muzul e varnit?"
+      "Pegement a amzer a gemer ar bus?",
+      "Perak e plij ar marc'h-houarn deoc'h?",
+      "Pehini a zo gwelloc'h pa vez glav?"
     ]
   },
   {
@@ -877,9 +877,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Lakaat da soñjal»: petra a rit da gentañ?",
-      "Diwar-benn «Lakaat da soñjal»: petra a vo ezhomm deoc'h?",
-      "Diwar-benn «Lakaat da soñjal»: penaos a wiriekit ar steuñv?"
+      "Petra a aozot da zebriñ?",
+      "Piv a zegaso ar bara?",
+      "Da bet eur e kavit gwell?"
     ]
   },
   {
@@ -909,9 +909,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Pegoulz e savit»: petra a deskrivit?",
-      "Diwar-benn «Pegoulz e savit»: peseurt munud a weler?",
-      "Diwar-benn «Pegoulz e savit»: perak eo pouezus ar munud-se?"
+      "Da bet eur e savit?",
+      "Petra a rit goude merenn?",
+      "Petra a rit a-raok kousket?"
     ],
     "activity": "describe"
   },
@@ -925,9 +925,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Er stal e c'houlennit bara, laezh hag avaloù»: petra a deskrivit?",
-      "Diwar-benn «Er stal e c'houlennit bara, laezh hag avaloù»: peseurt munud a weler?",
-      "Diwar-benn «Er stal e c'houlennit bara, laezh hag avaloù»: perak eo pouezus ar munud-se?"
+      "Pegement e koust ar bara?",
+      "Peseurt laezh a brenit?",
+      "Pegement a baeit en holl?"
     ],
     "activity": "describe"
   },
@@ -943,9 +943,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Digorit ho sac'h»: petra eo an tem pennañ?",
-      "Diwar-benn «Digorit ho sac'h»: peseurt poentoù all a welit?",
-      "Diwar-benn «Digorit ho sac'h»: peseurt skouer a ziskouez se?"
+      "Petra zo en ho sac'h?",
+      "Peseurt liv eo ho sac'h?",
+      "Petra a rit gant an traoù-se?"
     ]
   },
   {
@@ -1111,9 +1111,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Deskrivit ho kambr»: petra eo an tem pennañ?",
-      "Diwar-benn «Deskrivit ho kambr»: peseurt poentoù all a welit?",
-      "Diwar-benn «Deskrivit ho kambr»: peseurt skouer a ziskouez se?"
+      "Petra zo war ar gwele?",
+      "Pelec'h emañ ar prenestr?",
+      "Pe liv eo ar voger?"
     ],
     "activity": "identify"
   },
@@ -1127,9 +1127,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Kont din diwar-benn da wellañ mignon»: petra eo an tem pennañ?",
-      "Diwar-benn «Kont din diwar-benn da wellañ mignon»: peseurt poentoù all a welit?",
-      "Diwar-benn «Kont din diwar-benn da wellañ mignon»: peseurt skouer a ziskouez se?"
+      "Petra eo anv ho mignon?",
+      "Pelec'h e vev?",
+      "Petra a rit ho-taou d'ar sul?"
     ],
     "activity": "identify"
   },
@@ -1143,9 +1143,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Emaoc'h en ur c'hafe»: petra a lavarit d'ho kenskriver?",
-      "Diwar-benn «Emaoc'h en ur c'hafe»: peseurt goulenn a rit?",
-      "Diwar-benn «Emaoc'h en ur c'hafe»: penaos en em glevit?"
+      "Peseurt kafe a fell deoc'h?",
+      "Petra a gemerit gant ar sandwich?",
+      "Pegement e koust an holl?"
     ],
     "activity": "role-play"
   },
@@ -1161,9 +1161,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Diwar-benn «Kont din diwar-benn da zeiz-ha-bloaz diwezhañ»: petra a c'hoarvezas?",
-      "Diwar-benn «Kont din diwar-benn da zeiz-ha-bloaz diwezhañ»: gant piv e oac'h?",
-      "Diwar-benn «Kont din diwar-benn da zeiz-ha-bloaz diwezhañ»: penaos en em santoc'h?"
+      "Pelec'h e oa ar gouel?",
+      "Gant piv e oac'h eno?",
+      "Petra a zebroc'h?"
     ]
   },
   {
@@ -1449,9 +1449,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Roit pemp soñj war ar sujed «santé»»: peseurt mennozhioù hoc'h eus?",
-      "Diwar-benn «Roit pemp soñj war ar sujed «santé»»: peseurt mennozh a zo arvarusañ?",
-      "Diwar-benn «Roit pemp soñj war ar sujed «santé»»: piv a brofit?"
+      "Pe soñj a blij deoc'h ar muiañ?",
+      "Perak eo arvarus?",
+      "Piv a brofit diouzh se?"
     ]
   },
   {
