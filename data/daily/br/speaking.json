@@ -2814,9 +2814,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «En em ginnigit ha komzit war ar sujed «mignoned» en arnodenn»: petra eo ho soñj?",
-      "E-barzh «En em ginnigit ha komzit war ar sujed «mignoned» en arnodenn»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «En em ginnigit ha komzit war ar sujed «mignoned» en arnodenn»: petra a lavarfe an enebour?"
+      "Petra a ra ur mignon mat evidoc'h?",
+      "Pegoulz e c'hallit kontañ war ho mignoned?",
+      "Petra a ginnigit d'ur mignon nevez?"
     ]
   },
   {
@@ -2865,9 +2865,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Grit ur ginnig war ar sujed «deskadurezh» en arnodenn»: petra eo ho soñj?",
-      "E-barzh «Grit ur ginnig war ar sujed «deskadurezh» en arnodenn»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «Grit ur ginnig war ar sujed «deskadurezh» en arnodenn»: petra a lavarfe an enebour?"
+      "Petra a ginnigit evit an deskadurezh?",
+      "Piv a c'hallfe sikour gant an deskadurezh?",
+      "Pegoulz e krogit gant ar raktres?"
     ]
   },
   {
@@ -2899,9 +2899,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Deskrivit ur pezh a-bezh war ar sujed «arc'hant» en arnodenn»: petra a deskrivit?",
-      "E-barzh «Deskrivit ur pezh a-bezh war ar sujed «arc'hant» en arnodenn»: peseurt munud a weler?",
-      "E-barzh «Deskrivit ur pezh a-bezh war ar sujed «arc'hant» en arnodenn»: perak eo pouezus ar munud-se?"
+      "Petra hoc'h eus prenet gant ho arc'hant?",
+      "Pegement e koustas?",
+      "Petra a zeskoc'h diwar ho arc'hant?"
     ]
   },
   {
@@ -2950,9 +2950,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «En em ginnigit ha komzit war ar sujed «kêriadenn» en arnodenn»: petra eo ho soñj?",
-      "E-barzh «En em ginnigit ha komzit war ar sujed «kêriadenn» en arnodenn»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «En em ginnigit ha komzit war ar sujed «kêriadenn» en arnodenn»: petra a lavarfe an enebour?"
+      "Petra a blij deoc'h er gêriadenn?",
+      "Peseurt den a anavezit er gêriadenn?",
+      "Petra a vank er gêriadenn?"
     ]
   },
   {
@@ -3035,9 +3035,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Deskrivit ur pezh a-bezh war ar sujed «vakañsoù» en arnodenn»: petra a deskrivit?",
-      "E-barzh «Deskrivit ur pezh a-bezh war ar sujed «vakañsoù» en arnodenn»: peseurt munud a weler?",
-      "E-barzh «Deskrivit ur pezh a-bezh war ar sujed «vakañsoù» en arnodenn»: perak eo pouezus ar munud-se?"
+      "Pelec'h oc'h bet e-pad ar vakañsoù?",
+      "Petra a rejoc'h e-pad ar vakañsoù?",
+      "Petra a blijas deoc'h e-pad ar vakañsoù?"
     ]
   },
   {
@@ -3069,9 +3069,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Grit ur ginnig war ar sujed «treuzdougerezh» en arnodenn»: petra eo ho soñj?",
-      "E-barzh «Grit ur ginnig war ar sujed «treuzdougerezh» en arnodenn»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «Grit ur ginnig war ar sujed «treuzdougerezh» en arnodenn»: petra a lavarfe an enebour?"
+      "Petra a ginnigit evit an treuzdougerezh?",
+      "Piv a c'hallfe sikour gant an treuzdougerezh?",
+      "Pegoulz e krogit gant an treuzdougerezh?"
     ]
   },
   {
@@ -3086,9 +3086,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «En em ginnigit ha komzit war ar sujed «teknologiezh» en arnodenn»: petra eo ho soñj?",
-      "E-barzh «En em ginnigit ha komzit war ar sujed «teknologiezh» en arnodenn»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «En em ginnigit ha komzit war ar sujed «teknologiezh» en arnodenn»: petra a lavarfe an enebour?"
+      "Peseurt benveg a implijit evit an teknologiezh?",
+      "Pegement a amzer a dremenit gant an teknologiezh?",
+      "Petra a ra deoc'h mat gant an teknologiezh?"
     ]
   },
   {
@@ -3103,9 +3103,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Deskrivit ur pezh a-bezh war ar sujed «internet» en arnodenn»: petra a deskrivit?",
-      "E-barzh «Deskrivit ur pezh a-bezh war ar sujed «internet» en arnodenn»: peseurt munud a weler?",
-      "E-barzh «Deskrivit ur pezh a-bezh war ar sujed «internet» en arnodenn»: perak eo pouezus ar munud-se?"
+      "Petra a rit enlinenn?",
+      "Peseurt lec'h a welit enlinenn?",
+      "Petra a zeskoc'h enlinenn?"
     ]
   },
   {
@@ -3120,9 +3120,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Petra a soñjit eus ar sujed «rouedadoù sokial» en arnodenn»: petra eo ho soñj?",
-      "E-barzh «Petra a soñjit eus ar sujed «rouedadoù sokial» en arnodenn»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «Petra a soñjit eus ar sujed «rouedadoù sokial» en arnodenn»: petra a lavarfe an enebour?"
+      "Peseurt rouedad sokial a implijit?",
+      "Petra a blij deoc'h er rouedadoù?",
+      "Petra a zisplij deoc'h er rouedadoù?"
     ]
   },
   {
@@ -3137,9 +3137,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Grit ur ginnig war ar sujed «pellgomz» en arnodenn»: petra eo ho soñj?",
-      "E-barzh «Grit ur ginnig war ar sujed «pellgomz» en arnodenn»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «Grit ur ginnig war ar sujed «pellgomz» en arnodenn»: petra a lavarfe an enebour?"
+      "Petra a ginnigit evit ar pellgomz?",
+      "Piv a c'hallfe sikour gant ar pellgomz?",
+      "Pegoulz e krogit gant ar pellgomz?"
     ]
   },
   {
@@ -3154,9 +3154,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «En em ginnigit ha komzit war ar sujed «sonerezh» en arnodenn»: petra eo ho soñj?",
-      "E-barzh «En em ginnigit ha komzit war ar sujed «sonerezh» en arnodenn»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «En em ginnigit ha komzit war ar sujed «sonerezh» en arnodenn»: petra a lavarfe an enebour?"
+      "Peseurt sonerezh a selaouit?",
+      "Pegoulz e selaouit sonerezh?",
+      "Petra a zegas ar sonerezh deoc'h?"
     ]
   },
   {
@@ -3222,9 +3222,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «En em ginnigit ha komzit war ar sujed «sevenadur» en arnodenn»: petra eo ho soñj?",
-      "E-barzh «En em ginnigit ha komzit war ar sujed «sevenadur» en arnodenn»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «En em ginnigit ha komzit war ar sujed «sevenadur» en arnodenn»: petra a lavarfe an enebour?"
+      "Peseurt sevenadur a blij deoc'h?",
+      "Gant piv ez it d'ar mirdi?",
+      "Petra a zeskoc'h er sevenadur?"
     ]
   },
   {
@@ -3239,9 +3239,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Deskrivit ur pezh a-bezh war ar sujed «gouelioù» en arnodenn»: petra a deskrivit?",
-      "E-barzh «Deskrivit ur pezh a-bezh war ar sujed «gouelioù» en arnodenn»: peseurt munud a weler?",
-      "E-barzh «Deskrivit ur pezh a-bezh war ar sujed «gouelioù» en arnodenn»: perak eo pouezus ar munud-se?"
+      "Peseurt gouel a blij deoc'h?",
+      "Petra a rit e-pad ar gouel?",
+      "Piv a welit e-pad ar gouel?"
     ]
   },
   {
@@ -3324,9 +3324,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Petra a soñjit eus ar sujed «amzer vak» en arnodenn»: petra eo ho soñj?",
-      "E-barzh «Petra a soñjit eus ar sujed «amzer vak» en arnodenn»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «Petra a soñjit eus ar sujed «amzer vak» en arnodenn»: petra a lavarfe an enebour?"
+      "Petra a blij deoc'h ober gant an amzer vak?",
+      "Gant piv e tremenit an amzer vak?",
+      "Perak e kavit an amzer vak?"
     ]
   },
   {
@@ -3341,9 +3341,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Grit ur ginnig war ar sujed «poelladennoù» en arnodenn»: petra eo ho soñj?",
-      "E-barzh «Grit ur ginnig war ar sujed «poelladennoù» en arnodenn»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «Grit ur ginnig war ar sujed «poelladennoù» en arnodenn»: petra a lavarfe an enebour?"
+      "Petra a ginnigit evit ar poelladennoù?",
+      "Piv a c'hallfe sikour gant ar poelladennoù?",
+      "Pegoulz e krogit gant ar poelladennoù?"
     ]
   },
   {
@@ -3438,9 +3438,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Tud zo a lavar eo ar sujed «mignoned» pouezus-kenañ»: petra eo ho soñj?",
-      "E-barzh «Tud zo a lavar eo ar sujed «mignoned» pouezus-kenañ»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «Tud zo a lavar eo ar sujed «mignoned» pouezus-kenañ»: petra a lavarfe an enebour?"
+      "Petra a zisklêria ho soñj war ar vignoned?",
+      "Piv a c'hallfe disaccord war ar vignoned?",
+      "Peseurt skouer a ginnigit war ar vignoned?"
     ]
   },
   {
@@ -3486,9 +3486,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Ur gudenn hoc'h eus war ar sujed «deskadurezh»»: petra eo ar gudenn?",
-      "E-barzh «Ur gudenn hoc'h eus war ar sujed «deskadurezh»»: petra a ginnigit?",
-      "E-barzh «Ur gudenn hoc'h eus war ar sujed «deskadurezh»»: petra eo ar paz kentañ?"
+      "Peseurt kudenn a welit en deskadurezh?",
+      "Petra a ginnigit d'ar re all?",
+      "Petra a c'hoarvez war-lerc'h?"
     ]
   },
   {
@@ -3518,9 +3518,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Steuñvit un dra bennak war ar sujed «arc'hant»»: petra a rit da gentañ?",
-      "E-barzh «Steuñvit un dra bennak war ar sujed «arc'hant»»: petra a vo ezhomm deoc'h?",
-      "E-barzh «Steuñvit un dra bennak war ar sujed «arc'hant»»: penaos a wiriekit ar steuñv?"
+      "Petra a steuñvit gant ho arc'hant?",
+      "Peseurt skoazell a zo ezhomm gant ho arc'hant?",
+      "Pegoulz e krogit gant ho arc'hant?"
     ]
   },
   {
@@ -3534,9 +3534,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Kinnigit ho soñj war ar sujed «lojeiz»»: petra eo ar gemenn bennañ?",
-      "E-barzh «Kinnigit ho soñj war ar sujed «lojeiz»»: peseurt skouer a roit?",
-      "E-barzh «Kinnigit ho soñj war ar sujed «lojeiz»»: perak eo pouezus?"
+      "Peseurt abeg kentañ a roit evit al lojeiz?",
+      "Peseurt eil abeg a roit evit al lojeiz?",
+      "Peseurt lojeiz a blij deoc'h?"
     ]
   },
   {
@@ -3566,9 +3566,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Roit pemp soñj war ar sujed «kêriadenn»»: peseurt mennozhioù hoc'h eus?",
-      "E-barzh «Roit pemp soñj war ar sujed «kêriadenn»»: peseurt mennozh a zo arvarusañ?",
-      "E-barzh «Roit pemp soñj war ar sujed «kêriadenn»»: piv a brofit?"
+      "Pe soñj a fell deoc'h amprouiñ er gêriadenn?",
+      "Perak e kavit ar soñj-se?",
+      "Piv a c'hallfe sikour er gêriadenn?"
     ]
   },
   {
@@ -3630,9 +3630,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Tud zo a lavar eo ar sujed «beaj» pouezus-kenañ»: petra eo ho soñj?",
-      "E-barzh «Tud zo a lavar eo ar sujed «beaj» pouezus-kenañ»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «Tud zo a lavar eo ar sujed «beaj» pouezus-kenañ»: petra a lavarfe an enebour?"
+      "Peseurt arguzenn a ginnigit war ar beaj?",
+      "Piv a c'hallfe disaccord war ar beaj?",
+      "Peseurt beaj a zifennit?"
     ]
   },
   {
@@ -3646,9 +3646,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Kontit ur gontadenn war ar sujed «vakañsoù»»: petra a c'hoarvezas?",
-      "E-barzh «Kontit ur gontadenn war ar sujed «vakañsoù»»: gant piv e oac'h?",
-      "E-barzh «Kontit ur gontadenn war ar sujed «vakañsoù»»: penaos en em santoc'h?"
+      "Pelec'h e oac'h e-pad ar vakañsoù diwezhañ?",
+      "Petra a c'hoarvezas e-pad ar vakañsoù?",
+      "Piv a oa ganeoc'h e-pad ar vakañsoù?"
     ]
   },
   {
@@ -3678,9 +3678,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Ur gudenn hoc'h eus war ar sujed «treuzdougerezh»»: petra eo ar gudenn?",
-      "E-barzh «Ur gudenn hoc'h eus war ar sujed «treuzdougerezh»»: petra a ginnigit?",
-      "E-barzh «Ur gudenn hoc'h eus war ar sujed «treuzdougerezh»»: petra eo ar paz kentañ?"
+      "Peseurt kudenn a welit en treuzdougerezh?",
+      "Petra a ginnigit d'ar re all evit an treuzdougerezh?",
+      "Da bet eur e krogit gant an treuzdougerezh?"
     ]
   },
   {
@@ -3694,9 +3694,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Goulennit tri goulenn war ar sujed «teknologiezh»»: peseurt goulenn a rit?",
-      "E-barzh «Goulennit tri goulenn war ar sujed «teknologiezh»»: petra a respontit?",
-      "E-barzh «Goulennit tri goulenn war ar sujed «teknologiezh»»: petra a souezhas ac'hanoc'h?"
+      "Peseurt goulenn all a savit war an teknologiezh?",
+      "Piv a c'houlennit war an teknologiezh?",
+      "Petra a gav deoc'h souezhus er teknologiezh?"
     ]
   },
   {
@@ -3710,9 +3710,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Steuñvit un dra bennak war ar sujed «internet»»: petra a rit da gentañ?",
-      "E-barzh «Steuñvit un dra bennak war ar sujed «internet»»: petra a vo ezhomm deoc'h?",
-      "E-barzh «Steuñvit un dra bennak war ar sujed «internet»»: penaos a wiriekit ar steuñv?"
+      "Petra a steuñvit enlinenn?",
+      "Peseurt skoazell a zo ezhomm enlinenn?",
+      "Pegoulz e krogit enlinenn?"
     ]
   },
   {
@@ -3726,9 +3726,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Kinnigit ho soñj war ar sujed «rouedadoù sokial»»: petra eo ar gemenn bennañ?",
-      "E-barzh «Kinnigit ho soñj war ar sujed «rouedadoù sokial»»: peseurt skouer a roit?",
-      "E-barzh «Kinnigit ho soñj war ar sujed «rouedadoù sokial»»: perak eo pouezus?"
+      "Peseurt abeg kentañ a roit evit ar rouedadoù?",
+      "Peseurt abeg all a roit evit ar rouedadoù?",
+      "Peseurt rouedad a zifennit?"
     ]
   },
   {
@@ -3742,9 +3742,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Lavit tri c'hudenn war ar sujed «pellgomz»»: petra eo an tem pennañ?",
-      "E-barzh «Lavit tri c'hudenn war ar sujed «pellgomz»»: peseurt poentoù all a welit?",
-      "E-barzh «Lavit tri c'hudenn war ar sujed «pellgomz»»: peseurt skouer a ziskouez se?"
+      "Peseurt kudenn gentañ a welit er pellgomz?",
+      "Peseurt kudenn all a welit er pellgomz?",
+      "Petra a ziskoulmit er pellgomz?"
     ]
   },
   {
@@ -3758,9 +3758,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Roit pemp soñj war ar sujed «sonerezh»»: peseurt mennozhioù hoc'h eus?",
-      "E-barzh «Roit pemp soñj war ar sujed «sonerezh»»: peseurt mennozh a zo arvarusañ?",
-      "E-barzh «Roit pemp soñj war ar sujed «sonerezh»»: piv a brofit?"
+      "Pe soñj a fell deoc'h amprouiñ er sonerezh?",
+      "Perak e plij ar sonerezh-se deoc'h?",
+      "Piv a c'hallfe sikour gant ar sonerezh?"
     ]
   },
   {
@@ -3822,9 +3822,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Tud zo a lavar eo ar sujed «sevenadur» pouezus-kenañ»: petra eo ho soñj?",
-      "E-barzh «Tud zo a lavar eo ar sujed «sevenadur» pouezus-kenañ»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «Tud zo a lavar eo ar sujed «sevenadur» pouezus-kenañ»: petra a lavarfe an enebour?"
+      "Peseurt arguzenn a ginnigit war ar sevenadur?",
+      "Piv a c'hallfe disaccord war ar sevenadur?",
+      "Peseurt sevenadur a zifennit?"
     ]
   },
   {
@@ -3838,9 +3838,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Kontit ur gontadenn war ar sujed «gouelioù»»: petra a c'hoarvezas?",
-      "E-barzh «Kontit ur gontadenn war ar sujed «gouelioù»»: gant piv e oac'h?",
-      "E-barzh «Kontit ur gontadenn war ar sujed «gouelioù»»: penaos en em santoc'h?"
+      "Peseurt gouel a gontez?",
+      "Piv a oa ganeoc'h e-pad ar gouel?",
+      "Petra a zeskoc'h diwar ar gouel?"
     ]
   },
   {
@@ -3918,9 +3918,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Kinnigit ho soñj war ar sujed «amzer vak»»: petra eo ar gemenn bennañ?",
-      "E-barzh «Kinnigit ho soñj war ar sujed «amzer vak»»: peseurt skouer a roit?",
-      "E-barzh «Kinnigit ho soñj war ar sujed «amzer vak»»: perak eo pouezus?"
+      "Peseurt abeg kentañ a roit evit an amzer vak?",
+      "Peseurt abeg all a roit evit an amzer vak?",
+      "Peseurt oberenn a ginnigit evit an amzer vak?"
     ]
   },
   {
@@ -3934,9 +3934,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Lavit tri c'hudenn war ar sujed «poelladennoù»»: petra eo an tem pennañ?",
-      "E-barzh «Lavit tri c'hudenn war ar sujed «poelladennoù»»: peseurt poentoù all a welit?",
-      "E-barzh «Lavit tri c'hudenn war ar sujed «poelladennoù»»: peseurt skouer a ziskouez se?"
+      "Peseurt kudenn gentañ a welit er poelladennoù?",
+      "Peseurt kudenn all a welit er poelladennoù?",
+      "Petra a ziskoulmit er poelladennoù?"
     ]
   },
   {
@@ -3982,9 +3982,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «mignoniezh»: petra a deskrivit?",
-      "E-barzh «mignoniezh»: peseurt munud a weler?",
-      "E-barzh «mignoniezh»: perak eo pouezus ar munud-se?"
+      "Petra zo cheñchet en ho mignoniezh?",
+      "Pegoulz e oac'h mignon gant an den-se?",
+      "Petra a rit ho-taou bremañ?"
     ]
   },
   {
@@ -3998,9 +3998,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «amezegezh»: peseurt div gostezenn a geñverit?",
-      "E-barzh «amezegezh»: peseurt kostezenn a zo kreñvoc'h?",
-      "E-barzh «amezegezh»: gant peseurt muzul e varnit?"
+      "Peseurt daou soñj a geñverit war an amezegezh?",
+      "Etre an daou, pehini a choazit?",
+      "War beseurt perzh e sav ho soñj?"
     ]
   },
   {
@@ -4014,9 +4014,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «volonteur»: petra eo ho soñj?",
-      "E-barzh «volonteur»: peseurt arguzenn a zo kreñvañ?",
-      "E-barzh «volonteur»: petra a lavarfe an enebour?"
+      "Peseurt arguzenn a ginnigit war ar volonteurezh?",
+      "Piv a c'hallfe disaccord war ar volonteurezh?",
+      "Peseurt oberenn a ginnigit d'ur volonteur?"
     ]
   },
   {
