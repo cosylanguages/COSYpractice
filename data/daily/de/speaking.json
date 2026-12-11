@@ -496,9 +496,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Die Globalisierung gefährdet mehr Sprachen, als sie Sprecher verbindet in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Die Globalisierung gefährdet mehr Sprachen, als sie Sprecher verbindet in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Die Globalisierung gefährdet mehr Sprachen, als sie Sprecher verbindet in der Prüfung“: was der Gegner sagen würde."
+      "Welche Sprache verliert Sprecher?",
+      "Welche Sprache gewinnt?",
+      "Was folgt für Bildung?"
     ]
   },
   {
@@ -1386,9 +1386,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Inwieweit sollten Staaten regulieren, welche Inhalte soziale Netzwerke ihren Nutzern empfehlen in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Inwieweit sollten Staaten regulieren, welche Inhalte soziale Netzwerke ihren Nutzern empfehlen in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Inwieweit sollten Staaten regulieren, welche Inhalte soziale Netzwerke ihren Nutzern empfehlen in der Prüfung“: was der Gegner sagen würde."
+      "Welche Inhalte brauchen Regeln?",
+      "Wer soll sie durchsetzen?",
+      "Welche Grenze schützt die Meinung?"
     ]
   },
   {
@@ -7020,9 +7020,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema die Gesundheit in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema die Gesundheit in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema die Gesundheit in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Gesundheitsursache ist zentral?",
+      "Welche Gesundheitsfolge ist zentral?",
+      "Wie bewerten Sie die Gesundheitsfolge?"
     ]
   },
   {
@@ -7071,9 +7071,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema die Familie in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema die Familie in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema die Familie in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Familienursache ist zentral?",
+      "Welche Familienfolge ist zentral?",
+      "Wie bewerten Sie die Familienfolge?"
     ]
   },
   {
@@ -7122,9 +7122,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema die Schule in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema die Schule in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema die Schule in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Schulursache ist zentral?",
+      "Welche Schulfolge ist zentral?",
+      "Wie bewerten Sie die Schulfolge?"
     ]
   },
   {
@@ -7173,9 +7173,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema das Geld in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema das Geld in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema das Geld in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Geldursache ist zentral?",
+      "Welche Geldfolge ist zentral?",
+      "Wie bewerten Sie die Geldfolge?"
     ]
   },
   {
@@ -7224,9 +7224,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema das Dorf in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema das Dorf in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema das Dorf in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Dorfursache ist zentral?",
+      "Welche Dorffolge ist zentral?",
+      "Wie bewerten Sie die Dorffolge?"
     ]
   },
   {
@@ -7275,9 +7275,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema das Klima in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema das Klima in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema das Klima in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Klimaursache ist zentral?",
+      "Welche Klimafolge ist zentral?",
+      "Wie bewerten Sie die Klimafolge?"
     ]
   },
   {
@@ -7326,9 +7326,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema das Hotel in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema das Hotel in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema das Hotel in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Hotelursache ist zentral?",
+      "Welche Hotelfolge ist zentral?",
+      "Wie bewerten Sie die Hotelfolge?"
     ]
   },
   {
@@ -7377,9 +7377,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema das Internet in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema das Internet in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema das Internet in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Internetursache ist zentral?",
+      "Welche Internetfolge ist zentral?",
+      "Wie bewerten Sie die Internetfolge?"
     ]
   },
   {
@@ -7428,9 +7428,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema die Musik in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema die Musik in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema die Musik in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Musikursache ist zentral?",
+      "Welche Musikfolge ist zentral?",
+      "Wie bewerten Sie die Musikfolge?"
     ]
   },
   {
@@ -7479,9 +7479,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema das Lesen in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema das Lesen in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema das Lesen in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Leseursache ist zentral?",
+      "Welche Lesefolge ist zentral?",
+      "Wie bewerten Sie die Lesefolge?"
     ]
   },
   {
@@ -7530,9 +7530,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema das Essen in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema das Essen in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema das Essen in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Essensursache ist zentral?",
+      "Welche Essensfolge ist zentral?",
+      "Wie bewerten Sie die Essensfolge?"
     ]
   },
   {
@@ -7581,9 +7581,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema das Einkaufen in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema das Einkaufen in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema das Einkaufen in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Einkaufsursache ist zentral?",
+      "Welche Einkaufsfolge ist zentral?",
+      "Wie bewerten Sie die Einkaufsfolge?"
     ]
   },
   {
@@ -7632,9 +7632,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema der Schlaf in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema der Schlaf in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema der Schlaf in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Schlafursache ist zentral?",
+      "Welche Schlaffolge ist zentral?",
+      "Wie bewerten Sie die Schlaffolge?"
     ]
   },
   {
@@ -7683,9 +7683,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema die Nachbarschaft in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema die Nachbarschaft in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema die Nachbarschaft in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Nachbarschaftsursache ist zentral?",
+      "Welche Nachbarschaftsfolge ist zentral?",
+      "Wie bewerten Sie die Nachbarschaftsfolge?"
     ]
   },
   {
@@ -7734,9 +7734,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie das Thema die Bildung in einem kurzen Vortrag in der Prüfung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie das Thema die Bildung in einem kurzen Vortrag in der Prüfung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie das Thema die Bildung in einem kurzen Vortrag in der Prüfung“: welcher Beleg das zeigt."
+      "Welche Bildungsursache ist zentral?",
+      "Welche Bildungsfolge ist zentral?",
+      "Wie bewerten Sie die Bildungsfolge?"
     ]
   },
   {
