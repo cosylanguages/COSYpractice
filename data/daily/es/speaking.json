@@ -3141,9 +3141,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Preséntese y hable sobre el tema «la tecnología» en el examen»: cuál es tu opinión.",
-      "En «Preséntese y hable sobre el tema «la tecnología» en el examen»: cuál es el argumento más fuerte.",
-      "En «Preséntese y hable sobre el tema «la tecnología» en el examen»: qué diría el contrario."
+      "¿Qué aparato usas a diario?",
+      "¿Para qué te sirve?",
+      "¿Qué pasa si se estropea?"
     ]
   },
   {
@@ -3158,9 +3158,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Describa una experiencia sobre el tema «internet» en el examen»: qué vas a describir.",
-      "En «Describa una experiencia sobre el tema «internet» en el examen»: qué detalle destaca.",
-      "En «Describa una experiencia sobre el tema «internet» en el examen»: por qué ese detalle importa."
+      "¿Qué buscabas?",
+      "¿Dónde lo encontraste?",
+      "¿Te ayudó?"
     ]
   },
   {
@@ -3175,9 +3175,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «¿Qué opina sobre el tema «las redes sociales» en el examen»: cuál es tu opinión.",
-      "En «¿Qué opina sobre el tema «las redes sociales» en el examen»: cuál es el argumento más fuerte.",
-      "En «¿Qué opina sobre el tema «las redes sociales» en el examen»: qué diría el contrario."
+      "¿Qué red usas?",
+      "¿Qué utilidad le ves?",
+      "¿Qué te molesta?"
     ]
   },
   {
@@ -3192,9 +3192,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Haga una propuesta sobre el tema «el móvil» en el examen»: cuál es tu opinión.",
-      "En «Haga una propuesta sobre el tema «el móvil» en el examen»: cuál es el argumento más fuerte.",
-      "En «Haga una propuesta sobre el tema «el móvil» en el examen»: qué diría el contrario."
+      "¿Qué norma propondrías?",
+      "¿Dónde se aplicaría?",
+      "¿Quién la revisaría?"
     ]
   },
   {
@@ -3209,9 +3209,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Preséntese y hable sobre el tema «la música» en el examen»: cuál es tu opinión.",
-      "En «Preséntese y hable sobre el tema «la música» en el examen»: cuál es el argumento más fuerte.",
-      "En «Preséntese y hable sobre el tema «la música» en el examen»: qué diría el contrario."
+      "¿Qué estilo prefieres?",
+      "¿Cuándo la escuchas?",
+      "¿Qué canción te recuerda algo?"
     ]
   },
   {
@@ -3226,9 +3226,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Describa una experiencia sobre el tema «el cine» en el examen»: qué vas a describir.",
-      "En «Describa una experiencia sobre el tema «el cine» en el examen»: qué detalle destaca.",
-      "En «Describa una experiencia sobre el tema «el cine» en el examen»: por qué ese detalle importa."
+      "¿Qué película elegiste?",
+      "¿Dónde fuiste?",
+      "¿Qué te pareció?"
     ]
   },
   {
@@ -3243,9 +3243,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «¿Qué opina sobre el tema «la televisión» en el examen»: cuál es tu opinión.",
-      "En «¿Qué opina sobre el tema «la televisión» en el examen»: cuál es el argumento más fuerte.",
-      "En «¿Qué opina sobre el tema «la televisión» en el examen»: qué diría el contrario."
+      "¿Qué ves?",
+      "¿Cuántas horas al día?",
+      "¿Qué programa quitarías?"
     ]
   },
   {
@@ -3260,9 +3260,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Haga una propuesta sobre el tema «la lectura» en el examen»: cuál es tu opinión.",
-      "En «Haga una propuesta sobre el tema «la lectura» en el examen»: cuál es el argumento más fuerte.",
-      "En «Haga una propuesta sobre el tema «la lectura» en el examen»: qué diría el contrario."
+      "¿Qué taller organizas?",
+      "¿En qué local sería?",
+      "¿Quién participaría?"
     ]
   },
   {
@@ -3277,9 +3277,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Preséntese y hable sobre el tema «la cultura» en el examen»: cuál es tu opinión.",
-      "En «Preséntese y hable sobre el tema «la cultura» en el examen»: cuál es el argumento más fuerte.",
-      "En «Preséntese y hable sobre el tema «la cultura» en el examen»: qué diría el contrario."
+      "¿Qué tradición conoces?",
+      "¿Cómo la celebráis?",
+      "¿Qué significa para ti?"
     ]
   },
   {
@@ -3294,9 +3294,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Describa una experiencia sobre el tema «las fiestas» en el examen»: qué vas a describir.",
-      "En «Describa una experiencia sobre el tema «las fiestas» en el examen»: qué detalle destaca.",
-      "En «Describa una experiencia sobre el tema «las fiestas» en el examen»: por qué ese detalle importa."
+      "¿Qué fiesta fue?",
+      "¿Con quién celebraste?",
+      "¿Qué momento destacas?"
     ]
   },
   {
@@ -3311,9 +3311,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «¿Qué opina sobre el tema «la comida» en el examen»: cuál es tu opinión.",
-      "En «¿Qué opina sobre el tema «la comida» en el examen»: cuál es el argumento más fuerte.",
-      "En «¿Qué opina sobre el tema «la comida» en el examen»: qué diría el contrario."
+      "¿Qué comida te gusta?",
+      "¿Dónde la compras?",
+      "¿Qué no comes?"
     ]
   },
   {
@@ -3328,9 +3328,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Haga una propuesta sobre el tema «la cocina» en el examen»: cuál es tu opinión.",
-      "En «Haga una propuesta sobre el tema «la cocina» en el examen»: cuál es el argumento más fuerte.",
-      "En «Haga una propuesta sobre el tema «la cocina» en el examen»: qué diría el contrario."
+      "¿Qué taller propones?",
+      "¿Para quién?",
+      "¿Qué aprenderían?"
     ]
   },
   {
@@ -3345,9 +3345,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Preséntese y hable sobre el tema «la ropa» en el examen»: cuál es tu opinión.",
-      "En «Preséntese y hable sobre el tema «la ropa» en el examen»: cuál es el argumento más fuerte.",
-      "En «Preséntese y hable sobre el tema «la ropa» en el examen»: qué diría el contrario."
+      "¿Qué ropa llevas a diario?",
+      "¿En qué tienda compras?",
+      "¿Qué te importa al elegir?"
     ]
   },
   {
@@ -3362,9 +3362,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Describa una experiencia sobre el tema «las compras» en el examen»: qué vas a describir.",
-      "En «Describa una experiencia sobre el tema «las compras» en el examen»: qué detalle destaca.",
-      "En «Describa una experiencia sobre el tema «las compras» en el examen»: por qué ese detalle importa."
+      "¿Qué producto adquiriste?",
+      "¿En qué centro fue?",
+      "¿Salió bien?"
     ]
   },
   {
@@ -3379,9 +3379,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «¿Qué opina sobre el tema «el tiempo libre» en el examen»: cuál es tu opinión.",
-      "En «¿Qué opina sobre el tema «el tiempo libre» en el examen»: cuál es el argumento más fuerte.",
-      "En «¿Qué opina sobre el tema «el tiempo libre» en el examen»: qué diría el contrario."
+      "¿Qué haces en tu tiempo libre?",
+      "¿Con quién?",
+      "¿Qué te gustaría probar?"
     ]
   },
   {
@@ -3396,9 +3396,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Haga una propuesta sobre el tema «el ejercicio» en el examen»: cuál es tu opinión.",
-      "En «Haga una propuesta sobre el tema «el ejercicio» en el examen»: cuál es el argumento más fuerte.",
-      "En «Haga una propuesta sobre el tema «el ejercicio» en el examen»: qué diría el contrario."
+      "¿Qué plan de ejercicio propones?",
+      "¿A qué hora?",
+      "¿Quién se apunta?"
     ]
   },
   {
@@ -3413,9 +3413,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Preséntese y hable sobre el tema «el sueño» en el examen»: cuál es tu opinión.",
-      "En «Preséntese y hable sobre el tema «el sueño» en el examen»: cuál es el argumento más fuerte.",
-      "En «Preséntese y hable sobre el tema «el sueño» en el examen»: qué diría el contrario."
+      "¿Cuántas horas descansas?",
+      "¿Qué rutina te relaja?",
+      "¿Qué te quita el sueño?"
     ]
   },
   {
@@ -3429,9 +3429,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Dé cinco ideas sobre el tema «la salud»»: qué ideas tienes.",
-      "En «Dé cinco ideas sobre el tema «la salud»»: qué idea es más práctica.",
-      "En «Dé cinco ideas sobre el tema «la salud»»: quién se beneficia."
+      "¿Qué idea probarías primero?",
+      "¿Por qué esa?",
+      "¿Quién te ayudaría?"
     ]
   },
   {
@@ -3445,9 +3445,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «¿Cuáles son las razones más importantes sobre el tema «la alimentación»»: qué causa es la más importante.",
-      "En «¿Cuáles son las razones más importantes sobre el tema «la alimentación»»: qué consecuencia ves.",
-      "En «¿Cuáles son las razones más importantes sobre el tema «la alimentación»»: qué prueba lo demuestra."
+      "¿Qué razón pesa más?",
+      "¿Qué caso ilustra tu idea?",
+      "¿Qué cambiaría?"
     ]
   },
   {
@@ -3461,9 +3461,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Describa su experiencia sobre el tema «el deporte»»: qué vas a describir.",
-      "En «Describa su experiencia sobre el tema «el deporte»»: qué detalle destaca.",
-      "En «Describa su experiencia sobre el tema «el deporte»»: por qué ese detalle importa."
+      "¿Qué deporte hacías?",
+      "¿Qué cambió?",
+      "¿Qué aconsejarías?"
     ]
   },
   {
