@@ -3636,9 +3636,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Descreva a sua experiência sobre o tema «o tempo»»: o que vai descrever.",
-      "Em «Descreva a sua experiência sobre o tema «o tempo»»: que detalhe se destaca.",
-      "Em «Descreva a sua experiência sobre o tema «o tempo»»: porque esse detalhe importa."
+      "O que mudou no tempo?",
+      "Como se adaptou?",
+      "Que estação prefere?"
     ]
   },
   {
@@ -3652,9 +3652,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Compare duas opiniões sobre o tema «o clima»»: que dois lados vai comparar.",
-      "Em «Compare duas opiniões sobre o tema «o clima»»: que lado é mais forte.",
-      "Em «Compare duas opiniões sobre o tema «o clima»»: com que critério julga."
+      "Qual opinião é mais forte?",
+      "Qual pesa mais?",
+      "Quem discorda?"
     ]
   },
   {
@@ -3668,9 +3668,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Algumas pessoas dizem que o tema «as viagens» é muito importante»: qual é a sua opinião.",
-      "Em «Algumas pessoas dizem que o tema «as viagens» é muito importante»: qual é o argumento mais forte.",
-      "Em «Algumas pessoas dizem que o tema «as viagens» é muito importante»: o que diria o adversário."
+      "Porque viaja?",
+      "Qual foi a melhor viagem?",
+      "Que mudou em si?"
     ]
   },
   {
@@ -3684,9 +3684,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Conte uma história sobre o tema «as férias»»: o que aconteceu.",
-      "Em «Conte uma história sobre o tema «as férias»»: quem estava consigo.",
-      "Em «Conte uma história sobre o tema «as férias»»: como se sentiu."
+      "Para onde foi?",
+      "O que estragou o plano?",
+      "O que faria de novo?"
     ]
   },
   {
@@ -3700,9 +3700,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Quer convencer alguém sobre o tema «o hotel»»: o que dirá ao interlocutor.",
-      "Em «Quer convencer alguém sobre o tema «o hotel»»: que pergunta fará.",
-      "Em «Quer convencer alguém sobre o tema «o hotel»»: como chegarão a acordo."
+      "Que hotel recomenda?",
+      "Qual é a vantagem?",
+      "Quanto fica a noite?"
     ]
   },
   {
@@ -3716,9 +3716,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Tem um problema sobre o tema «os transportes»»: qual é o problema.",
-      "Em «Tem um problema sobre o tema «os transportes»»: o que propõe.",
-      "Em «Tem um problema sobre o tema «os transportes»»: qual é o primeiro passo."
+      "O que sucedeu?",
+      "Que alternativa usou?",
+      "Quem apareceu para ajudar?"
     ]
   },
   {
@@ -3732,9 +3732,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Faça três perguntas sobre o tema «a tecnologia»»: que pergunta fará.",
-      "Em «Faça três perguntas sobre o tema «a tecnologia»»: o que responderá.",
-      "Em «Faça três perguntas sobre o tema «a tecnologia»»: o que o surpreendeu."
+      "Que aparelho usa?",
+      "Como o escolheu?",
+      "O que falta no aparelho?"
     ]
   },
   {
@@ -3748,9 +3748,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Planeie algo sobre o tema «a internet»»: o que fará primeiro.",
-      "Em «Planeie algo sobre o tema «a internet»»: do que precisará.",
-      "Em «Planeie algo sobre o tema «a internet»»: como verificará o plano."
+      "O que quer fazer online?",
+      "Que ligação precisa?",
+      "De quanto tempo dispõe?"
     ]
   },
   {
@@ -3764,9 +3764,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Apresente a sua opinião sobre o tema «as redes sociais»»: qual é a mensagem principal.",
-      "Em «Apresente a sua opinião sobre o tema «as redes sociais»»: que exemplo dará.",
-      "Em «Apresente a sua opinião sobre o tema «as redes sociais»»: porque é importante."
+      "Porque usa redes?",
+      "Qual é o maior risco?",
+      "Como protege a conta?"
     ]
   },
   {
@@ -3780,9 +3780,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Diga três problemas sobre o tema «o telemóvel»»: qual é o tema principal.",
-      "Em «Diga três problemas sobre o tema «o telemóvel»»: que outros pontos vê.",
-      "Em «Diga três problemas sobre o tema «o telemóvel»»: que exemplo o mostra."
+      "Que falhas encontra?",
+      "Qual é mais grave?",
+      "Que passo toma?"
     ]
   },
   {
@@ -3796,9 +3796,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Dê cinco ideias sobre o tema «a música»»: que ideias tem.",
-      "Em «Dê cinco ideias sobre o tema «a música»»: que ideia é mais prática.",
-      "Em «Dê cinco ideias sobre o tema «a música»»: quem beneficia."
+      "Que estilo experimentar?",
+      "Onde ouvir?",
+      "Com quem partilhar?"
     ]
   },
   {
@@ -3812,9 +3812,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Quais são as razões mais importantes sobre o tema «o cinema»»: que causa é mais importante.",
-      "Em «Quais são as razões mais importantes sobre o tema «o cinema»»: que consequência vê.",
-      "Em «Quais são as razões mais importantes sobre o tema «o cinema»»: que prova o demonstra."
+      "Que dois motivos?",
+      "Que filme o marcou?",
+      "Vale a pena ir ao cinema?"
     ]
   },
   {
@@ -3828,9 +3828,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Descreva a sua experiência sobre o tema «a televisão»»: o que vai descrever.",
-      "Em «Descreva a sua experiência sobre o tema «a televisão»»: que detalhe se destaca.",
-      "Em «Descreva a sua experiência sobre o tema «a televisão»»: porque esse detalhe importa."
+      "O que mudou na TV?",
+      "O que vê agora?",
+      "Do que tem saudades?"
     ]
   },
   {
@@ -3844,9 +3844,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Compare duas opiniões sobre o tema «a leitura»»: que dois lados vai comparar.",
-      "Em «Compare duas opiniões sobre o tema «a leitura»»: que lado é mais forte.",
-      "Em «Compare duas opiniões sobre o tema «a leitura»»: com que critério julga."
+      "Que opinião prefere?",
+      "Qual convence mais?",
+      "O que recomenda?"
     ]
   },
   {
@@ -3860,9 +3860,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Algumas pessoas dizem que o tema «a cultura» é muito importante»: qual é a sua opinião.",
-      "Em «Algumas pessoas dizem que o tema «a cultura» é muito importante»: qual é o argumento mais forte.",
-      "Em «Algumas pessoas dizem que o tema «a cultura» é muito importante»: o que diria o adversário."
+      "O que é cultura?",
+      "Porque importa?",
+      "Que caso ilustra?"
     ]
   },
   {
@@ -3876,9 +3876,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Conte uma história sobre o tema «as festas»»: o que aconteceu.",
-      "Em «Conte uma história sobre o tema «as festas»»: quem estava consigo.",
-      "Em «Conte uma história sobre o tema «as festas»»: como se sentiu."
+      "Que celebração era?",
+      "O que não saiu bem?",
+      "O que repetiria?"
     ]
   },
   {
@@ -3892,9 +3892,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Quer convencer alguém sobre o tema «a comida»»: o que dirá ao interlocutor.",
-      "Em «Quer convencer alguém sobre o tema «a comida»»: que pergunta fará.",
-      "Em «Quer convencer alguém sobre o tema «a comida»»: como chegarão a acordo."
+      "Que prato defende?",
+      "Porque merece destaque?",
+      "Quem devia experimentar?"
     ]
   },
   {
@@ -3908,9 +3908,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Tem um problema sobre o tema «a cozinha»»: qual é o problema.",
-      "Em «Tem um problema sobre o tema «a cozinha»»: o que propõe.",
-      "Em «Tem um problema sobre o tema «a cozinha»»: qual é o primeiro passo."
+      "O que deixou de funcionar?",
+      "Que solução encontrou?",
+      "Quem chamou?"
     ]
   },
   {
@@ -3940,9 +3940,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Planeie algo sobre o tema «as compras»»: o que fará primeiro.",
-      "Em «Planeie algo sobre o tema «as compras»»: do que precisará.",
-      "Em «Planeie algo sobre o tema «as compras»»: como verificará o plano."
+      "O que precisa comprar?",
+      "Onde vai?",
+      "Que orçamento tem?"
     ]
   },
   {
@@ -3956,9 +3956,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Apresente a sua opinião sobre o tema «o tempo livre»»: qual é a mensagem principal.",
-      "Em «Apresente a sua opinião sobre o tema «o tempo livre»»: que exemplo dará.",
-      "Em «Apresente a sua opinião sobre o tema «o tempo livre»»: porque é importante."
+      "Porque precisa desse tempo?",
+      "Como passa o tempo livre?",
+      "O que gostaria de fazer?"
     ]
   },
   {
