@@ -76,9 +76,9 @@
       "Verifica a ortografia das palavras do dia a dia."
     ],
     "follow_ups": [
-      "No seu texto sobre «Preenche um formulário de inscrição num curso de português»: qual é a sua opinião.",
-      "No seu texto sobre «Preenche um formulário de inscrição num curso de português»: o que vai propor.",
-      "No seu texto sobre «Preenche um formulário de inscrição num curso de português»: que pergunta vai fazer."
+      "Qual é o seu nome completo?",
+      "Onde mora?",
+      "Que língua fala em casa?"
     ],
     "activity": "inform"
   },
@@ -99,9 +99,9 @@
       "Verifica a ortografia das palavras do dia a dia."
     ],
     "follow_ups": [
-      "No seu texto sobre «Escreve uma mensagem ao teu vizinho»: qual é a sua opinião.",
-      "No seu texto sobre «Escreve uma mensagem ao teu vizinho»: o que vai propor.",
-      "No seu texto sobre «Escreve uma mensagem ao teu vizinho»: que pergunta vai fazer."
+      "Quantos dias vai faltar?",
+      "Que plantas tem?",
+      "Onde deixa a chave?"
     ],
     "activity": "personal-message"
   },
@@ -122,9 +122,9 @@
       "Verifica a ortografia das palavras do dia a dia."
     ],
     "follow_ups": [
-      "No seu texto sobre «Estás de férias»: qual é a sua opinião.",
-      "No seu texto sobre «Estás de férias»: o que vai propor.",
-      "No seu texto sobre «Estás de férias»: que pergunta vai fazer."
+      "Onde está?",
+      "Está calor?",
+      "O que visitou?"
     ],
     "activity": "personal-message"
   },
@@ -145,9 +145,9 @@
       "Verifica a ortografia das palavras do dia a dia."
     ],
     "follow_ups": [
-      "No seu texto sobre «Apresenta-te em cinco frases»: qual é a sua opinião.",
-      "No seu texto sobre «Apresenta-te em cinco frases»: o que vai propor.",
-      "No seu texto sobre «Apresenta-te em cinco frases»: que pergunta vai fazer."
+      "Em que cidade nasceu?",
+      "O que faz nos tempos livres?",
+      "A sua casa é grande?"
     ],
     "activity": "describe"
   },
@@ -168,9 +168,9 @@
       "Verifica a ortografia das palavras do dia a dia."
     ],
     "follow_ups": [
-      "No seu texto sobre «Escreve um convite para o teu aniversário»: qual é a sua opinião.",
-      "No seu texto sobre «Escreve um convite para o teu aniversário»: o que vai propor.",
-      "No seu texto sobre «Escreve um convite para o teu aniversário»: que pergunta vai fazer."
+      "Que dia?",
+      "Onde é a festa?",
+      "O que devem trazer?"
     ],
     "activity": "personal-message"
   },
@@ -191,9 +191,9 @@
       "Verifica a ortografia das palavras do dia a dia."
     ],
     "follow_ups": [
-      "No seu texto sobre «Descreve a tua família em cinco frases»: qual é a sua opinião.",
-      "No seu texto sobre «Descreve a tua família em cinco frases»: o que vai propor.",
-      "No seu texto sobre «Descreve a tua família em cinco frases»: que pergunta vai fazer."
+      "Quantas pessoas são?",
+      "Onde vivem?",
+      "O que fazem?"
     ],
     "activity": "describe"
   },
@@ -647,9 +647,9 @@
       "Verifica a ortografia das palavras do dia a dia."
     ],
     "follow_ups": [
-      "No seu texto sobre «Descreve o teu quarto em cinco frases»: o que vai descrever.",
-      "No seu texto sobre «Descreve o teu quarto em cinco frases»: que detalhe vai incluir.",
-      "No seu texto sobre «Descreve o teu quarto em cinco frases»: porque é importante."
+      "O que há no quarto?",
+      "A cama é grande?",
+      "Do que gosta mais?"
     ]
   },
   {
@@ -670,9 +670,9 @@
       "Verifica a ortografia das palavras do dia a dia."
     ],
     "follow_ups": [
-      "No seu texto sobre «Escreve uma mensagem a um amigo a propor encontrarem-se esta noite»: qual é a sua opinião.",
-      "No seu texto sobre «Escreve uma mensagem a um amigo a propor encontrarem-se esta noite»: o que vai propor.",
-      "No seu texto sobre «Escreve uma mensagem a um amigo a propor encontrarem-se esta noite»: que pergunta vai fazer."
+      "A que hora marcamos?",
+      "Em que sítio?",
+      "O que vão fazer?"
     ]
   },
   {
@@ -693,9 +693,9 @@
       "Verifica a ortografia das palavras do dia a dia."
     ],
     "follow_ups": [
-      "No seu texto sobre «Escreve três frases sobre hoje»: o que compreendeu.",
-      "No seu texto sobre «Escreve três frases sobre hoje»: o que sentiu.",
-      "No seu texto sobre «Escreve três frases sobre hoje»: o que mudou na sua visão."
+      "O que almoçou?",
+      "Como se sente?",
+      "Com quem esteve?"
     ]
   },
   {
@@ -716,9 +716,9 @@
       "Verifica a ortografia das palavras do dia a dia."
     ],
     "follow_ups": [
-      "No seu texto sobre «Escreve quatro instruções curtas para preparar um chá»: qual é o primeiro passo.",
-      "No seu texto sobre «Escreve quatro instruções curtas para preparar um chá»: qual é o segundo passo.",
-      "No seu texto sobre «Escreve quatro instruções curtas para preparar um chá»: que conselho vai acrescentar."
+      "Que chá escolhe?",
+      "Quanta água?",
+      "Quanto tempo espera?"
     ]
   },
   {
@@ -1084,9 +1084,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "No seu texto sobre «Conte uma história curta sobre o tema «a alimentação»»: o que vai narrar.",
-      "No seu texto sobre «Conte uma história curta sobre o tema «a alimentação»»: que momento vai destacar.",
-      "No seu texto sobre «Conte uma história curta sobre o tema «a alimentação»»: como vai terminar."
+      "O que cozinhou?",
+      "Com quem comeu?",
+      "O que ficou a saber?"
     ]
   },
   {
@@ -1107,9 +1107,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "No seu texto sobre «Escreva um texto curto sobre o tema «o desporto» para a sua turma»: que informação vai dar.",
-      "No seu texto sobre «Escreva um texto curto sobre o tema «o desporto» para a sua turma»: a quem se dirige.",
-      "No seu texto sobre «Escreva um texto curto sobre o tema «o desporto» para a sua turma»: que exemplo vai acrescentar."
+      "Que desporto é?",
+      "Onde se pratica?",
+      "Quem pode participar?"
     ]
   },
   {
@@ -1130,9 +1130,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "No seu texto sobre «Escreva um texto curto sobre o tema «a família»»: que posição vai defender.",
-      "No seu texto sobre «Escreva um texto curto sobre o tema «a família»»: que argumento vai desenvolver.",
-      "No seu texto sobre «Escreva um texto curto sobre o tema «a família»»: que objeção vai responder."
+      "Porque a família conta?",
+      "Quem cuida de si?",
+      "Que momentos passam juntos?"
     ]
   },
   {
@@ -1153,9 +1153,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "No seu texto sobre «Explique brevemente o tema «os amigos»»: que causa vai explicar.",
-      "No seu texto sobre «Explique brevemente o tema «os amigos»»: que consequência vai mostrar.",
-      "No seu texto sobre «Explique brevemente o tema «os amigos»»: que exemplo vai usar."
+      "Que exemplo dá?",
+      "Porque são importantes?",
+      "Que fazem um pelo outro?"
     ]
   },
   {
@@ -1176,9 +1176,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "No seu texto sobre «Escreva três passos simples sobre o tema «o trabalho»»: qual é o primeiro passo.",
-      "No seu texto sobre «Escreva três passos simples sobre o tema «o trabalho»»: qual é o segundo passo.",
-      "No seu texto sobre «Escreva três passos simples sobre o tema «o trabalho»»: que conselho vai acrescentar."
+      "Como começa?",
+      "Que ferramenta precisa?",
+      "Quem o ensinou?"
     ]
   },
   {
@@ -1199,9 +1199,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "No seu texto sobre «Resuma brevemente o que sabe sobre o tema «a escola»»: qual é o ponto principal.",
-      "No seu texto sobre «Resuma brevemente o que sabe sobre o tema «a escola»»: qual é a fraqueza.",
-      "No seu texto sobre «Resuma brevemente o que sabe sobre o tema «a escola»»: qual é a conclusão."
+      "O que ficou claro?",
+      "Qual é a melhor parte?",
+      "O que melhoraria?"
     ]
   },
   {
@@ -1222,9 +1222,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "No seu texto sobre «Escreva uma opinião curta sobre o tema «a formação»»: que posição vai defender.",
-      "No seu texto sobre «Escreva uma opinião curta sobre o tema «a formação»»: que argumento vai desenvolver.",
-      "No seu texto sobre «Escreva uma opinião curta sobre o tema «a formação»»: que objeção vai responder."
+      "O que gosta?",
+      "O que o desilude?",
+      "O que quer aprender?"
     ]
   },
   {
@@ -1245,9 +1245,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "No seu texto sobre «Escreva uma mensagem a um amigo sobre o tema «os estudos»»: qual é a sua opinião.",
-      "No seu texto sobre «Escreva uma mensagem a um amigo sobre o tema «os estudos»»: o que vai propor.",
-      "No seu texto sobre «Escreva uma mensagem a um amigo sobre o tema «os estudos»»: que pergunta vai fazer."
+      "Que curso frequenta?",
+      "Onde estuda?",
+      "Que pergunta faz?"
     ]
   },
   {
@@ -1268,9 +1268,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "No seu texto sobre «Escreva uma mensagem formal curta sobre o tema «o dinheiro»»: qual é o pedido.",
-      "No seu texto sobre «Escreva uma mensagem formal curta sobre o tema «o dinheiro»»: como o vai justificar.",
-      "No seu texto sobre «Escreva uma mensagem formal curta sobre o tema «o dinheiro»»: que resultado espera."
+      "Que informação pede?",
+      "Para que precisa?",
+      "Quando espera resposta?"
     ]
   },
   {
@@ -1291,9 +1291,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "No seu texto sobre «Escreva uma cena curta sobre o tema «a habitação»»: quem discute.",
-      "No seu texto sobre «Escreva uma cena curta sobre o tema «a habitação»»: que posições têm.",
-      "No seu texto sobre «Escreva uma cena curta sobre o tema «a habitação»»: como termina a cena."
+      "Quem fala?",
+      "Qual é o problema?",
+      "Como termina?"
     ]
   },
   {
