@@ -442,9 +442,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Compara aprender un idioma en la escuela y aprenderlo viviendo en el extranjero en el examen»: qué dos lados vas a comparar.",
-      "Respecto a «Compara aprender un idioma en la escuela y aprenderlo viviendo en el extranjero en el examen»: qué lado es más fuerte.",
-      "Respecto a «Compara aprender un idioma en la escuela y aprenderlo viviendo en el extranjero en el examen»: con qué criterio lo juzgas."
+      "¿Qué ventaja da la clase?",
+      "¿Qué enseña vivir fuera?",
+      "¿Qué combinarías?"
     ]
   },
   {
@@ -1318,9 +1318,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Algunos piensan que todos los estudiantes deberían aprender un oficio manual en la escuela en el examen»: cuál es tu opinión.",
-      "Respecto a «Algunos piensan que todos los estudiantes deberían aprender un oficio manual en la escuela en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Algunos piensan que todos los estudiantes deberían aprender un oficio manual en la escuela en el examen»: qué diría el contrario."
+      "¿Qué oficio enseñarías?",
+      "¿Qué objeción académica respondes?",
+      "¿Qué beneficio práctico ves?"
     ]
   },
   {
@@ -4118,9 +4118,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «la salud» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «la salud» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «la salud» en el examen»: por qué es importante."
+      "¿Qué experiencia te marcó?",
+      "¿Qué razón de prevención?",
+      "¿Qué cambio pedirías?"
     ]
   },
   {
@@ -4135,9 +4135,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la alimentación» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la alimentación» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la alimentación» en el examen»: por qué ese detalle importa."
+      "¿Qué menú propones?",
+      "¿Qué presupuesto necesitas?",
+      "¿Qué invitado ayuda?"
     ]
   },
   {
@@ -4152,9 +4152,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «el deporte» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «el deporte» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «el deporte» en el examen»: qué diría el contrario."
+      "¿Qué ventaja social tiene?",
+      "¿Qué riesgo de lesión?",
+      "¿Qué deporte defenderías?"
     ]
   },
   {
@@ -4169,9 +4169,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «la familia» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «la familia» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «la familia» en el examen»: por qué es importante."
+      "¿Qué costumbre mantienes?",
+      "¿Qué conflicto familiar viste?",
+      "¿Qué cambio valoras?"
     ]
   },
   {
@@ -4186,9 +4186,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «los amigos» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «los amigos» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «los amigos» en el examen»: por qué ese detalle importa."
+      "¿Qué actividad reúne?",
+      "¿Qué fecha evitas?",
+      "¿Qué conflicto previenes?"
     ]
   },
   {
@@ -4203,9 +4203,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «el trabajo» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «el trabajo» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «el trabajo» en el examen»: qué diría el contrario."
+      "¿Qué horario defenderías?",
+      "¿Qué abuso denuncias?",
+      "¿Qué equilibrio buscas?"
     ]
   },
   {
@@ -4220,9 +4220,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «la escuela» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «la escuela» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «la escuela» en el examen»: por qué es importante."
+      "¿Qué profesor recuerdas?",
+      "¿Qué materia te costó?",
+      "¿Qué mejora pedirías?"
     ]
   },
   {
@@ -4237,9 +4237,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la formación» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la formación» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la formación» en el examen»: por qué ese detalle importa."
+      "¿Qué taller ofreces?",
+      "¿Qué formador buscas?",
+      "¿Qué certificado valoras?"
     ]
   },
   {
@@ -4254,9 +4254,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «los estudios» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «los estudios» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «los estudios» en el examen»: qué diría el contrario."
+      "¿Qué carrera elegirías?",
+      "¿Qué deuda preocupa?",
+      "¿Qué beca defiendes?"
     ]
   },
   {
@@ -4271,9 +4271,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «el dinero» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «el dinero» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «el dinero» en el examen»: por qué es importante."
+      "¿Qué gasto te enseñó?",
+      "¿Qué ahorro mantienes?",
+      "¿Qué error evitaste?"
     ]
   },
   {
@@ -4288,9 +4288,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la vivienda» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la vivienda» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la vivienda» en el examen»: por qué ese detalle importa."
+      "¿Qué piso buscas?",
+      "¿Qué gasto incluyes?",
+      "¿Qué vecindario prefieres?"
     ]
   },
   {
@@ -4305,9 +4305,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «la ciudad» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «la ciudad» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «la ciudad» en el examen»: qué diría el contrario."
+      "¿Qué barrio cambia?",
+      "¿Qué línea de autobús ampliarías?",
+      "¿Qué turismo expulsa?"
     ]
   },
   {
@@ -4322,9 +4322,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «el pueblo» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «el pueblo» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «el pueblo» en el examen»: por qué es importante."
+      "¿Qué pueblo recuerdas?",
+      "¿Qué comercio cerró?",
+      "¿Qué tradición sobrevive?"
     ]
   },
   {
@@ -4339,9 +4339,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el medio ambiente» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el medio ambiente» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el medio ambiente» en el examen»: por qué ese detalle importa."
+      "¿Qué jornada propones?",
+      "¿Qué residuo reduces?",
+      "¿Qué vecino invitas?"
     ]
   },
   {
@@ -4356,9 +4356,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «el tiempo» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «el tiempo» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «el tiempo» en el examen»: qué diría el contrario."
+      "¿Qué prisa te agota?",
+      "¿Qué espera vale?",
+      "¿Qué horario cambiarías?"
     ]
   },
   {
@@ -4373,9 +4373,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «el clima» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «el clima» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «el clima» en el examen»: por qué es importante."
+      "¿Qué verano recuerdas?",
+      "¿Qué cultivo sufre?",
+      "¿Qué medida apoyas?"
     ]
   },
   {
@@ -4390,9 +4390,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «los viajes» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «los viajes» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «los viajes» en el examen»: por qué ese detalle importa."
+      "¿Qué ruta eliges?",
+      "¿Qué gasto diario calculas?",
+      "¿Qué riesgo previenes?"
     ]
   },
   {
@@ -4407,9 +4407,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «las vacaciones» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «las vacaciones» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «las vacaciones» en el examen»: qué diría el contrario."
+      "¿Qué descanso defiendes?",
+      "¿Qué turismo criticas?",
+      "¿Qué duración prefieres?"
     ]
   },
   {
@@ -4424,9 +4424,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «el hotel» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «el hotel» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «el hotel» en el examen»: por qué es importante."
+      "¿Qué estancia recuerdas?",
+      "¿Qué servicio faltó?",
+      "¿Qué detalle exigirías?"
     ]
   },
   {
@@ -4441,9 +4441,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el transporte» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el transporte» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el transporte» en el examen»: por qué ese detalle importa."
+      "¿Qué ruta propones?",
+      "¿Qué horario necesita?",
+      "¿Qué coste cubre?"
     ]
   },
   {
@@ -4458,9 +4458,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «la tecnología» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «la tecnología» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «la tecnología» en el examen»: qué diría el contrario."
+      "¿Qué avance ayuda?",
+      "¿Qué dependencia preocupa?",
+      "¿Qué regla familiar?"
     ]
   },
   {
@@ -4475,9 +4475,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «internet» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «internet» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «internet» en el examen»: por qué es importante."
+      "¿Qué web usas a diario?",
+      "¿Qué riesgo de fraude viste?",
+      "¿Qué ayuda das a un mayor?"
     ]
   },
   {
@@ -4492,9 +4492,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «las redes sociales» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «las redes sociales» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «las redes sociales» en el examen»: por qué ese detalle importa."
+      "¿Qué campaña diseñas?",
+      "¿Qué red eliges?",
+      "¿Qué moderación propones?"
     ]
   },
   {
@@ -4509,9 +4509,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «el móvil» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «el móvil» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «el móvil» en el examen»: qué diría el contrario."
+      "¿Qué app te atrapa?",
+      "¿Qué pausa defiendes?",
+      "¿Qué edad adecuada?"
     ]
   },
   {
@@ -4526,9 +4526,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «la música» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «la música» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «la música» en el examen»: por qué es importante."
+      "¿Qué canción te emociona?",
+      "¿Qué concierto cambió algo?",
+      "¿Qué artista recomiendas?"
     ]
   },
   {
@@ -4543,9 +4543,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el cine» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el cine» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el cine» en el examen»: por qué ese detalle importa."
+      "¿Qué película proyectas?",
+      "¿Qué debate abres?",
+      "¿Qué público invitas?"
     ]
   },
   {
@@ -4560,9 +4560,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «la televisión» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «la televisión» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «la televisión» en el examen»: qué diría el contrario."
+      "¿Qué programa educa?",
+      "¿Qué telebasura criticas?",
+      "¿Qué horario proteges?"
     ]
   },
   {
@@ -4577,9 +4577,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «la lectura» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «la lectura» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «la lectura» en el examen»: por qué es importante."
+      "¿Qué novela prestarías?",
+      "¿Qué biblioteca usas?",
+      "¿Qué lectura te costó?"
     ]
   },
   {
@@ -4594,9 +4594,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la cultura» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la cultura» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la cultura» en el examen»: por qué ese detalle importa."
+      "¿Qué exposición montas?",
+      "¿Qué artista local invitas?",
+      "¿Qué espacio necesitas?"
     ]
   },
   {
@@ -4611,9 +4611,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «las fiestas» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «las fiestas» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «las fiestas» en el examen»: qué diría el contrario."
+      "¿Qué fiesta respetas?",
+      "¿Qué ruido toleras?",
+      "¿Qué tradición cambia?"
     ]
   },
   {
@@ -4628,9 +4628,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «la comida» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «la comida» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «la comida» en el examen»: por qué es importante."
+      "¿Qué plato te representa?",
+      "¿Qué producto compras?",
+      "¿Qué costumbre familiar?"
     ]
   },
   {
@@ -4645,9 +4645,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la cocina» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la cocina» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la cocina» en el examen»: por qué ese detalle importa."
+      "¿Qué curso ofreces?",
+      "¿Qué ingrediente falta?",
+      "¿Qué seguridad exiges?"
     ]
   },
   {
@@ -4679,9 +4679,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «las compras» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «las compras» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «las compras» en el examen»: por qué es importante."
+      "¿Qué compra te arrepiente?",
+      "¿Qué mercado prefieres?",
+      "¿Qué etiqueta miras?"
     ]
   },
   {
@@ -4696,9 +4696,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el tiempo libre» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el tiempo libre» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el tiempo libre» en el examen»: por qué ese detalle importa."
+      "¿Qué actividad de ocio diseñas?",
+      "¿Qué espacio público usas?",
+      "¿Qué horario incluye?"
     ]
   },
   {
@@ -4713,9 +4713,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «el ejercicio» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «el ejercicio» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «el ejercicio» en el examen»: qué diría el contrario."
+      "¿Qué deporte gratuito?",
+      "¿Qué obstáculo de acceso?",
+      "¿Qué edad empieza?"
     ]
   },
   {
@@ -4730,9 +4730,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «el sueño» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «el sueño» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «el sueño» en el examen»: por qué es importante."
+      "¿Qué noche recuerdas?",
+      "¿Qué ruido te despierta?",
+      "¿Qué siesta defiendes?"
     ]
   },
   {
@@ -4747,9 +4747,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el estrés» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el estrés» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el estrés» en el examen»: por qué ese detalle importa."
+      "¿Qué pausa organizas?",
+      "¿Qué apoyo ofreces?",
+      "¿Qué señal vigilas?"
     ]
   },
   {
@@ -4764,9 +4764,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «la amistad» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «la amistad» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «la amistad» en el examen»: qué diría el contrario."
+      "¿Qué lealtad exiges?",
+      "¿Qué distancia respetas?",
+      "¿Qué perdón concedes?"
     ]
   },
   {
@@ -4781,9 +4781,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «el barrio» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «el barrio» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «el barrio» en el examen»: por qué es importante."
+      "¿Qué plaza recuerdas?",
+      "¿Qué portero conoces?",
+      "¿Qué problema persiste?"
     ]
   },
   {
@@ -4798,9 +4798,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el voluntariado» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el voluntariado» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «el voluntariado» en el examen»: por qué ese detalle importa."
+      "¿Qué causa eliges?",
+      "¿Qué tarea asignas?",
+      "¿Qué formación das?"
     ]
   },
   {
@@ -4815,9 +4815,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «la política» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «la política» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «la política» en el examen»: qué diría el contrario."
+      "¿Qué voto defiendes?",
+      "¿Qué promesa desconfías?",
+      "¿Qué participación exiges?"
     ]
   },
   {
@@ -4832,9 +4832,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Presente el tema «la educación» en el examen»: cuál es el mensaje principal.",
-      "Respecto a «Presente el tema «la educación» en el examen»: qué ejemplo darás.",
-      "Respecto a «Presente el tema «la educación» en el examen»: por qué es importante."
+      "¿Qué clase recuerdas?",
+      "¿Qué profesor influyó?",
+      "¿Qué carencia viste?"
     ]
   },
   {
@@ -4849,9 +4849,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la lengua» en el examen»: qué vas a describir.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la lengua» en el examen»: qué detalle destaca.",
-      "Respecto a «Describa cómo planificaría una actividad sobre el tema «la lengua» en el examen»: por qué ese detalle importa."
+      "¿Qué curso diseñas?",
+      "¿Qué nivel separas?",
+      "¿Qué material usas?"
     ]
   },
   {
@@ -4866,9 +4866,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «la migración» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «la migración» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «la migración» en el examen»: qué diría el contrario."
+      "¿Qué frontera cuestionas?",
+      "¿Qué aporte migrante ves?",
+      "¿Qué miedo respondes?"
     ]
   },
   {
