@@ -1134,9 +1134,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «Conte uma experiência recente de que gostou no exame»: qual é a sua opinião.",
-      "Em «Conte uma experiência recente de que gostou no exame»: qual é o argumento mais forte.",
-      "Em «Conte uma experiência recente de que gostou no exame»: o que diria o adversário."
+      "Que detalhe ficou na memória?",
+      "Com quem viveu esse momento?",
+      "Voltaria ao mesmo lugar?"
     ]
   },
   {
@@ -2801,9 +2801,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Descreva uma experiência sobre o tema «a alimentação» no exame»: o que vai descrever.",
-      "Em «Descreva uma experiência sobre o tema «a alimentação» no exame»: que detalhe se destaca.",
-      "Em «Descreva uma experiência sobre o tema «a alimentação» no exame»: porque esse detalhe importa."
+      "Que prato preparou?",
+      "Quem estava à mesa?",
+      "Qual é a sua especialidade?"
     ]
   },
   {
@@ -2818,9 +2818,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «O que pensa sobre o tema «o desporto» no exame»: qual é a sua opinião.",
-      "Em «O que pensa sobre o tema «o desporto» no exame»: qual é o argumento mais forte.",
-      "Em «O que pensa sobre o tema «o desporto» no exame»: o que diria o adversário."
+      "Que modalidade defende?",
+      "Que benefício vê?",
+      "Quem devia começar?"
     ]
   },
   {
@@ -2835,9 +2835,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Faça uma proposta sobre o tema «a família» no exame»: qual é a sua opinião.",
-      "Em «Faça uma proposta sobre o tema «a família» no exame»: qual é o argumento mais forte.",
-      "Em «Faça uma proposta sobre o tema «a família» no exame»: o que diria o adversário."
+      "Que ideia sugere para a família?",
+      "Quem vem à reunião?",
+      "Quando se realiza?"
     ]
   },
   {
@@ -2852,9 +2852,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Apresente-se e fale sobre o tema «os amigos» no exame»: o que vai descrever.",
-      "Em «Apresente-se e fale sobre o tema «os amigos» no exame»: que detalhe se destaca.",
-      "Em «Apresente-se e fale sobre o tema «os amigos» no exame»: porque esse detalhe importa."
+      "Quem são os seus amigos?",
+      "O que mais aprecia neles?",
+      "Que gesto os une?"
     ]
   },
   {
@@ -2869,9 +2869,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Descreva uma experiência sobre o tema «o trabalho» no exame»: o que vai descrever.",
-      "Em «Descreva uma experiência sobre o tema «o trabalho» no exame»: que detalhe se destaca.",
-      "Em «Descreva uma experiência sobre o tema «o trabalho» no exame»: porque esse detalhe importa."
+      "Em que empresa trabalhou?",
+      "Que tarefa fazia?",
+      "Que obstáculo encontrou?"
     ]
   },
   {
@@ -2886,9 +2886,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «O que pensa sobre o tema «a escola» no exame»: qual é a sua opinião.",
-      "Em «O que pensa sobre o tema «a escola» no exame»: qual é o argumento mais forte.",
-      "Em «O que pensa sobre o tema «a escola» no exame»: o que diria o adversário."
+      "Que colégio frequentou?",
+      "Que disciplina mudaria?",
+      "Que caso recorda?"
     ]
   },
   {
@@ -2903,9 +2903,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Faça uma proposta sobre o tema «a formação» no exame»: qual é a sua opinião.",
-      "Em «Faça uma proposta sobre o tema «a formação» no exame»: qual é o argumento mais forte.",
-      "Em «Faça uma proposta sobre o tema «a formação» no exame»: o que diria o adversário."
+      "Que formação sugere?",
+      "Quem a ministra?",
+      "Qual é o investimento?"
     ]
   },
   {
@@ -2920,9 +2920,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Apresente-se e fale sobre o tema «os estudos» no exame»: o que vai descrever.",
-      "Em «Apresente-se e fale sobre o tema «os estudos» no exame»: que detalhe se destaca.",
-      "Em «Apresente-se e fale sobre o tema «os estudos» no exame»: porque esse detalhe importa."
+      "Que área estuda?",
+      "Porque a escolheu?",
+      "Como divide o estudo?"
     ]
   },
   {
@@ -2937,9 +2937,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Descreva uma experiência sobre o tema «o dinheiro» no exame»: o que vai descrever.",
-      "Em «Descreva uma experiência sobre o tema «o dinheiro» no exame»: que detalhe se destaca.",
-      "Em «Descreva uma experiência sobre o tema «o dinheiro» no exame»: porque esse detalhe importa."
+      "Que aquisição fez?",
+      "Está contente com ela?",
+      "Que alternativa tinha?"
     ]
   },
   {
@@ -2954,9 +2954,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «O que pensa sobre o tema «a habitação» no exame»: qual é a sua opinião.",
-      "Em «O que pensa sobre o tema «a habitação» no exame»: qual é o argumento mais forte.",
-      "Em «O que pensa sobre o tema «a habitação» no exame»: o que diria o adversário."
+      "Em que bairro mora?",
+      "Que aspeto melhoraria?",
+      "Que prova apresenta?"
     ]
   },
   {
@@ -2971,9 +2971,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Faça uma proposta sobre o tema «a cidade» no exame»: qual é a sua opinião.",
-      "Em «Faça uma proposta sobre o tema «a cidade» no exame»: qual é o argumento mais forte.",
-      "Em «Faça uma proposta sobre o tema «a cidade» no exame»: o que diria o adversário."
+      "Que medida propõe?",
+      "Quem lucra?",
+      "Quando aplicar?"
     ]
   },
   {
@@ -2988,9 +2988,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Apresente-se e fale sobre o tema «a aldeia» no exame»: o que vai descrever.",
-      "Em «Apresente-se e fale sobre o tema «a aldeia» no exame»: que detalhe se destaca.",
-      "Em «Apresente-se e fale sobre o tema «a aldeia» no exame»: porque esse detalhe importa."
+      "Como descreve a aldeia?",
+      "Que serviço falta?",
+      "O que a torna especial?"
     ]
   },
   {
@@ -3005,9 +3005,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Descreva uma experiência sobre o tema «o ambiente» no exame»: o que vai descrever.",
-      "Em «Descreva uma experiência sobre o tema «o ambiente» no exame»: que detalhe se destaca.",
-      "Em «Descreva uma experiência sobre o tema «o ambiente» no exame»: porque esse detalhe importa."
+      "Que ação tomou?",
+      "Quem se envolveu?",
+      "Que efeito teve?"
     ]
   },
   {
@@ -3056,9 +3056,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Apresente-se e fale sobre o tema «as viagens» no exame»: o que vai descrever.",
-      "Em «Apresente-se e fale sobre o tema «as viagens» no exame»: que detalhe se destaca.",
-      "Em «Apresente-se e fale sobre o tema «as viagens» no exame»: porque esse detalhe importa."
+      "Que lugar visitou?",
+      "Que bagagem levou?",
+      "Que sugestão deixa?"
     ]
   },
   {
@@ -3073,9 +3073,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Descreva uma experiência sobre o tema «as férias» no exame»: o que vai descrever.",
-      "Em «Descreva uma experiência sobre o tema «as férias» no exame»: que detalhe se destaca.",
-      "Em «Descreva uma experiência sobre o tema «as férias» no exame»: porque esse detalhe importa."
+      "Onde esteve de férias?",
+      "Que momento foi melhor?",
+      "Faria outra escolha?"
     ]
   },
   {
@@ -3107,9 +3107,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Faça uma proposta sobre o tema «os transportes» no exame»: qual é a sua opinião.",
-      "Em «Faça uma proposta sobre o tema «os transportes» no exame»: qual é o argumento mais forte.",
-      "Em «Faça uma proposta sobre o tema «os transportes» no exame»: o que diria o adversário."
+      "Que melhoria sugere?",
+      "Quem seria afetado?",
+      "Qual seria o custo?"
     ]
   },
   {
@@ -3124,9 +3124,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Apresente-se e fale sobre o tema «a tecnologia» no exame»: o que vai descrever.",
-      "Em «Apresente-se e fale sobre o tema «a tecnologia» no exame»: que detalhe se destaca.",
-      "Em «Apresente-se e fale sobre o tema «a tecnologia» no exame»: porque esse detalhe importa."
+      "Que dispositivo usa?",
+      "De que forma ajuda?",
+      "Que função acrescentaria?"
     ]
   },
   {
@@ -3141,9 +3141,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Descreva uma experiência sobre o tema «a internet» no exame»: o que vai descrever.",
-      "Em «Descreva uma experiência sobre o tema «a internet» no exame»: que detalhe se destaca.",
-      "Em «Descreva uma experiência sobre o tema «a internet» no exame»: porque esse detalhe importa."
+      "Que pesquisa fez?",
+      "Quanto tempo ficou ligado?",
+      "Que descoberta teve?"
     ]
   },
   {
@@ -3158,9 +3158,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «O que pensa sobre o tema «as redes sociais» no exame»: qual é a sua opinião.",
-      "Em «O que pensa sobre o tema «as redes sociais» no exame»: qual é o argumento mais forte.",
-      "Em «O que pensa sobre o tema «as redes sociais» no exame»: o que diria o adversário."
+      "Que plataforma prefere?",
+      "Porque a prefere?",
+      "Que perigo identifica?"
     ]
   },
   {
