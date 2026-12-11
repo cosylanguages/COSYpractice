@@ -4195,7 +4195,7 @@
   },
   {
     "id": "en:writing:x22",
-    "prompt": "Write a message to your teacher about homework you cannot finish.",
+    "prompt": "Write a message to your course tutor about an assignment you cannot finish.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4212,7 +4212,7 @@
       "You checked spelling, capital letters and full stops."
     ],
     "follow_ups": [
-      "Which part of the homework is difficult?",
+      "Which part of the assignment is difficult?",
       "How much have you completed?",
       "When can you submit the rest?"
     ]
@@ -4507,7 +4507,7 @@
   },
   {
     "id": "en:writing:x35",
-    "prompt": "Write a note to a babysitter with instructions for the evening.",
+    "prompt": "Write a note to a house-sitter with instructions for the evening.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4524,9 +4524,9 @@
       "You checked spelling, capital letters and full stops."
     ],
     "follow_ups": [
-      "What time should the babysitter arrive and leave?",
-      "What should the children eat and when?",
-      "What should the babysitter do in an emergency?"
+      "What time should the house-sitter arrive and leave?",
+      "What should they do with the plants and pets?",
+      "What should they do in an emergency?"
     ]
   },
   {
