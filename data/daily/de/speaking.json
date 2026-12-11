@@ -690,9 +690,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Wählen Sie ein Foto auf Ihrem Handy und erzählen Sie seine Geschichte“: was passiert ist.",
-      "Bei „Wählen Sie ein Foto auf Ihrem Handy und erzählen Sie seine Geschichte“: wer dabei war.",
-      "Bei „Wählen Sie ein Foto auf Ihrem Handy und erzählen Sie seine Geschichte“: wie Sie sich gefühlt haben."
+      "Wo ist das Foto entstanden?",
+      "Wer ist auf dem Bild?",
+      "Warum liegt es Ihnen am Herzen?"
     ]
   },
   {
@@ -707,9 +707,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Planen Sie ein kleines Fest mit einem Freund“: was Sie zuerst tun.",
-      "Bei „Planen Sie ein kleines Fest mit einem Freund“: was Sie brauchen.",
-      "Bei „Planen Sie ein kleines Fest mit einem Freund“: wie Sie den Plan prüfen."
+      "Wo feiern Sie?",
+      "Was kochen Sie?",
+      "Wer hilft beim Kochen?"
     ]
   },
   {
@@ -724,9 +724,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Sie haben Ihre Tasche im Bus verloren“: was das Problem ist.",
-      "Bei „Sie haben Ihre Tasche im Bus verloren“: was Sie vorschlagen.",
-      "Bei „Sie haben Ihre Tasche im Bus verloren“: was der erste Schritt ist."
+      "Was war in der Tasche?",
+      "Bei wem haben Sie gefragt?",
+      "Haben Sie sie gefunden?"
     ]
   },
   {
@@ -966,9 +966,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Denken Sie an eine Person, die Sie gut kennen“: welche Frage Sie stellen.",
-      "Bei „Denken Sie an eine Person, die Sie gut kennen“: was Sie antworten.",
-      "Bei „Denken Sie an eine Person, die Sie gut kennen“: was Sie überrascht hat."
+      "Was isst sie zum Frühstück?",
+      "Wie fährt sie zur Arbeit?",
+      "Was überrascht Sie an ihr?"
     ]
   },
   {
@@ -1100,9 +1100,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Denken Sie an zwei Geschäfte in Ihrer Nähe“: welche zwei Seiten Sie vergleichen.",
-      "Bei „Denken Sie an zwei Geschäfte in Ihrer Nähe“: welche Seite stärker ist.",
-      "Bei „Denken Sie an zwei Geschäfte in Ihrer Nähe“: nach welchem Kriterium Sie urteilen."
+      "Welches Geschäft ist näher?",
+      "Wo kaufen Sie Brot?",
+      "Warum gehen Sie dorthin?"
     ]
   },
   {
@@ -1117,9 +1117,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Planen Sie einen freien Samstag mit einem Freund“: was Sie zuerst tun.",
-      "Bei „Planen Sie einen freien Samstag mit einem Freund“: was Sie brauchen.",
-      "Bei „Planen Sie einen freien Samstag mit einem Freund“: wie Sie den Plan prüfen."
+      "Was steht am Morgen auf dem Plan?",
+      "Wo wollen Sie sich treffen?",
+      "Was bringen Sie mit?"
     ]
   },
   {
@@ -1182,9 +1182,9 @@
     "prep_seconds": 10,
     "speak_seconds": 45,
     "follow_ups": [
-      "Bei „Erzähl von deinem letzten Geburtstag“: was passiert ist.",
-      "Bei „Erzähl von deinem letzten Geburtstag“: wer dabei war.",
-      "Bei „Erzähl von deinem letzten Geburtstag“: wie Sie sich gefühlt haben."
+      "Wo war die Feier?",
+      "Was war das Beste?",
+      "Was wünschen Sie sich nächstes Jahr?"
     ]
   },
   {
@@ -1250,9 +1250,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Beschreib dein Lieblingsgeschäft“: was Sie beschreiben werden.",
-      "Bei „Beschreib dein Lieblingsgeschäft“: welches Detail hervorsticht.",
-      "Bei „Beschreib dein Lieblingsgeschäft“: warum dieses Detail wichtig ist."
+      "Was kauft man dort?",
+      "Wie oft gehen Sie hin?",
+      "Was ist dort besonders?"
     ]
   },
   {
@@ -2801,9 +2801,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Beschreiben Sie zum Thema die Ernährung Ihre Erfahrung in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Beschreiben Sie zum Thema die Ernährung Ihre Erfahrung in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Beschreiben Sie zum Thema die Ernährung Ihre Erfahrung in der Prüfung“: warum dieses Detail wichtig ist."
+      "Was haben Sie ausprobiert?",
+      "Wie hat es geschmeckt?",
+      "Welches Gericht empfehlen Sie?"
     ]
   },
   {
@@ -2835,9 +2835,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Machen Sie einen Vorschlag zum Thema die Familie in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema die Familie in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema die Familie in der Prüfung“: was der Gegner sagen würde."
+      "Was schlagen Sie für die Familie vor?",
+      "Wann passt es?",
+      "Wer soll dabei sein?"
     ]
   },
   {
@@ -2920,9 +2920,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Machen Sie einen Vorschlag zum Thema das Studium in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema das Studium in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema das Studium in der Prüfung“: was der Gegner sagen würde."
+      "Welchen Kurs schlagen Sie vor?",
+      "Wann beginnt er?",
+      "Was kostet er?"
     ]
   },
   {
@@ -3005,9 +3005,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Machen Sie einen Vorschlag zum Thema die Umwelt in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema die Umwelt in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema die Umwelt in der Prüfung“: was der Gegner sagen würde."
+      "Was schlagen Sie für die Umwelt vor?",
+      "Wer macht mit?",
+      "Was bringt es?"
     ]
   },
   {
@@ -3090,9 +3090,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Machen Sie einen Vorschlag zum Thema das Hotel in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema das Hotel in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema das Hotel in der Prüfung“: was der Gegner sagen würde."
+      "Welches Hotel schlagen Sie vor?",
+      "Was kostet die Übernachtung?",
+      "Wann passt Ihnen die Reise?"
     ]
   },
   {
@@ -3175,9 +3175,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Machen Sie einen Vorschlag zum Thema das Handy in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema das Handy in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema das Handy in der Prüfung“: was der Gegner sagen würde."
+      "Was schlagen Sie für das Handy vor?",
+      "Welches Gerät meinen Sie?",
+      "Was kostet es?"
     ]
   },
   {
@@ -3226,9 +3226,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Beschreiben Sie zum Thema das Fernsehen Ihre Erfahrung in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Beschreiben Sie zum Thema das Fernsehen Ihre Erfahrung in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Beschreiben Sie zum Thema das Fernsehen Ihre Erfahrung in der Prüfung“: warum dieses Detail wichtig ist."
+      "Was haben Sie gesehen?",
+      "Wie hat es Ihnen gefallen?",
+      "Was schauen Sie lieber?"
     ]
   },
   {
@@ -3260,9 +3260,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Machen Sie einen Vorschlag zum Thema die Kultur in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema die Kultur in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema die Kultur in der Prüfung“: was der Gegner sagen würde."
+      "Was schlagen Sie kulturell vor?",
+      "Wo findet es statt?",
+      "Wen möchten Sie einladen?"
     ]
   },
   {
@@ -3345,9 +3345,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Machen Sie einen Vorschlag zum Thema das Einkaufen in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema das Einkaufen in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Machen Sie einen Vorschlag zum Thema das Einkaufen in der Prüfung“: was der Gegner sagen würde."
+      "Wo kaufen Sie ein?",
+      "Was brauchen Sie?",
+      "Wann gehen Sie?"
     ]
   },
   {
@@ -3412,9 +3412,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Nennen Sie fünf Ideen zum Thema die Gesundheit“: welche Ideen Sie haben.",
-      "Bei „Nennen Sie fünf Ideen zum Thema die Gesundheit“: welche Idee am praktischsten ist.",
-      "Bei „Nennen Sie fünf Ideen zum Thema die Gesundheit“: wer davon profitiert."
+      "Welche Idee probieren Sie aus?",
+      "Warum diese?",
+      "Was fällt Ihnen schwer?"
     ]
   },
   {
@@ -3428,9 +3428,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Was sind die wichtigsten Gründe zum Thema die Ernährung“: welche Ursache am wichtigsten ist.",
-      "Bei „Was sind die wichtigsten Gründe zum Thema die Ernährung“: welche Folge Sie sehen.",
-      "Bei „Was sind die wichtigsten Gründe zum Thema die Ernährung“: welcher Beleg das zeigt."
+      "Was essen Sie jeden Tag?",
+      "Was ist nicht gesund?",
+      "Wer kocht heute bei Ihnen?"
     ]
   },
   {
@@ -3444,9 +3444,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Beschreiben Sie Ihre Erfahrung zum Thema der Sport“: was Sie beschreiben werden.",
-      "Bei „Beschreiben Sie Ihre Erfahrung zum Thema der Sport“: welches Detail hervorsticht.",
-      "Bei „Beschreiben Sie Ihre Erfahrung zum Thema der Sport“: warum dieses Detail wichtig ist."
+      "Was war vorher anders?",
+      "Wie oft gehen Sie trainieren?",
+      "Was motiviert Sie?"
     ]
   },
   {
