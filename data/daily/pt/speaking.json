@@ -2543,9 +2543,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Quer propor algo sobre o tema «as viagens»»: o que dirá ao interlocutor.",
-      "Sobre «Quer propor algo sobre o tema «as viagens»»: que pergunta fará.",
-      "Sobre «Quer propor algo sobre o tema «as viagens»»: como chegarão a acordo."
+      "Que destino sugere?",
+      "Quem vem consigo?",
+      "Quanto custa?"
     ]
   },
   {
@@ -2559,9 +2559,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Tem um problema sobre o tema «as férias»»: qual é o problema.",
-      "Sobre «Tem um problema sobre o tema «as férias»»: o que propõe.",
-      "Sobre «Tem um problema sobre o tema «as férias»»: qual é o primeiro passo."
+      "O que falhou?",
+      "Quem contacta?",
+      "Como resolve?"
     ]
   },
   {
@@ -2591,9 +2591,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Planeie algo sobre o tema «os transportes»»: o que fará primeiro.",
-      "Sobre «Planeie algo sobre o tema «os transportes»»: do que precisará.",
-      "Sobre «Planeie algo sobre o tema «os transportes»»: como verificará o plano."
+      "Que transporte escolhe?",
+      "A que horas parte?",
+      "Quanto tempo demora?"
     ]
   },
   {
@@ -2607,9 +2607,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Apresente a sua opinião sobre o tema «a tecnologia»»: qual é a mensagem principal.",
-      "Sobre «Apresente a sua opinião sobre o tema «a tecnologia»»: que exemplo dará.",
-      "Sobre «Apresente a sua opinião sobre o tema «a tecnologia»»: porque é importante."
+      "Que aparelho é essencial?",
+      "Como mudou a sua vida?",
+      "O que evita usar?"
     ]
   },
   {
@@ -2623,9 +2623,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Diga três coisas sobre o tema «a internet»»: qual é o tema principal.",
-      "Sobre «Diga três coisas sobre o tema «a internet»»: que outros pontos vê.",
-      "Sobre «Diga três coisas sobre o tema «a internet»»: que exemplo o mostra."
+      "O que faz online?",
+      "Que site usa mais?",
+      "O que não encontra?"
     ]
   },
   {
@@ -2639,9 +2639,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Diga cinco ideias sobre o tema «as redes sociais»»: que ideias tem.",
-      "Sobre «Diga cinco ideias sobre o tema «as redes sociais»»: que ideia é mais prática.",
-      "Sobre «Diga cinco ideias sobre o tema «as redes sociais»»: quem beneficia."
+      "Que conteúdo publica?",
+      "Quem segue?",
+      "O que o cansa?"
     ]
   },
   {
@@ -2655,9 +2655,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Quais são as razões mais importantes sobre o tema «o telemóvel»»: que causa é mais importante.",
-      "Sobre «Quais são as razões mais importantes sobre o tema «o telemóvel»»: que consequência vê.",
-      "Sobre «Quais são as razões mais importantes sobre o tema «o telemóvel»»: que prova o demonstra."
+      "Para que precisa do telemóvel?",
+      "Quanto tempo usa?",
+      "O que faria sem ele?"
     ]
   },
   {
@@ -2671,9 +2671,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Descreva a sua experiência sobre o tema «a música»»: o que vai descrever.",
-      "Sobre «Descreva a sua experiência sobre o tema «a música»»: que detalhe se destaca.",
-      "Sobre «Descreva a sua experiência sobre o tema «a música»»: porque esse detalhe importa."
+      "Que música o marca?",
+      "Onde a ouviu primeiro?",
+      "Com quem ouve?"
     ]
   },
   {
@@ -2687,9 +2687,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Compare dois exemplos sobre o tema «o cinema»»: que dois lados vai comparar.",
-      "Sobre «Compare dois exemplos sobre o tema «o cinema»»: que lado é mais forte.",
-      "Sobre «Compare dois exemplos sobre o tema «o cinema»»: com que critério julga."
+      "Que género prefere?",
+      "Vê em casa ou no cinema?",
+      "Quanto paga pelo bilhete?"
     ]
   },
   {
@@ -2703,9 +2703,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «O que pensa sobre o tema «a televisão»»: qual é a sua opinião.",
-      "Sobre «O que pensa sobre o tema «a televisão»»: qual é o argumento mais forte.",
-      "Sobre «O que pensa sobre o tema «a televisão»»: o que diria o adversário."
+      "Que programa evita?",
+      "Quem escolhe o canal?",
+      "O que vê em família?"
     ]
   },
   {
@@ -2719,9 +2719,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Conte uma história curta sobre o tema «a leitura»»: o que aconteceu.",
-      "Sobre «Conte uma história curta sobre o tema «a leitura»»: quem estava consigo.",
-      "Sobre «Conte uma história curta sobre o tema «a leitura»»: como se sentiu."
+      "Que livro o surpreendeu?",
+      "Onde leu?",
+      "A quem contou?"
     ]
   },
   {
@@ -2735,9 +2735,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Quer propor algo sobre o tema «a cultura»»: o que dirá ao interlocutor.",
-      "Sobre «Quer propor algo sobre o tema «a cultura»»: que pergunta fará.",
-      "Sobre «Quer propor algo sobre o tema «a cultura»»: como chegarão a acordo."
+      "Que evento sugere?",
+      "Quem se junta?",
+      "Quanto tempo dura?"
     ]
   },
   {
@@ -2751,9 +2751,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Tem um problema sobre o tema «as festas»»: qual é o problema.",
-      "Sobre «Tem um problema sobre o tema «as festas»»: o que propõe.",
-      "Sobre «Tem um problema sobre o tema «as festas»»: qual é o primeiro passo."
+      "O que deu errado?",
+      "Quem ajudou?",
+      "Que lição tirou?"
     ]
   },
   {
@@ -2767,9 +2767,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Faça três perguntas sobre o tema «a comida»»: que pergunta fará.",
-      "Sobre «Faça três perguntas sobre o tema «a comida»»: o que responderá.",
-      "Sobre «Faça três perguntas sobre o tema «a comida»»: o que o surpreendeu."
+      "Qual é o seu prato favorito?",
+      "Quem cozinha melhor?",
+      "Onde compra ingredientes?"
     ]
   },
   {
