@@ -208,9 +208,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «Descreva o seu bairro no exame»: o que vai descrever.",
-      "Em «Descreva o seu bairro no exame»: que detalhe se destaca.",
-      "Em «Descreva o seu bairro no exame»: porque esse detalhe importa."
+      "Para a tarefa «Descrever um lugar»: O que vai descrever?",
+      "Para a tarefa «Descrever um lugar»: Que detalhe se destaca?",
+      "Para a tarefa «Descrever um lugar»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -226,9 +226,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «O que fez no fim de semana passado no exame»: qual é o tema principal.",
-      "Em «O que fez no fim de semana passado no exame»: que outros pontos vê.",
-      "Em «O que fez no fim de semana passado no exame»: que exemplo o mostra."
+      "Para a tarefa «Narrar no passado»: Qual é o tema principal?",
+      "Para a tarefa «Narrar no passado»: Que outros pontos vê?",
+      "Para a tarefa «Narrar no passado»: Que exemplo o mostra?"
     ]
   },
   {
@@ -244,9 +244,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «Descreve um dia memorável das tuas últimas férias no exame»: o que vai descrever.",
-      "Em «Descreve um dia memorável das tuas últimas férias no exame»: que detalhe se destaca.",
-      "Em «Descreve um dia memorável das tuas últimas férias no exame»: porque esse detalhe importa."
+      "Para a tarefa «Descrever uma imagem»: O que vai descrever?",
+      "Para a tarefa «Descrever uma imagem»: Que detalhe se destaca?",
+      "Para a tarefa «Descrever uma imagem»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -262,9 +262,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «Quer devolver uma camisa que é pequena no exame»: qual é o problema.",
-      "Em «Quer devolver uma camisa que é pequena no exame»: o que propõe.",
-      "Em «Quer devolver uma camisa que é pequena no exame»: qual é o primeiro passo."
+      "Para a tarefa «Atos de fala: reclamação»: Qual é o problema?",
+      "Para a tarefa «Atos de fala: reclamação»: O que propõe?",
+      "Para a tarefa «Atos de fala: reclamação»: Qual é o primeiro passo?"
     ]
   },
   {
@@ -280,9 +280,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «Prefere cozinhar em casa ou comer fora no exame»: qual é a sua opinião.",
-      "Em «Prefere cozinhar em casa ou comer fora no exame»: qual é o argumento mais forte.",
-      "Em «Prefere cozinhar em casa ou comer fora no exame»: o que diria o adversário."
+      "Para a tarefa «Exprimir preferências»: Qual é a sua opinião?",
+      "Para a tarefa «Exprimir preferências»: Qual é o argumento mais forte?",
+      "Para a tarefa «Exprimir preferências»: O que diria o adversário?"
     ]
   },
   {
@@ -298,9 +298,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «Quais são os seus planos para o próximo verão no exame»: o que fará primeiro.",
-      "Em «Quais são os seus planos para o próximo verão no exame»: do que precisará.",
-      "Em «Quais são os seus planos para o próximo verão no exame»: como verificará o plano."
+      "Para a tarefa «Falar de planos»: O que fará primeiro?",
+      "Para a tarefa «Falar de planos»: Do que precisará?",
+      "Para a tarefa «Falar de planos»: Como verificará o plano?"
     ]
   },
   {
@@ -316,9 +316,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «Como vai para o trabalho ou para os seus estudos no exame»: o que vai descrever.",
-      "Em «Como vai para o trabalho ou para os seus estudos no exame»: que detalhe se destaca.",
-      "Em «Como vai para o trabalho ou para os seus estudos no exame»: porque esse detalhe importa."
+      "Para a tarefa «Rotinas diárias»: O que vai descrever?",
+      "Para a tarefa «Rotinas diárias»: Que detalhe se destaca?",
+      "Para a tarefa «Rotinas diárias»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -334,9 +334,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «Conte a última saída com amigos no exame»: qual é a sua opinião.",
-      "Em «Conte a última saída com amigos no exame»: qual é o argumento mais forte.",
-      "Em «Conte a última saída com amigos no exame»: o que diria o adversário."
+      "Para a tarefa «Narrar e avaliar»: Qual é a sua opinião?",
+      "Para a tarefa «Narrar e avaliar»: Qual é o argumento mais forte?",
+      "Para a tarefa «Narrar e avaliar»: O que diria o adversário?"
     ]
   },
   {
@@ -352,9 +352,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva uma competência que aprendeu e que mudou o seu dia a dia no exame»: o que vai descrever.",
-      "Relativamente a «Descreva uma competência que aprendeu e que mudou o seu dia a dia no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva uma competência que aprendeu e que mudou o seu dia a dia no exame»: porque esse detalhe importa."
+      "Para a tarefa «Monólogo»: O que vai descrever?",
+      "Para a tarefa «Monólogo»: Que detalhe se destaca?",
+      "Para a tarefa «Monólogo»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -388,9 +388,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quanto a «Concorda no exame»: qual é a sua opinião.",
-      "Quanto a «Concorda no exame»: qual é o argumento mais forte.",
-      "Quanto a «Concorda no exame»: o que diria o adversário."
+      "No exame, Com mais detalhe, sobre «Concorda»: Qual é a sua opinião?",
+      "No exame, Com mais detalhe, sobre «Concorda»: Qual é o argumento mais forte?",
+      "No exame, Com mais detalhe, sobre «Concorda»: O que diria o adversário?"
     ]
   },
   {
@@ -406,9 +406,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «A sua cidade quer reduzir o trânsito automóvel no exame»: qual é a sua opinião.",
-      "Relativamente a «A sua cidade quer reduzir o trânsito automóvel no exame»: qual é o argumento mais forte.",
-      "Relativamente a «A sua cidade quer reduzir o trânsito automóvel no exame»: o que diria o adversário."
+      "Para a tarefa «Problema e solução»: Qual é a sua opinião?",
+      "Para a tarefa «Problema e solução»: Qual é o argumento mais forte?",
+      "Para a tarefa «Problema e solução»: O que diria o adversário?"
     ]
   },
   {
@@ -532,9 +532,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Em profundidade, em «Abre um debate sobre a devolução de obras de arte contestadas no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Abre um debate sobre a devolução de obras de arte contestadas no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Abre um debate sobre a devolução de obras de arte contestadas no exame»: o que diria o adversário."
+      "Para a tarefa «Discurso persuasivo»: Qual é a sua opinião?",
+      "Para a tarefa «Discurso persuasivo»: Qual é o argumento mais forte?",
+      "Para a tarefa «Discurso persuasivo»: O que diria o adversário?"
     ]
   },
   {
@@ -586,9 +586,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Com olhar crítico, em «Deve um Estado proteger a sua língua nacional por lei no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Deve um Estado proteger a sua língua nacional por lei no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Deve um Estado proteger a sua língua nacional por lei no exame»: o que diria o adversário."
+      "Para a tarefa «Análise de políticas»: Qual é a sua opinião?",
+      "Para a tarefa «Análise de políticas»: Qual é o argumento mais forte?",
+      "Para a tarefa «Análise de políticas»: O que diria o adversário?"
     ]
   },
   {
@@ -604,9 +604,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Em profundidade, em «O turismo mantém vivos os centros históricos mas esvazia-os de residentes no exame»: qual é a sua opinião.",
-      "Em profundidade, em «O turismo mantém vivos os centros históricos mas esvazia-os de residentes no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «O turismo mantém vivos os centros históricos mas esvazia-os de residentes no exame»: o que diria o adversário."
+      "Para a tarefa «Argumentação matizada»: Qual é a sua opinião?",
+      "Para a tarefa «Argumentação matizada»: Qual é o argumento mais forte?",
+      "Para a tarefa «Argumentação matizada»: O que diria o adversário?"
     ]
   },
   {
@@ -622,9 +622,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Com olhar crítico, em «A IA generativa produz texto sem limites no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «A IA generativa produz texto sem limites no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «A IA generativa produz texto sem limites no exame»: o que diria o adversário."
+      "Para a tarefa «Discussão especulativa»: Qual é a sua opinião?",
+      "Para a tarefa «Discussão especulativa»: Qual é o argumento mais forte?",
+      "Para a tarefa «Discussão especulativa»: O que diria o adversário?"
     ]
   },
   {
@@ -878,9 +878,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quanto a «Está numa agência de viagens e quer mudar um voo que foi cancelado no exame»: qual é a sua opinião.",
-      "Quanto a «Está numa agência de viagens e quer mudar um voo que foi cancelado no exame»: qual é o argumento mais forte.",
-      "Quanto a «Está numa agência de viagens e quer mudar um voo que foi cancelado no exame»: o que diria o adversário."
+      "Para a tarefa «Interação com o examinador»: Qual é a sua opinião?",
+      "Para a tarefa «Interação com o examinador»: Qual é o argumento mais forte?",
+      "Para a tarefa «Interação com o examinador»: O que diria o adversário?"
     ]
   },
   {
@@ -896,9 +896,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Em profundidade, em «o turismo de massas destrói os centros históricos no exame»: qual é a sua opinião.",
-      "Em profundidade, em «o turismo de massas destrói os centros históricos no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «o turismo de massas destrói os centros históricos no exame»: o que diria o adversário."
+      "No exame, Para a tarefa «Síntese e comentário»: Qual é a sua opinião?",
+      "No exame, Para a tarefa «Síntese e comentário»: Qual é o argumento mais forte?",
+      "No exame, Para a tarefa «Síntese e comentário»: O que diria o adversário?"
     ]
   },
   {
@@ -932,9 +932,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «Explique como chegar da sua casa à estação de comboios mais próxima no exame»: qual é a sua opinião.",
-      "Em «Explique como chegar da sua casa à estação de comboios mais próxima no exame»: qual é o argumento mais forte.",
-      "Em «Explique como chegar da sua casa à estação de comboios mais próxima no exame»: o que diria o adversário."
+      "Para a tarefa «Dar instruções»: Qual é a sua opinião?",
+      "Para a tarefa «Dar instruções»: Qual é o argumento mais forte?",
+      "Para a tarefa «Dar instruções»: O que diria o adversário?"
     ]
   },
   {
@@ -1049,9 +1049,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Com olhar crítico, em «Debata no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Debata no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Debata no exame»: o que diria o adversário."
+      "No exame, Em profundidade, sobre «Debata»: Qual é a sua opinião?",
+      "No exame, Em profundidade, sobre «Debata»: Qual é o argumento mais forte?",
+      "No exame, Em profundidade, sobre «Debata»: O que diria o adversário?"
     ]
   },
   {
@@ -1066,9 +1066,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Em profundidade, em «Defenda uma posição no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Defenda uma posição no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Defenda uma posição no exame»: o que diria o adversário."
+      "No exame, Com olhar crítico, sobre «Defenda uma posição»: Qual é a sua opinião?",
+      "No exame, Com olhar crítico, sobre «Defenda uma posição»: Qual é o argumento mais forte?",
+      "No exame, Com olhar crítico, sobre «Defenda uma posição»: O que diria o adversário?"
     ]
   },
   {
@@ -1216,9 +1216,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «Fala-me do último filme que viste no exame»: qual é a sua opinião.",
-      "Em «Fala-me do último filme que viste no exame»: qual é o argumento mais forte.",
-      "Em «Fala-me do último filme que viste no exame»: o que diria o adversário."
+      "Para a tarefa «Contar uma experiência»: Qual é a sua opinião?",
+      "Para a tarefa «Contar uma experiência»: Qual é o argumento mais forte?",
+      "Para a tarefa «Contar uma experiência»: O que diria o adversário?"
     ]
   },
   {
@@ -1233,9 +1233,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «Estás a organizar um passeio com um amigo no exame»: qual é a causa.",
-      "Em «Estás a organizar um passeio com um amigo no exame»: qual é a consequência.",
-      "Em «Estás a organizar um passeio com um amigo no exame»: que exemplo ajuda."
+      "Para a tarefa «Tomar uma decisão»: Qual é a causa?",
+      "Para a tarefa «Tomar uma decisão»: Qual é a consequência?",
+      "Para a tarefa «Tomar uma decisão»: Que exemplo ajuda?"
     ]
   },
   {
@@ -1250,9 +1250,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Em «Descreve um lugar da tua cidade que os turistas deviam ver no exame»: o que vai descrever.",
-      "Em «Descreve um lugar da tua cidade que os turistas deviam ver no exame»: que detalhe se destaca.",
-      "Em «Descreve um lugar da tua cidade que os turistas deviam ver no exame»: porque esse detalhe importa."
+      "Nesta tarefa «Descrever um lugar»: O que vai descrever?",
+      "Nesta tarefa «Descrever um lugar»: Que detalhe se destaca?",
+      "Nesta tarefa «Descrever um lugar»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -1284,9 +1284,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quanto a «Descreve um lugar que conheces bem durante cerca de um minuto no exame»: o que vai descrever.",
-      "Quanto a «Descreve um lugar que conheces bem durante cerca de um minuto no exame»: que detalhe se destaca.",
-      "Quanto a «Descreve um lugar que conheces bem durante cerca de um minuto no exame»: porque esse detalhe importa."
+      "Para a tarefa «Descrever e interpretar uma imagem»: O que vai descrever?",
+      "Para a tarefa «Descrever e interpretar uma imagem»: Que detalhe se destaca?",
+      "Para a tarefa «Descrever e interpretar uma imagem»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -1487,9 +1487,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Diga cinco ideias sobre o tema «a saúde»»: que ideias tem.",
-      "Sobre «Diga cinco ideias sobre o tema «a saúde»»: que ideia é mais prática.",
-      "Sobre «Diga cinco ideias sobre o tema «a saúde»»: quem beneficia."
+      "Sobre o tema «a saúde»: Que ideias tem?",
+      "Sobre o tema «a saúde»: Que ideia é mais prática?",
+      "Sobre o tema «a saúde»: Quem beneficia?"
     ]
   },
   {
@@ -1999,9 +1999,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «a roupa»: que pergunta fará.",
-      "Sobre «a roupa»: o que responderá.",
-      "Sobre «a roupa»: o que o surpreendeu."
+      "Sobre o tema «a roupa»: Que pergunta fará?",
+      "Sobre o tema «a roupa»: O que responderá?",
+      "Sobre o tema «a roupa»: O que o surpreendeu?"
     ]
   },
   {
@@ -2063,9 +2063,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «o sono»: que ideias tem.",
-      "Sobre «o sono»: que ideia é mais prática.",
-      "Sobre «o sono»: quem beneficia."
+      "Sobre o tema «o sono»: Que ideias tem?",
+      "Sobre o tema «o sono»: Que ideia é mais prática?",
+      "Sobre o tema «o sono»: Quem beneficia?"
     ]
   },
   {
@@ -2511,9 +2511,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «O que pensa sobre o tema «o tempo»»: qual é a sua opinião.",
-      "Sobre «O que pensa sobre o tema «o tempo»»: qual é o argumento mais forte.",
-      "Sobre «O que pensa sobre o tema «o tempo»»: o que diria o adversário."
+      "Sobre o tema «o tempo»: Qual é a sua opinião?",
+      "Sobre o tema «o tempo»: Qual é o argumento mais forte?",
+      "Sobre o tema «o tempo»: O que diria o adversário?"
     ]
   },
   {
@@ -2527,9 +2527,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Conte uma história curta sobre o tema «o clima»»: o que aconteceu.",
-      "Sobre «Conte uma história curta sobre o tema «o clima»»: quem estava consigo.",
-      "Sobre «Conte uma história curta sobre o tema «o clima»»: como se sentiu."
+      "Sobre o tema «o clima»: O que aconteceu?",
+      "Sobre o tema «o clima»: Quem estava consigo?",
+      "Sobre o tema «o clima»: Como se sentiu?"
     ]
   },
   {
@@ -2575,9 +2575,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Faça três perguntas sobre o tema «o hotel»»: que pergunta fará.",
-      "Sobre «Faça três perguntas sobre o tema «o hotel»»: o que responderá.",
-      "Sobre «Faça três perguntas sobre o tema «o hotel»»: o que o surpreendeu."
+      "Sobre o tema «o hotel»: Que pergunta fará?",
+      "Sobre o tema «o hotel»: O que responderá?",
+      "Sobre o tema «o hotel»: O que o surpreendeu?"
     ]
   },
   {
@@ -2784,9 +2784,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Apresente-se e fale sobre o tema «a saúde» no exame»: o que vai descrever.",
-      "Em «Apresente-se e fale sobre o tema «a saúde» no exame»: que detalhe se destaca.",
-      "Em «Apresente-se e fale sobre o tema «a saúde» no exame»: porque esse detalhe importa."
+      "No exame, Em poucas palavras, sobre «a saúde»: O que vai descrever?",
+      "No exame, Em poucas palavras, sobre «a saúde»: Que detalhe se destaca?",
+      "No exame, Em poucas palavras, sobre «a saúde»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -3022,9 +3022,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «O que pensa sobre o tema «o tempo» no exame»: qual é a sua opinião.",
-      "Em «O que pensa sobre o tema «o tempo» no exame»: qual é o argumento mais forte.",
-      "Em «O que pensa sobre o tema «o tempo» no exame»: o que diria o adversário."
+      "No exame, Em poucas palavras, sobre «o tempo»: Qual é a sua opinião?",
+      "No exame, Em poucas palavras, sobre «o tempo»: Qual é o argumento mais forte?",
+      "No exame, Em poucas palavras, sobre «o tempo»: O que diria o adversário?"
     ]
   },
   {
@@ -3039,9 +3039,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Faça uma proposta sobre o tema «o clima» no exame»: qual é a sua opinião.",
-      "Em «Faça uma proposta sobre o tema «o clima» no exame»: qual é o argumento mais forte.",
-      "Em «Faça uma proposta sobre o tema «o clima» no exame»: o que diria o adversário."
+      "No exame, Em poucas palavras, sobre «o clima»: Qual é a sua opinião?",
+      "No exame, Em poucas palavras, sobre «o clima»: Qual é o argumento mais forte?",
+      "No exame, Em poucas palavras, sobre «o clima»: O que diria o adversário?"
     ]
   },
   {
@@ -3090,9 +3090,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «O que pensa sobre o tema «o hotel» no exame»: qual é a sua opinião.",
-      "Em «O que pensa sobre o tema «o hotel» no exame»: qual é o argumento mais forte.",
-      "Em «O que pensa sobre o tema «o hotel» no exame»: o que diria o adversário."
+      "No exame, Em poucas palavras, sobre «o hotel»: Qual é a sua opinião?",
+      "No exame, Em poucas palavras, sobre «o hotel»: Qual é o argumento mais forte?",
+      "No exame, Em poucas palavras, sobre «o hotel»: O que diria o adversário?"
     ]
   },
   {
@@ -3328,9 +3328,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Apresente-se e fale sobre o tema «a roupa» no exame»: o que vai descrever.",
-      "Em «Apresente-se e fale sobre o tema «a roupa» no exame»: que detalhe se destaca.",
-      "Em «Apresente-se e fale sobre o tema «a roupa» no exame»: porque esse detalhe importa."
+      "No exame, Em poucas palavras, sobre «a roupa»: O que vai descrever?",
+      "No exame, Em poucas palavras, sobre «a roupa»: Que detalhe se destaca?",
+      "No exame, Em poucas palavras, sobre «a roupa»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -3396,9 +3396,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Apresente-se e fale sobre o tema «o sono» no exame»: o que vai descrever.",
-      "Em «Apresente-se e fale sobre o tema «o sono» no exame»: que detalhe se destaca.",
-      "Em «Apresente-se e fale sobre o tema «o sono» no exame»: porque esse detalhe importa."
+      "No exame, Em poucas palavras, sobre «o sono»: O que vai descrever?",
+      "No exame, Em poucas palavras, sobre «o sono»: Que detalhe se destaca?",
+      "No exame, Em poucas palavras, sobre «o sono»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -3412,9 +3412,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Dê cinco ideias sobre o tema «a saúde»»: que ideias tem.",
-      "Em «Dê cinco ideias sobre o tema «a saúde»»: que ideia é mais prática.",
-      "Em «Dê cinco ideias sobre o tema «a saúde»»: quem beneficia."
+      "Em poucas palavras, sobre «a saúde»: Que ideias tem?",
+      "Em poucas palavras, sobre «a saúde»: Que ideia é mais prática?",
+      "Em poucas palavras, sobre «a saúde»: Quem beneficia?"
     ]
   },
   {
@@ -3924,9 +3924,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Faça três perguntas sobre o tema «a roupa»»: que pergunta fará.",
-      "Em «Faça três perguntas sobre o tema «a roupa»»: o que responderá.",
-      "Em «Faça três perguntas sobre o tema «a roupa»»: o que o surpreendeu."
+      "Em poucas palavras, sobre «a roupa»: Que pergunta fará?",
+      "Em poucas palavras, sobre «a roupa»: O que responderá?",
+      "Em poucas palavras, sobre «a roupa»: O que o surpreendeu?"
     ]
   },
   {
@@ -3988,9 +3988,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Dê cinco ideias sobre o tema «o sono»»: que ideias tem.",
-      "Em «Dê cinco ideias sobre o tema «o sono»»: que ideia é mais prática.",
-      "Em «Dê cinco ideias sobre o tema «o sono»»: quem beneficia."
+      "Em poucas palavras, sobre «o sono»: Que ideias tem?",
+      "Em poucas palavras, sobre «o sono»: Que ideia é mais prática?",
+      "Em poucas palavras, sobre «o sono»: Quem beneficia?"
     ]
   },
   {
@@ -4101,9 +4101,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «a saúde» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «a saúde» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «a saúde» no exame»: porque é importante."
+      "No exame, Relativamente ao tema «a saúde»: Qual é a mensagem principal?",
+      "No exame, Relativamente ao tema «a saúde»: Que exemplo dará?",
+      "No exame, Relativamente ao tema «a saúde»: Porque é importante?"
     ]
   },
   {
@@ -4339,9 +4339,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «o tempo» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «o tempo» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «o tempo» no exame»: o que diria o adversário."
+      "No exame, Relativamente ao tema «o tempo»: Qual é a sua opinião?",
+      "No exame, Relativamente ao tema «o tempo»: Qual é o argumento mais forte?",
+      "No exame, Relativamente ao tema «o tempo»: O que diria o adversário?"
     ]
   },
   {
@@ -4356,9 +4356,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «o clima» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «o clima» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «o clima» no exame»: porque é importante."
+      "No exame, Relativamente ao tema «o clima»: Qual é a mensagem principal?",
+      "No exame, Relativamente ao tema «o clima»: Que exemplo dará?",
+      "No exame, Relativamente ao tema «o clima»: Porque é importante?"
     ]
   },
   {
@@ -4407,9 +4407,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «o hotel» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «o hotel» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «o hotel» no exame»: porque é importante."
+      "No exame, Relativamente ao tema «o hotel»: Qual é a mensagem principal?",
+      "No exame, Relativamente ao tema «o hotel»: Que exemplo dará?",
+      "No exame, Relativamente ao tema «o hotel»: Porque é importante?"
     ]
   },
   {
@@ -4645,9 +4645,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «a roupa» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «a roupa» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «a roupa» no exame»: o que diria o adversário."
+      "No exame, Relativamente ao tema «a roupa»: Qual é a sua opinião?",
+      "No exame, Relativamente ao tema «a roupa»: Qual é o argumento mais forte?",
+      "No exame, Relativamente ao tema «a roupa»: O que diria o adversário?"
     ]
   },
   {
@@ -4713,9 +4713,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «o sono» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «o sono» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «o sono» no exame»: porque é importante."
+      "No exame, Relativamente ao tema «o sono»: Qual é a mensagem principal?",
+      "No exame, Relativamente ao tema «o sono»: Que exemplo dará?",
+      "No exame, Relativamente ao tema «o sono»: Porque é importante?"
     ]
   },
   {
@@ -4866,9 +4866,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «a diversidade no exame»: qual é a mensagem principal.",
-      "Relativamente a «a diversidade no exame»: que exemplo dará.",
-      "Relativamente a «a diversidade no exame»: porque é importante."
+      "No exame, Relativamente ao tema «a diversidade»: Qual é a mensagem principal?",
+      "No exame, Relativamente ao tema «a diversidade»: Que exemplo dará?",
+      "No exame, Relativamente ao tema «a diversidade»: Porque é importante?"
     ]
   },
   {
@@ -4883,9 +4883,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «a tradição no exame»: o que vai descrever.",
-      "Relativamente a «a tradição no exame»: que detalhe se destaca.",
-      "Relativamente a «a tradição no exame»: porque esse detalhe importa."
+      "No exame, Relativamente ao tema «a tradição»: O que vai descrever?",
+      "No exame, Relativamente ao tema «a tradição»: Que detalhe se destaca?",
+      "No exame, Relativamente ao tema «a tradição»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -4899,9 +4899,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Reúna cinco ideias sobre o tema «a saúde»»: que ideias tem.",
-      "Relativamente a «Reúna cinco ideias sobre o tema «a saúde»»: que ideia é mais prática.",
-      "Relativamente a «Reúna cinco ideias sobre o tema «a saúde»»: quem beneficia."
+      "Relativamente ao tema «a saúde»: Que ideias tem?",
+      "Relativamente ao tema «a saúde»: Que ideia é mais prática?",
+      "Relativamente ao tema «a saúde»: Quem beneficia?"
     ]
   },
   {
@@ -5411,9 +5411,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Formule três perguntas sobre o tema «a roupa»»: que pergunta fará.",
-      "Relativamente a «Formule três perguntas sobre o tema «a roupa»»: o que responderá.",
-      "Relativamente a «Formule três perguntas sobre o tema «a roupa»»: o que o surpreendeu."
+      "Relativamente ao tema «a roupa»: Que pergunta fará?",
+      "Relativamente ao tema «a roupa»: O que responderá?",
+      "Relativamente ao tema «a roupa»: O que o surpreendeu?"
     ]
   },
   {
@@ -5475,9 +5475,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Reúna cinco ideias sobre o tema «o sono»»: que ideias tem.",
-      "Relativamente a «Reúna cinco ideias sobre o tema «o sono»»: que ideia é mais prática.",
-      "Relativamente a «Reúna cinco ideias sobre o tema «o sono»»: quem beneficia."
+      "Relativamente ao tema «o sono»: Que ideias tem?",
+      "Relativamente ao tema «o sono»: Que ideia é mais prática?",
+      "Relativamente ao tema «o sono»: Quem beneficia?"
     ]
   },
   {
@@ -5858,9 +5858,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quanto a «Descreva um cenário sobre o tema «o tempo» no exame»: o que vai descrever.",
-      "Quanto a «Descreva um cenário sobre o tema «o tempo» no exame»: que detalhe se destaca.",
-      "Quanto a «Descreva um cenário sobre o tema «o tempo» no exame»: porque esse detalhe importa."
+      "No exame, Com mais detalhe, sobre «o tempo»: O que vai descrever?",
+      "No exame, Com mais detalhe, sobre «o tempo»: Que detalhe se destaca?",
+      "No exame, Com mais detalhe, sobre «o tempo»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -6164,9 +6164,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quanto a «Descreva um cenário sobre o tema «a roupa» no exame»: o que vai descrever.",
-      "Quanto a «Descreva um cenário sobre o tema «a roupa» no exame»: que detalhe se destaca.",
-      "Quanto a «Descreva um cenário sobre o tema «a roupa» no exame»: porque esse detalhe importa."
+      "No exame, Com mais detalhe, sobre «a roupa»: O que vai descrever?",
+      "No exame, Com mais detalhe, sobre «a roupa»: Que detalhe se destaca?",
+      "No exame, Com mais detalhe, sobre «a roupa»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -6299,9 +6299,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quanto a «Formule cinco hipóteses sobre o tema «a saúde»»: que ideias tem.",
-      "Quanto a «Formule cinco hipóteses sobre o tema «a saúde»»: que ideia é mais prática.",
-      "Quanto a «Formule cinco hipóteses sobre o tema «a saúde»»: quem beneficia."
+      "Com mais detalhe, sobre «a saúde»: Que ideias tem?",
+      "Com mais detalhe, sobre «a saúde»: Que ideia é mais prática?",
+      "Com mais detalhe, sobre «a saúde»: Quem beneficia?"
     ]
   },
   {
@@ -6523,9 +6523,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quanto a «Descreva a mudança do tema «o tempo»»: o que vai descrever.",
-      "Quanto a «Descreva a mudança do tema «o tempo»»: que detalhe se destaca.",
-      "Quanto a «Descreva a mudança do tema «o tempo»»: porque esse detalhe importa."
+      "Com mais detalhe, sobre «o tempo»: O que vai descrever?",
+      "Com mais detalhe, sobre «o tempo»: Que detalhe se destaca?",
+      "Com mais detalhe, sobre «o tempo»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -6539,9 +6539,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quanto a «Compare duas posições sobre o tema «o clima»»: que dois lados vai comparar.",
-      "Quanto a «Compare duas posições sobre o tema «o clima»»: que lado é mais forte.",
-      "Quanto a «Compare duas posições sobre o tema «o clima»»: com que critério julga."
+      "Com mais detalhe, sobre «o clima»: Que dois lados vai comparar?",
+      "Com mais detalhe, sobre «o clima»: Que lado é mais forte?",
+      "Com mais detalhe, sobre «o clima»: Com que critério julga?"
     ]
   },
   {
@@ -6875,9 +6875,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quanto a «Formule cinco hipóteses sobre o tema «o sono»»: que ideias tem.",
-      "Quanto a «Formule cinco hipóteses sobre o tema «o sono»»: que ideia é mais prática.",
-      "Quanto a «Formule cinco hipóteses sobre o tema «o sono»»: quem beneficia."
+      "Com mais detalhe, sobre «o sono»: Que ideias tem?",
+      "Com mais detalhe, sobre «o sono»: Que ideia é mais prática?",
+      "Com mais detalhe, sobre «o sono»: Quem beneficia?"
     ]
   },
   {
@@ -7274,9 +7274,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o tempo» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o tempo» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «o tempo» no exame»: o que diria o adversário."
+      "No exame, Com olhar crítico, sobre «o tempo»: Qual é a sua opinião?",
+      "No exame, Com olhar crítico, sobre «o tempo»: Qual é o argumento mais forte?",
+      "No exame, Com olhar crítico, sobre «o tempo»: O que diria o adversário?"
     ]
   },
   {
@@ -7580,9 +7580,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a roupa» no exame»: qual é a sua opinião.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a roupa» no exame»: qual é o argumento mais forte.",
-      "Em profundidade, em «Desenhe um cenário sobre o tema «a roupa» no exame»: o que diria o adversário."
+      "No exame, Com olhar crítico, sobre «a roupa»: Qual é a sua opinião?",
+      "No exame, Com olhar crítico, sobre «a roupa»: Qual é o argumento mais forte?",
+      "No exame, Com olhar crítico, sobre «a roupa»: O que diria o adversário?"
     ]
   },
   {
@@ -7732,9 +7732,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Formule cinco teses sobre o tema «a saúde»»: que ideias tem.",
-      "Em profundidade, em «Formule cinco teses sobre o tema «a saúde»»: que ideia é mais prática.",
-      "Em profundidade, em «Formule cinco teses sobre o tema «a saúde»»: quem beneficia."
+      "Com olhar crítico, sobre «a saúde»: Que ideias tem?",
+      "Com olhar crítico, sobre «a saúde»: Que ideia é mais prática?",
+      "Com olhar crítico, sobre «a saúde»: Quem beneficia?"
     ]
   },
   {
@@ -7956,9 +7956,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Descreva continuidades e ruturas no tema «o tempo»»: o que vai descrever.",
-      "Em profundidade, em «Descreva continuidades e ruturas no tema «o tempo»»: que detalhe se destaca.",
-      "Em profundidade, em «Descreva continuidades e ruturas no tema «o tempo»»: porque esse detalhe importa."
+      "Com olhar crítico, sobre «o tempo»: O que vai descrever?",
+      "Com olhar crítico, sobre «o tempo»: Que detalhe se destaca?",
+      "Com olhar crítico, sobre «o tempo»: Porque esse detalhe importa?"
     ]
   },
   {
@@ -7972,9 +7972,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Compare duas tradições de pensamento sobre o tema «o clima»»: que dois lados vai comparar.",
-      "Em profundidade, em «Compare duas tradições de pensamento sobre o tema «o clima»»: que lado é mais forte.",
-      "Em profundidade, em «Compare duas tradições de pensamento sobre o tema «o clima»»: com que critério julga."
+      "Com olhar crítico, sobre «o clima»: Que dois lados vai comparar?",
+      "Com olhar crítico, sobre «o clima»: Que lado é mais forte?",
+      "Com olhar crítico, sobre «o clima»: Com que critério julga?"
     ]
   },
   {
@@ -8308,9 +8308,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Formule cinco teses sobre o tema «o sono»»: que ideias tem.",
-      "Em profundidade, em «Formule cinco teses sobre o tema «o sono»»: que ideia é mais prática.",
-      "Em profundidade, em «Formule cinco teses sobre o tema «o sono»»: quem beneficia."
+      "Com olhar crítico, sobre «o sono»: Que ideias tem?",
+      "Com olhar crítico, sobre «o sono»: Que ideia é mais prática?",
+      "Com olhar crítico, sobre «o sono»: Quem beneficia?"
     ]
   },
   {
@@ -8469,9 +8469,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «a saúde» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a saúde» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a saúde» no exame»: o que diria o adversário."
+      "No exame, Em profundidade, sobre «a saúde»: Qual é a sua opinião?",
+      "No exame, Em profundidade, sobre «a saúde»: Qual é o argumento mais forte?",
+      "No exame, Em profundidade, sobre «a saúde»: O que diria o adversário?"
     ]
   },
   {
@@ -8724,9 +8724,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «o clima» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «o clima» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «o clima» no exame»: o que diria o adversário."
+      "No exame, Em profundidade, sobre «o clima»: Qual é a sua opinião?",
+      "No exame, Em profundidade, sobre «o clima»: Qual é o argumento mais forte?",
+      "No exame, Em profundidade, sobre «o clima»: O que diria o adversário?"
     ]
   },
   {
@@ -8775,9 +8775,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «o hotel» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «o hotel» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «o hotel» no exame»: o que diria o adversário."
+      "No exame, Em profundidade, sobre «o hotel»: Qual é a sua opinião?",
+      "No exame, Em profundidade, sobre «o hotel»: Qual é o argumento mais forte?",
+      "No exame, Em profundidade, sobre «o hotel»: O que diria o adversário?"
     ]
   },
   {
@@ -9081,9 +9081,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «o sono» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «o sono» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «o sono» no exame»: o que diria o adversário."
+      "No exame, Em profundidade, sobre «o sono»: Qual é a sua opinião?",
+      "No exame, Em profundidade, sobre «o sono»: Qual é o argumento mais forte?",
+      "No exame, Em profundidade, sobre «o sono»: O que diria o adversário?"
     ]
   },
   {
@@ -9233,9 +9233,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule cinco conjeturas sobre o tema «a saúde»»: que ideias tem.",
-      "Com olhar crítico, em «Formule cinco conjeturas sobre o tema «a saúde»»: que ideia é mais prática.",
-      "Com olhar crítico, em «Formule cinco conjeturas sobre o tema «a saúde»»: quem beneficia."
+      "Em profundidade, sobre «a saúde»: Que ideias tem?",
+      "Em profundidade, sobre «a saúde»: Que ideia é mais prática?",
+      "Em profundidade, sobre «a saúde»: Quem beneficia?"
     ]
   },
   {
@@ -9473,9 +9473,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Compare duas tradições intelectuais sobre o tema «o clima»»: que dois lados vai comparar.",
-      "Com olhar crítico, em «Compare duas tradições intelectuais sobre o tema «o clima»»: que lado é mais forte.",
-      "Com olhar crítico, em «Compare duas tradições intelectuais sobre o tema «o clima»»: com que critério julga."
+      "Em profundidade, sobre «o clima»: Que dois lados vai comparar?",
+      "Em profundidade, sobre «o clima»: Que lado é mais forte?",
+      "Em profundidade, sobre «o clima»: Com que critério julga?"
     ]
   },
   {
@@ -9809,9 +9809,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule cinco conjeturas sobre o tema «o sono»»: que ideias tem.",
-      "Com olhar crítico, em «Formule cinco conjeturas sobre o tema «o sono»»: que ideia é mais prática.",
-      "Com olhar crítico, em «Formule cinco conjeturas sobre o tema «o sono»»: quem beneficia."
+      "Em profundidade, sobre «o sono»: Que ideias tem?",
+      "Em profundidade, sobre «o sono»: Que ideia é mais prática?",
+      "Em profundidade, sobre «o sono»: Quem beneficia?"
     ]
   },
   {

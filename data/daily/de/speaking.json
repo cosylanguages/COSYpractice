@@ -208,9 +208,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Beschreiben Sie Ihr Viertel in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Beschreiben Sie Ihr Viertel in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Beschreiben Sie Ihr Viertel in der Prüfung“: warum dieses Detail wichtig ist."
+      "Zur Aufgabe „Einen Ort beschreiben“: Was werden Sie beschreiben?",
+      "Zur Aufgabe „Einen Ort beschreiben“: Welches Detail sticht hervor?",
+      "Zur Aufgabe „Einen Ort beschreiben“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -226,9 +226,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Was haben Sie letztes Wochenende gemacht in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Was haben Sie letztes Wochenende gemacht in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Was haben Sie letztes Wochenende gemacht in der Prüfung“: was der Gegner sagen würde."
+      "Zur Aufgabe „Vergangenes erzählen“: Was ist Ihre Meinung?",
+      "Zur Aufgabe „Vergangenes erzählen“: Welches Argument ist am stärksten?",
+      "Zur Aufgabe „Vergangenes erzählen“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -244,9 +244,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Beschreiben Sie einen unvergesslichen Tag aus Ihrem letzten Urlaub in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Beschreiben Sie einen unvergesslichen Tag aus Ihrem letzten Urlaub in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Beschreiben Sie einen unvergesslichen Tag aus Ihrem letzten Urlaub in der Prüfung“: warum dieses Detail wichtig ist."
+      "Zur Aufgabe „Ein Bild beschreiben“: Was werden Sie beschreiben?",
+      "Zur Aufgabe „Ein Bild beschreiben“: Welches Detail sticht hervor?",
+      "Zur Aufgabe „Ein Bild beschreiben“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -262,9 +262,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Sie möchten ein zu kleines Hemd zurückgeben in der Prüfung“: was das Problem ist.",
-      "Bei „Sie möchten ein zu kleines Hemd zurückgeben in der Prüfung“: was Sie vorschlagen.",
-      "Bei „Sie möchten ein zu kleines Hemd zurückgeben in der Prüfung“: was der erste Schritt ist."
+      "Zur Aufgabe „Sprachhandlungen: reklamieren“: Was ist das Problem?",
+      "Zur Aufgabe „Sprachhandlungen: reklamieren“: Was schlagen Sie vor?",
+      "Zur Aufgabe „Sprachhandlungen: reklamieren“: Was ist der erste Schritt?"
     ]
   },
   {
@@ -280,9 +280,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Kochen Sie lieber zu Hause oder gehen Sie lieber essen in der Prüfung“: was das Hauptthema ist.",
-      "Bei „Kochen Sie lieber zu Hause oder gehen Sie lieber essen in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bei „Kochen Sie lieber zu Hause oder gehen Sie lieber essen in der Prüfung“: welches Beispiel das zeigt."
+      "Zur Aufgabe „Vorlieben ausdrücken“: Was ist das Hauptthema?",
+      "Zur Aufgabe „Vorlieben ausdrücken“: Welche weiteren Punkte sehen Sie?",
+      "Zur Aufgabe „Vorlieben ausdrücken“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -298,9 +298,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Was planen Sie für den nächsten Sommer in der Prüfung“: was Sie zuerst tun.",
-      "Bei „Was planen Sie für den nächsten Sommer in der Prüfung“: was Sie brauchen.",
-      "Bei „Was planen Sie für den nächsten Sommer in der Prüfung“: wie Sie den Plan prüfen."
+      "Zur Aufgabe „Über Pläne sprechen“: Was tun Sie zuerst?",
+      "Zur Aufgabe „Über Pläne sprechen“: Was brauchen Sie?",
+      "Zur Aufgabe „Über Pläne sprechen“: Wie prüfen Sie den Plan?"
     ]
   },
   {
@@ -316,9 +316,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Wie kommen Sie zur Arbeit oder zu Ihrem Studium in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Wie kommen Sie zur Arbeit oder zu Ihrem Studium in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Wie kommen Sie zur Arbeit oder zu Ihrem Studium in der Prüfung“: warum dieses Detail wichtig ist."
+      "Zur Aufgabe „Alltagsroutinen“: Was werden Sie beschreiben?",
+      "Zur Aufgabe „Alltagsroutinen“: Welches Detail sticht hervor?",
+      "Zur Aufgabe „Alltagsroutinen“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -334,9 +334,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Erzählen Sie vom letzten Abend mit Freunden in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Erzählen Sie vom letzten Abend mit Freunden in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Erzählen Sie vom letzten Abend mit Freunden in der Prüfung“: warum dieses Detail wichtig ist."
+      "Zur Aufgabe „Erzählen und bewerten“: Was werden Sie beschreiben?",
+      "Zur Aufgabe „Erzählen und bewerten“: Welches Detail sticht hervor?",
+      "Zur Aufgabe „Erzählen und bewerten“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -388,9 +388,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Sind Sie einverstanden in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Sind Sie einverstanden in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Sind Sie einverstanden in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „Sind Sie einverstanden“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „Sind Sie einverstanden“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „Sind Sie einverstanden“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -406,9 +406,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Ihre Stadt will den Autoverkehr reduzieren in der Prüfung“: was die Ursache ist.",
-      "Im Blick auf „Ihre Stadt will den Autoverkehr reduzieren in der Prüfung“: was die Folge ist.",
-      "Im Blick auf „Ihre Stadt will den Autoverkehr reduzieren in der Prüfung“: welches Beispiel hilft."
+      "Zur Aufgabe „Problem und Lösung“: Was ist die Ursache?",
+      "Zur Aufgabe „Problem und Lösung“: Was ist die Folge?",
+      "Zur Aufgabe „Problem und Lösung“: Welches Beispiel hilft?"
     ]
   },
   {
@@ -460,9 +460,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Wie hat Homeoffice die Erwartungen an einen Arbeitsplatz verändert in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Wie hat Homeoffice die Erwartungen an einen Arbeitsplatz verändert in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Wie hat Homeoffice die Erwartungen an einen Arbeitsplatz verändert in der Prüfung“: was der Gegner sagen würde."
+      "Zur Aufgabe „Einen Trend analysieren“: Was ist Ihre Meinung?",
+      "Zur Aufgabe „Einen Trend analysieren“: Welches Argument ist am stärksten?",
+      "Zur Aufgabe „Einen Trend analysieren“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -532,9 +532,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Sie eröffnen eine Debatte über die Rückgabe umstrittener Kunstwerke in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Sie eröffnen eine Debatte über die Rückgabe umstrittener Kunstwerke in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Sie eröffnen eine Debatte über die Rückgabe umstrittener Kunstwerke in der Prüfung“: was der Gegner sagen würde."
+      "Zur Aufgabe „Überzeugungsrede“: Was ist Ihre Meinung?",
+      "Zur Aufgabe „Überzeugungsrede“: Welches Argument ist am stärksten?",
+      "Zur Aufgabe „Überzeugungsrede“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -568,9 +568,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Eine Universität will Vorlesungen durch Videos ersetzen in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Eine Universität will Vorlesungen durch Videos ersetzen in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Eine Universität will Vorlesungen durch Videos ersetzen in der Prüfung“: was der Gegner sagen würde."
+      "Zur Aufgabe „Akademische Argumentation“: Was ist Ihre Meinung?",
+      "Zur Aufgabe „Akademische Argumentation“: Welches Argument ist am stärksten?",
+      "Zur Aufgabe „Akademische Argumentation“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -586,9 +586,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Soll ein Staat seine Nationalsprache gesetzlich schützen in der Prüfung“: was Ihre Meinung ist.",
-      "Kritisch zu „Soll ein Staat seine Nationalsprache gesetzlich schützen in der Prüfung“: welches Argument am stärksten ist.",
-      "Kritisch zu „Soll ein Staat seine Nationalsprache gesetzlich schützen in der Prüfung“: was der Gegner sagen würde."
+      "Zur Aufgabe „Politikanalyse“: Was ist Ihre Meinung?",
+      "Zur Aufgabe „Politikanalyse“: Welches Argument ist am stärksten?",
+      "Zur Aufgabe „Politikanalyse“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -604,9 +604,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Tourismus hält Altstädte am Leben, entvölkert sie aber in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Tourismus hält Altstädte am Leben, entvölkert sie aber in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Tourismus hält Altstädte am Leben, entvölkert sie aber in der Prüfung“: was der Gegner sagen würde."
+      "Zur Aufgabe „Abwägende Argumentation“: Was ist Ihre Meinung?",
+      "Zur Aufgabe „Abwägende Argumentation“: Welches Argument ist am stärksten?",
+      "Zur Aufgabe „Abwägende Argumentation“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -622,9 +622,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Generative KI erzeugt Texte ohne Grenzen in der Prüfung“: was Ihre Meinung ist.",
-      "Kritisch zu „Generative KI erzeugt Texte ohne Grenzen in der Prüfung“: welches Argument am stärksten ist.",
-      "Kritisch zu „Generative KI erzeugt Texte ohne Grenzen in der Prüfung“: was der Gegner sagen würde."
+      "Zur Aufgabe „Spekulative Diskussion“: Was ist Ihre Meinung?",
+      "Zur Aufgabe „Spekulative Diskussion“: Welches Argument ist am stärksten?",
+      "Zur Aufgabe „Spekulative Diskussion“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -878,9 +878,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Stellen Sie sich vor in der Prüfung“: was die Kernaussage ist.",
-      "Bei „Stellen Sie sich vor in der Prüfung“: welches Beispiel Sie geben.",
-      "Bei „Stellen Sie sich vor in der Prüfung“: warum es wichtig ist."
+      "Zur Aufgabe „Sich vorstellen“: Was ist die Kernaussage?",
+      "Zur Aufgabe „Sich vorstellen“: Welches Beispiel geben Sie?",
+      "Zur Aufgabe „Sich vorstellen“: Warum ist es wichtig?"
     ]
   },
   {
@@ -896,9 +896,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Im Blick auf „Sie sind neu im Kurs in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Sie sind neu im Kurs in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Sie sind neu im Kurs in der Prüfung“: warum dieses Detail wichtig ist."
+      "Zur Aufgabe „Kontaktaufnahme“: Was werden Sie beschreiben?",
+      "Zur Aufgabe „Kontaktaufnahme“: Welches Detail sticht hervor?",
+      "Zur Aufgabe „Kontaktaufnahme“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -914,9 +914,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Bei „Sie brauchen im Kurs einen Stift und ein Blatt Papier in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Sie brauchen im Kurs einen Stift und ein Blatt Papier in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Sie brauchen im Kurs einen Stift und ein Blatt Papier in der Prüfung“: was der Gegner sagen würde."
+      "Zur Aufgabe „Bitten formulieren“: Was ist Ihre Meinung?",
+      "Zur Aufgabe „Bitten formulieren“: Welches Argument ist am stärksten?",
+      "Zur Aufgabe „Bitten formulieren“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -932,9 +932,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Im Blick auf „Sie treffen einen Kollegen im Zug in der Prüfung“: welche Frage Sie stellen.",
-      "Im Blick auf „Sie treffen einen Kollegen im Zug in der Prüfung“: was Sie antworten.",
-      "Im Blick auf „Sie treffen einen Kollegen im Zug in der Prüfung“: was Sie überrascht hat."
+      "Zur Aufgabe „Kontaktaufnahme“: Welche Frage stellen Sie?",
+      "Zur Aufgabe „Kontaktaufnahme“: Was antworten Sie?",
+      "Zur Aufgabe „Kontaktaufnahme“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -1049,9 +1049,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Halten Sie einen kurzen Vortrag zum Thema «Sollen Städte den Autoverkehr in Zentren verbieten in der Prüfung“: was das Hauptthema ist.",
-      "Kritisch zu „Halten Sie einen kurzen Vortrag zum Thema «Sollen Städte den Autoverkehr in Zentren verbieten in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Kritisch zu „Halten Sie einen kurzen Vortrag zum Thema «Sollen Städte den Autoverkehr in Zentren verbieten in der Prüfung“: welches Beispiel das zeigt."
+      "Zur Aufgabe „Vortrag halten“: Was ist das Hauptthema?",
+      "Zur Aufgabe „Vortrag halten“: Welche weiteren Punkte sehen Sie?",
+      "Zur Aufgabe „Vortrag halten“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -1066,9 +1066,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Genauer zu „Diskutieren Sie in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Diskutieren Sie in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Diskutieren Sie in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „Diskutieren Sie“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „Diskutieren Sie“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „Diskutieren Sie“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -1199,9 +1199,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Erzähl mir von dem letzten Film, den du gesehen hast in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Erzähl mir von dem letzten Film, den du gesehen hast in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Erzähl mir von dem letzten Film, den du gesehen hast in der Prüfung“: warum dieses Detail wichtig ist."
+      "Zur Aufgabe „Über eine Erfahrung berichten“: Was werden Sie beschreiben?",
+      "Zur Aufgabe „Über eine Erfahrung berichten“: Welches Detail sticht hervor?",
+      "Zur Aufgabe „Über eine Erfahrung berichten“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -1216,9 +1216,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Du planst einen Ausflug mit einem Freund in der Prüfung“: was Sie zuerst tun.",
-      "Bei „Du planst einen Ausflug mit einem Freund in der Prüfung“: was Sie brauchen.",
-      "Bei „Du planst einen Ausflug mit einem Freund in der Prüfung“: wie Sie den Plan prüfen."
+      "Zur Aufgabe „Gemeinsam planen“: Was tun Sie zuerst?",
+      "Zur Aufgabe „Gemeinsam planen“: Was brauchen Sie?",
+      "Zur Aufgabe „Gemeinsam planen“: Wie prüfen Sie den Plan?"
     ]
   },
   {
@@ -1233,9 +1233,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Bei „Beschreib einen Ort in deiner Stadt, den Touristen sehen sollten in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Beschreib einen Ort in deiner Stadt, den Touristen sehen sollten in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Beschreib einen Ort in deiner Stadt, den Touristen sehen sollten in der Prüfung“: warum dieses Detail wichtig ist."
+      "In dieser Aufgabe „Einen Ort beschreiben“: Was werden Sie beschreiben?",
+      "In dieser Aufgabe „Einen Ort beschreiben“: Welches Detail sticht hervor?",
+      "In dieser Aufgabe „Einen Ort beschreiben“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -1267,9 +1267,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreib einen Ort, den du gut kennst, etwa eine Minute lang in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreib einen Ort, den du gut kennst, etwa eine Minute lang in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreib einen Ort, den du gut kennst, etwa eine Minute lang in der Prüfung“: warum dieses Detail wichtig ist."
+      "Zur Aufgabe „Bild beschreiben und deuten“: Was werden Sie beschreiben?",
+      "Zur Aufgabe „Bild beschreiben und deuten“: Welches Detail sticht hervor?",
+      "Zur Aufgabe „Bild beschreiben und deuten“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -1352,9 +1352,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Wie können Städte den öffentlichen Verkehr so attraktiv machen, dass Menschen ihr Auto zu Hause in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Wie können Städte den öffentlichen Verkehr so attraktiv machen, dass Menschen ihr Auto zu Hause in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Wie können Städte den öffentlichen Verkehr so attraktiv machen, dass Menschen ihr Auto zu Hause in der Prüfung“: was der Gegner sagen würde."
+      "Zur Aufgabe „Argumentieren“: Was ist Ihre Meinung?",
+      "Zur Aufgabe „Argumentieren“: Welches Argument ist am stärksten?",
+      "Zur Aufgabe „Argumentieren“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -2784,9 +2784,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Gesundheit in der Prüfung“: was die Kernaussage ist.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Gesundheit in der Prüfung“: welches Beispiel Sie geben.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Gesundheit in der Prüfung“: warum es wichtig ist."
+      "In der Prüfung: Kurz zum Thema „die Gesundheit“: Was ist die Kernaussage?",
+      "In der Prüfung: Kurz zum Thema „die Gesundheit“: Welches Beispiel geben Sie?",
+      "In der Prüfung: Kurz zum Thema „die Gesundheit“: Warum ist es wichtig?"
     ]
   },
   {
@@ -2818,9 +2818,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Was denken Sie zum Thema der Sport in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Was denken Sie zum Thema der Sport in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Was denken Sie zum Thema der Sport in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kurz zum Thema „der Sport“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kurz zum Thema „der Sport“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kurz zum Thema „der Sport“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -2852,9 +2852,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Planen Sie etwas zum Thema die Freunde in der Prüfung“: was Sie zuerst tun.",
-      "Bei „Planen Sie etwas zum Thema die Freunde in der Prüfung“: was Sie brauchen.",
-      "Bei „Planen Sie etwas zum Thema die Freunde in der Prüfung“: wie Sie den Plan prüfen."
+      "In der Prüfung: Kurz zum Thema „die Freunde“: Was tun Sie zuerst?",
+      "In der Prüfung: Kurz zum Thema „die Freunde“: Was brauchen Sie?",
+      "In der Prüfung: Kurz zum Thema „die Freunde“: Wie prüfen Sie den Plan?"
     ]
   },
   {
@@ -2869,9 +2869,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Arbeit in der Prüfung“: was die Kernaussage ist.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Arbeit in der Prüfung“: welches Beispiel Sie geben.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Arbeit in der Prüfung“: warum es wichtig ist."
+      "In der Prüfung: Kurz zum Thema „die Arbeit“: Was ist die Kernaussage?",
+      "In der Prüfung: Kurz zum Thema „die Arbeit“: Welches Beispiel geben Sie?",
+      "In der Prüfung: Kurz zum Thema „die Arbeit“: Warum ist es wichtig?"
     ]
   },
   {
@@ -2886,9 +2886,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Beschreiben Sie zum Thema die Schule Ihre Erfahrung in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Beschreiben Sie zum Thema die Schule Ihre Erfahrung in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Beschreiben Sie zum Thema die Schule Ihre Erfahrung in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Kurz zum Thema „die Schule“: Was werden Sie beschreiben?",
+      "In der Prüfung: Kurz zum Thema „die Schule“: Welches Detail sticht hervor?",
+      "In der Prüfung: Kurz zum Thema „die Schule“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -2903,9 +2903,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Was denken Sie zum Thema die Ausbildung in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Was denken Sie zum Thema die Ausbildung in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Was denken Sie zum Thema die Ausbildung in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kurz zum Thema „die Ausbildung“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kurz zum Thema „die Ausbildung“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kurz zum Thema „die Ausbildung“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -2937,9 +2937,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Planen Sie etwas zum Thema das Geld in der Prüfung“: was Sie zuerst tun.",
-      "Bei „Planen Sie etwas zum Thema das Geld in der Prüfung“: was Sie brauchen.",
-      "Bei „Planen Sie etwas zum Thema das Geld in der Prüfung“: wie Sie den Plan prüfen."
+      "In der Prüfung: Kurz zum Thema „das Geld“: Was tun Sie zuerst?",
+      "In der Prüfung: Kurz zum Thema „das Geld“: Was brauchen Sie?",
+      "In der Prüfung: Kurz zum Thema „das Geld“: Wie prüfen Sie den Plan?"
     ]
   },
   {
@@ -2954,9 +2954,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Wohnung in der Prüfung“: was die Kernaussage ist.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Wohnung in der Prüfung“: welches Beispiel Sie geben.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Wohnung in der Prüfung“: warum es wichtig ist."
+      "In der Prüfung: Kurz zum Thema „die Wohnung“: Was ist die Kernaussage?",
+      "In der Prüfung: Kurz zum Thema „die Wohnung“: Welches Beispiel geben Sie?",
+      "In der Prüfung: Kurz zum Thema „die Wohnung“: Warum ist es wichtig?"
     ]
   },
   {
@@ -2971,9 +2971,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Beschreiben Sie zum Thema die Stadt Ihre Erfahrung in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Beschreiben Sie zum Thema die Stadt Ihre Erfahrung in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Beschreiben Sie zum Thema die Stadt Ihre Erfahrung in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Kurz zum Thema „die Stadt“: Was werden Sie beschreiben?",
+      "In der Prüfung: Kurz zum Thema „die Stadt“: Welches Detail sticht hervor?",
+      "In der Prüfung: Kurz zum Thema „die Stadt“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -2988,9 +2988,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Was denken Sie zum Thema das Dorf in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Was denken Sie zum Thema das Dorf in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Was denken Sie zum Thema das Dorf in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kurz zum Thema „das Dorf“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kurz zum Thema „das Dorf“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kurz zum Thema „das Dorf“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -3022,9 +3022,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Planen Sie etwas zum Thema das Wetter in der Prüfung“: was Sie zuerst tun.",
-      "Bei „Planen Sie etwas zum Thema das Wetter in der Prüfung“: was Sie brauchen.",
-      "Bei „Planen Sie etwas zum Thema das Wetter in der Prüfung“: wie Sie den Plan prüfen."
+      "In der Prüfung: Kurz zum Thema „das Wetter“: Was tun Sie zuerst?",
+      "In der Prüfung: Kurz zum Thema „das Wetter“: Was brauchen Sie?",
+      "In der Prüfung: Kurz zum Thema „das Wetter“: Wie prüfen Sie den Plan?"
     ]
   },
   {
@@ -3039,9 +3039,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema das Klima in der Prüfung“: was die Kernaussage ist.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema das Klima in der Prüfung“: welches Beispiel Sie geben.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema das Klima in der Prüfung“: warum es wichtig ist."
+      "In der Prüfung: Kurz zum Thema „das Klima“: Was ist die Kernaussage?",
+      "In der Prüfung: Kurz zum Thema „das Klima“: Welches Beispiel geben Sie?",
+      "In der Prüfung: Kurz zum Thema „das Klima“: Warum ist es wichtig?"
     ]
   },
   {
@@ -3056,9 +3056,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Beschreiben Sie zum Thema die Reise Ihre Erfahrung in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Beschreiben Sie zum Thema die Reise Ihre Erfahrung in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Beschreiben Sie zum Thema die Reise Ihre Erfahrung in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Kurz zum Thema „die Reise“: Was werden Sie beschreiben?",
+      "In der Prüfung: Kurz zum Thema „die Reise“: Welches Detail sticht hervor?",
+      "In der Prüfung: Kurz zum Thema „die Reise“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -3073,9 +3073,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Was denken Sie zum Thema der Urlaub in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Was denken Sie zum Thema der Urlaub in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Was denken Sie zum Thema der Urlaub in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kurz zum Thema „der Urlaub“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kurz zum Thema „der Urlaub“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kurz zum Thema „der Urlaub“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -3107,9 +3107,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Planen Sie etwas zum Thema der Verkehr in der Prüfung“: was Sie zuerst tun.",
-      "Bei „Planen Sie etwas zum Thema der Verkehr in der Prüfung“: was Sie brauchen.",
-      "Bei „Planen Sie etwas zum Thema der Verkehr in der Prüfung“: wie Sie den Plan prüfen."
+      "In der Prüfung: Kurz zum Thema „der Verkehr“: Was tun Sie zuerst?",
+      "In der Prüfung: Kurz zum Thema „der Verkehr“: Was brauchen Sie?",
+      "In der Prüfung: Kurz zum Thema „der Verkehr“: Wie prüfen Sie den Plan?"
     ]
   },
   {
@@ -3124,9 +3124,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Technik in der Prüfung“: was die Kernaussage ist.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Technik in der Prüfung“: welches Beispiel Sie geben.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Technik in der Prüfung“: warum es wichtig ist."
+      "In der Prüfung: Kurz zum Thema „die Technik“: Was ist die Kernaussage?",
+      "In der Prüfung: Kurz zum Thema „die Technik“: Welches Beispiel geben Sie?",
+      "In der Prüfung: Kurz zum Thema „die Technik“: Warum ist es wichtig?"
     ]
   },
   {
@@ -3141,9 +3141,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Beschreiben Sie zum Thema das Internet Ihre Erfahrung in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Beschreiben Sie zum Thema das Internet Ihre Erfahrung in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Beschreiben Sie zum Thema das Internet Ihre Erfahrung in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Kurz zum Thema „das Internet“: Was werden Sie beschreiben?",
+      "In der Prüfung: Kurz zum Thema „das Internet“: Welches Detail sticht hervor?",
+      "In der Prüfung: Kurz zum Thema „das Internet“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -3158,9 +3158,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Was denken Sie zum Thema die sozialen Medien in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Was denken Sie zum Thema die sozialen Medien in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Was denken Sie zum Thema die sozialen Medien in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kurz zum Thema „die sozialen Medien“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kurz zum Thema „die sozialen Medien“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kurz zum Thema „die sozialen Medien“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -3192,9 +3192,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Planen Sie etwas zum Thema die Musik in der Prüfung“: was Sie zuerst tun.",
-      "Bei „Planen Sie etwas zum Thema die Musik in der Prüfung“: was Sie brauchen.",
-      "Bei „Planen Sie etwas zum Thema die Musik in der Prüfung“: wie Sie den Plan prüfen."
+      "In der Prüfung: Kurz zum Thema „die Musik“: Was tun Sie zuerst?",
+      "In der Prüfung: Kurz zum Thema „die Musik“: Was brauchen Sie?",
+      "In der Prüfung: Kurz zum Thema „die Musik“: Wie prüfen Sie den Plan?"
     ]
   },
   {
@@ -3209,9 +3209,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema das Kino in der Prüfung“: was die Kernaussage ist.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema das Kino in der Prüfung“: welches Beispiel Sie geben.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema das Kino in der Prüfung“: warum es wichtig ist."
+      "In der Prüfung: Kurz zum Thema „das Kino“: Was ist die Kernaussage?",
+      "In der Prüfung: Kurz zum Thema „das Kino“: Welches Beispiel geben Sie?",
+      "In der Prüfung: Kurz zum Thema „das Kino“: Warum ist es wichtig?"
     ]
   },
   {
@@ -3243,9 +3243,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Was denken Sie zum Thema das Lesen in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Was denken Sie zum Thema das Lesen in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Was denken Sie zum Thema das Lesen in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kurz zum Thema „das Lesen“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kurz zum Thema „das Lesen“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kurz zum Thema „das Lesen“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -3277,9 +3277,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Planen Sie etwas zum Thema die Feste in der Prüfung“: was Sie zuerst tun.",
-      "Bei „Planen Sie etwas zum Thema die Feste in der Prüfung“: was Sie brauchen.",
-      "Bei „Planen Sie etwas zum Thema die Feste in der Prüfung“: wie Sie den Plan prüfen."
+      "In der Prüfung: Kurz zum Thema „die Feste“: Was tun Sie zuerst?",
+      "In der Prüfung: Kurz zum Thema „die Feste“: Was brauchen Sie?",
+      "In der Prüfung: Kurz zum Thema „die Feste“: Wie prüfen Sie den Plan?"
     ]
   },
   {
@@ -3294,9 +3294,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema das Essen in der Prüfung“: was die Kernaussage ist.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema das Essen in der Prüfung“: welches Beispiel Sie geben.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema das Essen in der Prüfung“: warum es wichtig ist."
+      "In der Prüfung: Kurz zum Thema „das Essen“: Was ist die Kernaussage?",
+      "In der Prüfung: Kurz zum Thema „das Essen“: Welches Beispiel geben Sie?",
+      "In der Prüfung: Kurz zum Thema „das Essen“: Warum ist es wichtig?"
     ]
   },
   {
@@ -3311,9 +3311,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Beschreiben Sie zum Thema das Kochen Ihre Erfahrung in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Beschreiben Sie zum Thema das Kochen Ihre Erfahrung in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Beschreiben Sie zum Thema das Kochen Ihre Erfahrung in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Kurz zum Thema „das Kochen“: Was werden Sie beschreiben?",
+      "In der Prüfung: Kurz zum Thema „das Kochen“: Welches Detail sticht hervor?",
+      "In der Prüfung: Kurz zum Thema „das Kochen“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -3328,9 +3328,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Was denken Sie zum Thema die Kleidung in der Prüfung“: was Ihre Meinung ist.",
-      "Bei „Was denken Sie zum Thema die Kleidung in der Prüfung“: welches Argument am stärksten ist.",
-      "Bei „Was denken Sie zum Thema die Kleidung in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kurz zum Thema „die Kleidung“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kurz zum Thema „die Kleidung“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kurz zum Thema „die Kleidung“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -3362,9 +3362,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Planen Sie etwas zum Thema die Freizeit in der Prüfung“: was Sie zuerst tun.",
-      "Bei „Planen Sie etwas zum Thema die Freizeit in der Prüfung“: was Sie brauchen.",
-      "Bei „Planen Sie etwas zum Thema die Freizeit in der Prüfung“: wie Sie den Plan prüfen."
+      "In der Prüfung: Kurz zum Thema „die Freizeit“: Was tun Sie zuerst?",
+      "In der Prüfung: Kurz zum Thema „die Freizeit“: Was brauchen Sie?",
+      "In der Prüfung: Kurz zum Thema „die Freizeit“: Wie prüfen Sie den Plan?"
     ]
   },
   {
@@ -3379,9 +3379,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Bewegung in der Prüfung“: was die Kernaussage ist.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Bewegung in der Prüfung“: welches Beispiel Sie geben.",
-      "Bei „Stellen Sie sich vor und sprechen Sie zum Thema die Bewegung in der Prüfung“: warum es wichtig ist."
+      "In der Prüfung: Kurz zum Thema „die Bewegung“: Was ist die Kernaussage?",
+      "In der Prüfung: Kurz zum Thema „die Bewegung“: Welches Beispiel geben Sie?",
+      "In der Prüfung: Kurz zum Thema „die Bewegung“: Warum ist es wichtig?"
     ]
   },
   {
@@ -3396,9 +3396,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bei „Beschreiben Sie zum Thema der Schlaf Ihre Erfahrung in der Prüfung“: was Sie beschreiben werden.",
-      "Bei „Beschreiben Sie zum Thema der Schlaf Ihre Erfahrung in der Prüfung“: welches Detail hervorsticht.",
-      "Bei „Beschreiben Sie zum Thema der Schlaf Ihre Erfahrung in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Kurz zum Thema „der Schlaf“: Was werden Sie beschreiben?",
+      "In der Prüfung: Kurz zum Thema „der Schlaf“: Welches Detail sticht hervor?",
+      "In der Prüfung: Kurz zum Thema „der Schlaf“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4102,9 +4102,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Ernährung planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Ernährung planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Ernährung planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „die Ernährung“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „die Ernährung“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „die Ernährung“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4153,9 +4153,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Freunde planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Freunde planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Freunde planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „die Freunde“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „die Freunde“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „die Freunde“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4204,9 +4204,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Ausbildung planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Ausbildung planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Ausbildung planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „die Ausbildung“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „die Ausbildung“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „die Ausbildung“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4255,9 +4255,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Wohnung planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Wohnung planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Wohnung planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „die Wohnung“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „die Wohnung“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „die Wohnung“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4306,9 +4306,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Umwelt planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Umwelt planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Umwelt planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „die Umwelt“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „die Umwelt“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „die Umwelt“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4357,9 +4357,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Reise planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Reise planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Reise planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „die Reise“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „die Reise“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „die Reise“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4408,9 +4408,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema der Verkehr planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema der Verkehr planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema der Verkehr planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „der Verkehr“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „der Verkehr“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „der Verkehr“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4459,9 +4459,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die sozialen Medien planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die sozialen Medien planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die sozialen Medien planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „die sozialen Medien“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „die sozialen Medien“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „die sozialen Medien“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4510,9 +4510,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema das Kino planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema das Kino planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema das Kino planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „das Kino“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „das Kino“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „das Kino“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4561,9 +4561,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Kultur planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Kultur planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Kultur planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „die Kultur“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „die Kultur“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „die Kultur“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4612,9 +4612,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema das Kochen planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema das Kochen planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema das Kochen planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „das Kochen“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „das Kochen“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „das Kochen“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4663,9 +4663,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Freizeit planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Freizeit planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Freizeit planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „die Freizeit“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „die Freizeit“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „die Freizeit“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4714,9 +4714,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema der Stress planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema der Stress planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema der Stress planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „der Stress“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „der Stress“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „der Stress“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4765,9 +4765,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema das Ehrenamt planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema das Ehrenamt planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema das Ehrenamt planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „das Ehrenamt“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „das Ehrenamt“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „das Ehrenamt“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -4816,9 +4816,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Sprache planen würden in der Prüfung“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Sprache planen würden in der Prüfung“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie, wie Sie eine Aktivität zum Thema die Sprache planen würden in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Zum Thema „die Sprache“: Was werden Sie beschreiben?",
+      "In der Prüfung: Zum Thema „die Sprache“: Welches Detail sticht hervor?",
+      "In der Prüfung: Zum Thema „die Sprache“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -5553,9 +5553,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Gesundheit in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Gesundheit in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Gesundheit in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „die Gesundheit“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „die Gesundheit“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „die Gesundheit“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -5570,9 +5570,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema die Ernährung in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Ernährung in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Ernährung in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „die Ernährung“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „die Ernährung“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „die Ernährung“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -5587,9 +5587,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema der Sport in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema der Sport in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema der Sport in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „der Sport“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „der Sport“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „der Sport“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -5604,9 +5604,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Familie in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Familie in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Familie in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „die Familie“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „die Familie“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „die Familie“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -5621,9 +5621,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema die Freunde in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Freunde in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Freunde in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „die Freunde“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „die Freunde“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „die Freunde“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -5638,9 +5638,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Arbeit in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Arbeit in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Arbeit in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „die Arbeit“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „die Arbeit“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „die Arbeit“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -5655,9 +5655,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Schule in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Schule in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Schule in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „die Schule“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „die Schule“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „die Schule“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -5672,9 +5672,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema die Ausbildung in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Ausbildung in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Ausbildung in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „die Ausbildung“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „die Ausbildung“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „die Ausbildung“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -5689,9 +5689,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema das Studium in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema das Studium in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema das Studium in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „das Studium“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „das Studium“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „das Studium“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -5706,9 +5706,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Geld in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Geld in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Geld in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „das Geld“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „das Geld“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „das Geld“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -5723,9 +5723,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema die Wohnung in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Wohnung in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Wohnung in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „die Wohnung“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „die Wohnung“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „die Wohnung“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -5740,9 +5740,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Stadt in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Stadt in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Stadt in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „die Stadt“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „die Stadt“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „die Stadt“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -5757,9 +5757,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Dorf in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Dorf in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Dorf in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „das Dorf“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „das Dorf“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „das Dorf“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -5774,9 +5774,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema die Umwelt in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Umwelt in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Umwelt in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „die Umwelt“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „die Umwelt“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „die Umwelt“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -5791,9 +5791,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema das Wetter in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema das Wetter in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema das Wetter in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „das Wetter“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „das Wetter“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „das Wetter“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -5808,9 +5808,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Klima in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Klima in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Klima in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „das Klima“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „das Klima“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „das Klima“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -5825,9 +5825,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema die Reise in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Reise in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Reise in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „die Reise“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „die Reise“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „die Reise“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -5842,9 +5842,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema der Urlaub in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema der Urlaub in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema der Urlaub in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „der Urlaub“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „der Urlaub“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „der Urlaub“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -5859,9 +5859,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Hotel in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Hotel in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Hotel in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „das Hotel“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „das Hotel“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „das Hotel“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -5876,9 +5876,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema der Verkehr in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema der Verkehr in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema der Verkehr in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „der Verkehr“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „der Verkehr“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „der Verkehr“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -5893,9 +5893,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Technik in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Technik in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Technik in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „die Technik“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „die Technik“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „die Technik“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -5910,9 +5910,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Internet in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Internet in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Internet in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „das Internet“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „das Internet“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „das Internet“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -5927,9 +5927,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema die sozialen Medien in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die sozialen Medien in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die sozialen Medien in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „die sozialen Medien“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „die sozialen Medien“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „die sozialen Medien“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -5944,9 +5944,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema das Handy in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema das Handy in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema das Handy in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „das Handy“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „das Handy“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „das Handy“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -5961,9 +5961,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Musik in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Musik in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Musik in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „die Musik“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „die Musik“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „die Musik“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -5978,9 +5978,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema das Kino in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema das Kino in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema das Kino in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „das Kino“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „das Kino“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „das Kino“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -5995,9 +5995,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema das Fernsehen in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema das Fernsehen in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema das Fernsehen in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „das Fernsehen“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „das Fernsehen“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „das Fernsehen“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -6012,9 +6012,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Lesen in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Lesen in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Lesen in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „das Lesen“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „das Lesen“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „das Lesen“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -6029,9 +6029,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema die Kultur in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Kultur in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Kultur in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „die Kultur“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „die Kultur“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „die Kultur“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -6046,9 +6046,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Feste in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Feste in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Feste in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „die Feste“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „die Feste“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „die Feste“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -6063,9 +6063,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Essen in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Essen in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Essen in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „das Essen“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „das Essen“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „das Essen“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -6080,9 +6080,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema das Kochen in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema das Kochen in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema das Kochen in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „das Kochen“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „das Kochen“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „das Kochen“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -6097,9 +6097,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Kleidung in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Kleidung in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Kleidung in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „die Kleidung“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „die Kleidung“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „die Kleidung“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -6114,9 +6114,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Einkaufen in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Einkaufen in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema das Einkaufen in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „das Einkaufen“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „das Einkaufen“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „das Einkaufen“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -6131,9 +6131,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema die Freizeit in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Freizeit in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema die Freizeit in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „die Freizeit“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „die Freizeit“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „die Freizeit“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -6148,9 +6148,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Bewegung in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Bewegung in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Bewegung in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „die Bewegung“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „die Bewegung“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „die Bewegung“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -6165,9 +6165,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema der Schlaf in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema der Schlaf in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema der Schlaf in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „der Schlaf“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „der Schlaf“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „der Schlaf“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -6182,9 +6182,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema der Stress in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema der Stress in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema der Stress in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „der Stress“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „der Stress“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „der Stress“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -6199,9 +6199,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Freundschaft in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Freundschaft in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Freundschaft in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „die Freundschaft“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „die Freundschaft“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „die Freundschaft“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -6216,9 +6216,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Nachbarschaft in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Nachbarschaft in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Nachbarschaft in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „die Nachbarschaft“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „die Nachbarschaft“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „die Nachbarschaft“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -6233,9 +6233,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Was spricht für und gegen das Thema das Ehrenamt in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema das Ehrenamt in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Was spricht für und gegen das Thema das Ehrenamt in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Bezogen auf das Thema „das Ehrenamt“: Was ist Ihre Meinung?",
+      "In der Prüfung: Bezogen auf das Thema „das Ehrenamt“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Bezogen auf das Thema „das Ehrenamt“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -6250,9 +6250,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Politik in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Politik in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie ein Szenario zum Thema die Politik in der Prüfung“: warum dieses Detail wichtig ist."
+      "In der Prüfung: Bezogen auf das Thema „die Politik“: Was werden Sie beschreiben?",
+      "In der Prüfung: Bezogen auf das Thema „die Politik“: Welches Detail sticht hervor?",
+      "In der Prüfung: Bezogen auf das Thema „die Politik“: Warum ist dieses Detail wichtig?"
     ]
   },
   {
@@ -6267,9 +6267,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Bildung in der Prüfung“: was das Hauptthema ist.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Bildung in der Prüfung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Halten Sie einen kurzen Vortrag zum Thema die Bildung in der Prüfung“: welches Beispiel das zeigt."
+      "In der Prüfung: Bezogen auf das Thema „die Bildung“: Was ist das Hauptthema?",
+      "In der Prüfung: Bezogen auf das Thema „die Bildung“: Welche weiteren Punkte sehen Sie?",
+      "In der Prüfung: Bezogen auf das Thema „die Bildung“: Welches Beispiel zeigt das?"
     ]
   },
   {
@@ -7037,9 +7037,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Ernährung in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Ernährung in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Ernährung in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Ernährung“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Ernährung“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Ernährung“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7054,9 +7054,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema der Sport in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema der Sport in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema der Sport in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „der Sport“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „der Sport“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „der Sport“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7088,9 +7088,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Freunde in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Freunde in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Freunde in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Freunde“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Freunde“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Freunde“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7105,9 +7105,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Arbeit in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Arbeit in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Arbeit in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Arbeit“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Arbeit“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Arbeit“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7139,9 +7139,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Ausbildung in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Ausbildung in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Ausbildung in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Ausbildung“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Ausbildung“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Ausbildung“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7156,9 +7156,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema das Studium in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema das Studium in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema das Studium in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „das Studium“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „das Studium“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „das Studium“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7190,9 +7190,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Wohnung in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Wohnung in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Wohnung in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Wohnung“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Wohnung“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Wohnung“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7207,9 +7207,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Stadt in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Stadt in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Stadt in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Stadt“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Stadt“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Stadt“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7241,9 +7241,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Umwelt in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Umwelt in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Umwelt in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Umwelt“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Umwelt“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Umwelt“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7258,9 +7258,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema das Wetter in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema das Wetter in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema das Wetter in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „das Wetter“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „das Wetter“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „das Wetter“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7292,9 +7292,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Reise in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Reise in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Reise in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Reise“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Reise“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Reise“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7309,9 +7309,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema der Urlaub in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema der Urlaub in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema der Urlaub in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „der Urlaub“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „der Urlaub“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „der Urlaub“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7343,9 +7343,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema der Verkehr in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema der Verkehr in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema der Verkehr in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „der Verkehr“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „der Verkehr“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „der Verkehr“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7360,9 +7360,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Technik in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Technik in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Technik in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Technik“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Technik“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Technik“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7394,9 +7394,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die sozialen Medien in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die sozialen Medien in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die sozialen Medien in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die sozialen Medien“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die sozialen Medien“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die sozialen Medien“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7411,9 +7411,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema das Handy in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema das Handy in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema das Handy in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „das Handy“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „das Handy“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „das Handy“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7445,9 +7445,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema das Kino in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema das Kino in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema das Kino in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „das Kino“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „das Kino“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „das Kino“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7462,9 +7462,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema das Fernsehen in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema das Fernsehen in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema das Fernsehen in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „das Fernsehen“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „das Fernsehen“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „das Fernsehen“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7496,9 +7496,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Kultur in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Kultur in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Kultur in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Kultur“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Kultur“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Kultur“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7513,9 +7513,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Feste in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Feste in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Feste in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Feste“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Feste“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Feste“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7547,9 +7547,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema das Kochen in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema das Kochen in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema das Kochen in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „das Kochen“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „das Kochen“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „das Kochen“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7564,9 +7564,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Kleidung in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Kleidung in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Kleidung in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Kleidung“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Kleidung“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Kleidung“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7598,9 +7598,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Freizeit in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Freizeit in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema die Freizeit in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Freizeit“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Freizeit“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Freizeit“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7615,9 +7615,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Bewegung in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Bewegung in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Bewegung in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Bewegung“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Bewegung“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Bewegung“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7649,9 +7649,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema der Stress in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema der Stress in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema der Stress in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „der Stress“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „der Stress“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „der Stress“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7666,9 +7666,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Freundschaft in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Freundschaft in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Freundschaft in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Freundschaft“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Freundschaft“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Freundschaft“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7700,9 +7700,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema das Ehrenamt in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema das Ehrenamt in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Welche widerstreitenden Werte zeigt das Thema das Ehrenamt in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „das Ehrenamt“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „das Ehrenamt“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „das Ehrenamt“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -7717,9 +7717,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Politik in der Prüfung“: was Ihre Meinung ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Politik in der Prüfung“: welches Argument am stärksten ist.",
-      "Genauer zu „Entwerfen Sie ein Szenario zum Thema die Politik in der Prüfung“: was der Gegner sagen würde."
+      "In der Prüfung: Kritisch zum Thema „die Politik“: Was ist Ihre Meinung?",
+      "In der Prüfung: Kritisch zum Thema „die Politik“: Welches Argument ist am stärksten?",
+      "In der Prüfung: Kritisch zum Thema „die Politik“: Was würde der Gegner sagen?"
     ]
   },
   {
@@ -8487,9 +8487,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Gesundheit in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Gesundheit in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Gesundheit in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „die Gesundheit“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „die Gesundheit“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „die Gesundheit“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -8538,9 +8538,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Familie in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Familie in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Familie in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „die Familie“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „die Familie“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „die Familie“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -8589,9 +8589,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Schule in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Schule in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Schule in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „die Schule“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „die Schule“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „die Schule“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -8640,9 +8640,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Geld in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Geld in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Geld in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „das Geld“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Geld“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Geld“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -8691,9 +8691,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Dorf in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Dorf in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Dorf in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „das Dorf“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Dorf“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Dorf“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -8742,9 +8742,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Klima in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Klima in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Klima in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „das Klima“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Klima“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Klima“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -8793,9 +8793,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Hotel in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Hotel in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Hotel in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „das Hotel“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Hotel“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Hotel“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -8844,9 +8844,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Internet in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Internet in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Internet in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „das Internet“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Internet“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Internet“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -8895,9 +8895,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Musik in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Musik in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Musik in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „die Musik“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „die Musik“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „die Musik“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -8946,9 +8946,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Lesen in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Lesen in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Lesen in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „das Lesen“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Lesen“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Lesen“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -8997,9 +8997,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Essen in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Essen in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Essen in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „das Essen“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Essen“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Essen“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -9048,9 +9048,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Einkaufen in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Einkaufen in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas das Einkaufen in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „das Einkaufen“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Einkaufen“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „das Einkaufen“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -9099,9 +9099,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas der Schlaf in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas der Schlaf in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas der Schlaf in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „der Schlaf“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „der Schlaf“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „der Schlaf“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -9150,9 +9150,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Nachbarschaft in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Nachbarschaft in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Nachbarschaft in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „die Nachbarschaft“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „die Nachbarschaft“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „die Nachbarschaft“: Was hat Sie überrascht?"
     ]
   },
   {
@@ -9201,9 +9201,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Bildung in der Prüfung“: welche Frage Sie stellen.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Bildung in der Prüfung“: was Sie antworten.",
-      "Kritisch zu „Hinterfragen Sie die Grundlagen des Themas die Bildung in der Prüfung“: was Sie überrascht hat."
+      "In der Prüfung: Sehr kritisch zum Thema „die Bildung“: Welche Frage stellen Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „die Bildung“: Was antworten Sie?",
+      "In der Prüfung: Sehr kritisch zum Thema „die Bildung“: Was hat Sie überrascht?"
     ]
   },
   {

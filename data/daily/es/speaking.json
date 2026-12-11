@@ -352,9 +352,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describe una habilidad que aprendiste y que cambió tu día a día en el examen»: qué vas a describir.",
-      "Respecto a «Describe una habilidad que aprendiste y que cambió tu día a día en el examen»: qué detalle destaca.",
-      "Respecto a «Describe una habilidad que aprendiste y que cambió tu día a día en el examen»: por qué ese detalle importa."
+      "Para la tarea «Monólogo»: ¿Qué vas a describir?",
+      "Para la tarea «Monólogo»: ¿Qué detalle destaca?",
+      "Para la tarea «Monólogo»: ¿Por qué ese detalle importa?"
     ]
   },
   {
@@ -388,9 +388,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Estás de acuerdo en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Estás de acuerdo en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Estás de acuerdo en el examen»: qué diría el contrario."
+      "En el examen, Con más detalle, sobre «¿Estás de acuerdo»: ¿Cuál es tu opinión?",
+      "En el examen, Con más detalle, sobre «¿Estás de acuerdo»: ¿Cuál es el argumento más fuerte?",
+      "En el examen, Con más detalle, sobre «¿Estás de acuerdo»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -406,9 +406,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Tu ciudad quiere reducir el tráfico de coches en el examen»: cuál es la causa.",
-      "Respecto a «Tu ciudad quiere reducir el tráfico de coches en el examen»: cuál es la consecuencia.",
-      "Respecto a «Tu ciudad quiere reducir el tráfico de coches en el examen»: qué ejemplo ayuda."
+      "Para la tarea «Problema y solución»: ¿Cuál es la causa?",
+      "Para la tarea «Problema y solución»: ¿Cuál es la consecuencia?",
+      "Para la tarea «Problema y solución»: ¿Qué ejemplo ayuda?"
     ]
   },
   {
@@ -532,9 +532,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "En profundidad, en «Abres un debate sobre la devolución de obras de arte reclamadas en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Abres un debate sobre la devolución de obras de arte reclamadas en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Abres un debate sobre la devolución de obras de arte reclamadas en el examen»: qué diría el contrario."
+      "Para la tarea «Discurso persuasivo»: ¿Cuál es tu opinión?",
+      "Para la tarea «Discurso persuasivo»: ¿Cuál es el argumento más fuerte?",
+      "Para la tarea «Discurso persuasivo»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -586,9 +586,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Con mirada crítica, en «¿Debe un Estado proteger su lengua nacional por ley en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «¿Debe un Estado proteger su lengua nacional por ley en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «¿Debe un Estado proteger su lengua nacional por ley en el examen»: qué diría el contrario."
+      "Para la tarea «Análisis de políticas»: ¿Cuál es tu opinión?",
+      "Para la tarea «Análisis de políticas»: ¿Cuál es el argumento más fuerte?",
+      "Para la tarea «Análisis de políticas»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -604,9 +604,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "En profundidad, en «El turismo mantiene vivos los cascos históricos pero los vacía de vecinos en el examen»: cuál es tu opinión.",
-      "En profundidad, en «El turismo mantiene vivos los cascos históricos pero los vacía de vecinos en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «El turismo mantiene vivos los cascos históricos pero los vacía de vecinos en el examen»: qué diría el contrario."
+      "Para la tarea «Argumentación matizada»: ¿Cuál es tu opinión?",
+      "Para la tarea «Argumentación matizada»: ¿Cuál es el argumento más fuerte?",
+      "Para la tarea «Argumentación matizada»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -622,9 +622,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Con mirada crítica, en «La IA generativa produce textos sin límite en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «La IA generativa produce textos sin límite en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «La IA generativa produce textos sin límite en el examen»: qué diría el contrario."
+      "Para la tarea «Discusión especulativa»: ¿Cuál es tu opinión?",
+      "Para la tarea «Discusión especulativa»: ¿Cuál es el argumento más fuerte?",
+      "Para la tarea «Discusión especulativa»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -878,9 +878,9 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Describe un lugar que te guste en el examen»: qué vas a describir.",
-      "Respecto a «Describe un lugar que te guste en el examen»: qué detalle destaca.",
-      "Respecto a «Describe un lugar que te guste en el examen»: por qué ese detalle importa."
+      "Para la tarea «Describir y valorar una imagen»: ¿Qué vas a describir?",
+      "Para la tarea «Describir y valorar una imagen»: ¿Qué detalle destaca?",
+      "Para la tarea «Describir y valorar una imagen»: ¿Por qué ese detalle importa?"
     ]
   },
   {
@@ -896,9 +896,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "En cuanto a «El ayuntamiento propone tres medidas para el barrio en el examen»: cuál es tu opinión.",
-      "En cuanto a «El ayuntamiento propone tres medidas para el barrio en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «El ayuntamiento propone tres medidas para el barrio en el examen»: qué diría el contrario."
+      "Para la tarea «Valorar y negociar propuestas»: ¿Cuál es tu opinión?",
+      "Para la tarea «Valorar y negociar propuestas»: ¿Cuál es el argumento más fuerte?",
+      "Para la tarea «Valorar y negociar propuestas»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -914,9 +914,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Crees que las redes sociales mejoran o empeoran las relaciones personales en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Crees que las redes sociales mejoran o empeoran las relaciones personales en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Crees que las redes sociales mejoran o empeoran las relaciones personales en el examen»: qué diría el contrario."
+      "Para la tarea «Opinión y argumentación»: ¿Cuál es tu opinión?",
+      "Para la tarea «Opinión y argumentación»: ¿Cuál es el argumento más fuerte?",
+      "Para la tarea «Opinión y argumentación»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -932,9 +932,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "En profundidad, en «La inteligencia artificial debería regularse como la energía nuclear en el examen»: cuál es tu opinión.",
-      "En profundidad, en «La inteligencia artificial debería regularse como la energía nuclear en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «La inteligencia artificial debería regularse como la energía nuclear en el examen»: qué diría el contrario."
+      "Para la tarea «Argumentación compleja»: ¿Cuál es tu opinión?",
+      "Para la tarea «Argumentación compleja»: ¿Cuál es el argumento más fuerte?",
+      "Para la tarea «Argumentación compleja»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -1049,9 +1049,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Con mirada crítica, en «Debata en el examen»: cuál es tu opinión.",
-      "Con mirada crítica, en «Debata en el examen»: cuál es el argumento más fuerte.",
-      "Con mirada crítica, en «Debata en el examen»: qué diría el contrario."
+      "En el examen, En profundidad, sobre «Debata»: ¿Cuál es tu opinión?",
+      "En el examen, En profundidad, sobre «Debata»: ¿Cuál es el argumento más fuerte?",
+      "En el examen, En profundidad, sobre «Debata»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -1066,9 +1066,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "En profundidad, en «Exponga su punto de vista en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Exponga su punto de vista en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Exponga su punto de vista en el examen»: qué diría el contrario."
+      "Para la tarea «Monólogo argumentativo»: ¿Cuál es tu opinión?",
+      "Para la tarea «Monólogo argumentativo»: ¿Cuál es el argumento más fuerte?",
+      "Para la tarea «Monólogo argumentativo»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -1301,9 +1301,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describe un lugar que conoces bien durante un minuto en el examen»: qué vas a describir.",
-      "En cuanto a «Describe un lugar que conoces bien durante un minuto en el examen»: qué detalle destaca.",
-      "En cuanto a «Describe un lugar que conoces bien durante un minuto en el examen»: por qué ese detalle importa."
+      "Para la tarea «Describir e interpretar una imagen»: ¿Qué vas a describir?",
+      "Para la tarea «Describir e interpretar una imagen»: ¿Qué detalle destaca?",
+      "Para la tarea «Describir e interpretar una imagen»: ¿Por qué ese detalle importa?"
     ]
   },
   {
@@ -4662,9 +4662,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Debata sobre el tema «la ropa» en el examen»: cuál es tu opinión.",
-      "Respecto a «Debata sobre el tema «la ropa» en el examen»: cuál es el argumento más fuerte.",
-      "Respecto a «Debata sobre el tema «la ropa» en el examen»: qué diría el contrario."
+      "En el examen, Respecto al tema «la ropa»: ¿Cuál es tu opinión?",
+      "En el examen, Respecto al tema «la ropa»: ¿Cuál es el argumento más fuerte?",
+      "En el examen, Respecto al tema «la ropa»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -5282,9 +5282,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Analice dos razones sobre el tema «el cine»»: qué causa es la más importante.",
-      "Respecto a «Analice dos razones sobre el tema «el cine»»: qué consecuencia ves.",
-      "Respecto a «Analice dos razones sobre el tema «el cine»»: qué prueba lo demuestra."
+      "Respecto al tema «el cine»: ¿Qué causa es la más importante?",
+      "Respecto al tema «el cine»: ¿Qué consecuencia ves?",
+      "Respecto al tema «el cine»: ¿Qué prueba lo demuestra?"
     ]
   },
   {
@@ -5394,9 +5394,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Respecto a «Formule tres preguntas sobre el tema «la ropa»»: qué pregunta harás.",
-      "Respecto a «Formule tres preguntas sobre el tema «la ropa»»: qué responderás.",
-      "Respecto a «Formule tres preguntas sobre el tema «la ropa»»: qué te sorprendió."
+      "Respecto al tema «la ropa»: ¿Qué pregunta harás?",
+      "Respecto al tema «la ropa»: ¿Qué responderás?",
+      "Respecto al tema «la ropa»: ¿Qué te sorprendió?"
     ]
   },
   {
@@ -6028,9 +6028,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el cine» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el cine» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el cine» en el examen»: qué diría el contrario."
+      "En el examen, Con más detalle, sobre «el cine»: ¿Cuál es tu opinión?",
+      "En el examen, Con más detalle, sobre «el cine»: ¿Cuál es el argumento más fuerte?",
+      "En el examen, Con más detalle, sobre «el cine»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -6147,9 +6147,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «la ropa» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «la ropa» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «la ropa» en el examen»: por qué ese detalle importa."
+      "En el examen, Con más detalle, sobre «la ropa»: ¿Qué vas a describir?",
+      "En el examen, Con más detalle, sobre «la ropa»: ¿Qué detalle destaca?",
+      "En el examen, Con más detalle, sobre «la ropa»: ¿Por qué ese detalle importa?"
     ]
   },
   {
@@ -6699,9 +6699,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Analice las causas del tema «el cine»»: qué causa es la más importante.",
-      "En cuanto a «Analice las causas del tema «el cine»»: qué consecuencia ves.",
-      "En cuanto a «Analice las causas del tema «el cine»»: qué prueba lo demuestra."
+      "Con más detalle, sobre «el cine»: ¿Qué causa es la más importante?",
+      "Con más detalle, sobre «el cine»: ¿Qué consecuencia ves?",
+      "Con más detalle, sobre «el cine»: ¿Qué prueba lo demuestra?"
     ]
   },
   {
@@ -7461,9 +7461,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el cine» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el cine» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «¿Qué valores en conflicto muestra el tema «el cine» en el examen»: qué diría el contrario."
+      "En el examen, Con mirada crítica, sobre «el cine»: ¿Cuál es tu opinión?",
+      "En el examen, Con mirada crítica, sobre «el cine»: ¿Cuál es el argumento más fuerte?",
+      "En el examen, Con mirada crítica, sobre «el cine»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -7580,9 +7580,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Diseñe un escenario sobre el tema «la ropa» en el examen»: cuál es tu opinión.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «la ropa» en el examen»: cuál es el argumento más fuerte.",
-      "En profundidad, en «Diseñe un escenario sobre el tema «la ropa» en el examen»: qué diría el contrario."
+      "En el examen, Con mirada crítica, sobre «la ropa»: ¿Cuál es tu opinión?",
+      "En el examen, Con mirada crítica, sobre «la ropa»: ¿Cuál es el argumento más fuerte?",
+      "En el examen, Con mirada crítica, sobre «la ropa»: ¿Qué diría el contrario?"
     ]
   },
   {
@@ -8149,9 +8149,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En profundidad, en «Analice los supuestos del tema «el cine»»: qué causa es la más importante.",
-      "En profundidad, en «Analice los supuestos del tema «el cine»»: qué consecuencia ves.",
-      "En profundidad, en «Analice los supuestos del tema «el cine»»: qué prueba lo demuestra."
+      "Con mirada crítica, sobre «el cine»: ¿Qué causa es la más importante?",
+      "Con mirada crítica, sobre «el cine»: ¿Qué consecuencia ves?",
+      "Con mirada crítica, sobre «el cine»: ¿Qué prueba lo demuestra?"
     ]
   },
   {
@@ -9633,9 +9633,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Con mirada crítica, en «Analice la genealogía de los discursos sobre el tema «el cine»»: qué causa es la más importante.",
-      "Con mirada crítica, en «Analice la genealogía de los discursos sobre el tema «el cine»»: qué consecuencia ves.",
-      "Con mirada crítica, en «Analice la genealogía de los discursos sobre el tema «el cine»»: qué prueba lo demuestra."
+      "En profundidad, sobre «el cine»: ¿Qué causa es la más importante?",
+      "En profundidad, sobre «el cine»: ¿Qué consecuencia ves?",
+      "En profundidad, sobre «el cine»: ¿Qué prueba lo demuestra?"
     ]
   },
   {

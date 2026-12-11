@@ -1162,9 +1162,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Petra eo an abeg pouezusañ war ar sujed «sinema»»: peseurt abeg a zo pouezusañ?",
-      "Diwar-benn «Petra eo an abeg pouezusañ war ar sujed «sinema»»: peseurt heuliad a welit?",
-      "Diwar-benn «Petra eo an abeg pouezusañ war ar sujed «sinema»»: peseurt prouadur a ziskouez se?"
+      "En ur gomz eus sinema, peseurt abeg a zo pouezusañ?",
+      "En ur gomz eus sinema, peseurt heuliad a welit?",
+      "En ur gomz eus sinema, peseurt prouadur a ziskouez se?"
     ]
   },
   {
@@ -1178,9 +1178,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «skinwel»»: petra a deskrivit?",
-      "Diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «skinwel»»: peseurt munud a weler?",
-      "Diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «skinwel»»: perak eo pouezus ar munud-se?"
+      "En ur gomz eus skinwel, petra a deskrivit?",
+      "En ur gomz eus skinwel, peseurt munud a weler?",
+      "En ur gomz eus skinwel, perak eo pouezus ar munud-se?"
     ]
   },
   {
@@ -1194,9 +1194,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Keñveriit daou skouer war ar sujed «lenn»»: peseurt div gostezenn a geñverit?",
-      "Diwar-benn «Keñveriit daou skouer war ar sujed «lenn»»: peseurt kostezenn a zo kreñvoc'h?",
-      "Diwar-benn «Keñveriit daou skouer war ar sujed «lenn»»: gant peseurt muzul e varnit?"
+      "En ur gomz eus lenn, peseurt div gostezenn a geñverit?",
+      "En ur gomz eus lenn, peseurt kostezenn a zo kreñvoc'h?",
+      "En ur gomz eus lenn, gant peseurt muzul e varnit?"
     ]
   },
   {
@@ -1242,9 +1242,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «pred»»: petra a lavarit d'ho kenskriver?",
-      "Diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «pred»»: peseurt goulenn a rit?",
-      "Diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «pred»»: penaos en em glevit?"
+      "En ur gomz eus pred, petra a lavarit d'ho kenskriver?",
+      "En ur gomz eus pred, peseurt goulenn a rit?",
+      "En ur gomz eus pred, penaos en em glevit?"
     ]
   },
   {
@@ -1258,9 +1258,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «kegin»: petra eo ar gudenn?",
-      "Diwar-benn «kegin»: petra a ginnigit?",
-      "Diwar-benn «kegin»: petra eo ar paz kentañ?"
+      "En ur gomz eus kegin, petra eo ar gudenn?",
+      "En ur gomz eus kegin, petra a ginnigit?",
+      "En ur gomz eus kegin, petra eo ar paz kentañ?"
     ]
   },
   {
@@ -1290,9 +1290,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «preñv»: petra a rit da gentañ?",
-      "Diwar-benn «preñv»: petra a vo ezhomm deoc'h?",
-      "Diwar-benn «preñv»: penaos a wiriekit ar steuñv?"
+      "En ur gomz eus preñv, petra a rit da gentañ?",
+      "En ur gomz eus preñv, petra a vo ezhomm deoc'h?",
+      "En ur gomz eus preñv, penaos a wiriekit ar steuñv?"
     ]
   },
   {
@@ -1338,9 +1338,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «kousket»: peseurt mennozhioù hoc'h eus?",
-      "Diwar-benn «kousket»: peseurt mennozh a zo arvarusañ?",
-      "Diwar-benn «kousket»: piv a brofit?"
+      "En ur gomz eus kousket, peseurt mennozhioù hoc'h eus?",
+      "En ur gomz eus kousket, peseurt mennozh a zo arvarusañ?",
+      "En ur gomz eus kousket, piv a brofit?"
     ]
   },
   {
@@ -1354,9 +1354,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «stres»: peseurt abeg a zo pouezusañ?",
-      "Diwar-benn «stres»: peseurt heuliad a welit?",
-      "Diwar-benn «stres»: peseurt prouadur a ziskouez se?"
+      "En ur gomz eus stres, peseurt abeg a zo pouezusañ?",
+      "En ur gomz eus stres, peseurt heuliad a welit?",
+      "En ur gomz eus stres, peseurt prouadur a ziskouez se?"
     ]
   },
   {
@@ -1418,9 +1418,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «politik»: petra a c'hoarvezas?",
-      "Diwar-benn «politik»: gant piv e oac'h?",
-      "Diwar-benn «politik»: penaos en em santoc'h?"
+      "En ur gomz eus politik, petra a c'hoarvezas?",
+      "En ur gomz eus politik, gant piv e oac'h?",
+      "En ur gomz eus politik, penaos en em santoc'h?"
     ]
   },
   {
@@ -1434,9 +1434,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «kelenn»: petra a lavarit d'ho kenskriver?",
-      "Diwar-benn «kelenn»: peseurt goulenn a rit?",
-      "Diwar-benn «kelenn»: penaos en em glevit?"
+      "En ur gomz eus kelenn, petra a lavarit d'ho kenskriver?",
+      "En ur gomz eus kelenn, peseurt goulenn a rit?",
+      "En ur gomz eus kelenn, penaos en em glevit?"
     ]
   },
   {
@@ -1450,9 +1450,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «yezh»: petra eo ar gudenn?",
-      "Diwar-benn «yezh»: petra a ginnigit?",
-      "Diwar-benn «yezh»: petra eo ar paz kentañ?"
+      "En ur gomz eus yezh, petra eo ar gudenn?",
+      "En ur gomz eus yezh, petra a ginnigit?",
+      "En ur gomz eus yezh, petra eo ar paz kentañ?"
     ]
   },
   {
@@ -1498,9 +1498,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «hengoun»: petra eo ar gemenn bennañ?",
-      "Diwar-benn «hengoun»: peseurt skouer a roit?",
-      "Diwar-benn «hengoun»: perak eo pouezus?"
+      "En ur gomz eus hengoun, petra eo ar gemenn bennañ?",
+      "En ur gomz eus hengoun, peseurt skouer a roit?",
+      "En ur gomz eus hengoun, perak eo pouezus?"
     ]
   },
   {
@@ -1530,9 +1530,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «dazont»: peseurt mennozhioù hoc'h eus?",
-      "Diwar-benn «dazont»: peseurt mennozh a zo arvarusañ?",
-      "Diwar-benn «dazont»: piv a brofit?"
+      "En ur gomz eus dazont, peseurt mennozhioù hoc'h eus?",
+      "En ur gomz eus dazont, peseurt mennozh a zo arvarusañ?",
+      "En ur gomz eus dazont, piv a brofit?"
     ]
   },
   {
@@ -1562,9 +1562,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «santé»»: petra a deskrivit?",
-      "Diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «santé»»: peseurt munud a weler?",
-      "Diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «santé»»: perak eo pouezus ar munud-se?"
+      "En ur gomz eus santé, petra a deskrivit?",
+      "En ur gomz eus santé, peseurt munud a weler?",
+      "En ur gomz eus santé, perak eo pouezus ar munud-se?"
     ]
   },
   {
@@ -1578,9 +1578,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Keñveriit daou skouer war ar sujed «boued»»: peseurt div gostezenn a geñverit?",
-      "Diwar-benn «Keñveriit daou skouer war ar sujed «boued»»: peseurt kostezenn a zo kreñvoc'h?",
-      "Diwar-benn «Keñveriit daou skouer war ar sujed «boued»»: gant peseurt muzul e varnit?"
+      "En ur gomz eus boued, peseurt div gostezenn a geñverit?",
+      "En ur gomz eus boued, peseurt kostezenn a zo kreñvoc'h?",
+      "En ur gomz eus boued, gant peseurt muzul e varnit?"
     ]
   },
   {
@@ -1594,9 +1594,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Petra a soñjit eus ar sujed «sport»»: petra eo ho soñj?",
-      "Diwar-benn «Petra a soñjit eus ar sujed «sport»»: peseurt arguzenn a zo kreñvañ?",
-      "Diwar-benn «Petra a soñjit eus ar sujed «sport»»: petra a lavarfe an enebour?"
+      "En ur gomz eus sport, petra eo ho soñj?",
+      "En ur gomz eus sport, peseurt arguzenn a zo kreñvañ?",
+      "En ur gomz eus sport, petra a lavarfe an enebour?"
     ]
   },
   {
@@ -1610,9 +1610,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Kontit ur gontadenn verr war ar sujed «familh»»: petra a c'hoarvezas?",
-      "Diwar-benn «Kontit ur gontadenn verr war ar sujed «familh»»: gant piv e oac'h?",
-      "Diwar-benn «Kontit ur gontadenn verr war ar sujed «familh»»: penaos en em santoc'h?"
+      "En ur gomz eus familh, petra a c'hoarvezas?",
+      "En ur gomz eus familh, gant piv e oac'h?",
+      "En ur gomz eus familh, penaos en em santoc'h?"
     ]
   },
   {
@@ -1642,9 +1642,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Ur gudenn hoc'h eus war ar sujed «labour»»: petra eo ar gudenn?",
-      "Diwar-benn «Ur gudenn hoc'h eus war ar sujed «labour»»: petra a ginnigit?",
-      "Diwar-benn «Ur gudenn hoc'h eus war ar sujed «labour»»: petra eo ar paz kentañ?"
+      "En ur gomz eus labour, petra eo ar gudenn?",
+      "En ur gomz eus labour, petra a ginnigit?",
+      "En ur gomz eus labour, petra eo ar paz kentañ?"
     ]
   },
   {
@@ -1722,9 +1722,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Roit pemp soñj war ar sujed «lojeiz»»: peseurt mennozhioù hoc'h eus?",
-      "Diwar-benn «Roit pemp soñj war ar sujed «lojeiz»»: peseurt mennozh a zo arvarusañ?",
-      "Diwar-benn «Roit pemp soñj war ar sujed «lojeiz»»: piv a brofit?"
+      "En ur gomz eus lojeiz, peseurt mennozhioù hoc'h eus?",
+      "En ur gomz eus lojeiz, peseurt mennozh a zo arvarusañ?",
+      "En ur gomz eus lojeiz, piv a brofit?"
     ]
   },
   {
@@ -1738,9 +1738,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Petra eo an abeg pouezusañ war ar sujed «kêr»»: peseurt abeg a zo pouezusañ?",
-      "Diwar-benn «Petra eo an abeg pouezusañ war ar sujed «kêr»»: peseurt heuliad a welit?",
-      "Diwar-benn «Petra eo an abeg pouezusañ war ar sujed «kêr»»: peseurt prouadur a ziskouez se?"
+      "En ur gomz eus kêr, peseurt abeg a zo pouezusañ?",
+      "En ur gomz eus kêr, peseurt heuliad a welit?",
+      "En ur gomz eus kêr, peseurt prouadur a ziskouez se?"
     ]
   },
   {
@@ -1770,9 +1770,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Keñveriit daou skouer war ar sujed «endro»»: peseurt div gostezenn a geñverit?",
-      "Diwar-benn «Keñveriit daou skouer war ar sujed «endro»»: peseurt kostezenn a zo kreñvoc'h?",
-      "Diwar-benn «Keñveriit daou skouer war ar sujed «endro»»: gant peseurt muzul e varnit?"
+      "En ur gomz eus endro, peseurt div gostezenn a geñverit?",
+      "En ur gomz eus endro, peseurt kostezenn a zo kreñvoc'h?",
+      "En ur gomz eus endro, gant peseurt muzul e varnit?"
     ]
   },
   {
@@ -1786,9 +1786,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Petra a soñjit eus ar sujed «amzer»»: petra eo ho soñj?",
-      "Diwar-benn «Petra a soñjit eus ar sujed «amzer»»: peseurt arguzenn a zo kreñvañ?",
-      "Diwar-benn «Petra a soñjit eus ar sujed «amzer»»: petra a lavarfe an enebour?"
+      "En ur gomz eus amzer, petra eo ho soñj?",
+      "En ur gomz eus amzer, peseurt arguzenn a zo kreñvañ?",
+      "En ur gomz eus amzer, petra a lavarfe an enebour?"
     ]
   },
   {
@@ -1802,9 +1802,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Kontit ur gontadenn verr war ar sujed «hin»»: petra a c'hoarvezas?",
-      "Diwar-benn «Kontit ur gontadenn verr war ar sujed «hin»»: gant piv e oac'h?",
-      "Diwar-benn «Kontit ur gontadenn verr war ar sujed «hin»»: penaos en em santoc'h?"
+      "En ur gomz eus hin, petra a c'hoarvezas?",
+      "En ur gomz eus hin, gant piv e oac'h?",
+      "En ur gomz eus hin, penaos en em santoc'h?"
     ]
   },
   {
@@ -1818,9 +1818,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «beaj»»: petra a lavarit d'ho kenskriver?",
-      "Diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «beaj»»: peseurt goulenn a rit?",
-      "Diwar-benn «C'hoant hoc'h eus da ginnig un dra war ar sujed «beaj»»: penaos en em glevit?"
+      "En ur gomz eus beaj, petra a lavarit d'ho kenskriver?",
+      "En ur gomz eus beaj, peseurt goulenn a rit?",
+      "En ur gomz eus beaj, penaos en em glevit?"
     ]
   },
   {
@@ -1962,9 +1962,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Keñveriit daou skouer war ar sujed «sinema»»: peseurt div gostezenn a geñverit?",
-      "Diwar-benn «Keñveriit daou skouer war ar sujed «sinema»»: peseurt kostezenn a zo kreñvoc'h?",
-      "Diwar-benn «Keñveriit daou skouer war ar sujed «sinema»»: gant peseurt muzul e varnit?"
+      "En ur gomz eus sinema, peseurt div gostezenn a geñverit?",
+      "En ur gomz eus sinema, peseurt kostezenn a zo kreñvoc'h?",
+      "En ur gomz eus sinema, gant peseurt muzul e varnit?"
     ]
   },
   {
@@ -1978,9 +1978,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Petra a soñjit eus ar sujed «skinwel»»: petra eo ho soñj?",
-      "Diwar-benn «Petra a soñjit eus ar sujed «skinwel»»: peseurt arguzenn a zo kreñvañ?",
-      "Diwar-benn «Petra a soñjit eus ar sujed «skinwel»»: petra a lavarfe an enebour?"
+      "En ur gomz eus skinwel, petra eo ho soñj?",
+      "En ur gomz eus skinwel, peseurt arguzenn a zo kreñvañ?",
+      "En ur gomz eus skinwel, petra a lavarfe an enebour?"
     ]
   },
   {
@@ -1994,9 +1994,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Diwar-benn «Kontit ur gontadenn verr war ar sujed «lenn»»: petra a c'hoarvezas?",
-      "Diwar-benn «Kontit ur gontadenn verr war ar sujed «lenn»»: gant piv e oac'h?",
-      "Diwar-benn «Kontit ur gontadenn verr war ar sujed «lenn»»: penaos en em santoc'h?"
+      "En ur gomz eus lenn, petra a c'hoarvezas?",
+      "En ur gomz eus lenn, gant piv e oac'h?",
+      "En ur gomz eus lenn, penaos en em santoc'h?"
     ]
   },
   {
@@ -2058,9 +2058,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Roit pemp soñj war ar sujed «santé»»: peseurt mennozhioù hoc'h eus?",
-      "E-barzh «Roit pemp soñj war ar sujed «santé»»: peseurt mennozh a zo arvarusañ?",
-      "E-barzh «Roit pemp soñj war ar sujed «santé»»: piv a brofit?"
+      "En ur gomz diwar-benn santé, peseurt mennozhioù hoc'h eus?",
+      "En ur gomz diwar-benn santé, peseurt mennozh a zo arvarusañ?",
+      "En ur gomz diwar-benn santé, piv a brofit?"
     ]
   },
   {
@@ -2074,9 +2074,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Petra eo an abegoù pouezusañ war ar sujed «boued»»: peseurt abeg a zo pouezusañ?",
-      "E-barzh «Petra eo an abegoù pouezusañ war ar sujed «boued»»: peseurt heuliad a welit?",
-      "E-barzh «Petra eo an abegoù pouezusañ war ar sujed «boued»»: peseurt prouadur a ziskouez se?"
+      "En ur gomz diwar-benn boued, peseurt abeg a zo pouezusañ?",
+      "En ur gomz diwar-benn boued, peseurt heuliad a welit?",
+      "En ur gomz diwar-benn boued, peseurt prouadur a ziskouez se?"
     ]
   },
   {
@@ -2090,9 +2090,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Deskrivit ho pezh a-bezh war ar sujed «sport»»: petra a deskrivit?",
-      "E-barzh «Deskrivit ho pezh a-bezh war ar sujed «sport»»: peseurt munud a weler?",
-      "E-barzh «Deskrivit ho pezh a-bezh war ar sujed «sport»»: perak eo pouezus ar munud-se?"
+      "En ur gomz diwar-benn sport, petra a deskrivit?",
+      "En ur gomz diwar-benn sport, peseurt munud a weler?",
+      "En ur gomz diwar-benn sport, perak eo pouezus ar munud-se?"
     ]
   },
   {
@@ -2106,9 +2106,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Keñveriit daou soñj war ar sujed «familh»»: peseurt div gostezenn a geñverit?",
-      "E-barzh «Keñveriit daou soñj war ar sujed «familh»»: peseurt kostezenn a zo kreñvoc'h?",
-      "E-barzh «Keñveriit daou soñj war ar sujed «familh»»: gant peseurt muzul e varnit?"
+      "En ur gomz diwar-benn familh, peseurt div gostezenn a geñverit?",
+      "En ur gomz diwar-benn familh, peseurt kostezenn a zo kreñvoc'h?",
+      "En ur gomz diwar-benn familh, gant peseurt muzul e varnit?"
     ]
   },
   {
@@ -2138,9 +2138,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Kontit ur gontadenn war ar sujed «labour»»: petra a c'hoarvezas?",
-      "E-barzh «Kontit ur gontadenn war ar sujed «labour»»: gant piv e oac'h?",
-      "E-barzh «Kontit ur gontadenn war ar sujed «labour»»: penaos en em santoc'h?"
+      "En ur gomz diwar-benn labour, petra a c'hoarvezas?",
+      "En ur gomz diwar-benn labour, gant piv e oac'h?",
+      "En ur gomz diwar-benn labour, penaos en em santoc'h?"
     ]
   },
   {
@@ -2154,9 +2154,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «skol»»: petra a lavarit d'ho kenskriver?",
-      "E-barzh «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «skol»»: peseurt goulenn a rit?",
-      "E-barzh «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «skol»»: penaos en em glevit?"
+      "En ur gomz diwar-benn skol, petra a lavarit d'ho kenskriver?",
+      "En ur gomz diwar-benn skol, peseurt goulenn a rit?",
+      "En ur gomz diwar-benn skol, penaos en em glevit?"
     ]
   },
   {
@@ -2186,9 +2186,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Goulennit tri goulenn war ar sujed «studio»»: peseurt goulenn a rit?",
-      "E-barzh «Goulennit tri goulenn war ar sujed «studio»»: petra a respontit?",
-      "E-barzh «Goulennit tri goulenn war ar sujed «studio»»: petra a souezhas ac'hanoc'h?"
+      "En ur gomz diwar-benn studio, peseurt goulenn a rit?",
+      "En ur gomz diwar-benn studio, petra a respontit?",
+      "En ur gomz diwar-benn studio, petra a souezhas ac'hanoc'h?"
     ]
   },
   {
@@ -2234,9 +2234,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Lavit tri c'hudenn war ar sujed «kêr»»: petra eo an tem pennañ?",
-      "E-barzh «Lavit tri c'hudenn war ar sujed «kêr»»: peseurt poentoù all a welit?",
-      "E-barzh «Lavit tri c'hudenn war ar sujed «kêr»»: peseurt skouer a ziskouez se?"
+      "En ur gomz diwar-benn kêr, petra eo an tem pennañ?",
+      "En ur gomz diwar-benn kêr, peseurt poentoù all a welit?",
+      "En ur gomz diwar-benn kêr, peseurt skouer a ziskouez se?"
     ]
   },
   {
@@ -2266,9 +2266,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Petra eo an abegoù pouezusañ war ar sujed «endro»»: peseurt abeg a zo pouezusañ?",
-      "E-barzh «Petra eo an abegoù pouezusañ war ar sujed «endro»»: peseurt heuliad a welit?",
-      "E-barzh «Petra eo an abegoù pouezusañ war ar sujed «endro»»: peseurt prouadur a ziskouez se?"
+      "En ur gomz diwar-benn endro, peseurt abeg a zo pouezusañ?",
+      "En ur gomz diwar-benn endro, peseurt heuliad a welit?",
+      "En ur gomz diwar-benn endro, peseurt prouadur a ziskouez se?"
     ]
   },
   {
@@ -2282,9 +2282,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Deskrivit ho pezh a-bezh war ar sujed «amzer»»: petra a deskrivit?",
-      "E-barzh «Deskrivit ho pezh a-bezh war ar sujed «amzer»»: peseurt munud a weler?",
-      "E-barzh «Deskrivit ho pezh a-bezh war ar sujed «amzer»»: perak eo pouezus ar munud-se?"
+      "En ur gomz diwar-benn amzer, petra a deskrivit?",
+      "En ur gomz diwar-benn amzer, peseurt munud a weler?",
+      "En ur gomz diwar-benn amzer, perak eo pouezus ar munud-se?"
     ]
   },
   {
@@ -2298,9 +2298,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Keñveriit daou soñj war ar sujed «hin»»: peseurt div gostezenn a geñverit?",
-      "E-barzh «Keñveriit daou soñj war ar sujed «hin»»: peseurt kostezenn a zo kreñvoc'h?",
-      "E-barzh «Keñveriit daou soñj war ar sujed «hin»»: gant peseurt muzul e varnit?"
+      "En ur gomz diwar-benn hin, peseurt div gostezenn a geñverit?",
+      "En ur gomz diwar-benn hin, peseurt kostezenn a zo kreñvoc'h?",
+      "En ur gomz diwar-benn hin, gant peseurt muzul e varnit?"
     ]
   },
   {
@@ -2346,9 +2346,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «leti»»: petra a lavarit d'ho kenskriver?",
-      "E-barzh «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «leti»»: peseurt goulenn a rit?",
-      "E-barzh «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «leti»»: penaos en em glevit?"
+      "En ur gomz diwar-benn leti, petra a lavarit d'ho kenskriver?",
+      "En ur gomz diwar-benn leti, peseurt goulenn a rit?",
+      "En ur gomz diwar-benn leti, penaos en em glevit?"
     ]
   },
   {
@@ -2458,9 +2458,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Petra eo an abegoù pouezusañ war ar sujed «sinema»»: peseurt abeg a zo pouezusañ?",
-      "E-barzh «Petra eo an abegoù pouezusañ war ar sujed «sinema»»: peseurt heuliad a welit?",
-      "E-barzh «Petra eo an abegoù pouezusañ war ar sujed «sinema»»: peseurt prouadur a ziskouez se?"
+      "En ur gomz diwar-benn sinema, peseurt abeg a zo pouezusañ?",
+      "En ur gomz diwar-benn sinema, peseurt heuliad a welit?",
+      "En ur gomz diwar-benn sinema, peseurt prouadur a ziskouez se?"
     ]
   },
   {
@@ -2474,9 +2474,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Deskrivit ho pezh a-bezh war ar sujed «skinwel»»: petra a deskrivit?",
-      "E-barzh «Deskrivit ho pezh a-bezh war ar sujed «skinwel»»: peseurt munud a weler?",
-      "E-barzh «Deskrivit ho pezh a-bezh war ar sujed «skinwel»»: perak eo pouezus ar munud-se?"
+      "En ur gomz diwar-benn skinwel, petra a deskrivit?",
+      "En ur gomz diwar-benn skinwel, peseurt munud a weler?",
+      "En ur gomz diwar-benn skinwel, perak eo pouezus ar munud-se?"
     ]
   },
   {
@@ -2490,9 +2490,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Keñveriit daou soñj war ar sujed «lenn»»: peseurt div gostezenn a geñverit?",
-      "E-barzh «Keñveriit daou soñj war ar sujed «lenn»»: peseurt kostezenn a zo kreñvoc'h?",
-      "E-barzh «Keñveriit daou soñj war ar sujed «lenn»»: gant peseurt muzul e varnit?"
+      "En ur gomz diwar-benn lenn, peseurt div gostezenn a geñverit?",
+      "En ur gomz diwar-benn lenn, peseurt kostezenn a zo kreñvoc'h?",
+      "En ur gomz diwar-benn lenn, gant peseurt muzul e varnit?"
     ]
   },
   {
@@ -2538,9 +2538,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «pred»»: petra a lavarit d'ho kenskriver?",
-      "E-barzh «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «pred»»: peseurt goulenn a rit?",
-      "E-barzh «C'hoant hoc'h eus da gendrec'hiñ unan bennak war ar sujed «pred»»: penaos en em glevit?"
+      "En ur gomz diwar-benn pred, petra a lavarit d'ho kenskriver?",
+      "En ur gomz diwar-benn pred, peseurt goulenn a rit?",
+      "En ur gomz diwar-benn pred, penaos en em glevit?"
     ]
   },
   {
@@ -2554,9 +2554,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Ur gudenn hoc'h eus war ar sujed «kegin»»: petra eo ar gudenn?",
-      "E-barzh «Ur gudenn hoc'h eus war ar sujed «kegin»»: petra a ginnigit?",
-      "E-barzh «Ur gudenn hoc'h eus war ar sujed «kegin»»: petra eo ar paz kentañ?"
+      "En ur gomz diwar-benn kegin, petra eo ar gudenn?",
+      "En ur gomz diwar-benn kegin, petra a ginnigit?",
+      "En ur gomz diwar-benn kegin, petra eo ar paz kentañ?"
     ]
   },
   {
@@ -2570,9 +2570,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Goulennit tri goulenn war ar sujed «dilhad»»: peseurt goulenn a rit?",
-      "E-barzh «Goulennit tri goulenn war ar sujed «dilhad»»: petra a respontit?",
-      "E-barzh «Goulennit tri goulenn war ar sujed «dilhad»»: petra a souezhas ac'hanoc'h?"
+      "En ur gomz diwar-benn dilhad, peseurt goulenn a rit?",
+      "En ur gomz diwar-benn dilhad, petra a respontit?",
+      "En ur gomz diwar-benn dilhad, petra a souezhas ac'hanoc'h?"
     ]
   },
   {
@@ -2586,9 +2586,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Steuñvit un dra bennak war ar sujed «preñv»»: petra a rit da gentañ?",
-      "E-barzh «Steuñvit un dra bennak war ar sujed «preñv»»: petra a vo ezhomm deoc'h?",
-      "E-barzh «Steuñvit un dra bennak war ar sujed «preñv»»: penaos a wiriekit ar steuñv?"
+      "En ur gomz diwar-benn preñv, petra a rit da gentañ?",
+      "En ur gomz diwar-benn preñv, petra a vo ezhomm deoc'h?",
+      "En ur gomz diwar-benn preñv, penaos a wiriekit ar steuñv?"
     ]
   },
   {
@@ -2634,9 +2634,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «Roit pemp soñj war ar sujed «kousket»»: peseurt mennozhioù hoc'h eus?",
-      "E-barzh «Roit pemp soñj war ar sujed «kousket»»: peseurt mennozh a zo arvarusañ?",
-      "E-barzh «Roit pemp soñj war ar sujed «kousket»»: piv a brofit?"
+      "En ur gomz diwar-benn kousket, peseurt mennozhioù hoc'h eus?",
+      "En ur gomz diwar-benn kousket, peseurt mennozh a zo arvarusañ?",
+      "En ur gomz diwar-benn kousket, piv a brofit?"
     ]
   },
   {
@@ -2650,9 +2650,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «stres»: peseurt abeg a zo pouezusañ?",
-      "E-barzh «stres»: peseurt heuliad a welit?",
-      "E-barzh «stres»: peseurt prouadur a ziskouez se?"
+      "En ur gomz diwar-benn stres, peseurt abeg a zo pouezusañ?",
+      "En ur gomz diwar-benn stres, peseurt heuliad a welit?",
+      "En ur gomz diwar-benn stres, peseurt prouadur a ziskouez se?"
     ]
   },
   {
@@ -2714,9 +2714,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «politik»: petra a c'hoarvezas?",
-      "E-barzh «politik»: gant piv e oac'h?",
-      "E-barzh «politik»: penaos en em santoc'h?"
+      "En ur gomz diwar-benn politik, petra a c'hoarvezas?",
+      "En ur gomz diwar-benn politik, gant piv e oac'h?",
+      "En ur gomz diwar-benn politik, penaos en em santoc'h?"
     ]
   },
   {
@@ -2730,9 +2730,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «kelenn»: petra a lavarit d'ho kenskriver?",
-      "E-barzh «kelenn»: peseurt goulenn a rit?",
-      "E-barzh «kelenn»: penaos en em glevit?"
+      "En ur gomz diwar-benn kelenn, petra a lavarit d'ho kenskriver?",
+      "En ur gomz diwar-benn kelenn, peseurt goulenn a rit?",
+      "En ur gomz diwar-benn kelenn, penaos en em glevit?"
     ]
   },
   {
@@ -2746,9 +2746,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "E-barzh «yezh»: petra eo ar gudenn?",
-      "E-barzh «yezh»: petra a ginnigit?",
-      "E-barzh «yezh»: petra eo ar paz kentañ?"
+      "En ur gomz diwar-benn yezh, petra eo ar gudenn?",
+      "En ur gomz diwar-benn yezh, petra a ginnigit?",
+      "En ur gomz diwar-benn yezh, petra eo ar paz kentañ?"
     ]
   },
   {
