@@ -741,9 +741,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Im Blick auf „Ist es besser, allein oder mit anderen zu lernen“: was Ihre Meinung ist.",
-      "Im Blick auf „Ist es besser, allein oder mit anderen zu lernen“: welches Argument am stärksten ist.",
-      "Im Blick auf „Ist es besser, allein oder mit anderen zu lernen“: was der Gegner sagen würde."
+      "Welche Aufgabe braucht Ruhe?",
+      "Welche Aufgabe braucht Austausch?",
+      "Welche Mischung probierst du?"
     ]
   },
   {
@@ -775,9 +775,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Im Blick auf „Schlagen Sie fünf Wege vor, Ihre Straße oder Ihr Viertel freundlicher zu machen“: welche Ideen Sie haben.",
-      "Im Blick auf „Schlagen Sie fünf Wege vor, Ihre Straße oder Ihr Viertel freundlicher zu machen“: welche Idee am praktischsten ist.",
-      "Im Blick auf „Schlagen Sie fünf Wege vor, Ihre Straße oder Ihr Viertel freundlicher zu machen“: wer davon profitiert."
+      "Welche Ecke ist dunkel?",
+      "Wer pflegt die Bänke?",
+      "Was kostet die Idee?"
     ]
   },
   {
@@ -983,9 +983,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Im Blick auf „Rollenspiel: Sie müssen einem Nachbarn sagen, dass seine Musik nachts zu laut ist“: was Sie zum Gesprächspartner sagen.",
-      "Im Blick auf „Rollenspiel: Sie müssen einem Nachbarn sagen, dass seine Musik nachts zu laut ist“: welche Frage Sie stellen.",
-      "Im Blick auf „Rollenspiel: Sie müssen einem Nachbarn sagen, dass seine Musik nachts zu laut ist“: wie Sie sich einigen."
+      "Wie sprichst du ihn an?",
+      "Welche Uhrzeit nennst du?",
+      "Welche Lösung schlägst du vor?"
     ]
   },
   {
@@ -1335,9 +1335,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Im Blick auf „Rollenspiel: Du willst ein defektes Handy im Geschäft zurückgeben“: was Sie zum Gesprächspartner sagen.",
-      "Im Blick auf „Rollenspiel: Du willst ein defektes Handy im Geschäft zurückgeben“: welche Frage Sie stellen.",
-      "Im Blick auf „Rollenspiel: Du willst ein defektes Handy im Geschäft zurückgeben“: wie Sie sich einigen."
+      "Welcher Defekt genau?",
+      "Welchen Beleg zeigst du?",
+      "Welche Frist verlangst du?"
     ]
   },
   {
@@ -1454,9 +1454,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Im Blick auf „Denk an ein Buch, einen Film oder ein Spiel, das du als Kind geliebt hast“: was passiert ist.",
-      "Im Blick auf „Denk an ein Buch, einen Film oder ein Spiel, das du als Kind geliebt hast“: wer dabei war.",
-      "Im Blick auf „Denk an ein Buch, einen Film oder ein Spiel, das du als Kind geliebt hast“: wie Sie sich gefühlt haben."
+      "Welche Szene blieb?",
+      "Warum mochtest du sie?",
+      "Wem erzählst du sie heute?"
     ]
   },
   {
@@ -4832,9 +4832,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Sammeln Sie fünf Ideen zum Thema die Gesundheit“: welche Ideen Sie haben.",
-      "Im Blick auf „Sammeln Sie fünf Ideen zum Thema die Gesundheit“: welche Idee am praktischsten ist.",
-      "Im Blick auf „Sammeln Sie fünf Ideen zum Thema die Gesundheit“: wer davon profitiert."
+      "Welche Idee hilft sofort?",
+      "Welche Idee kostet nichts?",
+      "Welche Idee hält lange?"
     ]
   },
   {
@@ -4848,9 +4848,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Analysieren Sie zwei Gründe zum Thema die Ernährung“: welche Ursache am wichtigsten ist.",
-      "Im Blick auf „Analysieren Sie zwei Gründe zum Thema die Ernährung“: welche Folge Sie sehen.",
-      "Im Blick auf „Analysieren Sie zwei Gründe zum Thema die Ernährung“: welcher Beleg das zeigt."
+      "Welcher Grund ist medizinisch?",
+      "Welcher Grund ist finanziell?",
+      "Was wiegt für dich mehr?"
     ]
   },
   {
@@ -4864,9 +4864,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie eine Erfahrung zum Thema der Sport“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie eine Erfahrung zum Thema der Sport“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie eine Erfahrung zum Thema der Sport“: warum dieses Detail wichtig ist."
+      "Was war früher anders?",
+      "Was unterscheidet heute davon?",
+      "Was vermisst du?"
     ]
   },
   {
@@ -4880,9 +4880,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Vergleichen Sie zwei Meinungen zum Thema die Familie“: welche zwei Seiten Sie vergleichen.",
-      "Im Blick auf „Vergleichen Sie zwei Meinungen zum Thema die Familie“: welche Seite stärker ist.",
-      "Im Blick auf „Vergleichen Sie zwei Meinungen zum Thema die Familie“: nach welchem Kriterium Sie urteilen."
+      "Wo stimmen beide zu?",
+      "Wo trennen sie sich?",
+      "Welche Meinung teilst du?"
     ]
   },
   {
@@ -4896,9 +4896,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema die Freunde“: was Ihre Meinung ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Freunde“: welches Argument am stärksten ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Freunde“: was der Gegner sagen würde."
+      "Welches Argument stützt Freundschaft?",
+      "Welches Argument warnt?",
+      "Was überzeugt dich?"
     ]
   },
   {
@@ -4912,9 +4912,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Erzählen Sie eine Geschichte zum Thema die Arbeit“: was passiert ist.",
-      "Im Blick auf „Erzählen Sie eine Geschichte zum Thema die Arbeit“: wer dabei war.",
-      "Im Blick auf „Erzählen Sie eine Geschichte zum Thema die Arbeit“: wie Sie sich gefühlt haben."
+      "Welche Szene war der Wendepunkt?",
+      "Wer half dir?",
+      "Was nimmst du heute mit?"
     ]
   },
   {
@@ -4928,9 +4928,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Sie möchten jemanden zum Thema die Schule überzeugen“: was Sie zum Gesprächspartner sagen.",
-      "Im Blick auf „Sie möchten jemanden zum Thema die Schule überzeugen“: welche Frage Sie stellen.",
-      "Im Blick auf „Sie möchten jemanden zum Thema die Schule überzeugen“: wie Sie sich einigen."
+      "Mit welcher Frage beginnst du?",
+      "Welches Beispiel nennst du?",
+      "Welchen Einwand erwartest du?"
     ]
   },
   {
@@ -4944,9 +4944,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Sie haben ein Problem zum Thema die Ausbildung“: was das Problem ist.",
-      "Im Blick auf „Sie haben ein Problem zum Thema die Ausbildung“: was Sie vorschlagen.",
-      "Im Blick auf „Sie haben ein Problem zum Thema die Ausbildung“: was der erste Schritt ist."
+      "Welche Lösung ist bezahlbar?",
+      "Wer muss mitmachen?",
+      "Welche Hürde bleibt?"
     ]
   },
   {
@@ -4960,9 +4960,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Formulieren Sie drei Fragen zum Thema das Studium“: welche Frage Sie stellen.",
-      "Im Blick auf „Formulieren Sie drei Fragen zum Thema das Studium“: was Sie antworten.",
-      "Im Blick auf „Formulieren Sie drei Fragen zum Thema das Studium“: was Sie überrascht hat."
+      "Welche Frage betrifft Geld?",
+      "Welche Frage betrifft Zeit?",
+      "Welche Frage ist am schwersten?"
     ]
   },
   {
@@ -4976,9 +4976,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Planen Sie ein Projekt zum Thema das Geld“: was Sie zuerst tun.",
-      "Im Blick auf „Planen Sie ein Projekt zum Thema das Geld“: was Sie brauchen.",
-      "Im Blick auf „Planen Sie ein Projekt zum Thema das Geld“: wie Sie den Plan prüfen."
+      "Welcher Schritt kommt zuerst?",
+      "Welche Ressource fehlt?",
+      "Wer prüft das Ergebnis?"
     ]
   },
   {
@@ -4992,9 +4992,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie Ihre Position zum Thema die Wohnung“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie Ihre Position zum Thema die Wohnung“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie Ihre Position zum Thema die Wohnung“: warum es wichtig ist."
+      "Welches Argument betrifft Miete?",
+      "Welches Argument betrifft Nähe?",
+      "Welchen Fall erzählst du?"
     ]
   },
   {
@@ -5008,9 +5008,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Nennen Sie drei Herausforderungen zum Thema die Stadt“: was das Hauptthema ist.",
-      "Im Blick auf „Nennen Sie drei Herausforderungen zum Thema die Stadt“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Nennen Sie drei Herausforderungen zum Thema die Stadt“: welches Beispiel das zeigt."
+      "Welche Herausforderung ist dringend?",
+      "Welche betrifft Familien?",
+      "Was löst sie zuerst?"
     ]
   },
   {
@@ -5024,9 +5024,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Sammeln Sie fünf Ideen zum Thema das Dorf“: welche Ideen Sie haben.",
-      "Im Blick auf „Sammeln Sie fünf Ideen zum Thema das Dorf“: welche Idee am praktischsten ist.",
-      "Im Blick auf „Sammeln Sie fünf Ideen zum Thema das Dorf“: wer davon profitiert."
+      "Welche Idee hält junge Leute?",
+      "Welche Idee stärkt den Laden?",
+      "Welche kostet wenig?"
     ]
   },
   {
@@ -5040,9 +5040,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Analysieren Sie zwei Gründe zum Thema die Umwelt“: welche Ursache am wichtigsten ist.",
-      "Im Blick auf „Analysieren Sie zwei Gründe zum Thema die Umwelt“: welche Folge Sie sehen.",
-      "Im Blick auf „Analysieren Sie zwei Gründe zum Thema die Umwelt“: welcher Beleg das zeigt."
+      "Welcher Grund ist lokal?",
+      "Welcher Grund ist global?",
+      "Welcher überzeugt dich?"
     ]
   },
   {
@@ -5056,9 +5056,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie eine Erfahrung zum Thema das Wetter“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie eine Erfahrung zum Thema das Wetter“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie eine Erfahrung zum Thema das Wetter“: warum dieses Detail wichtig ist."
+      "Welches Wetter blieb dir?",
+      "Was hat sich seitdem verändert?",
+      "Was bedeutet es heute?"
     ]
   },
   {
@@ -5072,9 +5072,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Vergleichen Sie zwei Meinungen zum Thema das Klima“: welche zwei Seiten Sie vergleichen.",
-      "Im Blick auf „Vergleichen Sie zwei Meinungen zum Thema das Klima“: welche Seite stärker ist.",
-      "Im Blick auf „Vergleichen Sie zwei Meinungen zum Thema das Klima“: nach welchem Kriterium Sie urteilen."
+      "Wo sind beide einig?",
+      "Wo widersprechen sie sich?",
+      "Welche Sicht teilst du?"
     ]
   },
   {
@@ -5088,9 +5088,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema die Reise“: was Ihre Meinung ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Reise“: welches Argument am stärksten ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Reise“: was der Gegner sagen würde."
+      "Welches Argument für Reisen?",
+      "Welches Argument dagegen?",
+      "Was spricht dich an?"
     ]
   },
   {
@@ -5104,9 +5104,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Erzählen Sie eine Geschichte zum Thema der Urlaub“: was passiert ist.",
-      "Im Blick auf „Erzählen Sie eine Geschichte zum Thema der Urlaub“: wer dabei war.",
-      "Im Blick auf „Erzählen Sie eine Geschichte zum Thema der Urlaub“: wie Sie sich gefühlt haben."
+      "Wo kippte die Stimmung?",
+      "Wer reagierte wie?",
+      "Was lerntest du?"
     ]
   },
   {
@@ -5120,9 +5120,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Sie möchten jemanden zum Thema das Hotel überzeugen“: was Sie zum Gesprächspartner sagen.",
-      "Im Blick auf „Sie möchten jemanden zum Thema das Hotel überzeugen“: welche Frage Sie stellen.",
-      "Im Blick auf „Sie möchten jemanden zum Thema das Hotel überzeugen“: wie Sie sich einigen."
+      "Wie eröffnest du?",
+      "Welchen Vorteil nennst du?",
+      "Welchen Widerstand erwartest du?"
     ]
   },
   {
@@ -5136,9 +5136,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Sie haben ein Problem zum Thema der Verkehr“: was das Problem ist.",
-      "Im Blick auf „Sie haben ein Problem zum Thema der Verkehr“: was Sie vorschlagen.",
-      "Im Blick auf „Sie haben ein Problem zum Thema der Verkehr“: was der erste Schritt ist."
+      "Welche Lösung ist schnell?",
+      "Welche Lösung ist gerecht?",
+      "Wer zahlt dafür?"
     ]
   },
   {
@@ -5152,9 +5152,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Formulieren Sie drei Fragen zum Thema die Technik“: welche Frage Sie stellen.",
-      "Im Blick auf „Formulieren Sie drei Fragen zum Thema die Technik“: was Sie antworten.",
-      "Im Blick auf „Formulieren Sie drei Fragen zum Thema die Technik“: was Sie überrascht hat."
+      "Welche Frage betrifft Datenschutz?",
+      "Welche Frage betrifft Kosten?",
+      "Welche ist am schwersten?"
     ]
   },
   {
@@ -5168,9 +5168,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Planen Sie ein Projekt zum Thema das Internet“: was Sie zuerst tun.",
-      "Im Blick auf „Planen Sie ein Projekt zum Thema das Internet“: was Sie brauchen.",
-      "Im Blick auf „Planen Sie ein Projekt zum Thema das Internet“: wie Sie den Plan prüfen."
+      "Welcher Schritt zum Start?",
+      "Welche Verbindung fehlt?",
+      "Wer betreut es?"
     ]
   },
   {
@@ -5184,9 +5184,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie Ihre Position zum Thema die sozialen Medien“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie Ihre Position zum Thema die sozialen Medien“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie Ihre Position zum Thema die sozialen Medien“: warum es wichtig ist."
+      "Welches Argument betrifft Kontakt?",
+      "Welches Argument betrifft Zeit?",
+      "Welchen Social-Media-Fall nennst du?"
     ]
   },
   {
@@ -5200,9 +5200,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Nennen Sie drei Herausforderungen zum Thema das Handy“: was das Hauptthema ist.",
-      "Im Blick auf „Nennen Sie drei Herausforderungen zum Thema das Handy“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Nennen Sie drei Herausforderungen zum Thema das Handy“: welches Beispiel das zeigt."
+      "Welche Handy-Herausforderung ist dringend?",
+      "Welche betrifft Kinder?",
+      "Was hilft Kindern zuerst?"
     ]
   },
   {
@@ -5216,9 +5216,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Sammeln Sie fünf Ideen zum Thema die Musik“: welche Ideen Sie haben.",
-      "Im Blick auf „Sammeln Sie fünf Ideen zum Thema die Musik“: welche Idee am praktischsten ist.",
-      "Im Blick auf „Sammeln Sie fünf Ideen zum Thema die Musik“: wer davon profitiert."
+      "Welche Idee bringt Nachbarn zusammen?",
+      "Welche Idee hilft Schulen?",
+      "Welche Musikidee kostet wenig?"
     ]
   },
   {
@@ -5232,9 +5232,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Analysieren Sie zwei Gründe zum Thema das Kino“: welche Ursache am wichtigsten ist.",
-      "Im Blick auf „Analysieren Sie zwei Gründe zum Thema das Kino“: welche Folge Sie sehen.",
-      "Im Blick auf „Analysieren Sie zwei Gründe zum Thema das Kino“: welcher Beleg das zeigt."
+      "Welcher Grund ist künstlerisch?",
+      "Welcher Grund ist wirtschaftlich?",
+      "Welcher Kinogrund überzeugt dich?"
     ]
   },
   {
@@ -5248,9 +5248,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie eine Erfahrung zum Thema das Fernsehen“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie eine Erfahrung zum Thema das Fernsehen“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie eine Erfahrung zum Thema das Fernsehen“: warum dieses Detail wichtig ist."
+      "Welche Fernsehsendung blieb dir?",
+      "Was war an ihr anders?",
+      "Was bedeutet sie heute?"
     ]
   },
   {
@@ -5264,9 +5264,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Vergleichen Sie zwei Meinungen zum Thema das Lesen“: welche zwei Seiten Sie vergleichen.",
-      "Im Blick auf „Vergleichen Sie zwei Meinungen zum Thema das Lesen“: welche Seite stärker ist.",
-      "Im Blick auf „Vergleichen Sie zwei Meinungen zum Thema das Lesen“: nach welchem Kriterium Sie urteilen."
+      "Wo sind die Leser einig?",
+      "Wo widersprechen sich die Leser?",
+      "Welche Lesesicht teilst du?"
     ]
   },
   {
@@ -5280,9 +5280,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema die Kultur“: was Ihre Meinung ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Kultur“: welches Argument am stärksten ist.",
-      "Im Blick auf „Diskutieren Sie das Thema die Kultur“: was der Gegner sagen würde."
+      "Welches Argument für Kultur?",
+      "Welches Kulturargument dagegen?",
+      "Was spricht dich an Kultur an?"
     ]
   },
   {
@@ -5296,9 +5296,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Erzählen Sie eine Geschichte zum Thema die Feste“: was passiert ist.",
-      "Im Blick auf „Erzählen Sie eine Geschichte zum Thema die Feste“: wer dabei war.",
-      "Im Blick auf „Erzählen Sie eine Geschichte zum Thema die Feste“: wie Sie sich gefühlt haben."
+      "Welcher Moment eskalierte?",
+      "Wie reagierten die Gäste?",
+      "Was nimmst du mit?"
     ]
   },
   {
@@ -5312,9 +5312,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Sie möchten jemanden zum Thema das Essen überzeugen“: was Sie zum Gesprächspartner sagen.",
-      "Im Blick auf „Sie möchten jemanden zum Thema das Essen überzeugen“: welche Frage Sie stellen.",
-      "Im Blick auf „Sie möchten jemanden zum Thema das Essen überzeugen“: wie Sie sich einigen."
+      "Wie eröffnest du das Essensgespräch?",
+      "Welchen Essensvorteil nennst du?",
+      "Welchen Essenswiderstand erwartest du?"
     ]
   },
   {
@@ -5328,9 +5328,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Sie haben ein Problem zum Thema das Kochen“: was das Problem ist.",
-      "Im Blick auf „Sie haben ein Problem zum Thema das Kochen“: was Sie vorschlagen.",
-      "Im Blick auf „Sie haben ein Problem zum Thema das Kochen“: was der erste Schritt ist."
+      "Welche Küchenlösung ist bezahlbar?",
+      "Wer kocht mit?",
+      "Was bleibt schwierig?"
     ]
   },
   {
@@ -5344,9 +5344,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Formulieren Sie drei Fragen zum Thema die Kleidung“: welche Frage Sie stellen.",
-      "Im Blick auf „Formulieren Sie drei Fragen zum Thema die Kleidung“: was Sie antworten.",
-      "Im Blick auf „Formulieren Sie drei Fragen zum Thema die Kleidung“: was Sie überrascht hat."
+      "Welche Frage betrifft Kleiderpreis?",
+      "Welche Frage betrifft Herkunft?",
+      "Welche Kleiderfrage ist am schwersten?"
     ]
   },
   {
@@ -5360,9 +5360,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Planen Sie ein Projekt zum Thema das Einkaufen“: was Sie zuerst tun.",
-      "Im Blick auf „Planen Sie ein Projekt zum Thema das Einkaufen“: was Sie brauchen.",
-      "Im Blick auf „Planen Sie ein Projekt zum Thema das Einkaufen“: wie Sie den Plan prüfen."
+      "Welcher Einkaufsschritt zuerst?",
+      "Welches Budget fehlt?",
+      "Wer kontrolliert es?"
     ]
   },
   {
@@ -5376,9 +5376,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Präsentieren Sie Ihre Position zum Thema die Freizeit“: was die Kernaussage ist.",
-      "Im Blick auf „Präsentieren Sie Ihre Position zum Thema die Freizeit“: welches Beispiel Sie geben.",
-      "Im Blick auf „Präsentieren Sie Ihre Position zum Thema die Freizeit“: warum es wichtig ist."
+      "Welches Argument betrifft Erholung?",
+      "Welches Argument betrifft Kosten?",
+      "Welcher Freizeitfall fällt dir ein?"
     ]
   },
   {
@@ -5392,9 +5392,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Nennen Sie drei Herausforderungen zum Thema die Bewegung“: was das Hauptthema ist.",
-      "Im Blick auf „Nennen Sie drei Herausforderungen zum Thema die Bewegung“: welche weiteren Punkte Sie sehen.",
-      "Im Blick auf „Nennen Sie drei Herausforderungen zum Thema die Bewegung“: welches Beispiel das zeigt."
+      "Welche Bewegungs-Herausforderung ist dringend?",
+      "Welche betrifft Ältere?",
+      "Was hilft Älteren zuerst?"
     ]
   },
   {
@@ -5408,9 +5408,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Sammeln Sie fünf Ideen zum Thema der Schlaf“: welche Ideen Sie haben.",
-      "Im Blick auf „Sammeln Sie fünf Ideen zum Thema der Schlaf“: welche Idee am praktischsten ist.",
-      "Im Blick auf „Sammeln Sie fünf Ideen zum Thema der Schlaf“: wer davon profitiert."
+      "Welche Schlafidee hilft Schichtarbeitern?",
+      "Welche Schlafidee hilft Schülern?",
+      "Welche Schlafidee kostet wenig?"
     ]
   },
   {
@@ -5424,9 +5424,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Analysieren Sie zwei Gründe zum Thema der Stress“: welche Ursache am wichtigsten ist.",
-      "Im Blick auf „Analysieren Sie zwei Gründe zum Thema der Stress“: welche Folge Sie sehen.",
-      "Im Blick auf „Analysieren Sie zwei Gründe zum Thema der Stress“: welcher Beleg das zeigt."
+      "Welcher Stressgrund ist arbeitsbedingt?",
+      "Welcher Stressgrund ist privat?",
+      "Welcher Stressgrund überzeugt dich?"
     ]
   },
   {
@@ -5440,9 +5440,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Beschreiben Sie eine Erfahrung zum Thema die Freundschaft“: was Sie beschreiben werden.",
-      "Im Blick auf „Beschreiben Sie eine Erfahrung zum Thema die Freundschaft“: welches Detail hervorsticht.",
-      "Im Blick auf „Beschreiben Sie eine Erfahrung zum Thema die Freundschaft“: warum dieses Detail wichtig ist."
+      "Welche Freundschaftsbegegnung blieb?",
+      "Was war an dieser Begegnung anders?",
+      "Was bedeutet sie dir heute?"
     ]
   },
   {
@@ -5456,9 +5456,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Vergleichen Sie zwei Meinungen zum Thema die Nachbarschaft“: welche zwei Seiten Sie vergleichen.",
-      "Im Blick auf „Vergleichen Sie zwei Meinungen zum Thema die Nachbarschaft“: welche Seite stärker ist.",
-      "Im Blick auf „Vergleichen Sie zwei Meinungen zum Thema die Nachbarschaft“: nach welchem Kriterium Sie urteilen."
+      "Wo sind die Nachbarn einig?",
+      "Wo widersprechen sich die Nachbarn?",
+      "Welche Nachbarsicht teilst du?"
     ]
   },
   {
@@ -5472,9 +5472,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Diskutieren Sie das Thema das Ehrenamt“: was Ihre Meinung ist.",
-      "Im Blick auf „Diskutieren Sie das Thema das Ehrenamt“: welches Argument am stärksten ist.",
-      "Im Blick auf „Diskutieren Sie das Thema das Ehrenamt“: was der Gegner sagen würde."
+      "Welches Argument für das Ehrenamt?",
+      "Welches Argument gegen das Ehrenamt?",
+      "Was spricht dich beim Ehrenamt an?"
     ]
   },
   {
@@ -5488,9 +5488,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Erzählen Sie eine Geschichte zum Thema die Politik“: was passiert ist.",
-      "Im Blick auf „Erzählen Sie eine Geschichte zum Thema die Politik“: wer dabei war.",
-      "Im Blick auf „Erzählen Sie eine Geschichte zum Thema die Politik“: wie Sie sich gefühlt haben."
+      "Welcher Politikmoment eskalierte?",
+      "Wie reagierten die Beteiligten?",
+      "Was nimmst du aus der Politik mit?"
     ]
   },
   {
@@ -5504,9 +5504,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Sie möchten jemanden zum Thema die Bildung überzeugen“: was Sie zum Gesprächspartner sagen.",
-      "Im Blick auf „Sie möchten jemanden zum Thema die Bildung überzeugen“: welche Frage Sie stellen.",
-      "Im Blick auf „Sie möchten jemanden zum Thema die Bildung überzeugen“: wie Sie sich einigen."
+      "Wie eröffnest du das Bildungsgespräch?",
+      "Welchen Bildungsvorteil nennst du?",
+      "Welchen Bildungswiderstand erwartest du?"
     ]
   },
   {
@@ -5520,9 +5520,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „Sie haben ein Problem zum Thema die Sprache“: was das Problem ist.",
-      "Im Blick auf „Sie haben ein Problem zum Thema die Sprache“: was Sie vorschlagen.",
-      "Im Blick auf „Sie haben ein Problem zum Thema die Sprache“: was der erste Schritt ist."
+      "Welche Sprachlösung ist bezahlbar?",
+      "Wer muss beim Sprachenlernen mitmachen?",
+      "Was bleibt beim Sprachenlernen schwierig?"
     ]
   },
   {
@@ -5536,9 +5536,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Im Blick auf „die Migration“: welche Frage Sie stellen.",
-      "Im Blick auf „die Migration“: was Sie antworten.",
-      "Im Blick auf „die Migration“: was Sie überrascht hat."
+      "Welche Migrationsfrage betrifft Arbeit?",
+      "Welche Migrationsfrage betrifft Wohnung?",
+      "Welche Migrationsfrage ist am schwersten?"
     ]
   },
   {
