@@ -1840,9 +1840,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Planee algo sobre el tema «internet»»: qué harás primero.",
-      "Sobre «Planee algo sobre el tema «internet»»: qué necesitarás.",
-      "Sobre «Planee algo sobre el tema «internet»»: cómo comprobarás el plan."
+      "¿Para qué usas internet?",
+      "¿Cuántas horas al día navegas?",
+      "¿Qué haces primero al conectarte?"
     ]
   },
   {
@@ -1856,9 +1856,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Presente su opinión sobre el tema «las redes sociales»»: cuál es el mensaje principal.",
-      "Sobre «Presente su opinión sobre el tema «las redes sociales»»: qué ejemplo darás.",
-      "Sobre «Presente su opinión sobre el tema «las redes sociales»»: por qué es importante."
+      "¿Qué red social usas más?",
+      "¿Con quién hablas allí?",
+      "¿Qué no te gusta de ella?"
     ]
   },
   {
@@ -1872,9 +1872,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Diga tres cosas sobre el tema «el móvil»»: cuál es el tema principal.",
-      "Sobre «Diga tres cosas sobre el tema «el móvil»»: qué otros puntos ves.",
-      "Sobre «Diga tres cosas sobre el tema «el móvil»»: qué ejemplo lo muestra."
+      "¿Para qué usas el móvil?",
+      "¿Dónde lo cargas?",
+      "¿Qué pasa si lo olvidas?"
     ]
   },
   {
@@ -1888,9 +1888,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Diga cinco ideas sobre el tema «la música»»: qué ideas tienes.",
-      "Sobre «Diga cinco ideas sobre el tema «la música»»: qué idea es más práctica.",
-      "Sobre «Diga cinco ideas sobre el tema «la música»»: quién se beneficia."
+      "¿Qué música escuchas?",
+      "¿Cuándo escuchas música?",
+      "¿Qué canción te anima?"
     ]
   },
   {
@@ -1904,9 +1904,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «¿Cuáles son las razones más importantes sobre el tema «el cine»»: qué causa es la más importante.",
-      "Sobre «¿Cuáles son las razones más importantes sobre el tema «el cine»»: qué consecuencia ves.",
-      "Sobre «¿Cuáles son las razones más importantes sobre el tema «el cine»»: qué prueba lo demuestra."
+      "¿Cuándo vas al cine?",
+      "¿Con quién vas?",
+      "¿Qué película viste última?"
     ]
   },
   {
@@ -1920,9 +1920,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Describa su experiencia sobre el tema «la televisión»»: qué vas a describir.",
-      "Sobre «Describa su experiencia sobre el tema «la televisión»»: qué detalle destaca.",
-      "Sobre «Describa su experiencia sobre el tema «la televisión»»: por qué ese detalle importa."
+      "¿Qué programa ves?",
+      "¿A qué hora lo ves?",
+      "¿Qué viste de niño?"
     ]
   },
   {
@@ -1936,9 +1936,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Compare dos ejemplos sobre el tema «la lectura»»: qué dos lados vas a comparar.",
-      "Sobre «Compare dos ejemplos sobre el tema «la lectura»»: qué lado es más fuerte.",
-      "Sobre «Compare dos ejemplos sobre el tema «la lectura»»: con qué criterio lo juzgas."
+      "¿Prefieres libro o periódico?",
+      "¿Dónde lees?",
+      "¿Qué lees antes de dormir?"
     ]
   },
   {
@@ -1952,9 +1952,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «¿Qué piensa sobre el tema «la cultura»»: cuál es tu opinión.",
-      "Sobre «¿Qué piensa sobre el tema «la cultura»»: cuál es el argumento más fuerte.",
-      "Sobre «¿Qué piensa sobre el tema «la cultura»»: qué diría el contrario."
+      "¿Qué museo visitaste?",
+      "¿Qué música o cine te gusta?",
+      "¿Por qué es importante?"
     ]
   },
   {
@@ -1968,9 +1968,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Cuente una historia corta sobre el tema «las fiestas»»: qué pasó.",
-      "Sobre «Cuente una historia corta sobre el tema «las fiestas»»: quién estaba contigo.",
-      "Sobre «Cuente una historia corta sobre el tema «las fiestas»»: cómo te sentiste."
+      "¿Qué fiesta celebraste?",
+      "¿Dónde fue?",
+      "¿Qué comida había?"
     ]
   },
   {
@@ -1984,9 +1984,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Quiere proponer algo sobre el tema «la comida»»: qué dirás a tu interlocutor.",
-      "Sobre «Quiere proponer algo sobre el tema «la comida»»: qué pregunta harás.",
-      "Sobre «Quiere proponer algo sobre el tema «la comida»»: cómo llegaréis a un acuerdo."
+      "¿Qué plato prepararías?",
+      "¿Para cuántas personas?",
+      "¿Qué compras?"
     ]
   },
   {
@@ -2000,9 +2000,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «la cocina»: cuál es el problema.",
-      "Sobre «la cocina»: qué propones.",
-      "Sobre «la cocina»: cuál es el primer paso."
+      "¿Qué se rompió?",
+      "¿A quién llamas?",
+      "¿Qué haces mientras?"
     ]
   },
   {
@@ -2016,9 +2016,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «la ropa»: qué pregunta harás.",
-      "Sobre «la ropa»: qué responderás.",
-      "Sobre «la ropa»: qué te sorprendió."
+      "¿Qué talla usas?",
+      "¿Dónde compras la ropa?",
+      "¿Cuánto gastas?"
     ]
   },
   {
@@ -2032,9 +2032,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «las compras»: qué harás primero.",
-      "Sobre «las compras»: qué necesitarás.",
-      "Sobre «las compras»: cómo comprobarás el plan."
+      "¿Qué necesitas comprar?",
+      "¿A qué tienda vas?",
+      "¿Cuánto dinero llevas?"
     ]
   },
   {
@@ -2048,9 +2048,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «el tiempo libre»: cuál es el mensaje principal.",
-      "Sobre «el tiempo libre»: qué ejemplo darás.",
-      "Sobre «el tiempo libre»: por qué es importante."
+      "¿Qué haces los sábados?",
+      "¿Prefieres estar en casa o salir?",
+      "¿Qué te gusta de esa elección?"
     ]
   },
   {
@@ -2064,9 +2064,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «el ejercicio»: cuál es el tema principal.",
-      "Sobre «el ejercicio»: qué otros puntos ves.",
-      "Sobre «el ejercicio»: qué ejemplo lo muestra."
+      "¿Qué ejercicio haces?",
+      "¿Dónde lo haces?",
+      "¿Cuándo lo haces?"
     ]
   },
   {
@@ -2080,9 +2080,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «el sueño»: qué ideas tienes.",
-      "Sobre «el sueño»: qué idea es más práctica.",
-      "Sobre «el sueño»: quién se beneficia."
+      "¿Cuántas horas duermes?",
+      "¿Duermes siesta?",
+      "¿Qué te ayuda a dormir?"
     ]
   },
   {
@@ -2096,9 +2096,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «el estrés»: qué causa es la más importante.",
-      "Sobre «el estrés»: qué consecuencia ves.",
-      "Sobre «el estrés»: qué prueba lo demuestra."
+      "¿Qué te pone nervioso?",
+      "¿Qué haces para calmarte?",
+      "¿A quién hablas?"
     ]
   },
   {
@@ -2112,9 +2112,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «la amistad»: qué vas a describir.",
-      "Sobre «la amistad»: qué detalle destaca.",
-      "Sobre «la amistad»: por qué ese detalle importa."
+      "¿Cómo conociste a tu mejor amigo?",
+      "¿Qué hacéis juntos?",
+      "¿Qué te ayuda a mantener la amistad?"
     ]
   },
   {
@@ -2128,9 +2128,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «el barrio»: qué dos lados vas a comparar.",
-      "Sobre «el barrio»: qué lado es más fuerte.",
-      "Sobre «el barrio»: con qué criterio lo juzgas."
+      "¿Qué hay en tu barrio?",
+      "¿Qué te gusta más?",
+      "¿Qué falta en tu barrio?"
     ]
   },
   {
@@ -2144,9 +2144,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «el voluntariado»: cuál es tu opinión.",
-      "Sobre «el voluntariado»: cuál es el argumento más fuerte.",
-      "Sobre «el voluntariado»: qué diría el contrario."
+      "¿Qué voluntariado te interesa?",
+      "¿Cuándo podrías ayudar?",
+      "¿Por qué te gustaría?"
     ]
   },
   {
