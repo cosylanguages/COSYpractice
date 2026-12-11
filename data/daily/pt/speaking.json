@@ -1839,9 +1839,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Apresente a sua opinião sobre o tema «as redes sociais»»: qual é a mensagem principal.",
-      "Sobre «Apresente a sua opinião sobre o tema «as redes sociais»»: que exemplo dará.",
-      "Sobre «Apresente a sua opinião sobre o tema «as redes sociais»»: porque é importante."
+      "Que rede usa mais?",
+      "Quanto tempo passa por dia?",
+      "O que mudaria nas redes?"
     ]
   },
   {
@@ -1855,9 +1855,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Diga três coisas sobre o tema «o telemóvel»»: qual é o tema principal.",
-      "Sobre «Diga três coisas sobre o tema «o telemóvel»»: que outros pontos vê.",
-      "Sobre «Diga três coisas sobre o tema «o telemóvel»»: que exemplo o mostra."
+      "Que telemóvel tem?",
+      "Para que usa o telemóvel?",
+      "Quando o desliga?"
     ]
   },
   {
@@ -1871,9 +1871,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Diga cinco ideias sobre o tema «a música»»: que ideias tem.",
-      "Sobre «Diga cinco ideias sobre o tema «a música»»: que ideia é mais prática.",
-      "Sobre «Diga cinco ideias sobre o tema «a música»»: quem beneficia."
+      "Que música ouve?",
+      "Onde ouve música?",
+      "Que canção recomenda?"
     ]
   },
   {
@@ -1887,9 +1887,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Quais são as razões mais importantes sobre o tema «o cinema»»: que causa é mais importante.",
-      "Sobre «Quais são as razões mais importantes sobre o tema «o cinema»»: que consequência vê.",
-      "Sobre «Quais são as razões mais importantes sobre o tema «o cinema»»: que prova o demonstra."
+      "Que filme viu recentemente?",
+      "Porque gosta de ir ao cinema?",
+      "Com quem costuma ir?"
     ]
   },
   {
@@ -1903,9 +1903,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Descreva a sua experiência sobre o tema «a televisão»»: o que vai descrever.",
-      "Sobre «Descreva a sua experiência sobre o tema «a televisão»»: que detalhe se destaca.",
-      "Sobre «Descreva a sua experiência sobre o tema «a televisão»»: porque esse detalhe importa."
+      "Que programa vê?",
+      "A que horas vê televisão?",
+      "O que aprendeu com ele?"
     ]
   },
   {
@@ -1919,9 +1919,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Compare dois exemplos sobre o tema «a leitura»»: que dois lados vai comparar.",
-      "Sobre «Compare dois exemplos sobre o tema «a leitura»»: que lado é mais forte.",
-      "Sobre «Compare dois exemplos sobre o tema «a leitura»»: com que critério julga."
+      "Que livro leu?",
+      "Prefere papel ou ecrã?",
+      "Onde costuma ler?"
     ]
   },
   {
@@ -1935,9 +1935,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «O que pensa sobre o tema «a cultura»»: qual é a sua opinião.",
-      "Sobre «O que pensa sobre o tema «a cultura»»: qual é o argumento mais forte.",
-      "Sobre «O que pensa sobre o tema «a cultura»»: o que diria o adversário."
+      "Que tradição gosta?",
+      "Como se celebra?",
+      "Quem participa?"
     ]
   },
   {
@@ -1951,9 +1951,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Conte uma história curta sobre o tema «as festas»»: o que aconteceu.",
-      "Sobre «Conte uma história curta sobre o tema «as festas»»: quem estava consigo.",
-      "Sobre «Conte uma história curta sobre o tema «as festas»»: como se sentiu."
+      "Que festa foi?",
+      "Quem preparou a festa?",
+      "O que comeu?"
     ]
   },
   {
@@ -1967,9 +1967,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «Quer propor algo sobre o tema «a comida»»: o que dirá ao interlocutor.",
-      "Sobre «Quer propor algo sobre o tema «a comida»»: que pergunta fará.",
-      "Sobre «Quer propor algo sobre o tema «a comida»»: como chegarão a acordo."
+      "Que prato sugere?",
+      "Quem cozinha?",
+      "Quanto tempo leva?"
     ]
   },
   {
@@ -1983,9 +1983,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «a cozinha»: qual é o problema.",
-      "Sobre «a cozinha»: o que propõe.",
-      "Sobre «a cozinha»: qual é o primeiro passo."
+      "O que avariou?",
+      "Quem pode arranjar?",
+      "O que usa enquanto espera?"
     ]
   },
   {
@@ -2015,9 +2015,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «as compras»: o que fará primeiro.",
-      "Sobre «as compras»: do que precisará.",
-      "Sobre «as compras»: como verificará o plano."
+      "O que precisa de comprar?",
+      "Onde vai comprar?",
+      "Quanto quer gastar?"
     ]
   },
   {
@@ -2031,9 +2031,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «o tempo livre»: qual é a mensagem principal.",
-      "Sobre «o tempo livre»: que exemplo dará.",
-      "Sobre «o tempo livre»: porque é importante."
+      "O que faz no tempo livre?",
+      "Com quem passa esse tempo?",
+      "Que atividade gostaria de experimentar?"
     ]
   },
   {
@@ -2047,9 +2047,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «o exercício»: qual é o tema principal.",
-      "Sobre «o exercício»: que outros pontos vê.",
-      "Sobre «o exercício»: que exemplo o mostra."
+      "Que exercício faz?",
+      "Onde treina?",
+      "Como se sente depois?"
     ]
   },
   {
@@ -2079,9 +2079,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «o stress»: que causa é mais importante.",
-      "Sobre «o stress»: que consequência vê.",
-      "Sobre «o stress»: que prova o demonstra."
+      "O que lhe causa stress?",
+      "Como relaxa?",
+      "Com quem fala?"
     ]
   },
   {
@@ -2095,9 +2095,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «a amizade»: o que vai descrever.",
-      "Sobre «a amizade»: que detalhe se destaca.",
-      "Sobre «a amizade»: porque esse detalhe importa."
+      "Quem é o seu melhor amigo?",
+      "Como se apoiam?",
+      "O que gostam de fazer?"
     ]
   },
   {
@@ -2111,9 +2111,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «o bairro»: que dois lados vai comparar.",
-      "Sobre «o bairro»: que lado é mais forte.",
-      "Sobre «o bairro»: com que critério julga."
+      "Como é o seu bairro?",
+      "O que há perto?",
+      "O que falta no bairro?"
     ]
   },
   {
@@ -2127,9 +2127,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «o voluntariado»: qual é a sua opinião.",
-      "Sobre «o voluntariado»: qual é o argumento mais forte.",
-      "Sobre «o voluntariado»: o que diria o adversário."
+      "Que voluntariado faria?",
+      "Quem ajuda?",
+      "Quanto tempo tem?"
     ]
   },
   {
@@ -2143,9 +2143,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «a política»: o que aconteceu.",
-      "Sobre «a política»: quem estava consigo.",
-      "Sobre «a política»: como se sentiu."
+      "Que assunto o preocupa?",
+      "Com quem discute?",
+      "Que decisão tomava?"
     ]
   },
   {
@@ -2159,9 +2159,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «a educação»: o que dirá ao interlocutor.",
-      "Sobre «a educação»: que pergunta fará.",
-      "Sobre «a educação»: como chegarão a acordo."
+      "O que quer melhorar?",
+      "A quem apresenta a ideia?",
+      "Que resultado espera?"
     ]
   },
   {
@@ -2175,9 +2175,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Sobre «a língua»: qual é o problema.",
-      "Sobre «a língua»: o que propõe.",
-      "Sobre «a língua»: qual é o primeiro passo."
+      "Que língua aprende?",
+      "Qual é a maior dificuldade?",
+      "Como pratica?"
     ]
   },
   {
