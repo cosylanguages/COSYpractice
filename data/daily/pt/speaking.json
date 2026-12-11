@@ -514,9 +514,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Com olhar crítico, em «Em que medida deve o Estado regular por lei a língua da publicidade no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Em que medida deve o Estado regular por lei a língua da publicidade no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Em que medida deve o Estado regular por lei a língua da publicidade no exame»: o que diria o adversário."
+      "Que interesse comercial fere?",
+      "Que língua minoritária defende?",
+      "Que exceção artística?"
     ]
   },
   {
@@ -550,9 +550,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Com olhar crítico, em «Avalie a ideia de que a tradução automática tornará em breve desnecessário aprender línguas no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Avalie a ideia de que a tradução automática tornará em breve desnecessário aprender línguas no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Avalie a ideia de que a tradução automática tornará em breve desnecessário aprender línguas no exame»: o que diria o adversário."
+      "Que perda pragmática?",
+      "Que ganho de acesso?",
+      "Que limite da máquina?"
     ]
   },
   {
@@ -8486,9 +8486,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «a alimentação» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «a alimentação» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «a alimentação» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo entre preço e nutrição?",
+      "Quem lucra com a confusão?",
+      "Que estatística de consumo falta?"
     ]
   },
   {
@@ -8503,9 +8503,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o desporto» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o desporto» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o desporto» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura do esforço?",
+      "Que objeção moral?",
+      "Que contraexemplo?"
     ]
   },
   {
@@ -8520,9 +8520,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «a família» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a família» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a família» no exame»: o que diria o adversário."
+      "Que pressuposto de sangue?",
+      "Que pressuposto de cuidado?",
+      "Que modelo alternativo?"
     ]
   },
   {
@@ -8537,9 +8537,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «os amigos» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «os amigos» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «os amigos» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo da lealdade?",
+      "Quem define o limite?",
+      "Que critério falha?"
     ]
   },
   {
@@ -8554,9 +8554,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o trabalho» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o trabalho» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o trabalho» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura da vocação?",
+      "Que objeção económica?",
+      "Que caso a limita?"
     ]
   },
   {
@@ -8571,9 +8571,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «a escola» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a escola» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a escola» no exame»: o que diria o adversário."
+      "Que pressuposto de mérito?",
+      "Que pressuposto de obediência?",
+      "Que escola alternativa?"
     ]
   },
   {
@@ -8588,9 +8588,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «a formação» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «a formação» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «a formação» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo do diploma?",
+      "Quem ganha com a corrida?",
+      "Que série de salários falta?"
     ]
   },
   {
@@ -8605,9 +8605,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «os estudos» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «os estudos» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «os estudos» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura da mobilidade?",
+      "Que objeção familiar?",
+      "Que caso de regresso?"
     ]
   },
   {
@@ -8622,9 +8622,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «o dinheiro» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «o dinheiro» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «o dinheiro» no exame»: o que diria o adversário."
+      "Que pressuposto de escassez?",
+      "Que pressuposto de recompensa?",
+      "Que economia alternativa?"
     ]
   },
   {
@@ -8639,9 +8639,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «a habitação» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «a habitação» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «a habitação» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo da propriedade?",
+      "Quem captura o valor?",
+      "Que dado esconde?"
     ]
   },
   {
@@ -8656,9 +8656,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a cidade» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a cidade» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a cidade» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura da densidade?",
+      "Que objeção de escala?",
+      "Que cidade desmente?"
     ]
   },
   {
@@ -8673,9 +8673,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «a aldeia» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a aldeia» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a aldeia» no exame»: o que diria o adversário."
+      "Que pressuposto de atraso?",
+      "Que pressuposto de comunidade?",
+      "Que futuro alternativo?"
     ]
   },
   {
@@ -8690,9 +8690,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «o ambiente» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «o ambiente» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «o ambiente» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo da transição?",
+      "Quem paga a conta?",
+      "Que métrica falha?"
     ]
   },
   {
@@ -8707,9 +8707,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o tempo» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o tempo» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o tempo» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura da aceleração?",
+      "Que objeção tecnológica?",
+      "Que prática a desmente?"
     ]
   },
   {
@@ -8741,9 +8741,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «as viagens» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «as viagens» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «as viagens» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo do acesso?",
+      "Quem perde com o turismo?",
+      "Que pegada falta?"
     ]
   },
   {
@@ -8758,9 +8758,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «as férias» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «as férias» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «as férias» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura do descanso?",
+      "Que objeção hoteleira?",
+      "Que destino desmente?"
     ]
   },
   {
@@ -8792,9 +8792,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «os transportes» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «os transportes» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «os transportes» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo da eficiência?",
+      "Quem fica fora?",
+      "Que custo invisível?"
     ]
   },
   {
@@ -8809,9 +8809,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a tecnologia» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a tecnologia» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a tecnologia» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura da autonomia?",
+      "Que objeção de dependência?",
+      "Que prática de resistência?"
     ]
   },
   {
@@ -8826,9 +8826,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «a internet» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a internet» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a internet» no exame»: o que diria o adversário."
+      "Que pressuposto de neutralidade?",
+      "Que pressuposto de acesso?",
+      "Que rede alternativa?"
     ]
   },
   {
@@ -8843,9 +8843,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «as redes sociais» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «as redes sociais» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «as redes sociais» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo da conexão?",
+      "Quem lucra com a métrica?",
+      "Que estudo longitudinal falta?"
     ]
   },
   {
@@ -8860,9 +8860,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o telemóvel» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o telemóvel» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o telemóvel» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura da atenção?",
+      "Que objeção de utilidade?",
+      "Que gesto a desmente?"
     ]
   },
   {
@@ -8877,9 +8877,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «a música» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a música» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a música» no exame»: o que diria o adversário."
+      "Que pressuposto de talento?",
+      "Que pressuposto de gosto?",
+      "Que música alternativa?"
     ]
   },
   {
@@ -8894,9 +8894,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «o cinema» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «o cinema» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «o cinema» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo da autoria?",
+      "Quem controla a distribuição?",
+      "Que número de salas falta?"
     ]
   },
   {
@@ -8911,9 +8911,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a televisão» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a televisão» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a televisão» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura do fluxo?",
+      "Que objeção de escolha?",
+      "Que formato a desmente?"
     ]
   },
   {
@@ -8928,9 +8928,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «a leitura» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a leitura» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a leitura» no exame»: o que diria o adversário."
+      "Que pressuposto de profundidade?",
+      "Que pressuposto de solidão?",
+      "Que leitura coletiva?"
     ]
   },
   {
@@ -8945,9 +8945,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «a cultura» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «a cultura» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «a cultura» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo da democratização?",
+      "Quem define o cânone?",
+      "Que voz falta?"
     ]
   },
   {
@@ -8962,9 +8962,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «as festas» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «as festas» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «as festas» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura do ritual?",
+      "Que objeção da vizinhança?",
+      "Que festa de bairro a desmente?"
     ]
   },
   {
@@ -8979,9 +8979,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «a comida» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a comida» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a comida» no exame»: o que diria o adversário."
+      "Que pressuposto de natural?",
+      "Que pressuposto de saudável?",
+      "Que cozinha alternativa?"
     ]
   },
   {
@@ -8996,9 +8996,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «a cozinha» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «a cozinha» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «a cozinha» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo da padronização?",
+      "Quem perde o saber?",
+      "Que medida falta?"
     ]
   },
   {
@@ -9013,9 +9013,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a roupa» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a roupa» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a roupa» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura da identidade?",
+      "Que objeção de classe?",
+      "Que guarda-roupa a desmente?"
     ]
   },
   {
@@ -9030,9 +9030,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «as compras» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «as compras» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «as compras» no exame»: o que diria o adversário."
+      "Que pressuposto de escolha?",
+      "Que pressuposto de necessidade?",
+      "Que troca alternativa?"
     ]
   },
   {
@@ -9047,9 +9047,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «o tempo livre» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «o tempo livre» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «o tempo livre» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo do lazer?",
+      "Quem lucra com a culpa?",
+      "Que estatística de lazer falta?"
     ]
   },
   {
@@ -9064,9 +9064,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o exercício» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o exercício» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «o exercício» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura do corpo?",
+      "Que objeção de acesso?",
+      "Que atleta a desmente?"
     ]
   },
   {
@@ -9098,9 +9098,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «o stress» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «o stress» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «o stress» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo da resiliência?",
+      "Quem lucra com o esgotamento?",
+      "Que estudo de baixas falta?"
     ]
   },
   {
@@ -9115,9 +9115,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a amizade» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a amizade» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a amizade» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura da rede?",
+      "Que objeção de profundidade?",
+      "Que amizade a desmente?"
     ]
   },
   {
@@ -9132,9 +9132,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «o bairro» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «o bairro» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «o bairro» no exame»: o que diria o adversário."
+      "Que pressuposto de pertença?",
+      "Que pressuposto de vigilância?",
+      "Que bairro alternativo?"
     ]
   },
   {
@@ -9149,9 +9149,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «o voluntariado» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «o voluntariado» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «o voluntariado» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo da dádiva?",
+      "Quem depende do voluntário?",
+      "Que registo de horas falta?"
     ]
   },
   {
@@ -9166,9 +9166,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a política» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a política» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a política» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura do conflito?",
+      "Que objeção institucional?",
+      "Que assembleia a desmente?"
     ]
   },
   {
@@ -9183,9 +9183,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Questione os fundamentos do tema «a educação» no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a educação» no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Questione os fundamentos do tema «a educação» no exame»: o que diria o adversário."
+      "Que pressuposto de utilidade?",
+      "Que pressuposto de autoridade?",
+      "Que experiência escolar alternativa?"
     ]
   },
   {
@@ -9200,9 +9200,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Formule um problema sobre o tema «a língua» e mostre porque não admite uma resposta simples no exame»: qual é o problema.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «a língua» e mostre porque não admite uma resposta simples no exame»: o que propõe.",
-      "Com olhar crítico, em «Formule um problema sobre o tema «a língua» e mostre porque não admite uma resposta simples no exame»: qual é o primeiro passo."
+      "Que paradoxo da norma?",
+      "Quem perde com o padrão?",
+      "Que variedade falta?"
     ]
   },
   {
@@ -9217,9 +9217,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a migração» e teste-a com duas objeções no exame»: qual é a sua opinião.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a migração» e teste-a com duas objeções no exame»: qual é o argumento mais forte.",
-      "Com olhar crítico, em «Proponha uma interpretação original do tema «a migração» e teste-a com duas objeções no exame»: o que diria o adversário."
+      "Que leitura da fronteira?",
+      "Que objeção demográfica?",
+      "Que bairro a desmente?"
     ]
   },
   {
