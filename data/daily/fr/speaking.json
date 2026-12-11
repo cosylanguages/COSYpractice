@@ -1209,7 +1209,7 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Que ferez-vous le matin ?",
+      "Quelle activité choisirez-vous en premier le matin ?",
       "Où irez-vous l’après-midi ?",
       "Qui apporte le déjeuner ?"
     ]
@@ -1776,7 +1776,7 @@
     "follow_ups": [
       "Les villes devraient-elles protéger leurs commerces ?",
       "Achetez-vous en ligne plus qu'avant ?",
-      "Quel effet cela a-t-il sur les centres-villes ?"
+      "Comment les commerces du centre-ville s’adaptent-ils ?"
     ],
     "theme": "b2-consommation"
   },
@@ -2775,7 +2775,7 @@
     "follow_ups": [
       "La sobriété numérique est-elle une contrainte réaliste ?",
       "Qui doit payer la transition ?",
-      "Quelle hypothèse sur la pollution numérique façonne votre compte rendu ?"
+      "Quelle idée reçue votre texte remet-il en cause ?"
     ]
   },
   {
@@ -6240,7 +6240,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quelle action environnementale feriez-vous d’abord ?",
-      "Comment mesureriez-vous le résultat ?",
+      "Quel indicateur montrerait que l’action fonctionne ?",
       "Quel problème environnemental est le plus difficile à résoudre ?"
     ]
   },
@@ -6257,7 +6257,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Quelle question vous posez sur le recyclage ?",
-      "Quelle réponse vous surprend le plus ?",
+      "Quelle découverte sur le recyclage vous a étonné ?",
       "Que faudrait-il améliorer dans le recyclage ?"
     ]
   },

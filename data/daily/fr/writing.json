@@ -318,7 +318,7 @@
     ],
     "follow_ups": [
       "Combien de temps partez-vous ?",
-      "Où est la clé ?",
+      "Dans quel endroit cachez-vous la clé ?",
       "Où laissez-vous la clé ?"
     ],
     "activity": "personal-message"
@@ -340,7 +340,7 @@
       "Vérifiez l'orthographe des mots du quotidien."
     ],
     "follow_ups": [
-      "Qui sont les personnes ?",
+      "Quels liens vous unissent à ces personnes ?",
       "Où sont-ils ?",
       "Qui habite le plus près de chez vous ?"
     ],
@@ -1259,7 +1259,7 @@
       "J'ai relu pour corriger les accords, les temps et l'orthographe."
     ],
     "follow_ups": [
-      "Comment se passent les cours ?",
+      "Quel cours vous a le plus marqué ?",
       "Qu’est-ce que vous aimez dans ce centre ?",
       "Qu’est-ce qui est difficile pour vous ?"
     ]
@@ -2221,7 +2221,7 @@
       "J'ai reformulé avec mes propres termes et respecté le nombre de mots."
     ],
     "follow_ups": [
-      "Quel exemple de domination des GAFAM renforce votre synthèse ?",
+      "Quel cas concret de domination numérique utilisez-vous ?",
       "Quelle objection affaiblit la critique des GAFAM ?",
       "Quel contraste avec un autre modèle numérique éclaire le débat ?"
     ]
@@ -4627,7 +4627,7 @@
     "follow_ups": [
       "Où l’a-t-elle trouvée ?",
       "Qu’est-ce que la clé ouvre ?",
-      "Comment l’histoire se termine-t-elle ?"
+      "Quelle dernière image clos votre récit ?"
     ]
   },
   {
@@ -5955,7 +5955,7 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Où se passe la scène ?",
+      "Quel détail du lieu remarque-t-on d’abord ?",
       "Qui est la personne que vous décrivez ?",
       "Qu’est-ce que cette personne achète ?"
     ]
@@ -6231,7 +6231,7 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Où se passe la scène avec les voisins ?",
+      "Quel lieu du quartier réunit les voisins ?",
       "Qui est le voisin que vous décrivez ?",
       "Qu’est-ce qui se passe entre les voisins ?"
     ]
@@ -6507,7 +6507,7 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Où se passe la scène de voyage ?",
+      "Quel élément du décor ouvre votre récit ?",
       "Qui voyage avec vous ?",
       "Qu’est-ce que vous emportez dans vos bagages ?"
     ]
@@ -6856,7 +6856,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel film ou livre sur l’alimentation critiquez-vous ?",
+      "Quel documentaire ou roman sur l’alimentation analysez-vous ?",
       "Quel message ce film sur l’alimentation défend-il ?",
       "Comment ce film présente-t-il l’alimentation ?"
     ]
@@ -6952,7 +6952,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel film ou livre sur l’environnement critiquez-vous ?",
+      "Quel film ou livre sur l’environnement retenez-vous ?",
       "Quel message ce film sur l’environnement défend-il ?",
       "Comment ce film présente-t-il l’environnement ?"
     ]
@@ -7048,7 +7048,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel film ou livre sur les réseaux sociaux critiquez-vous ?",
+      "Quelle œuvre sur les réseaux sociaux évaluez-vous ?",
       "Quel message ce film sur les réseaux sociaux défend-il ?",
       "Comment ce film présente-t-il les réseaux sociaux ?"
     ]
@@ -7144,7 +7144,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel film ou livre sur la musique critiquez-vous ?",
+      "Quel film ou livre sur la musique présentez-vous ?",
       "Quel message ce film sur la musique défend-il ?",
       "Comment ce film présente-t-il la musique ?"
     ]
@@ -7240,7 +7240,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel film ou livre sur le bénévolat critiquez-vous ?",
+      "Quelle œuvre avez-vous choisie ?",
       "Quel message ce film sur le bénévolat défend-il ?",
       "Comment ce film présente-t-il le bénévolat ?"
     ]
@@ -7336,7 +7336,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel film ou livre sur le logement critiquez-vous ?",
+      "Quel film ou livre sur le logement analysez-vous ?",
       "Quel message ce film sur le logement défend-il ?",
       "Comment ce film présente-t-il le logement ?"
     ]
@@ -7432,7 +7432,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel film ou livre sur le travail critiquez-vous ?",
+      "Quelle œuvre sur le travail évaluez-vous ?",
       "Quel message ce film sur le travail défend-il ?",
       "Comment ce film présente-t-il le travail ?"
     ]
@@ -7528,7 +7528,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel film ou livre sur les langues critiquez-vous ?",
+      "Quel film ou livre sur les langues présentez-vous ?",
       "Quel message ce film sur les langues défend-il ?",
       "Comment ce film présente-t-il les langues ?"
     ]
@@ -7784,7 +7784,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle politique environnementale critiquez-vous ?",
+      "Quelle décision environnementale récente analysez-vous ?",
       "Quel est son point fort ?",
       "Quelle est sa limite principale ?"
     ]
@@ -7877,7 +7877,7 @@
     ],
     "follow_ups": [
       "Quel rapport avez-vous aux réseaux sociaux ?",
-      "Qu’avez-vous compris de vous-même ?",
+      "Quelle prise de conscience avez-vous eue ?",
       "Qu’allez-vous changer ?"
     ]
   },
@@ -8060,7 +8060,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle action de bénévolat critiquez-vous ?",
+      "Quelle initiative bénévole évaluez-vous ?",
       "Quel est le point fort de ce bénévolat ?",
       "Quelle est la limite de ce bénévolat ?"
     ]
@@ -8336,7 +8336,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle politique linguistique critiquez-vous ?",
+      "Quelle décision sur les langues analysez-vous ?",
       "Quel est le point fort de cette politique linguistique ?",
       "Quelle est la limite de cette politique linguistique ?"
     ]
@@ -8612,7 +8612,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle pratique de consommation critiquez-vous ?",
+      "Quel comportement d’achat évaluez-vous ?",
       "Quel est le point fort de cette consommation ?",
       "Quelle est la limite de cette consommation ?"
     ]
@@ -9633,7 +9633,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle politique environnementale actuelle critiquez-vous ?",
+      "Quelle mesure environnementale récente évaluez-vous ?",
       "Quelle est sa pertinence ?",
       "Quelle est la limite de cette politique environnementale ?"
     ]
@@ -9909,7 +9909,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle action de bénévolat actuelle critiquez-vous ?",
+      "Quel projet bénévole actuel analysez-vous ?",
       "Quelle est la pertinence de ce bénévolat ?",
       "Quelle faiblesse voyez-vous dans ce bénévolat ?"
     ]
@@ -10185,7 +10185,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle politique linguistique actuelle critiquez-vous ?",
+      "Quelle décision linguistique récente évaluez-vous ?",
       "Quelle est la pertinence de cette politique linguistique ?",
       "Quelle faiblesse voyez-vous dans cette politique linguistique ?"
     ]
@@ -10461,7 +10461,7 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle pratique de consommation actuelle critiquez-vous ?",
+      "Quel comportement d’achat actuel analysez-vous ?",
       "Quelle est la pertinence de cette consommation ?",
       "Quelle faiblesse voyez-vous dans cette consommation ?"
     ]
@@ -11343,7 +11343,7 @@
     "follow_ups": [
       "Quelle thèse défendez-vous sur l’alimentation ?",
       "Quelle meilleure objection à l’alimentation intégrez-vous ?",
-      "Quel exemple renforce votre plaidoyer sur l’alimentation ?"
+      "Quel cas concret rend votre thèse sur l’alimentation plus crédible ?"
     ]
   },
   {
@@ -11412,7 +11412,7 @@
     "follow_ups": [
       "Quel désaccord sur le tourisme restituez-vous ?",
       "Quelle position sur le tourisme risquez-vous de caricaturer ?",
-      "Quelle synthèse proposez-vous sur le tourisme ?"
+      "Quel équilibre proposez-vous entre tourisme et vie locale ?"
     ]
   },
   {
@@ -11619,7 +11619,7 @@
     "follow_ups": [
       "Quelle thèse défendez-vous sur la musique ?",
       "Quelle meilleure objection à la musique intégrez-vous ?",
-      "Quel exemple renforce votre plaidoyer sur la musique ?"
+      "Quel cas concret rend votre thèse sur la musique plus crédible ?"
     ]
   },
   {
@@ -11688,7 +11688,7 @@
     "follow_ups": [
       "Quel désaccord sur les loisirs restituez-vous ?",
       "Quelle position sur les loisirs risquez-vous de caricaturer ?",
-      "Quelle synthèse proposez-vous sur les loisirs ?"
+      "Quel équilibre proposez-vous entre loisirs et contraintes ?"
     ]
   },
   {
@@ -11895,7 +11895,7 @@
     "follow_ups": [
       "Quelle thèse défendez-vous sur le travail ?",
       "Quelle meilleure objection à le travail intégrez-vous ?",
-      "Quel exemple renforce votre plaidoyer sur le travail ?"
+      "Quel cas concret rend votre thèse sur le travail plus crédible ?"
     ]
   },
   {
@@ -11964,7 +11964,7 @@
     "follow_ups": [
       "Quel désaccord sur l’école restituez-vous ?",
       "Quelle position sur l’école risquez-vous de caricaturer ?",
-      "Quelle synthèse proposez-vous sur l’école ?"
+      "Quel équilibre proposez-vous pour l’école ?"
     ]
   },
   {
@@ -12171,7 +12171,7 @@
     "follow_ups": [
       "Quelle thèse défendez-vous sur la pollution ?",
       "Quelle meilleure objection à la pollution intégrez-vous ?",
-      "Quel exemple renforce votre plaidoyer sur la pollution ?"
+      "Quel cas concret rend votre thèse sur la pollution plus crédible ?"
     ]
   },
   {
@@ -12240,7 +12240,7 @@
     "follow_ups": [
       "Quel désaccord sur la publicité restituez-vous ?",
       "Quelle position sur la publicité risquez-vous de caricaturer ?",
-      "Quelle synthèse proposez-vous sur la publicité ?"
+      "Quel équilibre proposez-vous face à la publicité ?"
     ]
   },
   {
@@ -13285,7 +13285,7 @@
     "follow_ups": [
       "Quel critère d’évaluation de les voyages justifiez-vous ?",
       "Quelle limite de ce critère sur les voyages exposez-vous ?",
-      "Comment votre cadre d’évaluation de les voyages reste-t-il utilisable ?"
+      "Comment testeriez-vous ce cadre sur un voyage réel ?"
     ]
   },
   {
@@ -13308,7 +13308,7 @@
     "follow_ups": [
       "Qu’est-ce qui oppose les camps sur le tourisme au-delà des faits ?",
       "Quel désaccord de valeurs sur le tourisme restituez-vous ?",
-      "Quelle synthèse critique de le tourisme proposez-vous ?"
+      "Quelle lecture critique du tourisme proposez-vous ?"
     ]
   },
   {
@@ -13331,7 +13331,7 @@
     "follow_ups": [
       "Quelle interprétation concurrente de l’environnement situez-vous ?",
       "Quelle thèse sur l’environnement défendez-vous dans ce paysage ?",
-      "Quelle limite de votre critique environnementale reconnaissez-vous ?"
+      "Quelle objection votre analyse laisse-t-elle de côté ?"
     ]
   },
   {
@@ -13561,7 +13561,7 @@
     "follow_ups": [
       "Quel critère d’évaluation de la lecture justifiez-vous ?",
       "Quelle limite de ce critère sur la lecture exposez-vous ?",
-      "Comment votre cadre d’évaluation de la lecture reste-t-il utilisable ?"
+      "Comment testeriez-vous ce cadre sur un texte réel ?"
     ]
   },
   {
@@ -13584,7 +13584,7 @@
     "follow_ups": [
       "Qu’est-ce qui oppose les camps sur les loisirs au-delà des faits ?",
       "Quel désaccord de valeurs sur les loisirs restituez-vous ?",
-      "Quelle synthèse critique de les loisirs proposez-vous ?"
+      "Quelle lecture critique des loisirs proposez-vous ?"
     ]
   },
   {
@@ -13607,7 +13607,7 @@
     "follow_ups": [
       "Quelle interprétation concurrente de le bénévolat situez-vous ?",
       "Quelle thèse sur le bénévolat défendez-vous dans ce paysage ?",
-      "Quelle limite de votre critique du bénévolat reconnaissez-vous ?"
+      "Quel contre-argument votre analyse néglige-t-elle ?"
     ]
   },
   {
@@ -13837,7 +13837,7 @@
     "follow_ups": [
       "Quel critère d’évaluation de la formation justifiez-vous ?",
       "Quelle limite de ce critère sur la formation exposez-vous ?",
-      "Comment votre cadre d’évaluation de la formation reste-t-il utilisable ?"
+      "Comment testeriez-vous ce cadre sur une formation réelle ?"
     ]
   },
   {
@@ -13860,7 +13860,7 @@
     "follow_ups": [
       "Qu’est-ce qui oppose les camps sur l’école au-delà des faits ?",
       "Quel désaccord de valeurs sur l’école restituez-vous ?",
-      "Quelle synthèse critique de l’école proposez-vous ?"
+      "Quelle lecture critique de l’école proposez-vous ?"
     ]
   },
   {
@@ -13883,7 +13883,7 @@
     "follow_ups": [
       "Quelle interprétation concurrente de les langues situez-vous ?",
       "Quelle thèse sur les langues défendez-vous dans ce paysage ?",
-      "Quelle limite de votre critique des langues reconnaissez-vous ?"
+      "Quel point aveugle votre analyse reconnaît-elle ?"
     ]
   },
   {
@@ -14113,7 +14113,7 @@
     "follow_ups": [
       "Quel critère d’évaluation de le numérique justifiez-vous ?",
       "Quelle limite de ce critère sur le numérique exposez-vous ?",
-      "Comment votre cadre d’évaluation de le numérique reste-t-il utilisable ?"
+      "Comment testeriez-vous ce cadre sur un service numérique réel ?"
     ]
   },
   {
@@ -14136,7 +14136,7 @@
     "follow_ups": [
       "Qu’est-ce qui oppose les camps sur la publicité au-delà des faits ?",
       "Quel désaccord de valeurs sur la publicité restituez-vous ?",
-      "Quelle synthèse critique de la publicité proposez-vous ?"
+      "Quelle lecture critique de la publicité proposez-vous ?"
     ]
   },
   {
