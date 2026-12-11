@@ -3972,9 +3972,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «Diga três problemas sobre o tema «o exercício»»: qual é o tema principal.",
-      "Em «Diga três problemas sobre o tema «o exercício»»: que outros pontos vê.",
-      "Em «Diga três problemas sobre o tema «o exercício»»: que exemplo o mostra."
+      "Que problemas vê?",
+      "Qual o afeta?",
+      "O que fazer?"
     ]
   },
   {
@@ -4004,9 +4004,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «o stress»: que causa é mais importante.",
-      "Em «o stress»: que consequência vê.",
-      "Em «o stress»: que prova o demonstra."
+      "Que duas causas?",
+      "Como alivia?",
+      "Quem se oferece?"
     ]
   },
   {
@@ -4020,9 +4020,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «a amizade»: o que vai descrever.",
-      "Em «a amizade»: que detalhe se destaca.",
-      "Em «a amizade»: porque esse detalhe importa."
+      "O que se alterou?",
+      "Quem ficou perto?",
+      "Que conclusão tira?"
     ]
   },
   {
@@ -4036,9 +4036,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «o bairro»: que dois lados vai comparar.",
-      "Em «o bairro»: que lado é mais forte.",
-      "Em «o bairro»: com que critério julga."
+      "Qual opinião é melhor?",
+      "O que precisa o bairro?",
+      "O que propõe?"
     ]
   },
   {
@@ -4052,9 +4052,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «o voluntariado»: qual é a sua opinião.",
-      "Em «o voluntariado»: qual é o argumento mais forte.",
-      "Em «o voluntariado»: o que diria o adversário."
+      "Porque se envolve?",
+      "Que causa escolheria?",
+      "Quanto tempo daria?"
     ]
   },
   {
@@ -4068,9 +4068,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «a política»: o que aconteceu.",
-      "Em «a política»: quem estava consigo.",
-      "Em «a política»: como se sentiu."
+      "Que assunto foi?",
+      "O que esteve na origem?",
+      "Que decisão tomaria agora?"
     ]
   },
   {
@@ -4084,9 +4084,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em «a educação»: o que dirá ao interlocutor.",
-      "Em «a educação»: que pergunta fará.",
-      "Em «a educação»: como chegarão a acordo."
+      "Qual é o seu melhor argumento?",
+      "Quem precisa saber?",
+      "Que caso mostra?"
     ]
   },
   {
