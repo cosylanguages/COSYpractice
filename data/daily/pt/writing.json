@@ -739,9 +739,9 @@
       "Começaste e terminaste a mensagem com cortesia."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Escreve uma história curta sobre um dia em que tudo correu mal»: o que vai narrar.",
-      "Para o seu texto sobre «Escreve uma história curta sobre um dia em que tudo correu mal»: que momento vai destacar.",
-      "Para o seu texto sobre «Escreve uma história curta sobre um dia em que tudo correu mal»: como vai terminar."
+      "O que estragou o dia?",
+      "Como salvou a situação?",
+      "Que lição guardou?"
     ]
   },
   {
@@ -762,9 +762,9 @@
       "Começaste e terminaste a mensagem com cortesia."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Escreve um email a um hotel a pedir um quarto para duas noites»: qual é a sua opinião.",
-      "Para o seu texto sobre «Escreve um email a um hotel a pedir um quarto para duas noites»: o que vai propor.",
-      "Para o seu texto sobre «Escreve um email a um hotel a pedir um quarto para duas noites»: que pergunta vai fazer."
+      "Para quantas pessoas?",
+      "Qual é o preço por noite?",
+      "O pequeno-almoço está incluído?"
     ]
   },
   {
@@ -785,9 +785,9 @@
       "Começaste e terminaste a mensagem com cortesia."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Escreve uma crítica curta a um café»: quais são os pontos fortes.",
-      "Para o seu texto sobre «Escreve uma crítica curta a um café»: quais são os pontos fracos.",
-      "Para o seu texto sobre «Escreve uma crítica curta a um café»: a quem o recomenda."
+      "O que escolheste?",
+      "Quanto tempo esperaste?",
+      "Recomendarias a um amigo?"
     ]
   },
   {
@@ -808,9 +808,9 @@
       "Começaste e terminaste a mensagem com cortesia."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Explica em cinco passos como chegar de tua casa à estação mais próxima»: qual é o primeiro passo.",
-      "Para o seu texto sobre «Explica em cinco passos como chegar de tua casa à estação mais próxima»: qual é o segundo passo.",
-      "Para o seu texto sobre «Explica em cinco passos como chegar de tua casa à estação mais próxima»: que conselho vai acrescentar."
+      "Por onde começas?",
+      "Em que rua viras?",
+      "Quantos minutos a pé?"
     ]
   },
   {
@@ -4187,9 +4187,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Descreva como o tema «a saúde» mudou na sua vida»: o que vai descrever.",
-      "Para o seu texto sobre «Descreva como o tema «a saúde» mudou na sua vida»: que detalhe vai incluir.",
-      "Para o seu texto sobre «Descreva como o tema «a saúde» mudou na sua vida»: porque é importante."
+      "Que hábito mudou?",
+      "Como está hoje?",
+      "Quem a acompanhou?"
     ]
   },
   {
@@ -4210,9 +4210,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Conte uma história sobre o tema «a alimentação»»: o que vai narrar.",
-      "Para o seu texto sobre «Conte uma história sobre o tema «a alimentação»»: que momento vai destacar.",
-      "Para o seu texto sobre «Conte uma história sobre o tema «a alimentação»»: como vai terminar."
+      "O que ocorreu?",
+      "Quem mais estava?",
+      "Que ensinamento ficou?"
     ]
   },
   {
@@ -4233,9 +4233,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Escreva um texto sobre o tema «o desporto» para os seus vizinhos»: que informação vai dar.",
-      "Para o seu texto sobre «Escreva um texto sobre o tema «o desporto» para os seus vizinhos»: a quem se dirige.",
-      "Para o seu texto sobre «Escreva um texto sobre o tema «o desporto» para os seus vizinhos»: que exemplo vai acrescentar."
+      "Que modalidade?",
+      "Onde se pode treinar?",
+      "Quem se pode inscrever?"
     ]
   },
   {
@@ -4256,9 +4256,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Escreva um texto para convencer os seus amigos sobre o tema «a família»»: que posição vai defender.",
-      "Para o seu texto sobre «Escreva um texto para convencer os seus amigos sobre o tema «a família»»: que argumento vai desenvolver.",
-      "Para o seu texto sobre «Escreva um texto para convencer os seus amigos sobre o tema «a família»»: que objeção vai responder."
+      "Que dois argumentos?",
+      "Quem quer persuadir?",
+      "Que história conta?"
     ]
   },
   {
@@ -4279,9 +4279,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Explique o tema «os amigos» com um exemplo»: que causa vai explicar.",
-      "Para o seu texto sobre «Explique o tema «os amigos» com um exemplo»: que consequência vai mostrar.",
-      "Para o seu texto sobre «Explique o tema «os amigos» com um exemplo»: que exemplo vai usar."
+      "Que situação mostra?",
+      "Porque vale a pena?",
+      "Como conservar amizades?"
     ]
   },
   {
@@ -4302,9 +4302,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Escreva um guia curto sobre o tema «o trabalho»»: qual é o primeiro passo.",
-      "Para o seu texto sobre «Escreva um guia curto sobre o tema «o trabalho»»: qual é o segundo passo.",
-      "Para o seu texto sobre «Escreva um guia curto sobre o tema «o trabalho»»: que conselho vai acrescentar."
+      "Que etapas?",
+      "Que papéis?",
+      "Quem orienta?"
     ]
   },
   {
@@ -4325,9 +4325,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Resuma duas opiniões sobre o tema «a escola»»: qual é o ponto principal.",
-      "Para o seu texto sobre «Resuma duas opiniões sobre o tema «a escola»»: qual é a fraqueza.",
-      "Para o seu texto sobre «Resuma duas opiniões sobre o tema «a escola»»: qual é a conclusão."
+      "Que visões?",
+      "Qual a convence?",
+      "O que a baseia?"
     ]
   },
   {
@@ -4348,9 +4348,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Escreva uma avaliação curta sobre o tema «a formação»»: quais são os pontos fortes.",
-      "Para o seu texto sobre «Escreva uma avaliação curta sobre o tema «a formação»»: quais são os pontos fracos.",
-      "Para o seu texto sobre «Escreva uma avaliação curta sobre o tema «a formação»»: a quem o recomenda."
+      "Que pontos fortes?",
+      "Que pontos fracos?",
+      "Inscreveria alguém?"
     ]
   },
   {
@@ -4371,9 +4371,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Escreva uma mensagem a um amigo sobre o tema «os estudos»»: qual é a sua opinião.",
-      "Para o seu texto sobre «Escreva uma mensagem a um amigo sobre o tema «os estudos»»: o que vai propor.",
-      "Para o seu texto sobre «Escreva uma mensagem a um amigo sobre o tema «os estudos»»: que pergunta vai fazer."
+      "Que curso faz?",
+      "Como está a correr?",
+      "Que conselho dá?"
     ]
   },
   {
@@ -4394,9 +4394,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Escreva um correio formal sobre o tema «o dinheiro»»: qual é o pedido.",
-      "Para o seu texto sobre «Escreva um correio formal sobre o tema «o dinheiro»»: como o vai justificar.",
-      "Para o seu texto sobre «Escreva um correio formal sobre o tema «o dinheiro»»: que resultado espera."
+      "Que dados pede?",
+      "Qual é o motivo?",
+      "Até quando aguarda?"
     ]
   },
   {
@@ -4417,9 +4417,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Escreva uma cena curta sobre o tema «a habitação»»: quem discute.",
-      "Para o seu texto sobre «Escreva uma cena curta sobre o tema «a habitação»»: que posições têm.",
-      "Para o seu texto sobre «Escreva uma cena curta sobre o tema «a habitação»»: como termina a cena."
+      "Quem discute?",
+      "Qual é o desacordo?",
+      "A que acordo chegam?"
     ]
   },
   {
@@ -4440,9 +4440,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Escreva uma entrada de diário sobre o tema «a cidade»»: o que compreendeu.",
-      "Para o seu texto sobre «Escreva uma entrada de diário sobre o tema «a cidade»»: o que sentiu.",
-      "Para o seu texto sobre «Escreva uma entrada de diário sobre o tema «a cidade»»: o que mudou na sua visão."
+      "O que marcou o dia?",
+      "Quem a socorreu?",
+      "Como ficou?"
     ]
   },
   {
@@ -4463,9 +4463,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Descreva como o tema «a aldeia» mudou na sua vida»: o que vai descrever.",
-      "Para o seu texto sobre «Descreva como o tema «a aldeia» mudou na sua vida»: que detalhe vai incluir.",
-      "Para o seu texto sobre «Descreva como o tema «a aldeia» mudou na sua vida»: porque é importante."
+      "O que se transformou?",
+      "Quem permaneceu?",
+      "Que memória guarda?"
     ]
   },
   {
@@ -4486,9 +4486,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Conte uma história sobre o tema «o ambiente»»: o que vai narrar.",
-      "Para o seu texto sobre «Conte uma história sobre o tema «o ambiente»»: que momento vai destacar.",
-      "Para o seu texto sobre «Conte uma história sobre o tema «o ambiente»»: como vai terminar."
+      "Com o que se deparou?",
+      "Quem aderiu?",
+      "Que balanço faz?"
     ]
   },
   {
@@ -4509,9 +4509,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Escreva um texto sobre o tema «o tempo» para os seus vizinhos»: que informação vai dar.",
-      "Para o seu texto sobre «Escreva um texto sobre o tema «o tempo» para os seus vizinhos»: a quem se dirige.",
-      "Para o seu texto sobre «Escreva um texto sobre o tema «o tempo» para os seus vizinhos»: que exemplo vai acrescentar."
+      "Que tempo faz?",
+      "O que calçar?",
+      "Que recomendação dá?"
     ]
   },
   {
@@ -4555,9 +4555,9 @@
       "Usou conectores como no entanto, por isso e além disso."
     ],
     "follow_ups": [
-      "Para o seu texto sobre «Explique o tema «as viagens» com um exemplo»: que causa vai explicar.",
-      "Para o seu texto sobre «Explique o tema «as viagens» com um exemplo»: que consequência vai mostrar.",
-      "Para o seu texto sobre «Explique o tema «as viagens» com um exemplo»: que exemplo vai usar."
+      "Que destino escolheu?",
+      "Porque marcou?",
+      "Que dica dá?"
     ]
   },
   {
