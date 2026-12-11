@@ -208,9 +208,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Describe tu barrio en el examen»: qué vas a describir.",
-      "En «Describe tu barrio en el examen»: qué detalle destaca.",
-      "En «Describe tu barrio en el examen»: por qué ese detalle importa."
+      "¿Qué tienda tienes cerca?",
+      "¿Dónde paseas?",
+      "¿Qué cambiarías del barrio?"
     ]
   },
   {
@@ -226,9 +226,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «¿Qué hiciste el fin de semana pasado en el examen»: cuál es tu opinión.",
-      "En «¿Qué hiciste el fin de semana pasado en el examen»: cuál es el argumento más fuerte.",
-      "En «¿Qué hiciste el fin de semana pasado en el examen»: qué diría el contrario."
+      "¿Con quién saliste?",
+      "¿Qué comisteis?",
+      "¿Qué no esperabas?"
     ]
   },
   {
@@ -244,9 +244,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Describe un día memorable de tus últimas vacaciones en el examen»: qué vas a describir.",
-      "En «Describe un día memorable de tus últimas vacaciones en el examen»: qué detalle destaca.",
-      "En «Describe un día memorable de tus últimas vacaciones en el examen»: por qué ese detalle importa."
+      "¿Adónde fuiste?",
+      "¿Qué tiempo hizo?",
+      "¿Qué foto tienes de ese día?"
     ]
   },
   {
@@ -262,9 +262,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Quieres devolver una camisa que te queda pequeña en el examen»: cuál es el problema.",
-      "En «Quieres devolver una camisa que te queda pequeña en el examen»: qué propones.",
-      "En «Quieres devolver una camisa que te queda pequeña en el examen»: cuál es el primer paso."
+      "¿Qué talla te hace falta?",
+      "¿Tienes el recibo?",
+      "¿Prefieres cambio o dinero?"
     ]
   },
   {
@@ -280,9 +280,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «¿Prefieres cocinar en casa o comer fuera en el examen»: cuál es tu opinión.",
-      "En «¿Prefieres cocinar en casa o comer fuera en el examen»: cuál es el argumento más fuerte.",
-      "En «¿Prefieres cocinar en casa o comer fuera en el examen»: qué diría el contrario."
+      "¿Qué cocinas en casa?",
+      "¿Qué restaurante te gusta?",
+      "¿Cuánto gastas fuera?"
     ]
   },
   {
@@ -298,9 +298,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «¿Cuáles son tus planes para el próximo verano en el examen»: qué harás primero.",
-      "En «¿Cuáles son tus planes para el próximo verano en el examen»: qué necesitarás.",
-      "En «¿Cuáles son tus planes para el próximo verano en el examen»: cómo comprobarás el plan."
+      "¿Adónde irás?",
+      "¿Con quién viajarás?",
+      "¿Qué reservarás antes?"
     ]
   },
   {
@@ -316,9 +316,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «¿Cómo vas al trabajo o a tus estudios en el examen»: qué vas a describir.",
-      "En «¿Cómo vas al trabajo o a tus estudios en el examen»: qué detalle destaca.",
-      "En «¿Cómo vas al trabajo o a tus estudios en el examen»: por qué ese detalle importa."
+      "¿Cuánto tardas?",
+      "¿A qué hora sales?",
+      "¿Qué medio prefieres?"
     ]
   },
   {
@@ -334,9 +334,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Cuenta la última salida con amigos en el examen»: cuál es tu opinión.",
-      "En «Cuenta la última salida con amigos en el examen»: cuál es el argumento más fuerte.",
-      "En «Cuenta la última salida con amigos en el examen»: qué diría el contrario."
+      "¿Qué lugar elegisteis?",
+      "¿Qué pedisteis?",
+      "¿A qué hora volvisteis?"
     ]
   },
   {
@@ -690,9 +690,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Elige una foto de tu teléfono y cuenta su historia»: qué pasó.",
-      "En «Elige una foto de tu teléfono y cuenta su historia»: quién estaba contigo.",
-      "En «Elige una foto de tu teléfono y cuenta su historia»: cómo te sentiste."
+      "¿Dónde se hizo la foto?",
+      "¿Quién sale en ella?",
+      "¿Qué recuerdas de ese día?"
     ]
   },
   {
@@ -707,9 +707,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Organiza una pequeña fiesta con un amigo»: qué harás primero.",
-      "En «Organiza una pequeña fiesta con un amigo»: qué necesitarás.",
-      "En «Organiza una pequeña fiesta con un amigo»: cómo comprobarás el plan."
+      "¿Qué día sería?",
+      "¿Qué comida prepararéis?",
+      "¿A quién invitaréis?"
     ]
   },
   {
@@ -724,9 +724,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Has perdido tu bolsa en el autobús»: cuál es el problema.",
-      "En «Has perdido tu bolsa en el autobús»: qué propones.",
-      "En «Has perdido tu bolsa en el autobús»: cuál es el primer paso."
+      "¿Qué llevabas dentro?",
+      "¿A quién das parte?",
+      "¿Qué haces si no aparece?"
     ]
   },
   {
@@ -966,9 +966,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Piensa en una persona que conoces bien»: qué pregunta harás.",
-      "En «Piensa en una persona que conoces bien»: qué responderás.",
-      "En «Piensa en una persona que conoces bien»: qué te sorprendió."
+      "¿Cuándo empieza su día?",
+      "¿Cómo va al trabajo?",
+      "¿Qué cena normalmente?"
     ]
   },
   {
@@ -1100,9 +1100,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Piense en dos tiendas cerca de casa»: qué dos lados vas a comparar.",
-      "En «Piense en dos tiendas cerca de casa»: qué lado es más fuerte.",
-      "En «Piense en dos tiendas cerca de casa»: con qué criterio lo juzgas."
+      "¿Dónde es más barato?",
+      "¿Dónde atiende mejor la gente?",
+      "¿A cuál vas más?"
     ]
   },
   {
@@ -1117,9 +1117,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Planifique un sábado libre con un amigo»: qué harás primero.",
-      "En «Planifique un sábado libre con un amigo»: qué necesitarás.",
-      "En «Planifique un sábado libre con un amigo»: cómo comprobarás el plan."
+      "¿Qué haréis por la mañana?",
+      "¿Dónde cenaréis?",
+      "¿Quién trae la bebida?"
     ]
   },
   {
@@ -1134,9 +1134,9 @@
     "prep_seconds": 15,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Cuente una experiencia reciente que le gustó en el examen»: cuál es tu opinión.",
-      "En «Cuente una experiencia reciente que le gustó en el examen»: cuál es el argumento más fuerte.",
-      "En «Cuente una experiencia reciente que le gustó en el examen»: qué diría el contrario."
+      "¿Dónde ocurrió?",
+      "¿Quién te acompañó?",
+      "¿Qué destacarías?"
     ]
   },
   {
@@ -1151,9 +1151,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Imagina una familia en un parque en el examen»: qué vas a describir.",
-      "En «Imagina una familia en un parque en el examen»: qué detalle destaca.",
-      "En «Imagina una familia en un parque en el examen»: por qué ese detalle importa."
+      "¿Quiénes están en el parque?",
+      "¿Qué hace cada uno?",
+      "¿Qué ambiente hay?"
     ]
   },
   {
@@ -1233,9 +1233,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Háblame de la última película que viste en el examen»: cuál es tu opinión.",
-      "En «Háblame de la última película que viste en el examen»: cuál es el argumento más fuerte.",
-      "En «Háblame de la última película que viste en el examen»: qué diría el contrario."
+      "¿Dónde la viste?",
+      "¿Quién salía?",
+      "¿La recomendarías?"
     ]
   },
   {
@@ -1250,9 +1250,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Estás organizando una excursión con un amigo en el examen»: qué vas a describir.",
-      "En «Estás organizando una excursión con un amigo en el examen»: qué detalle destaca.",
-      "En «Estás organizando una excursión con un amigo en el examen»: por qué ese detalle importa."
+      "¿Qué dos lugares piensas?",
+      "¿Cuál eliges?",
+      "¿Cómo iréis?"
     ]
   },
   {
@@ -1267,9 +1267,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Describe un lugar de tu ciudad que los turistas deberían ver en el examen»: qué vas a describir.",
-      "En «Describe un lugar de tu ciudad que los turistas deberían ver en el examen»: qué detalle destaca.",
-      "En «Describe un lugar de tu ciudad que los turistas deberían ver en el examen»: por qué ese detalle importa."
+      "¿Qué lugar es?",
+      "¿Cómo se llega?",
+      "¿Por qué ir allí?"
     ]
   },
   {
@@ -1284,9 +1284,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "En «Describe tu tienda favorita»: qué vas a describir.",
-      "En «Describe tu tienda favorita»: qué detalle destaca.",
-      "En «Describe tu tienda favorita»: por qué ese detalle importa."
+      "¿Qué vende?",
+      "¿En qué calle está?",
+      "¿Con quién sueles ir?"
     ]
   },
   {
