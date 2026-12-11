@@ -150,7 +150,7 @@
     "follow_ups": [
       "Quale giorno proponi?",
       "A che ora vi incontrate?",
-      "Cosa cambieresti nell’invito al caffè?"
+      "Cosa aggiungeresti al messaggio?"
     ]
   },
   {
@@ -316,7 +316,7 @@
     "follow_ups": [
       "Quanto tempo stai via?",
       "Dove è la chiave?",
-      "Cosa cambieresti nella cartolina?"
+      "Quale dettaglio renderà il testo più vivido?"
     ]
   },
   {
@@ -408,7 +408,7 @@
     ],
     "follow_ups": [
       "Cosa bisogna portare?",
-      "Cosa farete insieme?",
+      "Come passerete il tempo insieme?",
       "Quale altra cosa aggiungi al messaggio?"
     ]
   },
@@ -432,7 +432,7 @@
     ],
     "follow_ups": [
       "Con chi sei andato?",
-      "Cosa è successo?",
+      "Qual è stato il momento più memorabile?",
       "Quale frase del racconto è più importante?"
     ]
   },
@@ -505,7 +505,7 @@
     "follow_ups": [
       "Cosa c'è la sera?",
       "Perché ti piace questo quartiere?",
-      "Quale frase della descrizione è più importante?"
+      "Quale dettaglio del quartiere vuoi evidenziare?"
     ]
   },
   {
@@ -528,8 +528,8 @@
     ],
     "follow_ups": [
       "Qual era il regalo?",
-      "Come lo userai?",
-      "Cosa cambieresti nel ringraziamento?"
+      "Dove userai questo regalo?",
+      "Cosa diresti per rendere il grazie più sincero?"
     ]
   },
   {
@@ -976,7 +976,7 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Cosa hai ordinato?",
+      "Cosa hai scelto dal menù?",
       "Ci torneresti in quel bar?",
       "Quale frase della recensione è più importante?"
     ]
@@ -3236,9 +3236,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Perché scrivi l’email parlando della città?",
-      "Quale prima domanda fai parlando della città?",
-      "Quale seconda domanda aggiungi parlando della città?"
+      "Con quale scusa scrivi del centro?",
+      "Cosa vuoi sapere dei trasporti?",
+      "Quale consiglio chiedi per il fine settimana?"
     ]
   },
   {
@@ -3332,9 +3332,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Perché scrivi l’email parlando del quartiere?",
-      "Quale prima domanda fai parlando del quartiere?",
-      "Quale seconda domanda aggiungi parlando del quartiere?"
+      "Con quale scusa scrivi del tuo isolato?",
+      "Cosa vuoi sapere dei servizi?",
+      "Quale consiglio chiedi per la sera?"
     ]
   },
   {
@@ -3428,9 +3428,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Perché scrivi l’email parlando della spesa?",
-      "Quale prima domanda fai parlando della spesa?",
-      "Quale seconda domanda aggiungi parlando della spesa?"
+      "Con quale scusa scrivi del mercato?",
+      "Cosa vuoi sapere dei prezzi?",
+      "Quale consiglio chiedi per risparmiare?"
     ]
   },
   {
@@ -3524,9 +3524,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Perché scrivi l’email parlando della lettura?",
-      "Quale prima domanda fai parlando della lettura?",
-      "Quale seconda domanda aggiungi parlando della lettura?"
+      "Con quale scusa scrivi di un libro?",
+      "Cosa vuoi sapere dei titoli?",
+      "Quale consiglio chiedi per iniziare?"
     ]
   },
   {
@@ -3620,9 +3620,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Perché scrivi l’email parlando della raccolta differenziata?",
-      "Quale prima domanda fai parlando della raccolta differenziata?",
-      "Quale seconda domanda aggiungi parlando della raccolta differenziata?"
+      "Con quale scusa scrivi dei rifiuti?",
+      "Cosa vuoi sapere dei giorni di raccolta?",
+      "Quale consiglio chiedi per il compost?"
     ]
   },
   {
@@ -3716,9 +3716,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Perché scrivi l’email parlando dei vicini?",
-      "Quale prima domanda fai parlando dei vicini?",
-      "Quale seconda domanda aggiungi parlando dei vicini?"
+      "Con quale scusa scrivi del condominio?",
+      "Cosa vuoi sapere delle regole?",
+      "Quale consiglio chiedi per la convivenza?"
     ]
   },
   {
@@ -3812,9 +3812,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Perché scrivi l’email parlando della celebrazione?",
-      "Quale prima domanda fai parlando della celebrazione?",
-      "Quale seconda domanda aggiungi parlando della celebrazione?"
+      "Con quale scusa scrivi della festa?",
+      "Cosa vuoi sapere degli invitati?",
+      "Quale consiglio chiedi per il regalo?"
     ]
   },
   {
@@ -3908,9 +3908,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Perché scrivi l’email parlando di aiutare gli altri?",
-      "Quale prima domanda fai parlando di aiutare gli altri?",
-      "Quale seconda domanda aggiungi parlando di aiutare gli altri?"
+      "Con quale scusa scrivi del volontariato?",
+      "Cosa vuoi sapere delle associazioni?",
+      "Quale consiglio chiedi per offrirti?"
     ]
   },
   {
@@ -4004,9 +4004,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Perché scrivi l’email parlando dei viaggi?",
-      "Quale prima domanda fai parlando dei viaggi?",
-      "Quale seconda domanda aggiungi parlando dei viaggi?"
+      "Con quale scusa scrivi della partenza?",
+      "Cosa vuoi sapere dei biglietti?",
+      "Quale consiglio chiedi per la valigia?"
     ]
   },
   {
@@ -4100,9 +4100,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Perché scrivi l’email parlando degli studi?",
-      "Quale prima domanda fai parlando degli studi?",
-      "Quale seconda domanda aggiungi parlando degli studi?"
+      "Con quale scusa scrivi del corso?",
+      "Cosa vuoi sapere degli orari?",
+      "Quale consiglio chiedi per studiare meglio?"
     ]
   },
   {
@@ -4242,7 +4242,7 @@
     "follow_ups": [
       "Qual è il primo motivo per scoprire il piatto preferito?",
       "Qual è il secondo motivo per il piatto preferito?",
-      "Come chiudi il messaggio parlando del piatto preferito?"
+      "Come inviti l’amico a provarlo?"
     ]
   },
   {
@@ -4288,7 +4288,7 @@
     "follow_ups": [
       "Qual è il primo passo per un posto da visitare?",
       "Qual è il secondo passo per un posto da visitare?",
-      "Come finisci le istruzioni per un posto da visitare?"
+      "Quale consiglio lasci alla fine?"
     ]
   },
   {
@@ -4311,7 +4311,7 @@
     "follow_ups": [
       "Che cosa hai imparato parlando del quartiere?",
       "Quale idea riassumi per prima parlando del quartiere?",
-      "Come concludi il riassunto parlando del quartiere?"
+      "Quale idea vuoi lasciare al lettore?"
     ]
   },
   {
@@ -4357,7 +4357,7 @@
     "follow_ups": [
       "Quale domanda fai all’amico parlando degli amici?",
       "Quale seconda domanda aggiungi parlando degli amici?",
-      "Come chiudi il messaggio parlando degli amici?"
+      "Come saluti l’amico alla fine?"
     ]
   },
   {
@@ -4401,9 +4401,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Chi è la persona che incontri, e perché è importante per la scena?",
+      "Chi entra nel negozio e cosa cerca?",
       "Che cosa cerca di comprare, e trova tutto?",
-      "Come finisce la scena: torna a casa contenta o delusa?"
+      "Con quale stato d’animo esce dal negozio?"
     ]
   },
   {
@@ -4426,7 +4426,7 @@
     "follow_ups": [
       "Che cosa pensi parlando del tempo?",
       "Come ti senti parlando del tempo?",
-      "Quale dettaglio scrivi nel diario parlando del tempo?"
+      "Quale particolare del cielo annoti?"
     ]
   },
   {
@@ -4518,7 +4518,7 @@
     "follow_ups": [
       "Qual è il primo motivo per scoprire il volontariato?",
       "Qual è il secondo motivo per il volontariato?",
-      "Come chiudi il messaggio parlando del volontariato?"
+      "Come proponi all’amico di iniziare?"
     ]
   },
   {
@@ -4564,7 +4564,7 @@
     "follow_ups": [
       "Qual è il primo passo per le abitudini sane?",
       "Qual è il secondo passo per le abitudini sane?",
-      "Come finisci le istruzioni per le abitudini sane?"
+      "Quale abitudine consigli alla fine?"
     ]
   },
   {
@@ -4587,7 +4587,7 @@
     "follow_ups": [
       "Che cosa hai imparato parlando della raccolta differenziata?",
       "Quale idea riassumi per prima parlando della raccolta differenziata?",
-      "Come concludi il riassunto parlando della raccolta differenziata?"
+      "Quale insegnamento vuoi trasmettere?"
     ]
   },
   {
@@ -4633,7 +4633,7 @@
     "follow_ups": [
       "Quale domanda fai all’amico parlando dei soldi per le piccole spese?",
       "Quale seconda domanda aggiungi parlando dei soldi per le piccole spese?",
-      "Come chiudi il messaggio parlando dei soldi per le piccole spese?"
+      "Cosa chiedi all’amico alla fine?"
     ]
   },
   {
@@ -4678,7 +4678,7 @@
     ],
     "follow_ups": [
       "Quale problema hanno i vicini, e come reagiscono?",
-      "Che cosa si dicono l’un l’altro nella scena?",
+      "Quali parole si scambiano i due vicini?",
       "Come si risolve la situazione alla fine?"
     ]
   },
@@ -4702,7 +4702,7 @@
     "follow_ups": [
       "Che cosa pensi parlando di un ricordo d’infanzia?",
       "Come ti senti parlando di un ricordo d’infanzia?",
-      "Quale dettaglio scrivi nel diario parlando di un ricordo d’infanzia?"
+      "Quale particolare del ricordo annoti?"
     ]
   },
   {
@@ -4794,7 +4794,7 @@
     "follow_ups": [
       "Qual è il primo motivo per scoprire la cucina?",
       "Qual è il secondo motivo per la cucina?",
-      "Come chiudi il messaggio parlando della cucina?"
+      "Quale suggerimento lasci all’amico?"
     ]
   },
   {
@@ -4840,7 +4840,7 @@
     "follow_ups": [
       "Qual è il primo passo per il passatempo?",
       "Qual è il secondo passo per il passatempo?",
-      "Come finisci le istruzioni per il passatempo?"
+      "Quale passatempo consigli alla fine?"
     ]
   },
   {
@@ -4863,7 +4863,7 @@
     "follow_ups": [
       "Che cosa hai imparato parlando di aiutare gli altri?",
       "Quale idea riassumi per prima parlando di aiutare gli altri?",
-      "Come concludi il riassunto parlando di aiutare gli altri?"
+      "Quale idea vuoi condividere alla fine?"
     ]
   },
   {
@@ -4909,7 +4909,7 @@
     "follow_ups": [
       "Quale domanda fai all’amico parlando della tecnologia?",
       "Quale seconda domanda aggiungi parlando della tecnologia?",
-      "Come chiudi il messaggio parlando della tecnologia?"
+      "Con quale domanda chiudi la conversazione?"
     ]
   },
   {
@@ -4955,7 +4955,7 @@
     "follow_ups": [
       "Dove va la persona, e con chi viaggia?",
       "Che cosa succede durante il viaggio?",
-      "Come cambia il suo umore alla fine della scena?"
+      "Con quale stato d’animo termina il viaggio?"
     ]
   },
   {
@@ -4978,7 +4978,7 @@
     "follow_ups": [
       "Che cosa pensi parlando del cibo di strada?",
       "Come ti senti parlando del cibo di strada?",
-      "Quale dettaglio scrivi nel diario parlando del cibo di strada?"
+      "Quale sensazione ricordi di quel pasto?"
     ]
   },
   {
@@ -5070,7 +5070,7 @@
     "follow_ups": [
       "Qual è il primo motivo per scoprire il lavoro?",
       "Qual è il secondo motivo per il lavoro?",
-      "Come chiudi il messaggio parlando del lavoro?"
+      "Come proponi all’amico di provare quel settore?"
     ]
   },
   {
@@ -5116,7 +5116,7 @@
     "follow_ups": [
       "Qual è il primo passo per i libri?",
       "Qual è il secondo passo per i libri?",
-      "Come finisci le istruzioni per i libri?"
+      "Quale libro consigli alla fine?"
     ]
   },
   {
@@ -5139,7 +5139,7 @@
     "follow_ups": [
       "Che cosa hai imparato parlando dei giochi?",
       "Quale idea riassumi per prima parlando dei giochi?",
-      "Come concludi il riassunto parlando dei giochi?"
+      "Quale scoperta vuoi condividere alla fine?"
     ]
   },
   {
@@ -5185,7 +5185,7 @@
     "follow_ups": [
       "Quale domanda fai all’amico parlando degli amici d’infanzia?",
       "Quale seconda domanda aggiungi parlando degli amici d’infanzia?",
-      "Come chiudi il messaggio parlando degli amici d’infanzia?"
+      "Quale episodio del passato racconti alla fine?"
     ]
   },
   {
