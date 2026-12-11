@@ -2143,9 +2143,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Politik“: was passiert ist.",
-      "Zu „die Politik“: wer dabei war.",
-      "Zu „die Politik“: wie Sie sich gefühlt haben."
+      "Was ist passiert?",
+      "Wo war das?",
+      "Was hat sich danach geändert?"
     ]
   },
   {
@@ -2159,9 +2159,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Bildung“: was Sie zum Gesprächspartner sagen.",
-      "Zu „die Bildung“: welche Frage Sie stellen.",
-      "Zu „die Bildung“: wie Sie sich einigen."
+      "Welche Bildung meinen Sie?",
+      "Wann passt es Ihnen?",
+      "Wer sollte auch kommen?"
     ]
   },
   {
@@ -2175,9 +2175,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Sprache“: was das Problem ist.",
-      "Zu „die Sprache“: was Sie vorschlagen.",
-      "Zu „die Sprache“: was der erste Schritt ist."
+      "Worum geht es genau?",
+      "Wen fragen Sie um Hilfe?",
+      "Was unternehmen Sie zuerst?"
     ]
   },
   {
@@ -2191,9 +2191,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Migration“: welche Frage Sie stellen.",
-      "Zu „die Migration“: was Sie antworten.",
-      "Zu „die Migration“: was Sie überrascht hat."
+      "Wer ist migriert?",
+      "Woher kommt die Person?",
+      "Was ist dort schwierig?"
     ]
   },
   {
@@ -2207,9 +2207,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Vielfalt“: was Sie zuerst tun.",
-      "Zu „die Vielfalt“: was Sie brauchen.",
-      "Zu „die Vielfalt“: wie Sie den Plan prüfen."
+      "Was möchten Sie organisieren?",
+      "Wer soll mitmachen?",
+      "Wo findet das statt?"
     ]
   },
   {
@@ -2223,9 +2223,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Tradition“: was die Kernaussage ist.",
-      "Zu „die Tradition“: welches Beispiel Sie geben.",
-      "Zu „die Tradition“: warum es wichtig ist."
+      "Welche Tradition meinen Sie?",
+      "Wann findet sie statt?",
+      "Warum ist sie wichtig?"
     ]
   },
   {
@@ -2239,9 +2239,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Work-Life-Balance“: was das Hauptthema ist.",
-      "Zu „die Work-Life-Balance“: welche weiteren Punkte Sie sehen.",
-      "Zu „die Work-Life-Balance“: welches Beispiel das zeigt."
+      "Wie viele Stunden arbeiten Sie?",
+      "Was machen Sie abends?",
+      "Was ist wichtiger?"
     ]
   },
   {
@@ -2255,9 +2255,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „die Zukunft“: welche Ideen Sie haben.",
-      "Zu „die Zukunft“: welche Idee am praktischsten ist.",
-      "Zu „die Zukunft“: wer davon profitiert."
+      "Wo sehen Sie sich in fünf Jahren?",
+      "Was ist Ihr Traum?",
+      "Was tun Sie dafür?"
     ]
   },
   {
@@ -2271,9 +2271,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „das Glück“: welche Ursache am wichtigsten ist.",
-      "Zu „das Glück“: welche Folge Sie sehen.",
-      "Zu „das Glück“: welcher Beleg das zeigt."
+      "Was macht Sie glücklich?",
+      "Wann waren Sie zuletzt glücklich?",
+      "Wer macht Sie glücklich?"
     ]
   },
   {
@@ -2287,9 +2287,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Beschreiben Sie Ihre Erfahrung zum Thema die Gesundheit“: was Sie beschreiben werden.",
-      "Zu „Beschreiben Sie Ihre Erfahrung zum Thema die Gesundheit“: welches Detail hervorsticht.",
-      "Zu „Beschreiben Sie Ihre Erfahrung zum Thema die Gesundheit“: warum dieses Detail wichtig ist."
+      "Wie bleiben Sie gesund?",
+      "Was tut Ihnen gut?",
+      "Wann waren Sie zuletzt krank?"
     ]
   },
   {
@@ -2303,9 +2303,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Vergleichen Sie zwei Beispiele zum Thema die Ernährung“: welche zwei Seiten Sie vergleichen.",
-      "Zu „Vergleichen Sie zwei Beispiele zum Thema die Ernährung“: welche Seite stärker ist.",
-      "Zu „Vergleichen Sie zwei Beispiele zum Thema die Ernährung“: nach welchem Kriterium Sie urteilen."
+      "Was essen Sie lieber?",
+      "Was ist gesünder?",
+      "Wer kocht heute Abend?"
     ]
   },
   {
@@ -2319,9 +2319,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Was denken Sie zum Thema der Sport“: was Ihre Meinung ist.",
-      "Zu „Was denken Sie zum Thema der Sport“: welches Argument am stärksten ist.",
-      "Zu „Was denken Sie zum Thema der Sport“: was der Gegner sagen würde."
+      "Welchen Sport mögen Sie?",
+      "Wie oft machen Sie Sport?",
+      "Mit wem trainieren Sie?"
     ]
   },
   {
@@ -2335,9 +2335,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Erzählen Sie eine kurze Geschichte zum Thema die Familie“: was passiert ist.",
-      "Zu „Erzählen Sie eine kurze Geschichte zum Thema die Familie“: wer dabei war.",
-      "Zu „Erzählen Sie eine kurze Geschichte zum Thema die Familie“: wie Sie sich gefühlt haben."
+      "Wo ist das passiert?",
+      "Wer war dabei?",
+      "Was war besonders?"
     ]
   },
   {
@@ -2351,9 +2351,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Sie möchten etwas zum Thema die Freunde vorschlagen“: was Sie zum Gesprächspartner sagen.",
-      "Zu „Sie möchten etwas zum Thema die Freunde vorschlagen“: welche Frage Sie stellen.",
-      "Zu „Sie möchten etwas zum Thema die Freunde vorschlagen“: wie Sie sich einigen."
+      "Was möchten Sie vorschlagen?",
+      "Wann treffen Sie sich?",
+      "Wo treffen Sie sich?"
     ]
   },
   {
@@ -2367,9 +2367,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Sie haben ein Problem zum Thema die Arbeit“: was das Problem ist.",
-      "Zu „Sie haben ein Problem zum Thema die Arbeit“: was Sie vorschlagen.",
-      "Zu „Sie haben ein Problem zum Thema die Arbeit“: was der erste Schritt ist."
+      "Was ist im Büro passiert?",
+      "Wer ist Ihr Ansprechpartner?",
+      "Wie wollen Sie es lösen?"
     ]
   },
   {
@@ -2383,9 +2383,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Stellen Sie drei Fragen zum Thema die Schule“: welche Frage Sie stellen.",
-      "Zu „Stellen Sie drei Fragen zum Thema die Schule“: was Sie antworten.",
-      "Zu „Stellen Sie drei Fragen zum Thema die Schule“: was Sie überrascht hat."
+      "Um welche Schule geht es?",
+      "Wer ist der Lehrer?",
+      "Was möchten Sie wissen?"
     ]
   },
   {
@@ -2399,9 +2399,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Planen Sie etwas zum Thema die Ausbildung“: was Sie zuerst tun.",
-      "Zu „Planen Sie etwas zum Thema die Ausbildung“: was Sie brauchen.",
-      "Zu „Planen Sie etwas zum Thema die Ausbildung“: wie Sie den Plan prüfen."
+      "Welche Ausbildung möchten Sie machen?",
+      "Wie lange dauert sie?",
+      "Was kostet sie?"
     ]
   },
   {
@@ -2415,9 +2415,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Präsentieren Sie Ihre Meinung zum Thema das Studium“: was die Kernaussage ist.",
-      "Zu „Präsentieren Sie Ihre Meinung zum Thema das Studium“: welches Beispiel Sie geben.",
-      "Zu „Präsentieren Sie Ihre Meinung zum Thema das Studium“: warum es wichtig ist."
+      "Welches Fach studieren Sie?",
+      "An welcher Universität studieren Sie?",
+      "Warum ist das wichtig?"
     ]
   },
   {
@@ -2431,9 +2431,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Nennen Sie drei Dinge zum Thema das Geld“: was das Hauptthema ist.",
-      "Zu „Nennen Sie drei Dinge zum Thema das Geld“: welche weiteren Punkte Sie sehen.",
-      "Zu „Nennen Sie drei Dinge zum Thema das Geld“: welches Beispiel das zeigt."
+      "Wofür geben Sie Geld aus?",
+      "Wie viel sparen Sie?",
+      "Was ist am wichtigsten?"
     ]
   },
   {
@@ -2447,9 +2447,9 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Zu „Nennen Sie fünf Ideen zum Thema die Wohnung“: welche Ideen Sie haben.",
-      "Zu „Nennen Sie fünf Ideen zum Thema die Wohnung“: welche Idee am praktischsten ist.",
-      "Zu „Nennen Sie fünf Ideen zum Thema die Wohnung“: wer davon profitiert."
+      "Welche Wohnung meinen Sie?",
+      "Wie viele Zimmer brauchen Sie?",
+      "Was ist Ihnen wichtig?"
     ]
   },
   {
