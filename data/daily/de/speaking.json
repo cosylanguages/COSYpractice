@@ -758,9 +758,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bezogen auf „Denken Sie an ein Geschäft, das Sie gut kennen“: welche Ursache am wichtigsten ist.",
-      "Bezogen auf „Denken Sie an ein Geschäft, das Sie gut kennen“: welche Folge Sie sehen.",
-      "Bezogen auf „Denken Sie an ein Geschäft, das Sie gut kennen“: welcher Beleg das zeigt."
+      "Wie sind Produkte sortiert?",
+      "Warum diese Ordnung?",
+      "Was ändert der Laden?"
     ]
   },
   {
@@ -843,9 +843,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bezogen auf „Manche sagen, dass im modernen Leben zu wenig Freizeit bleibt“: was Ihre Meinung ist.",
-      "Bezogen auf „Manche sagen, dass im modernen Leben zu wenig Freizeit bleibt“: welches Argument am stärksten ist.",
-      "Bezogen auf „Manche sagen, dass im modernen Leben zu wenig Freizeit bleibt“: was der Gegner sagen würde."
+      "Wie viel Freizeit bleibt Ihnen?",
+      "Welcher Grund fehlt in der Debatte?",
+      "Welches Wochenbeispiel nennen Sie?"
     ]
   },
   {
@@ -1318,9 +1318,9 @@
     "prep_seconds": 30,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bezogen auf „Denk an eine Werbung, die du kürzlich gesehen hast“: welche Ursache am wichtigsten ist.",
-      "Bezogen auf „Denk an eine Werbung, die du kürzlich gesehen hast“: welche Folge Sie sehen.",
-      "Bezogen auf „Denk an eine Werbung, die du kürzlich gesehen hast“: welcher Beleg das zeigt."
+      "Welche Zielgruppe spricht sie an?",
+      "Welches Versprechen gibt sie?",
+      "Wo ist sie unehrlich?"
     ]
   },
   {
@@ -1437,9 +1437,9 @@
     "prep_seconds": 15,
     "speak_seconds": 90,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie einen Tag, der Ihnen kürzlich gefallen hat“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie einen Tag, der Ihnen kürzlich gefallen hat“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie einen Tag, der Ihnen kürzlich gefallen hat“: warum dieses Detail wichtig ist."
+      "Welche Aktivitäten hatten Sie?",
+      "Mit wem verbrachten Sie den Tag?",
+      "Was machte den Tag besonders?"
     ]
   },
   {
@@ -6283,9 +6283,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Entwickeln Sie fünf Hypothesen zum Thema die Gesundheit“: welche Ideen Sie haben.",
-      "Bezogen auf „Entwickeln Sie fünf Hypothesen zum Thema die Gesundheit“: welche Idee am praktischsten ist.",
-      "Bezogen auf „Entwickeln Sie fünf Hypothesen zum Thema die Gesundheit“: wer davon profitiert."
+      "Welche Gesundheitshypothese betrifft Alltag?",
+      "Welche betrifft Geld?",
+      "Welche Gesundheitshypothese lohnt die Prüfung?"
     ]
   },
   {
@@ -6299,9 +6299,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Analysieren Sie die Ursachen zum Thema die Ernährung“: welche Ursache am wichtigsten ist.",
-      "Bezogen auf „Analysieren Sie die Ursachen zum Thema die Ernährung“: welche Folge Sie sehen.",
-      "Bezogen auf „Analysieren Sie die Ursachen zum Thema die Ernährung“: welcher Beleg das zeigt."
+      "Welche Ursache ist sozial?",
+      "Welche Ursache ist wirtschaftlich?",
+      "Welche wird übersehen?"
     ]
   },
   {
@@ -6315,9 +6315,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie den Wandel zum Thema der Sport“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie den Wandel zum Thema der Sport“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie den Wandel zum Thema der Sport“: warum dieses Detail wichtig ist."
+      "Was blieb im Sport erhalten?",
+      "Was veränderte sich im Sport?",
+      "Warum dieser Wandel?"
     ]
   },
   {
@@ -6331,9 +6331,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Vergleichen Sie zwei Positionen zum Thema die Familie“: welche zwei Seiten Sie vergleichen.",
-      "Bezogen auf „Vergleichen Sie zwei Positionen zum Thema die Familie“: welche Seite stärker ist.",
-      "Bezogen auf „Vergleichen Sie zwei Positionen zum Thema die Familie“: nach welchem Kriterium Sie urteilen."
+      "Welcher Wert steht hinter A?",
+      "Welcher Wert steht hinter B?",
+      "Wo berühren sich die Positionen?"
     ]
   },
   {
@@ -6347,9 +6347,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Diskutieren Sie: Ist das Thema die Freunde eher Chance oder Risiko“: was Ihre Meinung ist.",
-      "Bezogen auf „Diskutieren Sie: Ist das Thema die Freunde eher Chance oder Risiko“: welches Argument am stärksten ist.",
-      "Bezogen auf „Diskutieren Sie: Ist das Thema die Freunde eher Chance oder Risiko“: was der Gegner sagen würde."
+      "Welche Chance sehen Sie?",
+      "Welches Risiko sehen Sie?",
+      "Wie unterscheiden Sie?"
     ]
   },
   {
@@ -6363,9 +6363,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Erzählen Sie ein Erlebnis zum Thema die Arbeit, das Ihre Sicht verändert hat“: was passiert ist.",
-      "Bezogen auf „Erzählen Sie ein Erlebnis zum Thema die Arbeit, das Ihre Sicht verändert hat“: wer dabei war.",
-      "Bezogen auf „Erzählen Sie ein Erlebnis zum Thema die Arbeit, das Ihre Sicht verändert hat“: wie Sie sich gefühlt haben."
+      "Was löste das Arbeitserlebnis aus?",
+      "Was änderte sich danach?",
+      "Was würden Sie heute tun?"
     ]
   },
   {
@@ -6379,9 +6379,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Sie verhandeln zum Thema die Schule mit einer Person, die andere Interessen hat“: was Sie zum Gesprächspartner sagen.",
-      "Bezogen auf „Sie verhandeln zum Thema die Schule mit einer Person, die andere Interessen hat“: welche Frage Sie stellen.",
-      "Bezogen auf „Sie verhandeln zum Thema die Schule mit einer Person, die andere Interessen hat“: wie Sie sich einigen."
+      "Welches Schulinteresse hat die andere Seite?",
+      "Welchen Schulkompromiss schlagen Sie vor?",
+      "Was ist an der Schule nicht verhandelbar?"
     ]
   },
   {
@@ -6395,9 +6395,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Entwickeln Sie eine Lösung zum Thema die Ausbildung“: was das Problem ist.",
-      "Bezogen auf „Entwickeln Sie eine Lösung zum Thema die Ausbildung“: was Sie vorschlagen.",
-      "Bezogen auf „Entwickeln Sie eine Lösung zum Thema die Ausbildung“: was der erste Schritt ist."
+      "Welche Nebenwirkung droht?",
+      "Wer leidet unter der Lösung?",
+      "Wie mildern Sie sie?"
     ]
   },
   {
@@ -6411,9 +6411,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Formulieren Sie drei Forschungsfragen zum Thema das Studium“: welche Frage Sie stellen.",
-      "Bezogen auf „Formulieren Sie drei Forschungsfragen zum Thema das Studium“: was Sie antworten.",
-      "Bezogen auf „Formulieren Sie drei Forschungsfragen zum Thema das Studium“: was Sie überrascht hat."
+      "Welche Frage betrifft Zugang?",
+      "Welche Frage betrifft Erfolg?",
+      "Welche Methode passt?"
     ]
   },
   {
@@ -6427,9 +6427,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Entwickeln Sie eine Strategie zum Thema das Geld“: was Sie zuerst tun.",
-      "Bezogen auf „Entwickeln Sie eine Strategie zum Thema das Geld“: was Sie brauchen.",
-      "Bezogen auf „Entwickeln Sie eine Strategie zum Thema das Geld“: wie Sie den Plan prüfen."
+      "Welche Priorität zuerst?",
+      "Welche Priorität später?",
+      "Warum diese Reihenfolge?"
     ]
   },
   {
@@ -6443,9 +6443,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Präsentieren Sie eine kritische Analyse zum Thema die Wohnung“: was die Kernaussage ist.",
-      "Bezogen auf „Präsentieren Sie eine kritische Analyse zum Thema die Wohnung“: welches Beispiel Sie geben.",
-      "Bezogen auf „Präsentieren Sie eine kritische Analyse zum Thema die Wohnung“: warum es wichtig ist."
+      "Welcher Schluss ist sicher?",
+      "Welcher ist vorläufig?",
+      "Welche Daten fehlen?"
     ]
   },
   {
@@ -6459,9 +6459,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Benennen Sie drei Paradoxien zum Thema die Stadt“: was das Hauptthema ist.",
-      "Bezogen auf „Benennen Sie drei Paradoxien zum Thema die Stadt“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Benennen Sie drei Paradoxien zum Thema die Stadt“: welches Beispiel das zeigt."
+      "Warum macht Dichte einsam?",
+      "Warum vertreibt Sanierung Bewohner?",
+      "Wie erklären Sie das?"
     ]
   },
   {
@@ -6475,9 +6475,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Entwickeln Sie fünf Hypothesen zum Thema das Dorf“: welche Ideen Sie haben.",
-      "Bezogen auf „Entwickeln Sie fünf Hypothesen zum Thema das Dorf“: welche Idee am praktischsten ist.",
-      "Bezogen auf „Entwickeln Sie fünf Hypothesen zum Thema das Dorf“: wer davon profitiert."
+      "Welche Dorfhypothese betrifft junge Leute?",
+      "Welche Dorfhypothese betrifft Arbeit?",
+      "Welche Dorfhypothese wäre am interessantesten?"
     ]
   },
   {
@@ -6491,9 +6491,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Analysieren Sie die Ursachen zum Thema die Umwelt“: welche Ursache am wichtigsten ist.",
-      "Bezogen auf „Analysieren Sie die Ursachen zum Thema die Umwelt“: welche Folge Sie sehen.",
-      "Bezogen auf „Analysieren Sie die Ursachen zum Thema die Umwelt“: welcher Beleg das zeigt."
+      "Welche Umweltursache ist lokal?",
+      "Welche Umweltursache ist global?",
+      "Welche Umweltursache wird übersehen?"
     ]
   },
   {
@@ -6507,9 +6507,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie den Wandel zum Thema das Wetter“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie den Wandel zum Thema das Wetter“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie den Wandel zum Thema das Wetter“: warum dieses Detail wichtig ist."
+      "Was ist beim Wetter geblieben?",
+      "Was hat sich am Wetter verändert?",
+      "Was bedeutet der Wetterwandel?"
     ]
   },
   {
@@ -6523,9 +6523,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Vergleichen Sie zwei Positionen zum Thema das Klima“: welche zwei Seiten Sie vergleichen.",
-      "Bezogen auf „Vergleichen Sie zwei Positionen zum Thema das Klima“: welche Seite stärker ist.",
-      "Bezogen auf „Vergleichen Sie zwei Positionen zum Thema das Klima“: nach welchem Kriterium Sie urteilen."
+      "Welcher Klimawert steht hinter A?",
+      "Welcher Klimawert steht hinter B?",
+      "Wo treffen sich die Klimapositionen?"
     ]
   },
   {
@@ -6539,9 +6539,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Diskutieren Sie: Ist das Thema die Reise eher Chance oder Risiko“: was Ihre Meinung ist.",
-      "Bezogen auf „Diskutieren Sie: Ist das Thema die Reise eher Chance oder Risiko“: welches Argument am stärksten ist.",
-      "Bezogen auf „Diskutieren Sie: Ist das Thema die Reise eher Chance oder Risiko“: was der Gegner sagen würde."
+      "Welche Reisechance sehen Sie?",
+      "Welches Reiserisiko sehen Sie?",
+      "Wie unterscheiden Sie Reisechance und Risiko?"
     ]
   },
   {
@@ -6555,9 +6555,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Erzählen Sie ein Erlebnis zum Thema der Urlaub, das Ihre Sicht verändert hat“: was passiert ist.",
-      "Bezogen auf „Erzählen Sie ein Erlebnis zum Thema der Urlaub, das Ihre Sicht verändert hat“: wer dabei war.",
-      "Bezogen auf „Erzählen Sie ein Erlebnis zum Thema der Urlaub, das Ihre Sicht verändert hat“: wie Sie sich gefühlt haben."
+      "Was löste das Urlaubserlebnis aus?",
+      "Was folgte für Ihre Sicht?",
+      "Was würden Sie im Urlaub heute tun?"
     ]
   },
   {
@@ -6571,9 +6571,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Sie verhandeln zum Thema das Hotel mit einer Person, die andere Interessen hat“: was Sie zum Gesprächspartner sagen.",
-      "Bezogen auf „Sie verhandeln zum Thema das Hotel mit einer Person, die andere Interessen hat“: welche Frage Sie stellen.",
-      "Bezogen auf „Sie verhandeln zum Thema das Hotel mit einer Person, die andere Interessen hat“: wie Sie sich einigen."
+      "Welches Hotelinteresse hat die andere Seite?",
+      "Welchen Hotelkompromiss schlagen Sie vor?",
+      "Was ist im Hotel nicht verhandelbar?"
     ]
   },
   {
@@ -6587,9 +6587,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Entwickeln Sie eine Lösung zum Thema der Verkehr“: was das Problem ist.",
-      "Bezogen auf „Entwickeln Sie eine Lösung zum Thema der Verkehr“: was Sie vorschlagen.",
-      "Bezogen auf „Entwickeln Sie eine Lösung zum Thema der Verkehr“: was der erste Schritt ist."
+      "Welche Verkehrs-Nebenwirkung droht?",
+      "Wer ist vom Verkehr betroffen?",
+      "Wie mildern Sie die Verkehrsfolgen?"
     ]
   },
   {
@@ -6603,9 +6603,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Formulieren Sie drei Forschungsfragen zum Thema die Technik“: welche Frage Sie stellen.",
-      "Bezogen auf „Formulieren Sie drei Forschungsfragen zum Thema die Technik“: was Sie antworten.",
-      "Bezogen auf „Formulieren Sie drei Forschungsfragen zum Thema die Technik“: was Sie überrascht hat."
+      "Welche Technikfrage betrifft Datenschutz?",
+      "Welche Technikfrage betrifft Nutzen?",
+      "Welche Technikmethode passt?"
     ]
   },
   {
@@ -6619,9 +6619,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Entwickeln Sie eine Strategie zum Thema das Internet“: was Sie zuerst tun.",
-      "Bezogen auf „Entwickeln Sie eine Strategie zum Thema das Internet“: was Sie brauchen.",
-      "Bezogen auf „Entwickeln Sie eine Strategie zum Thema das Internet“: wie Sie den Plan prüfen."
+      "Welche Internetpriorität zuerst?",
+      "Welche Internetpriorität später?",
+      "Warum diese Internetreihenfolge?"
     ]
   },
   {
@@ -6635,9 +6635,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Präsentieren Sie eine kritische Analyse zum Thema die sozialen Medien“: was die Kernaussage ist.",
-      "Bezogen auf „Präsentieren Sie eine kritische Analyse zum Thema die sozialen Medien“: welches Beispiel Sie geben.",
-      "Bezogen auf „Präsentieren Sie eine kritische Analyse zum Thema die sozialen Medien“: warum es wichtig ist."
+      "Welcher Social-Media-Schluss ist sicher?",
+      "Welcher Social-Media-Schluss ist vorläufig?",
+      "Welche Social-Media-Daten fehlen?"
     ]
   },
   {
@@ -6651,9 +6651,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Benennen Sie drei Paradoxien zum Thema das Handy“: was das Hauptthema ist.",
-      "Bezogen auf „Benennen Sie drei Paradoxien zum Thema das Handy“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Benennen Sie drei Paradoxien zum Thema das Handy“: welches Beispiel das zeigt."
+      "Warum macht das Handy frei und abhängig?",
+      "Warum verbindet und trennt es?",
+      "Wie erklären Sie diese Handy-Paradoxie?"
     ]
   },
   {
@@ -6667,9 +6667,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Entwickeln Sie fünf Hypothesen zum Thema die Musik“: welche Ideen Sie haben.",
-      "Bezogen auf „Entwickeln Sie fünf Hypothesen zum Thema die Musik“: welche Idee am praktischsten ist.",
-      "Bezogen auf „Entwickeln Sie fünf Hypothesen zum Thema die Musik“: wer davon profitiert."
+      "Welche Musikhypothese betrifft Jugend?",
+      "Welche Musikhypothese betrifft Geld?",
+      "Welche Musikhypothese wäre am interessantesten?"
     ]
   },
   {
@@ -6683,9 +6683,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Analysieren Sie die Ursachen zum Thema das Kino“: welche Ursache am wichtigsten ist.",
-      "Bezogen auf „Analysieren Sie die Ursachen zum Thema das Kino“: welche Folge Sie sehen.",
-      "Bezogen auf „Analysieren Sie die Ursachen zum Thema das Kino“: welcher Beleg das zeigt."
+      "Welche Kinoursache ist sozial?",
+      "Welche Kinoursache ist wirtschaftlich?",
+      "Welche Kinoursache wird übersehen?"
     ]
   },
   {
@@ -6699,9 +6699,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie den Wandel zum Thema das Fernsehen“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie den Wandel zum Thema das Fernsehen“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie den Wandel zum Thema das Fernsehen“: warum dieses Detail wichtig ist."
+      "Was ist beim Fernsehen geblieben?",
+      "Was hat sich am Fernsehen verändert?",
+      "Warum dieser Fernsehwandel?"
     ]
   },
   {
@@ -6715,9 +6715,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Vergleichen Sie zwei Positionen zum Thema das Lesen“: welche zwei Seiten Sie vergleichen.",
-      "Bezogen auf „Vergleichen Sie zwei Positionen zum Thema das Lesen“: welche Seite stärker ist.",
-      "Bezogen auf „Vergleichen Sie zwei Positionen zum Thema das Lesen“: nach welchem Kriterium Sie urteilen."
+      "Welcher Lesewert steht hinter A?",
+      "Welcher Lesewert steht hinter B?",
+      "Wo berühren sich die Lesepositionen?"
     ]
   },
   {
@@ -6731,9 +6731,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Diskutieren Sie: Ist das Thema die Kultur eher Chance oder Risiko“: was Ihre Meinung ist.",
-      "Bezogen auf „Diskutieren Sie: Ist das Thema die Kultur eher Chance oder Risiko“: welches Argument am stärksten ist.",
-      "Bezogen auf „Diskutieren Sie: Ist das Thema die Kultur eher Chance oder Risiko“: was der Gegner sagen würde."
+      "Welche Kulturcchance sehen Sie?",
+      "Welches Kulturrisiko sehen Sie?",
+      "Wie unterscheiden Sie Kulturcchance und Risiko?"
     ]
   },
   {
@@ -6747,9 +6747,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Erzählen Sie ein Erlebnis zum Thema die Feste, das Ihre Sicht verändert hat“: was passiert ist.",
-      "Bezogen auf „Erzählen Sie ein Erlebnis zum Thema die Feste, das Ihre Sicht verändert hat“: wer dabei war.",
-      "Bezogen auf „Erzählen Sie ein Erlebnis zum Thema die Feste, das Ihre Sicht verändert hat“: wie Sie sich gefühlt haben."
+      "Was löste das Festerlebnis aus?",
+      "Was folgte für Ihre Sicht auf Feste?",
+      "Was würden Sie beim Fest heute tun?"
     ]
   },
   {
@@ -6763,9 +6763,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Sie verhandeln zum Thema das Essen mit einer Person, die andere Interessen hat“: was Sie zum Gesprächspartner sagen.",
-      "Bezogen auf „Sie verhandeln zum Thema das Essen mit einer Person, die andere Interessen hat“: welche Frage Sie stellen.",
-      "Bezogen auf „Sie verhandeln zum Thema das Essen mit einer Person, die andere Interessen hat“: wie Sie sich einigen."
+      "Welches Essensinteresse hat die andere Seite?",
+      "Welchen Essenskompromiss schlagen Sie vor?",
+      "Was ist beim Essen nicht verhandelbar?"
     ]
   },
   {
@@ -6779,9 +6779,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Entwickeln Sie eine Lösung zum Thema das Kochen“: was das Problem ist.",
-      "Bezogen auf „Entwickeln Sie eine Lösung zum Thema das Kochen“: was Sie vorschlagen.",
-      "Bezogen auf „Entwickeln Sie eine Lösung zum Thema das Kochen“: was der erste Schritt ist."
+      "Welche Koch-Nebenwirkung droht?",
+      "Wer leidet unter der Kochlösung?",
+      "Wie mildern Sie die Kochfolgen?"
     ]
   },
   {
@@ -6795,9 +6795,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Formulieren Sie drei Forschungsfragen zum Thema die Kleidung“: welche Frage Sie stellen.",
-      "Bezogen auf „Formulieren Sie drei Forschungsfragen zum Thema die Kleidung“: was Sie antworten.",
-      "Bezogen auf „Formulieren Sie drei Forschungsfragen zum Thema die Kleidung“: was Sie überrascht hat."
+      "Welche Kleidungsfrage betrifft Herkunft?",
+      "Welche Kleidungsfrage betrifft Preis?",
+      "Welche Kleidungsmethode passt?"
     ]
   },
   {
@@ -6811,9 +6811,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Entwickeln Sie eine Strategie zum Thema das Einkaufen“: was Sie zuerst tun.",
-      "Bezogen auf „Entwickeln Sie eine Strategie zum Thema das Einkaufen“: was Sie brauchen.",
-      "Bezogen auf „Entwickeln Sie eine Strategie zum Thema das Einkaufen“: wie Sie den Plan prüfen."
+      "Welche Einkaufspriorität zuerst?",
+      "Welche Einkaufspriorität später?",
+      "Warum diese Einkaufsreihenfolge?"
     ]
   },
   {
@@ -6827,9 +6827,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Präsentieren Sie eine kritische Analyse zum Thema die Freizeit“: was die Kernaussage ist.",
-      "Bezogen auf „Präsentieren Sie eine kritische Analyse zum Thema die Freizeit“: welches Beispiel Sie geben.",
-      "Bezogen auf „Präsentieren Sie eine kritische Analyse zum Thema die Freizeit“: warum es wichtig ist."
+      "Welcher Freizeitschluss ist sicher?",
+      "Welcher Freizeitschluss ist vorläufig?",
+      "Welche Freizeitdaten fehlen?"
     ]
   },
   {
@@ -6843,9 +6843,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Benennen Sie drei Paradoxien zum Thema die Bewegung“: was das Hauptthema ist.",
-      "Bezogen auf „Benennen Sie drei Paradoxien zum Thema die Bewegung“: welche weiteren Punkte Sie sehen.",
-      "Bezogen auf „Benennen Sie drei Paradoxien zum Thema die Bewegung“: welches Beispiel das zeigt."
+      "Warum macht Sport gesund und krank?",
+      "Warum motiviert und quält die App?",
+      "Wie erklären Sie diese Bewegungs-Paradoxie?"
     ]
   },
   {
@@ -6859,9 +6859,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Entwickeln Sie fünf Hypothesen zum Thema der Schlaf“: welche Ideen Sie haben.",
-      "Bezogen auf „Entwickeln Sie fünf Hypothesen zum Thema der Schlaf“: welche Idee am praktischsten ist.",
-      "Bezogen auf „Entwickeln Sie fünf Hypothesen zum Thema der Schlaf“: wer davon profitiert."
+      "Welche Schlafhypothese betrifft Schichtarbeit?",
+      "Welche Schlafhypothese betrifft Schule?",
+      "Welche Schlafhypothese wäre am interessantesten?"
     ]
   },
   {
@@ -6875,9 +6875,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Analysieren Sie die Ursachen zum Thema der Stress“: welche Ursache am wichtigsten ist.",
-      "Bezogen auf „Analysieren Sie die Ursachen zum Thema der Stress“: welche Folge Sie sehen.",
-      "Bezogen auf „Analysieren Sie die Ursachen zum Thema der Stress“: welcher Beleg das zeigt."
+      "Welche Stressursache ist beruflich?",
+      "Welche Stressursache ist privat?",
+      "Welche Stressursache wird übersehen?"
     ]
   },
   {
@@ -6891,9 +6891,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie den Wandel zum Thema die Freundschaft“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie den Wandel zum Thema die Freundschaft“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie den Wandel zum Thema die Freundschaft“: warum dieses Detail wichtig ist."
+      "Was ist in der Freundschaft geblieben?",
+      "Was hat sich in der Freundschaft verändert?",
+      "Warum dieser Freundschaftswandel?"
     ]
   },
   {
@@ -6907,9 +6907,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Vergleichen Sie zwei Positionen zum Thema die Nachbarschaft“: welche zwei Seiten Sie vergleichen.",
-      "Bezogen auf „Vergleichen Sie zwei Positionen zum Thema die Nachbarschaft“: welche Seite stärker ist.",
-      "Bezogen auf „Vergleichen Sie zwei Positionen zum Thema die Nachbarschaft“: nach welchem Kriterium Sie urteilen."
+      "Welcher Nachbarschaftswert steht hinter A?",
+      "Welcher Nachbarschaftswert steht hinter B?",
+      "Wo berühren sich die Nachbarschaftspositionen?"
     ]
   },
   {
@@ -6923,9 +6923,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Diskutieren Sie: Ist das Thema das Ehrenamt eher Chance oder Risiko“: was Ihre Meinung ist.",
-      "Bezogen auf „Diskutieren Sie: Ist das Thema das Ehrenamt eher Chance oder Risiko“: welches Argument am stärksten ist.",
-      "Bezogen auf „Diskutieren Sie: Ist das Thema das Ehrenamt eher Chance oder Risiko“: was der Gegner sagen würde."
+      "Welche Ehrenamtschance sehen Sie?",
+      "Welches Ehrenamtsrisiko sehen Sie?",
+      "Wie unterscheiden Sie Ehrenamtschance und Risiko?"
     ]
   },
   {
@@ -6939,9 +6939,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Erzählen Sie ein Erlebnis zum Thema die Politik, das Ihre Sicht verändert hat“: was passiert ist.",
-      "Bezogen auf „Erzählen Sie ein Erlebnis zum Thema die Politik, das Ihre Sicht verändert hat“: wer dabei war.",
-      "Bezogen auf „Erzählen Sie ein Erlebnis zum Thema die Politik, das Ihre Sicht verändert hat“: wie Sie sich gefühlt haben."
+      "Was löste das Politikerlebnis aus?",
+      "Was folgte für Ihre Sicht auf Politik?",
+      "Was würden Sie politisch heute tun?"
     ]
   },
   {
@@ -6955,9 +6955,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Sie verhandeln zum Thema die Bildung mit einer Person, die andere Interessen hat“: was Sie zum Gesprächspartner sagen.",
-      "Bezogen auf „Sie verhandeln zum Thema die Bildung mit einer Person, die andere Interessen hat“: welche Frage Sie stellen.",
-      "Bezogen auf „Sie verhandeln zum Thema die Bildung mit einer Person, die andere Interessen hat“: wie Sie sich einigen."
+      "Welches Bildungsinteresse hat die andere Seite?",
+      "Welchen Bildungskompromiss schlagen Sie vor?",
+      "Was ist in der Bildung nicht verhandelbar?"
     ]
   },
   {
@@ -6971,9 +6971,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „die Sprache“: was das Problem ist.",
-      "Bezogen auf „die Sprache“: was Sie vorschlagen.",
-      "Bezogen auf „die Sprache“: was der erste Schritt ist."
+      "Welche Sprach-Nebenwirkung droht?",
+      "Wer leidet unter der Sprachlösung?",
+      "Wie mildern Sie die Sprachfolgen?"
     ]
   },
   {
@@ -6987,9 +6987,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „die Migration“: welche Frage Sie stellen.",
-      "Bezogen auf „die Migration“: was Sie antworten.",
-      "Bezogen auf „die Migration“: was Sie überrascht hat."
+      "Welche Zuwanderungsfrage betrifft Arbeit?",
+      "Welche Zuwanderungsfrage betrifft Wohnung?",
+      "Welche Migrationsmethode passt?"
     ]
   },
   {
@@ -7003,9 +7003,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „die Vielfalt“: was Sie zuerst tun.",
-      "Bezogen auf „die Vielfalt“: was Sie brauchen.",
-      "Bezogen auf „die Vielfalt“: wie Sie den Plan prüfen."
+      "Welche Vielfaltspriorität zuerst?",
+      "Welche Vielfaltspriorität später?",
+      "Warum diese Vielfaltsreihenfolge?"
     ]
   },
   {
