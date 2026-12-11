@@ -792,9 +792,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Genauer zu „Nehmen Sie eine Schlagzeile, die Sie kürzlich gesehen haben“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Nehmen Sie eine Schlagzeile, die Sie kürzlich gesehen haben“: welche Folge Sie sehen.",
-      "Genauer zu „Nehmen Sie eine Schlagzeile, die Sie kürzlich gesehen haben“: welcher Beleg das zeigt."
+      "Welche Wörter fallen auf?",
+      "Was lassen sie aus?",
+      "Welche Wirkung erzeugen sie?"
     ]
   },
   {
@@ -826,9 +826,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Genauer zu „Stellen Sie einen kleinen Vorschlag für ein Projekt vor, das Ihr Viertel verbessern würde“: was die Kernaussage ist.",
-      "Genauer zu „Stellen Sie einen kleinen Vorschlag für ein Projekt vor, das Ihr Viertel verbessern würde“: welches Beispiel Sie geben.",
-      "Genauer zu „Stellen Sie einen kleinen Vorschlag für ein Projekt vor, das Ihr Viertel verbessern würde“: warum es wichtig ist."
+      "Was schlägt Ihr Projekt vor?",
+      "Wer profitiert?",
+      "Was kostet das Projekt?"
     ]
   },
   {
@@ -1000,9 +1000,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Genauer zu „Vergleichen Sie zwei Positionen zum Homeoffice“: welche zwei Seiten Sie vergleichen.",
-      "Genauer zu „Vergleichen Sie zwei Positionen zum Homeoffice“: welche Seite stärker ist.",
-      "Genauer zu „Vergleichen Sie zwei Positionen zum Homeoffice“: nach welchem Kriterium Sie urteilen."
+      "Welches Argument wiegt mehr?",
+      "Wo hängt es vom Beruf ab?",
+      "Was folgt für Arbeitgeber?"
     ]
   },
   {
@@ -1420,9 +1420,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Kann man wirklich objektiv sein, wenn man Nachrichten präsentiert“: was Ihre Meinung ist.",
-      "Genauer zu „Kann man wirklich objektiv sein, wenn man Nachrichten präsentiert“: welches Argument am stärksten ist.",
-      "Genauer zu „Kann man wirklich objektiv sein, wenn man Nachrichten präsentiert“: was der Gegner sagen würde."
+      "Kann ein Reporter objektiv sein?",
+      "Welches Beispiel zeigt die Grenze?",
+      "Was hilft gegen Einseitigkeit?"
     ]
   },
   {
@@ -7750,9 +7750,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwickeln Sie fünf Thesen zum Thema die Gesundheit“: welche Ideen Sie haben.",
-      "Genauer zu „Entwickeln Sie fünf Thesen zum Thema die Gesundheit“: welche Idee am praktischsten ist.",
-      "Genauer zu „Entwickeln Sie fünf Thesen zum Thema die Gesundheit“: wer davon profitiert."
+      "Welche Gesundheits-These betrifft Prävention?",
+      "Welche betrifft Versorgung?",
+      "Welche Gesundheits-These lohnt die Prüfung?"
     ]
   },
   {
@@ -7766,9 +7766,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie die Voraussetzungen zum Thema die Ernährung“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie die Voraussetzungen zum Thema die Ernährung“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie die Voraussetzungen zum Thema die Ernährung“: welcher Beleg das zeigt."
+      "Welche Ernährungsannahme hält?",
+      "Welche Ernährungsannahme scheitert?",
+      "Warum hält sie oder nicht?"
     ]
   },
   {
@@ -7782,9 +7782,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Beschreiben Sie Kontinuität und Bruch zum Thema der Sport“: was Sie beschreiben werden.",
-      "Genauer zu „Beschreiben Sie Kontinuität und Bruch zum Thema der Sport“: welches Detail hervorsticht.",
-      "Genauer zu „Beschreiben Sie Kontinuität und Bruch zum Thema der Sport“: warum dieses Detail wichtig ist."
+      "Was gehört zum Sportdiskurs?",
+      "Was gehört zur Sportwirklichkeit?",
+      "Wo bricht die Erzählung?"
     ]
   },
   {
@@ -7798,9 +7798,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Vergleichen Sie zwei Denktraditionen zum Thema die Familie“: welche zwei Seiten Sie vergleichen.",
-      "Genauer zu „Vergleichen Sie zwei Denktraditionen zum Thema die Familie“: welche Seite stärker ist.",
-      "Genauer zu „Vergleichen Sie zwei Denktraditionen zum Thema die Familie“: nach welchem Kriterium Sie urteilen."
+      "Welcher Familienwert steht hinter Tradition A?",
+      "Welcher hinter Tradition B?",
+      "Wo berühren sich die Familientraditionen?"
     ]
   },
   {
@@ -7814,9 +7814,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Diskutieren Sie: Ist das Thema die Freunde Fortschritt oder Rückschritt“: was Ihre Meinung ist.",
-      "Genauer zu „Diskutieren Sie: Ist das Thema die Freunde Fortschritt oder Rückschritt“: welches Argument am stärksten ist.",
-      "Genauer zu „Diskutieren Sie: Ist das Thema die Freunde Fortschritt oder Rückschritt“: was der Gegner sagen würde."
+      "Welcher Fortschritt ist sichtbar?",
+      "Welcher Rückschritt droht?",
+      "Wie überwinden Sie den Gegensatz?"
     ]
   },
   {
@@ -7830,9 +7830,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Erzählen Sie ein Erlebnis zum Thema die Arbeit, das Ihre Sicht erschüttert hat“: was passiert ist.",
-      "Genauer zu „Erzählen Sie ein Erlebnis zum Thema die Arbeit, das Ihre Sicht erschüttert hat“: wer dabei war.",
-      "Genauer zu „Erzählen Sie ein Erlebnis zum Thema die Arbeit, das Ihre Sicht erschüttert hat“: wie Sie sich gefühlt haben."
+      "Welche Arbeits-Unterscheidung erschütterte Sie?",
+      "Was brachte das Arbeitserlebnis ins Wanken?",
+      "Was folgte für Ihre Arbeit?"
     ]
   },
   {
@@ -7846,9 +7846,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Sie verhandeln zum Thema die Schule mit Parteien, die gegensätzliche Interessen haben“: was Sie zum Gesprächspartner sagen.",
-      "Genauer zu „Sie verhandeln zum Thema die Schule mit Parteien, die gegensätzliche Interessen haben“: welche Frage Sie stellen.",
-      "Genauer zu „Sie verhandeln zum Thema die Schule mit Parteien, die gegensätzliche Interessen haben“: wie Sie sich einigen."
+      "Welches Schulinteresse vertritt Seite A?",
+      "Welches Schulinteresse vertritt Seite B?",
+      "Welchen Schulausgleich schlagen Sie vor?"
     ]
   },
   {
@@ -7862,9 +7862,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie eine politische Maßnahme zum Thema die Ausbildung“: was das Problem ist.",
-      "Genauer zu „Entwerfen Sie eine politische Maßnahme zum Thema die Ausbildung“: was Sie vorschlagen.",
-      "Genauer zu „Entwerfen Sie eine politische Maßnahme zum Thema die Ausbildung“: was der erste Schritt ist."
+      "Welche Ausbildungs-Nebenwirkung verhindern Sie?",
+      "Wer trägt die Kosten?",
+      "Wie prüfen Sie den Erfolg?"
     ]
   },
   {
@@ -7878,9 +7878,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Formulieren Sie drei Forschungsfragen zum Thema das Studium“: welche Frage Sie stellen.",
-      "Genauer zu „Formulieren Sie drei Forschungsfragen zum Thema das Studium“: was Sie antworten.",
-      "Genauer zu „Formulieren Sie drei Forschungsfragen zum Thema das Studium“: was Sie überrascht hat."
+      "Welche Studiumsfrage betrifft Zugang?",
+      "Welche betrifft Qualität?",
+      "Welche Studienmethode passt?"
     ]
   },
   {
@@ -7894,9 +7894,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwickeln Sie eine Strategie zum Thema das Geld“: was Sie zuerst tun.",
-      "Genauer zu „Entwickeln Sie eine Strategie zum Thema das Geld“: was Sie brauchen.",
-      "Genauer zu „Entwickeln Sie eine Strategie zum Thema das Geld“: wie Sie den Plan prüfen."
+      "Welcher Geldwert leitet Sie?",
+      "Welches Geldopfer verlangt die Strategie?",
+      "Wer zahlt es?"
     ]
   },
   {
@@ -7910,9 +7910,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Präsentieren Sie eine kritische Analyse zum Thema die Wohnung“: was die Kernaussage ist.",
-      "Genauer zu „Präsentieren Sie eine kritische Analyse zum Thema die Wohnung“: welches Beispiel Sie geben.",
-      "Genauer zu „Präsentieren Sie eine kritische Analyse zum Thema die Wohnung“: warum es wichtig ist."
+      "Welcher Wohnschluss ist belastbar?",
+      "Welcher Wohnschluss ist fragil?",
+      "Welche Wohnannahme prüfen Sie?"
     ]
   },
   {
@@ -7926,9 +7926,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Benennen Sie drei Paradoxien zum Thema die Stadt“: was das Hauptthema ist.",
-      "Genauer zu „Benennen Sie drei Paradoxien zum Thema die Stadt“: welche weiteren Punkte Sie sehen.",
-      "Genauer zu „Benennen Sie drei Paradoxien zum Thema die Stadt“: welches Beispiel das zeigt."
+      "Warum wächst die Stadt und verliert Zusammenhalt?",
+      "Warum saniert sie und vertreibt Bewohner?",
+      "Wie erklären Sie das ohne Vereinfachung?"
     ]
   },
   {
@@ -7942,9 +7942,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwickeln Sie fünf Thesen zum Thema das Dorf“: welche Ideen Sie haben.",
-      "Genauer zu „Entwickeln Sie fünf Thesen zum Thema das Dorf“: welche Idee am praktischsten ist.",
-      "Genauer zu „Entwickeln Sie fünf Thesen zum Thema das Dorf“: wer davon profitiert."
+      "Welche Dorf-These betrifft junge Leute?",
+      "Welche Dorf-These betrifft Versorgung?",
+      "Welche Dorf-These wäre am produktivsten?"
     ]
   },
   {
@@ -7958,9 +7958,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie die Voraussetzungen zum Thema die Umwelt“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie die Voraussetzungen zum Thema die Umwelt“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie die Voraussetzungen zum Thema die Umwelt“: welcher Beleg das zeigt."
+      "Welche Umweltannahme hält?",
+      "Welche Umweltannahme scheitert?",
+      "Warum hält oder scheitert sie?"
     ]
   },
   {
@@ -7974,9 +7974,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Beschreiben Sie Kontinuität und Bruch zum Thema das Wetter“: was Sie beschreiben werden.",
-      "Genauer zu „Beschreiben Sie Kontinuität und Bruch zum Thema das Wetter“: welches Detail hervorsticht.",
-      "Genauer zu „Beschreiben Sie Kontinuität und Bruch zum Thema das Wetter“: warum dieses Detail wichtig ist."
+      "Was gehört zum Wetterdiskurs?",
+      "Was gehört zur Wetterwirklichkeit?",
+      "Wo bricht der Wetterdiskurs?"
     ]
   },
   {
@@ -7990,9 +7990,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Vergleichen Sie zwei Denktraditionen zum Thema das Klima“: welche zwei Seiten Sie vergleichen.",
-      "Genauer zu „Vergleichen Sie zwei Denktraditionen zum Thema das Klima“: welche Seite stärker ist.",
-      "Genauer zu „Vergleichen Sie zwei Denktraditionen zum Thema das Klima“: nach welchem Kriterium Sie urteilen."
+      "Welcher Klimawert steht hinter Denktradition A?",
+      "Welcher Klimawert steht hinter Denktradition B?",
+      "Wo berühren sich die Klimatraditionen?"
     ]
   },
   {
@@ -8006,9 +8006,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Diskutieren Sie: Ist das Thema die Reise Fortschritt oder Rückschritt“: was Ihre Meinung ist.",
-      "Genauer zu „Diskutieren Sie: Ist das Thema die Reise Fortschritt oder Rückschritt“: welches Argument am stärksten ist.",
-      "Genauer zu „Diskutieren Sie: Ist das Thema die Reise Fortschritt oder Rückschritt“: was der Gegner sagen würde."
+      "Welcher Reisefortschritt ist sichtbar?",
+      "Welcher Reiserückschritt droht?",
+      "Wie überwinden Sie den Reisegegensatz?"
     ]
   },
   {
@@ -8022,9 +8022,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Erzählen Sie ein Erlebnis zum Thema der Urlaub, das Ihre Sicht erschüttert hat“: was passiert ist.",
-      "Genauer zu „Erzählen Sie ein Erlebnis zum Thema der Urlaub, das Ihre Sicht erschüttert hat“: wer dabei war.",
-      "Genauer zu „Erzählen Sie ein Erlebnis zum Thema der Urlaub, das Ihre Sicht erschüttert hat“: wie Sie sich gefühlt haben."
+      "Welche Urlaubs-Unterscheidung erschütterte Sie?",
+      "Was löste den Urlaubswandel aus?",
+      "Was folgte für Ihren Urlaub?"
     ]
   },
   {
@@ -8038,9 +8038,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Sie verhandeln zum Thema das Hotel mit Parteien, die gegensätzliche Interessen haben“: was Sie zum Gesprächspartner sagen.",
-      "Genauer zu „Sie verhandeln zum Thema das Hotel mit Parteien, die gegensätzliche Interessen haben“: welche Frage Sie stellen.",
-      "Genauer zu „Sie verhandeln zum Thema das Hotel mit Parteien, die gegensätzliche Interessen haben“: wie Sie sich einigen."
+      "Welches Hotelinteresse vertritt Seite A?",
+      "Welches Hotelinteresse vertritt Seite B?",
+      "Welchen Hotelausgleich schlagen Sie vor?"
     ]
   },
   {
@@ -8054,9 +8054,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie eine politische Maßnahme zum Thema der Verkehr“: was das Problem ist.",
-      "Genauer zu „Entwerfen Sie eine politische Maßnahme zum Thema der Verkehr“: was Sie vorschlagen.",
-      "Genauer zu „Entwerfen Sie eine politische Maßnahme zum Thema der Verkehr“: was der erste Schritt ist."
+      "Welche Verkehrs-Nebenwirkung verhindern Sie?",
+      "Wer trägt die Verkehrskosten?",
+      "Wie prüfen Sie den Verkehrserfolg?"
     ]
   },
   {
@@ -8070,9 +8070,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Formulieren Sie drei Forschungsfragen zum Thema die Technik“: welche Frage Sie stellen.",
-      "Genauer zu „Formulieren Sie drei Forschungsfragen zum Thema die Technik“: was Sie antworten.",
-      "Genauer zu „Formulieren Sie drei Forschungsfragen zum Thema die Technik“: was Sie überrascht hat."
+      "Welche Technikfrage betrifft Privatsphäre?",
+      "Welche betrifft Teilhabe?",
+      "Welche Technikmethode eignet sich?"
     ]
   },
   {
@@ -8086,9 +8086,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwickeln Sie eine Strategie zum Thema das Internet“: was Sie zuerst tun.",
-      "Genauer zu „Entwickeln Sie eine Strategie zum Thema das Internet“: was Sie brauchen.",
-      "Genauer zu „Entwickeln Sie eine Strategie zum Thema das Internet“: wie Sie den Plan prüfen."
+      "Welcher Internetwert leitet Sie?",
+      "Welches Internetopfer verlangt die Strategie?",
+      "Wer trägt die Internetkosten?"
     ]
   },
   {
@@ -8102,9 +8102,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Präsentieren Sie eine kritische Analyse zum Thema die sozialen Medien“: was die Kernaussage ist.",
-      "Genauer zu „Präsentieren Sie eine kritische Analyse zum Thema die sozialen Medien“: welches Beispiel Sie geben.",
-      "Genauer zu „Präsentieren Sie eine kritische Analyse zum Thema die sozialen Medien“: warum es wichtig ist."
+      "Welcher Social-Media-Schluss ist belastbar?",
+      "Welcher ist fragil?",
+      "Welche Social-Media-Annahme prüfen Sie?"
     ]
   },
   {
@@ -8118,9 +8118,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Benennen Sie drei Paradoxien zum Thema das Handy“: was das Hauptthema ist.",
-      "Genauer zu „Benennen Sie drei Paradoxien zum Thema das Handy“: welche weiteren Punkte Sie sehen.",
-      "Genauer zu „Benennen Sie drei Paradoxien zum Thema das Handy“: welches Beispiel das zeigt."
+      "Warum macht das Handy nah und einsam?",
+      "Warum beschleunigt und lähmt es?",
+      "Wie erklären Sie diese Handy-Paradoxie ohne Vereinfachung?"
     ]
   },
   {
@@ -8134,9 +8134,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwickeln Sie fünf Thesen zum Thema die Musik“: welche Ideen Sie haben.",
-      "Genauer zu „Entwickeln Sie fünf Thesen zum Thema die Musik“: welche Idee am praktischsten ist.",
-      "Genauer zu „Entwickeln Sie fünf Thesen zum Thema die Musik“: wer davon profitiert."
+      "Welche Musik-These betrifft Jugend?",
+      "Welche betrifft Urheber?",
+      "Welche Musik-These wäre am produktivsten?"
     ]
   },
   {
@@ -8150,9 +8150,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie die Voraussetzungen zum Thema das Kino“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie die Voraussetzungen zum Thema das Kino“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie die Voraussetzungen zum Thema das Kino“: welcher Beleg das zeigt."
+      "Welche Kinoannahme hält?",
+      "Welche Kinoannahme scheitert?",
+      "Warum hält die Kinoannahme oder nicht?"
     ]
   },
   {
@@ -8166,9 +8166,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Beschreiben Sie Kontinuität und Bruch zum Thema das Fernsehen“: was Sie beschreiben werden.",
-      "Genauer zu „Beschreiben Sie Kontinuität und Bruch zum Thema das Fernsehen“: welches Detail hervorsticht.",
-      "Genauer zu „Beschreiben Sie Kontinuität und Bruch zum Thema das Fernsehen“: warum dieses Detail wichtig ist."
+      "Was gehört zum Fernsehdiskurs?",
+      "Was gehört zur Fernsehwirklichkeit?",
+      "Wo bricht der Fernsehdiskurs?"
     ]
   },
   {
@@ -8182,9 +8182,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Vergleichen Sie zwei Denktraditionen zum Thema das Lesen“: welche zwei Seiten Sie vergleichen.",
-      "Genauer zu „Vergleichen Sie zwei Denktraditionen zum Thema das Lesen“: welche Seite stärker ist.",
-      "Genauer zu „Vergleichen Sie zwei Denktraditionen zum Thema das Lesen“: nach welchem Kriterium Sie urteilen."
+      "Welcher Lesewert steht hinter Denktradition A?",
+      "Welcher Lesewert steht hinter Denktradition B?",
+      "Wo berühren sich die Lesetraditionen?"
     ]
   },
   {
@@ -8198,9 +8198,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Diskutieren Sie: Ist das Thema die Kultur Fortschritt oder Rückschritt“: was Ihre Meinung ist.",
-      "Genauer zu „Diskutieren Sie: Ist das Thema die Kultur Fortschritt oder Rückschritt“: welches Argument am stärksten ist.",
-      "Genauer zu „Diskutieren Sie: Ist das Thema die Kultur Fortschritt oder Rückschritt“: was der Gegner sagen würde."
+      "Welcher Kulturfortschritt ist sichtbar?",
+      "Welcher Kulturrückschritt droht?",
+      "Wie überwinden Sie den Kulturgegensatz?"
     ]
   },
   {
@@ -8214,9 +8214,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Erzählen Sie ein Erlebnis zum Thema die Feste, das Ihre Sicht erschüttert hat“: was passiert ist.",
-      "Genauer zu „Erzählen Sie ein Erlebnis zum Thema die Feste, das Ihre Sicht erschüttert hat“: wer dabei war.",
-      "Genauer zu „Erzählen Sie ein Erlebnis zum Thema die Feste, das Ihre Sicht erschüttert hat“: wie Sie sich gefühlt haben."
+      "Welche Fest-Unterscheidung erschütterte Sie?",
+      "Was brachte das Festerlebnis ins Wanken?",
+      "Was folgte für Ihre Fest-Sicht?"
     ]
   },
   {
@@ -8230,9 +8230,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Sie verhandeln zum Thema das Essen mit Parteien, die gegensätzliche Interessen haben“: was Sie zum Gesprächspartner sagen.",
-      "Genauer zu „Sie verhandeln zum Thema das Essen mit Parteien, die gegensätzliche Interessen haben“: welche Frage Sie stellen.",
-      "Genauer zu „Sie verhandeln zum Thema das Essen mit Parteien, die gegensätzliche Interessen haben“: wie Sie sich einigen."
+      "Welches Essensinteresse vertritt Seite A?",
+      "Welches Essensinteresse vertritt Seite B?",
+      "Welchen Essensausgleich schlagen Sie vor?"
     ]
   },
   {
@@ -8246,9 +8246,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwerfen Sie eine politische Maßnahme zum Thema das Kochen“: was das Problem ist.",
-      "Genauer zu „Entwerfen Sie eine politische Maßnahme zum Thema das Kochen“: was Sie vorschlagen.",
-      "Genauer zu „Entwerfen Sie eine politische Maßnahme zum Thema das Kochen“: was der erste Schritt ist."
+      "Welche Koch-Nebenwirkung verhindern Sie?",
+      "Wer trägt die Kochkosten?",
+      "Wie prüfen Sie den Kocherfolg?"
     ]
   },
   {
@@ -8262,9 +8262,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Formulieren Sie drei Forschungsfragen zum Thema die Kleidung“: welche Frage Sie stellen.",
-      "Genauer zu „Formulieren Sie drei Forschungsfragen zum Thema die Kleidung“: was Sie antworten.",
-      "Genauer zu „Formulieren Sie drei Forschungsfragen zum Thema die Kleidung“: was Sie überrascht hat."
+      "Welche Kleidungsfrage betrifft Produktion?",
+      "Welche betrifft Arbeitsbedingungen?",
+      "Welche Kleidungsmethode eignet sich?"
     ]
   },
   {
@@ -8278,9 +8278,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwickeln Sie eine Strategie zum Thema das Einkaufen“: was Sie zuerst tun.",
-      "Genauer zu „Entwickeln Sie eine Strategie zum Thema das Einkaufen“: was Sie brauchen.",
-      "Genauer zu „Entwickeln Sie eine Strategie zum Thema das Einkaufen“: wie Sie den Plan prüfen."
+      "Welcher Einkaufswert leitet Sie?",
+      "Welches Einkaufsopfer verlangt die Strategie?",
+      "Wer trägt die Einkaufskosten?"
     ]
   },
   {
@@ -8294,9 +8294,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Präsentieren Sie eine kritische Analyse zum Thema die Freizeit“: was die Kernaussage ist.",
-      "Genauer zu „Präsentieren Sie eine kritische Analyse zum Thema die Freizeit“: welches Beispiel Sie geben.",
-      "Genauer zu „Präsentieren Sie eine kritische Analyse zum Thema die Freizeit“: warum es wichtig ist."
+      "Welcher Freizeitschluss ist belastbar?",
+      "Welcher Freizeitschluss ist fragil?",
+      "Welche Freizeitannahme prüfen Sie?"
     ]
   },
   {
@@ -8310,9 +8310,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Benennen Sie drei Paradoxien zum Thema die Bewegung“: was das Hauptthema ist.",
-      "Genauer zu „Benennen Sie drei Paradoxien zum Thema die Bewegung“: welche weiteren Punkte Sie sehen.",
-      "Genauer zu „Benennen Sie drei Paradoxien zum Thema die Bewegung“: welches Beispiel das zeigt."
+      "Warum macht Sport gesund und verletzt?",
+      "Warum motiviert und quält die Fitness-App?",
+      "Wie erklären Sie diese Sport-Paradoxie ohne Vereinfachung?"
     ]
   },
   {
@@ -8326,9 +8326,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Entwickeln Sie fünf Thesen zum Thema der Schlaf“: welche Ideen Sie haben.",
-      "Genauer zu „Entwickeln Sie fünf Thesen zum Thema der Schlaf“: welche Idee am praktischsten ist.",
-      "Genauer zu „Entwickeln Sie fünf Thesen zum Thema der Schlaf“: wer davon profitiert."
+      "Welche Schlaf-These betrifft Schichtarbeit?",
+      "Welche betrifft Schule?",
+      "Welche Schlaf-These wäre am produktivsten?"
     ]
   },
   {
@@ -8342,9 +8342,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Analysieren Sie die Voraussetzungen zum Thema der Stress“: welche Ursache am wichtigsten ist.",
-      "Genauer zu „Analysieren Sie die Voraussetzungen zum Thema der Stress“: welche Folge Sie sehen.",
-      "Genauer zu „Analysieren Sie die Voraussetzungen zum Thema der Stress“: welcher Beleg das zeigt."
+      "Welche Stressannahme hält?",
+      "Welche Stressannahme scheitert?",
+      "Warum hält die Stressannahme oder nicht?"
     ]
   },
   {
@@ -8358,9 +8358,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Beschreiben Sie Kontinuität und Bruch zum Thema die Freundschaft“: was Sie beschreiben werden.",
-      "Genauer zu „Beschreiben Sie Kontinuität und Bruch zum Thema die Freundschaft“: welches Detail hervorsticht.",
-      "Genauer zu „Beschreiben Sie Kontinuität und Bruch zum Thema die Freundschaft“: warum dieses Detail wichtig ist."
+      "Was gehört zum Freundschaftsdiskurs?",
+      "Was gehört zur Freundschaftswirklichkeit?",
+      "Wo bricht der Freundschaftsdiskurs?"
     ]
   },
   {
@@ -8374,9 +8374,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Vergleichen Sie zwei Denktraditionen zum Thema die Nachbarschaft“: welche zwei Seiten Sie vergleichen.",
-      "Genauer zu „Vergleichen Sie zwei Denktraditionen zum Thema die Nachbarschaft“: welche Seite stärker ist.",
-      "Genauer zu „Vergleichen Sie zwei Denktraditionen zum Thema die Nachbarschaft“: nach welchem Kriterium Sie urteilen."
+      "Welcher Nachbarschaftswert steht hinter Denktradition A?",
+      "Welcher steht hinter Denktradition B?",
+      "Wo berühren sich die Nachbarschaftstraditionen?"
     ]
   },
   {
@@ -8390,9 +8390,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Diskutieren Sie: Ist das Thema das Ehrenamt Fortschritt oder Rückschritt“: was Ihre Meinung ist.",
-      "Genauer zu „Diskutieren Sie: Ist das Thema das Ehrenamt Fortschritt oder Rückschritt“: welches Argument am stärksten ist.",
-      "Genauer zu „Diskutieren Sie: Ist das Thema das Ehrenamt Fortschritt oder Rückschritt“: was der Gegner sagen würde."
+      "Welcher Ehrenamtsfortschritt ist sichtbar?",
+      "Welcher Ehrenamtsrückschritt droht?",
+      "Wie überwinden Sie den Ehrenamtsgegensatz?"
     ]
   },
   {
@@ -8406,9 +8406,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Erzählen Sie ein Erlebnis zum Thema die Politik, das Ihre Sicht erschüttert hat“: was passiert ist.",
-      "Genauer zu „Erzählen Sie ein Erlebnis zum Thema die Politik, das Ihre Sicht erschüttert hat“: wer dabei war.",
-      "Genauer zu „Erzählen Sie ein Erlebnis zum Thema die Politik, das Ihre Sicht erschüttert hat“: wie Sie sich gefühlt haben."
+      "Welche Politik-Unterscheidung erschütterte Sie?",
+      "Was brachte das Politikerlebnis ins Wanken?",
+      "Was folgte für Ihre Politik-Sicht?"
     ]
   },
   {
@@ -8422,9 +8422,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „Sie verhandeln zum Thema die Bildung mit Parteien, die gegensätzliche Interessen haben“: was Sie zum Gesprächspartner sagen.",
-      "Genauer zu „Sie verhandeln zum Thema die Bildung mit Parteien, die gegensätzliche Interessen haben“: welche Frage Sie stellen.",
-      "Genauer zu „Sie verhandeln zum Thema die Bildung mit Parteien, die gegensätzliche Interessen haben“: wie Sie sich einigen."
+      "Welches Bildungsinteresse vertritt Seite A?",
+      "Welches Bildungsinteresse vertritt Seite B?",
+      "Welchen Bildungsausgleich schlagen Sie vor?"
     ]
   },
   {
@@ -8438,9 +8438,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „die Sprache“: was das Problem ist.",
-      "Genauer zu „die Sprache“: was Sie vorschlagen.",
-      "Genauer zu „die Sprache“: was der erste Schritt ist."
+      "Welche Sprach-Nebenwirkung verhindern Sie?",
+      "Wer trägt die Sprachkosten?",
+      "Wie prüfen Sie den Spracherfolg?"
     ]
   },
   {
@@ -8454,9 +8454,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „die Migration“: welche Frage Sie stellen.",
-      "Genauer zu „die Migration“: was Sie antworten.",
-      "Genauer zu „die Migration“: was Sie überrascht hat."
+      "Welche Einwanderungsfrage betrifft Arbeit?",
+      "Welche betrifft Sprache?",
+      "Welche Zuwanderungsmethode passt?"
     ]
   },
   {
@@ -8470,9 +8470,9 @@
     "prep_seconds": 60,
     "speak_seconds": 150,
     "follow_ups": [
-      "Genauer zu „die Vielfalt“: was Sie zuerst tun.",
-      "Genauer zu „die Vielfalt“: was Sie brauchen.",
-      "Genauer zu „die Vielfalt“: wie Sie den Plan prüfen."
+      "Welcher Vielfaltswert leitet Sie?",
+      "Welches Vielfaltsopfer verlangt die Strategie?",
+      "Wer trägt die Vielfaltskosten?"
     ]
   },
   {
