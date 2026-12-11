@@ -3477,9 +3477,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Compare dos opiniones sobre el tema «la familia»»: qué dos lados vas a comparar.",
-      "En «Compare dos opiniones sobre el tema «la familia»»: qué lado es más fuerte.",
-      "En «Compare dos opiniones sobre el tema «la familia»»: con qué criterio lo juzgas."
+      "¿Qué dos modelos comparas?",
+      "¿Cuál pesa más?",
+      "¿Con qué criterio decides?"
     ]
   },
   {
@@ -3493,9 +3493,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Algunas personas dicen que el tema «los amigos» es muy importante»: cuál es tu opinión.",
-      "En «Algunas personas dicen que el tema «los amigos» es muy importante»: cuál es el argumento más fuerte.",
-      "En «Algunas personas dicen que el tema «los amigos» es muy importante»: qué diría el contrario."
+      "¿Qué papel tienen los amigos?",
+      "¿Qué ejemplo tienes?",
+      "¿Quién diría lo contrario?"
     ]
   },
   {
@@ -3509,9 +3509,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Cuente una historia sobre el tema «el trabajo»»: qué pasó.",
-      "En «Cuente una historia sobre el tema «el trabajo»»: quién estaba contigo.",
-      "En «Cuente una historia sobre el tema «el trabajo»»: cómo te sentiste."
+      "¿Dónde trabajabas?",
+      "¿Qué problema surgió?",
+      "¿Qué te enseñó aquello?"
     ]
   },
   {
@@ -3525,9 +3525,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Quiere convencer a alguien sobre el tema «la escuela»»: qué dirás a tu interlocutor.",
-      "En «Quiere convencer a alguien sobre el tema «la escuela»»: qué pregunta harás.",
-      "En «Quiere convencer a alguien sobre el tema «la escuela»»: cómo llegaréis a un acuerdo."
+      "¿Qué quieres cambiar?",
+      "¿A quién convences?",
+      "¿Qué ofreces a cambio?"
     ]
   },
   {
@@ -3541,9 +3541,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Tiene un problema sobre el tema «la formación»»: cuál es el problema.",
-      "En «Tiene un problema sobre el tema «la formación»»: qué propones.",
-      "En «Tiene un problema sobre el tema «la formación»»: cuál es el primer paso."
+      "¿Qué dificultad tienes?",
+      "¿A quién pides consejo?",
+      "¿Qué primer paso das?"
     ]
   },
   {
@@ -3557,9 +3557,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Haga tres preguntas sobre el tema «los estudios»»: qué pregunta harás.",
-      "En «Haga tres preguntas sobre el tema «los estudios»»: qué responderás.",
-      "En «Haga tres preguntas sobre el tema «los estudios»»: qué te sorprendió."
+      "¿Qué dato buscas?",
+      "¿Dónde preguntas?",
+      "¿Qué respuesta esperas?"
     ]
   },
   {
@@ -3573,9 +3573,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Planee algo sobre el tema «el dinero»»: qué harás primero.",
-      "En «Planee algo sobre el tema «el dinero»»: qué necesitarás.",
-      "En «Planee algo sobre el tema «el dinero»»: cómo comprobarás el plan."
+      "¿Qué meta tienes?",
+      "¿Cuánto necesitas?",
+      "¿Cuándo empiezas?"
     ]
   },
   {
@@ -3589,9 +3589,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Presente su opinión sobre el tema «la vivienda»»: cuál es el mensaje principal.",
-      "En «Presente su opinión sobre el tema «la vivienda»»: qué ejemplo darás.",
-      "En «Presente su opinión sobre el tema «la vivienda»»: por qué es importante."
+      "¿Dónde prefieres vivir?",
+      "¿Qué razón das?",
+      "¿Qué sacrificarías?"
     ]
   },
   {
@@ -3605,9 +3605,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Diga tres problemas sobre el tema «la ciudad»»: cuál es el tema principal.",
-      "En «Diga tres problemas sobre el tema «la ciudad»»: qué otros puntos ves.",
-      "En «Diga tres problemas sobre el tema «la ciudad»»: qué ejemplo lo muestra."
+      "¿Qué problema ves?",
+      "¿A quién afecta?",
+      "¿Qué medida propones?"
     ]
   },
   {
@@ -3621,9 +3621,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Dé cinco ideas sobre el tema «el pueblo»»: qué ideas tienes.",
-      "En «Dé cinco ideas sobre el tema «el pueblo»»: qué idea es más práctica.",
-      "En «Dé cinco ideas sobre el tema «el pueblo»»: quién se beneficia."
+      "¿Qué actividad falta?",
+      "¿Quién la organizaría?",
+      "¿Qué costaría?"
     ]
   },
   {
@@ -3637,9 +3637,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «¿Cuáles son las razones más importantes sobre el tema «el medio ambiente»»: qué causa es la más importante.",
-      "En «¿Cuáles son las razones más importantes sobre el tema «el medio ambiente»»: qué consecuencia ves.",
-      "En «¿Cuáles son las razones más importantes sobre el tema «el medio ambiente»»: qué prueba lo demuestra."
+      "¿Qué causa es más grave?",
+      "¿Qué consecuencia ves?",
+      "¿Qué prueba conoces?"
     ]
   },
   {
@@ -3653,9 +3653,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Describa su experiencia sobre el tema «el tiempo»»: qué vas a describir.",
-      "En «Describa su experiencia sobre el tema «el tiempo»»: qué detalle destaca.",
-      "En «Describa su experiencia sobre el tema «el tiempo»»: por qué ese detalle importa."
+      "¿Qué ha cambiado en tu rutina?",
+      "¿Qué echas de menos?",
+      "¿Qué has ganado?"
     ]
   },
   {
@@ -3669,9 +3669,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Compare dos opiniones sobre el tema «el clima»»: qué dos lados vas a comparar.",
-      "En «Compare dos opiniones sobre el tema «el clima»»: qué lado es más fuerte.",
-      "En «Compare dos opiniones sobre el tema «el clima»»: con qué criterio lo juzgas."
+      "¿Qué dos opiniones comparas?",
+      "¿Cuál te convence?",
+      "¿Qué dato usas?"
     ]
   },
   {
@@ -3685,9 +3685,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Algunas personas dicen que el tema «los viajes» es muy importante»: cuál es tu opinión.",
-      "En «Algunas personas dicen que el tema «los viajes» es muy importante»: cuál es el argumento más fuerte.",
-      "En «Algunas personas dicen que el tema «los viajes» es muy importante»: qué diría el contrario."
+      "¿Por qué viajas?",
+      "¿Qué te aporta?",
+      "¿Qué diría quien no viaja?"
     ]
   },
   {
@@ -3701,9 +3701,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Cuente una historia sobre el tema «las vacaciones»»: qué pasó.",
-      "En «Cuente una historia sobre el tema «las vacaciones»»: quién estaba contigo.",
-      "En «Cuente una historia sobre el tema «las vacaciones»»: cómo te sentiste."
+      "¿Qué destino elegiste?",
+      "¿Qué te falló?",
+      "¿Qué te llevaste del viaje?"
     ]
   },
   {
@@ -3717,9 +3717,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Quiere convencer a alguien sobre el tema «el hotel»»: qué dirás a tu interlocutor.",
-      "En «Quiere convencer a alguien sobre el tema «el hotel»»: qué pregunta harás.",
-      "En «Quiere convencer a alguien sobre el tema «el hotel»»: cómo llegaréis a un acuerdo."
+      "¿Qué hotel propones?",
+      "¿A quién intentas persuadir?",
+      "¿Qué precio buscas?"
     ]
   },
   {
@@ -3733,9 +3733,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Tiene un problema sobre el tema «el transporte»»: cuál es el problema.",
-      "En «Tiene un problema sobre el tema «el transporte»»: qué propones.",
-      "En «Tiene un problema sobre el tema «el transporte»»: cuál es el primer paso."
+      "¿Qué contratiempo tienes?",
+      "¿Qué medio usas?",
+      "¿A quién recurres?"
     ]
   },
   {
@@ -3749,9 +3749,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Haga tres preguntas sobre el tema «la tecnología»»: qué pregunta harás.",
-      "En «Haga tres preguntas sobre el tema «la tecnología»»: qué responderás.",
-      "En «Haga tres preguntas sobre el tema «la tecnología»»: qué te sorprendió."
+      "¿Qué información buscas?",
+      "¿A quién pides opinión?",
+      "¿Qué respuesta te sirve?"
     ]
   },
   {
@@ -3765,9 +3765,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Planee algo sobre el tema «internet»»: qué harás primero.",
-      "En «Planee algo sobre el tema «internet»»: qué necesitarás.",
-      "En «Planee algo sobre el tema «internet»»: cómo comprobarás el plan."
+      "¿Qué quieres hacer en línea?",
+      "¿Qué necesitas?",
+      "¿Cómo compruebas que funciona?"
     ]
   },
   {
@@ -3781,9 +3781,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En «Presente su opinión sobre el tema «las redes sociales»»: cuál es el mensaje principal.",
-      "En «Presente su opinión sobre el tema «las redes sociales»»: qué ejemplo darás.",
-      "En «Presente su opinión sobre el tema «las redes sociales»»: por qué es importante."
+      "¿Qué red defiendes?",
+      "¿Qué argumento presentas?",
+      "¿Qué límite pones?"
     ]
   },
   {
