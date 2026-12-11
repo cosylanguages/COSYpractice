@@ -370,9 +370,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Manche sagen, Prüfungen seien die beste Art, Leistung zu messen in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Manche sagen, Prüfungen seien die beste Art, Leistung zu messen in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Manche sagen, Prüfungen seien die beste Art, Leistung zu messen in der Prüfung“: was der Gegner sagen würde."
+      "Welche Leistung messen Prüfungen?",
+      "Was messen sie nicht?",
+      "Welche Alternative schlagen Sie vor?"
     ]
   },
   {
@@ -424,9 +424,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Beschreiben Sie eine Entscheidung, die Sie bereuen, und erklären Sie, was Sie heute anders machen in der Prüfung“: was Sie beschreiben werden.",
-      "Bezogen auf „Beschreiben Sie eine Entscheidung, die Sie bereuen, und erklären Sie, was Sie heute anders machen in der Prüfung“: welches Detail hervorsticht.",
-      "Bezogen auf „Beschreiben Sie eine Entscheidung, die Sie bereuen, und erklären Sie, was Sie heute anders machen in der Prüfung“: warum dieses Detail wichtig ist."
+      "Welche Entscheidung bereuen Sie?",
+      "Was war damals Ihr Grund?",
+      "Was würden Sie heute anders entscheiden?"
     ]
   },
   {
@@ -478,9 +478,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Soll eine Gemeinde ein altes Gebäude sanieren oder eine neue Sporthalle bauen in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Soll eine Gemeinde ein altes Gebäude sanieren oder eine neue Sporthalle bauen in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Soll eine Gemeinde ein altes Gebäude sanieren oder eine neue Sporthalle bauen in der Prüfung“: was der Gegner sagen würde."
+      "Welches Argument für Sanierung?",
+      "Welches Argument für die Halle?",
+      "Wie entscheiden Sie?"
     ]
   },
   {
@@ -1284,9 +1284,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Manche finden, alle Schüler sollten in der Schule ein Handwerk lernen in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Manche finden, alle Schüler sollten in der Schule ein Handwerk lernen in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Manche finden, alle Schüler sollten in der Schule ein Handwerk lernen in der Prüfung“: was der Gegner sagen würde."
+      "Was bringt Handwerk Schülern?",
+      "Welche Zeit fehlt dann?",
+      "Wie weit stimmen Sie zu?"
     ]
   },
   {
@@ -1301,9 +1301,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Bezogen auf „Warum kaufen manche Menschen lieber online als im Geschäft, und welchen Einfluss hat das auf die in der Prüfung“: was Ihre Meinung ist.",
-      "Bezogen auf „Warum kaufen manche Menschen lieber online als im Geschäft, und welchen Einfluss hat das auf die in der Prüfung“: welches Argument am stärksten ist.",
-      "Bezogen auf „Warum kaufen manche Menschen lieber online als im Geschäft, und welchen Einfluss hat das auf die in der Prüfung“: was der Gegner sagen würde."
+      "Warum kaufen Leute online?",
+      "Was folgt für Innenstädte?",
+      "Welche Gegenmaßnahme hilft?"
     ]
   },
   {
