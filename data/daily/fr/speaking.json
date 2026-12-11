@@ -3036,7 +3036,7 @@
   },
   {
     "id": "fr:speaking:c70",
-    "prompt": "Présentez votre ville. Où est-elle ? Est-elle grande ou petite ? Qu’est-ce qu’il y a à visiter ?",
+    "prompt": "Un ami visite votre ville pour la première fois. Que lui montrez-vous, et pourquoi ?",
     "topic": "Entretien dirigé",
     "level": "A1",
     "curated": true,
@@ -5761,7 +5761,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que pensez-vous de la vie en ligne ?",
+      "Quel usage du numérique vous semble le plus utile, et pourquoi ?",
       "Quel exemple de vie en ligne citez-vous ?",
       "Que faudrait-il améliorer dans la vie en ligne ?"
     ]
@@ -5851,7 +5851,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que pensez-vous de la lecture ?",
+      "Quel genre de livres lisez-vous le plus souvent ?",
       "Quel livre vous a marqué ?",
       "Comment donner le goût de lire ?"
     ]
@@ -5941,7 +5941,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que pensez-vous des amis ?",
+      "Comment avez-vous rencontré votre meilleur ami ?",
       "Quel exemple d’amitié citez-vous ?",
       "Comment garder ses amis avec le temps ?"
     ]
@@ -6031,7 +6031,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que pensez-vous du travail ?",
+      "Quel est le meilleur conseil professionnel que vous ayez reçu ?",
       "Quel exemple de travail citez-vous ?",
       "Comment améliorer la vie au travail ?"
     ]

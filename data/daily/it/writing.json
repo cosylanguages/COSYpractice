@@ -4401,9 +4401,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale luogo descrivi nella scena parlando della spesa?",
-      "Quale persona descrivi nella scena parlando della spesa?",
-      "Che cosa succede nella scena parlando della spesa?"
+      "Chi è la persona che incontri, e perché è importante per la scena?",
+      "Che cosa cerca di comprare, e trova tutto?",
+      "Come finisce la scena: torna a casa contenta o delusa?"
     ]
   },
   {
@@ -4677,9 +4677,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale luogo descrivi nella scena parlando dei vicini?",
-      "Quale persona descrivi nella scena parlando dei vicini?",
-      "Che cosa succede nella scena parlando dei vicini?"
+      "Quale problema hanno i vicini, e come reagiscono?",
+      "Che cosa si dicono l’un l’altro nella scena?",
+      "Come si risolve la situazione alla fine?"
     ]
   },
   {
@@ -4953,9 +4953,9 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Quale luogo descrivi nella scena parlando dei viaggi?",
-      "Quale persona descrivi nella scena parlando dei viaggi?",
-      "Che cosa succede nella scena parlando dei viaggi?"
+      "Dove va la persona, e con chi viaggia?",
+      "Che cosa succede durante il viaggio?",
+      "Come cambia il suo umore alla fine della scena?"
     ]
   },
   {
