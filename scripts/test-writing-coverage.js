@@ -16,6 +16,8 @@ const ACTIVITIES = ['describe', 'narrate', 'inform', 'persuade', 'explain', 'ins
   'summarise', 'review', 'personal-message', 'formal-message', 'creative-writing', 'journal'];
 const MIN_EXAM = 6;
 const MIN_GENERAL = 4;
+// These languages teach the general course only; their exam cards were removed.
+const GENERAL_ONLY = new Set(['hy', 'ka', 'tt', 'ba', 'cv', 'br']);
 
 const errors = [];
 const langs = fs.readdirSync(root).filter((d) => fs.statSync(path.join(root, d)).isDirectory()).sort();
@@ -28,10 +30,13 @@ for (const lang of langs) {
   const exam = curated.filter((e) => (e.track === 'general' ? 'general' : 'exam') === 'exam');
   const general = curated.filter((e) => e.track === 'general');
 
+  const generalOnly = GENERAL_ONLY.has(lang);
+  if (generalOnly && exam.length) errors.push(`${lang}: ${exam.length} exam cards; this language is general-only`);
+
   for (const [band, re] of Object.entries(LEVEL_GROUPS)) {
     const n = exam.filter((e) => re.test(String(e.level).toUpperCase())).length;
-    // Exams start at A2. A1 is general practice only.
-    if (band !== 'A1' && n < MIN_EXAM) errors.push(`${lang}: ${n} curated exam cards in ${band}, need ${MIN_EXAM}`);
+    // Exams start at A2. A1 is general practice only; the six general-only languages have no exams.
+    if (band !== 'A1' && !generalOnly && n < MIN_EXAM) errors.push(`${lang}: ${n} curated exam cards in ${band}, need ${MIN_EXAM}`);
     if (band === 'A1' && n > 0) errors.push(`${lang}: ${n} A1 exam cards; exams start at A2`);
     const g = general.filter((e) => re.test(String(e.level).toUpperCase())).length;
     if (g < MIN_GENERAL) errors.push(`${lang}: ${g} general cards in ${band}, need ${MIN_GENERAL}`);
@@ -58,4 +63,4 @@ if (errors.length) {
   console.error(`\n${errors.length} problem(s).`);
   process.exit(1);
 }
-console.log(`writing coverage OK (${langs.length} languages: A1 general only, exams from A2, >=${MIN_GENERAL} general cards per level group, scaffolding complete, all activities used)`);
+console.log(`writing coverage OK (${langs.length} languages: A1 general only, exams from A2 where offered, >=${MIN_GENERAL} general cards per level group, scaffolding complete, all activities used)`);

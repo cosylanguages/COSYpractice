@@ -9,6 +9,17 @@ COSYlanguages daily strip actually works: no images, no audio, no source texts, 
 teacher and usually no partner. The learner reads one prompt, speaks or writes alone,
 and continues with follow-up questions.
 
+## Language scope (2026-12-11)
+
+Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton teach the general course
+only. Their exam-track cards were deleted — 250 speaking and 250 writing cards per
+language, 3,000 in total — so each now holds 700 curated cards: 200 at A1 and 100 at
+each of A2–C2, all general. `scripts/test-speaking-coverage.js`,
+`scripts/test-writing-coverage.js` and `scripts/audit-daily-library.js` carry the same
+`GENERAL_ONLY` set: they require no exam cards in those six languages and target 50
+general speaking plus 50 general writing per A2–C2 level. The other eight languages
+keep both tracks and the existing 1,200-card target (English 1,201).
+
 Run the checks with:
 
 ```bash
@@ -122,16 +133,17 @@ them.
 
 The daily strip offers six separate levels. Every curated card now carries one
 exact level; there are no `B1-B2` or `C1-C2` tags left in the prompt files. A
-count of every curated card (16,801 cards, each filling one level-slot):
+count of every curated card after the general-only deletion (13,801 cards, each
+filling one level-slot):
 
 | Level | Speaking | Writing | Total |
 |---|---:|---:|---:|
 | A1 | 1401 | 1400 | 2801 |
-| A2 | 1400 | 1400 | 2800 |
-| B1 | 1400 | 1400 | 2800 |
-| B2 | 1400 | 1400 | 2800 |
-| C1 | 1400 | 1400 | 2800 |
-| C2 | 1400 | 1400 | 2800 |
+| A2 | 1100 | 1100 | 2200 |
+| B1 | 1100 | 1100 | 2200 |
+| B2 | 1100 | 1100 | 2200 |
+| C1 | 1100 | 1100 | 2200 |
+| C2 | 1100 | 1100 | 2200 |
 
 The 1,109 paired curated cards were split rather than duplicated; 204 legacy
 non-curated range cards were split the same way. Exam cards follow the
@@ -144,9 +156,10 @@ COSYlanguages now compares exact values, so a B1 card is never shown at B2 and a
 C1 card is never shown at C2. Legacy non-curated cards that still carried a range
 were split the same way, so every entry in the files has one exact level.
 
-English is complete at 1,201 cards: A1 201 and A2-C2 200 each. Every exact level
-now has 50 exam + 50 general speaking and 50 exam + 50 general writing; A1 is
-general-only.
+English is complete at 1,201 cards: A1 201 and A2-C2 200 each. In the eight exam
+languages every exact level has 50 exam + 50 general speaking and 50 exam + 50
+general writing; A1 is general-only. In the six general-only languages A2-C2 have
+50 general speaking + 50 general writing, and A1 has 100 + 100.
 
 ### What the levels actually contain
 
@@ -206,31 +219,33 @@ passes, and both coverage scripts still pass.
 
 ### Library expansion
 
-The 200-per-level target is tracked by `scripts/audit-daily-library.js`. **A1 is
-general-only** (100 general speaking + 100 general writing); **A2–C2** are 50 exam
-speaking + 50 exam writing + 50 general speaking + 50 general writing. Six levels
-are complete: **English A1 (101 general speaking + 100 general writing = 201
-cards)**, **English A2 (50 exam + 50 general speaking, 50 exam + 50 general
-writing = 200 cards)**, **French A1 (100 general speaking + 100 general writing = 200
-cards)**, **Russian A1 (100 general speaking + 100 general writing = 200
-cards)**, **Italian A1 (100 general speaking + 100 general writing = 200
-cards)** and **Greek A1 (100 general speaking + 100 general writing = 200
-cards)**. French A1 keeps the DELF A1 task shapes as unlabelled general practice:
+The per-level targets are tracked by `scripts/audit-daily-library.js`. **A1 is
+general-only** (100 general speaking + 100 general writing) in every language. At
+A2–C2 the eight exam languages target 50 exam speaking + 50 exam writing + 50 general
+speaking + 50 general writing; the six general-only languages target 50 general
+speaking + 50 general writing. Six levels are complete: **English A1 (101 general
+speaking + 100 general writing = 201 cards)**, **English A2 (50 exam + 50 general
+speaking, 50 exam + 50 general writing = 200 cards)**, **French A1 (100 general
+speaking + 100 general writing = 200 cards)**, **Russian A1 (100 general speaking +
+100 general writing = 200 cards)**, **Italian A1 (100 general speaking + 100 general
+writing = 200 cards)** and **Greek A1 (100 general speaking + 100 general writing =
+200 cards)**. French A1 keeps the DELF A1 task shapes as unlabelled general practice:
 speaking Parts 1–3 and writing Exercise 1 (form) or Exercise 2 (message, 40 words
 minimum, 20 minutes).
 
-The current library fills 16,801 level-slots from 16,801 exact-level cards. English
-fills 1,201 slots (1,201 cards); the other thirteen languages each fill 1,200
-slots. All fourteen languages are complete across A1-C2.
+The current library fills 13,801 level-slots from 13,801 exact-level cards. English
+fills 1,201 slots; French, Russian, Italian, Greek, German, Spanish and Portuguese
+fill 1,200 each; Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton fill 700 each.
+All fourteen languages are complete at their declared scope across A1-C2.
 
 ### What is still open
 
 1. **Fill the exact upper levels.** The shared pools are gone, so B1, B2, C1 and
-   C2 now report their real coverage. Each targets 50 exam + 50 general speaking
-   and 50 exam + 50 general writing. English is complete at 1,201 cards; French, Russian, Italian, Greek, German,
-   Spanish, Portuguese, Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton
-   are complete at 1,200 cards each. This is still a long
-   authoring job, but the counts now mean one level rather than a shared pair.
+   C2 report their real coverage. The eight exam languages target 50 exam + 50
+   general speaking and 50 exam + 50 general writing; the six general-only languages
+   target 50 + 50 general. English is complete at 1,201 cards; the other seven exam
+   languages at 1,200 each; the six general-only languages at 700 each. The counts
+   now mean one level rather than a shared pair.
 2. **French speaking timers are exam-length.** 51 French cards ask for 6-15
    minutes of speech (7 B1, 14 B2, 17 C1, 13 C2), with preparation times up to
    60 minutes. The strip shows the speaking timer, so a daily practice can read

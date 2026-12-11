@@ -40,9 +40,9 @@ Preliminary (4), B2 First (4), C1 Advanced (4) and C2 Proficiency (3); Trinity t
 Speaking Task 1 (Independent) and Tasks 2–4 (Integrated); DELF A2–B2 and DALF C1/C2 part names (*entretien dirigé*,
 *monologue suivi*, *exercice en interaction*, *exposé*, *entretien*, *compte rendu*); TCF tâches; Goethe and ÖSD
 *Sprechen Teil*; telc *Mündliche Prüfung* parts; DELE and SIELE *Tarea*; CILS *Parte*; CELI *Prova orale*; ТРКИ
-задания under ТЭУ/ТБУ/ТРКИ-1–4; CAPLE *Produção e interação orais* and Celpe-Bras *Interação face a face*; and, for
-the languages with no CEFR-aligned international exam, the state certification scheme (Armenian, Georgian, Tatar,
-Bashkir and Chuvash state language exams, and the Breton **Diplom war ar Brezhoneg**, DAB 1–4).
+задания under ТЭУ/ТБУ/ТРКИ-1–4; and CAPLE *Produção e interação orais* and Celpe-Bras *Interação face a face*.
+Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton no longer carry exam cards; their general tasks do not name a
+certification scheme.
 
 **A card never names another language's exam.** The validator fails if an English card mentions DELF, DELE, Goethe or
 any other language's exam, and likewise for every other language, so the exam chip always matches the language being
@@ -59,17 +59,18 @@ a chart. When adding a card, read it as a solo learner with a blank screen.
 
 ### Two tracks: exam and general course
 
-From A2 up, every language carries two kinds of speaking card. A1 carries only general practice.
+From A2 up, the eight exam languages carry two kinds of speaking card. A1 carries only general practice, and Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton carry general practice only at every level.
 
 - **Exam track** (`track` absent or `"exam"`) — modelled on a real exam task, with `exam`, `part` and `task`. Starts at A2.
 - **General-course track** (`"track": "general"`) — no exam at all. The card teaches speaking for its own sake:
   brainstorm a list, analyse a headline, describe a room, compare two options, role-play a shop return, solve a small
   problem, plan something together, present a proposal. A1 cards are always on this track.
 
-From A2 up, both tracks clear the coverage floor in every language: at least **12 exam cards** and **6 general cards**
-per CEFR level group per language, and the general track uses all twelve activities in all fourteen languages. A1 has no exam
-floor and targets 100 general speaking + 100 general writing on the way to the 200-card level target. Whichever level a
-learner picks, in whichever language, there is real practice written for it.
+From A2 up, the eight exam languages clear the coverage floor: at least **12 exam cards** and **6 general cards**
+per CEFR level group. The six general-only languages must keep zero exam cards and carry at least 6 general cards per
+level group. The general track uses all twelve activities in all fourteen languages. A1 has no exam floor and targets
+100 general speaking + 100 general writing. Whichever level a learner picks, in whichever language, there is real
+practice written for it.
 
 ```json
 { "id": "en:speaking:g1",
@@ -95,7 +96,8 @@ no audience tag, because there is one audience.
 
 ### Library target
 
-The content library is moving to **200 curated cards per exact CEFR level per language**:
+The content library targets **200 curated cards per exact CEFR level in the eight exam
+languages**:
 
 | A2–C2 track | Speaking | Writing | Total |
 |---|---:|---:|---:|
@@ -105,22 +107,25 @@ The content library is moving to **200 curated cards per exact CEFR level per la
 
 **A1 has no exam track.** It is 100 general speaking + 100 general writing = 200 cards. Exams start at A2.
 
+The six general-only languages target 100 cards per level from A2: 50 general
+speaking + 50 general writing, plus 200 at A1. Their exam cards were removed on
+2026-12-11.
+
 B1 and B2 are separate levels, and so are C1 and C2. A card carries one exact
-level and is shown only when the learner selects that level. The target is 14
-languages × 6 levels × 200 cards = 16,800 level-slots. **A1 is general-only**:
-100 general speaking + 100 general writing, because exams start at A2. A2–C2 keep
-50 exam speaking + 50 exam writing + 50 general speaking + 50 general writing.
-The current library holds 16,801 curated cards, each filling one slot. English is
-complete at 1,201 cards (A1 201; A2-C2 200 each). French, Russian, Italian, Greek,
-German, Spanish, Portuguese, Armenian, Georgian, Tatar, Bashkir, Chuvash and
-Breton are complete at 1,200 cards each, with 200 cards at every level. All
-fourteen languages are complete across A1-C2.
+level and is shown only when the learner selects that level. The current library
+holds 13,801 curated cards, each filling one slot. English is complete at 1,201
+cards (A1 201; A2-C2 200 each). French, Russian, Italian, Greek, German, Spanish
+and Portuguese are complete at 1,200 cards each. Armenian, Georgian, Tatar,
+Bashkir, Chuvash and Breton are complete at 700 cards each (200 at A1, 100 at
+each of A2-C2). All fourteen languages are complete at their declared scope
+across A1-C2.
 
 The `exam` / `general` tracks are separate audiences: exam candidates get real
 exam-shaped tasks, while general, spoken, relocation, travelling and professional
 courses share the general-course library. The daily strip exposes a small
 **Track** switch on the Speaking and Writing tabs; it writes `cosy.dailyTrack`
-and filters the card pool. Default is general.
+and filters the card pool. Default is general. The six general-only languages hide
+the switch and force the general track.
 
 Check the gap with:
 
@@ -130,9 +135,10 @@ node scripts/audit-daily-library.js --gaps   # every cell below 50
 node scripts/audit-daily-library.js --strict # exit 1 if any cell is below 50
 ```
 
-The existing coverage scripts keep the current floor (12 exam + 6 general
-speaking, 6 exam + 4 general writing per level group). Raise those floors as
-each language/level reaches the 50/50/50/50 target.
+The coverage scripts keep the current floor (12 exam + 6 general speaking, 6 exam
++ 4 general writing per level group in the eight exam languages). The six
+general-only languages must keep zero exam cards. Raise those floors as each
+language/level reaches its target.
 
 ### How the strip chooses a card
 
@@ -146,23 +152,23 @@ hides course material; unset means both.
   (`A1`…`C2`). A `B1` card is not shown at B2, and a `C1` card is not shown at C2.
   When any curated prompt matches the learner's level, the strip chooses among
   those only; otherwise it chooses among all matching entries.
-  Coverage from A2 up: every language carries at least 12 curated exam prompts per level group; A1 carries general practice
-  only. French adds the full DELF/DALF theme bank: all 55 categories in `data/exam/fr/delf-dalf-themes.json` have at
-  least one speaking card and one writing card at the matching exam (DELF B1, DELF B2, DALF C1, DALF C2), and every
-  French exam card names its category in `theme`. The general track adds at least 6 cards per level group per language.
-  Writing follows the same shape with a floor of 6 curated exam cards and 4 general cards per level group from A2.
+  Coverage from A2 up: each of the eight exam languages carries at least 12 curated exam prompts per level group;
+  A1 and the six general-only languages carry general practice only. French adds the full DELF/DALF theme bank: all 55
+  categories in `data/exam/fr/delf-dalf-themes.json` have at least one speaking card and one writing card at the
+  matching exam (DELF B1, DELF B2, DALF C1, DALF C2), and every French exam card names its category in `theme`. The
+  general track adds at least 6 cards per level group per language. Writing follows the same shape with a floor of 6
+  curated exam cards and 4 general cards per level group from A2.
 - Exam models in use from A2: IELTS, TOEFL iBT, Cambridge (Key, Preliminary, First, Advanced,
   Proficiency), Trinity ISE, ECPE, DELF/DALF, TCF, DELE, SIELE, Goethe-Zertifikat, ÖSD, telc, CILS, CELI, CAPLE,
-  Celpe-Bras, ТРКИ (ТЭУ/ТБУ/ТРКИ-1–4), Ελληνομάθεια, the Armenian, Georgian, Tatar, Bashkir and Chuvash state language
-  exams, and the Breton Diplom war ar Brezhoneg (DAB). Tasks follow what each band is expected to do: naming and
+  Celpe-Bras, ТРКИ (ТЭУ/ТБУ/ТРКИ-1–4) and Ελληνομάθεια. Tasks follow what each band is expected to do: naming and
   describing at A1, narrating and transacting at A2, arguing and comparing at B1 and B2, evaluating and synthesising at C1 and C2.
 - Check the files with `node scripts/validate-daily-prompts.js` (ids, prompts, level tags, the required exam/part/task
   scaffolding on exam cards, the A1 general-only rule, and the curated-level-group rule: every language needs curated speaking
   prompts for every level group, and the core languages every level group of writing too). Then run `node scripts/test-speaking-coverage.js` and
   `node scripts/test-writing-coverage.js`, which hold the content floors: from A2, at least 12 curated exam cards and 6 general
-  cards per level group per language for speaking, 6 and 4 for writing, and all twelve activities present in all fourteen
-  languages on each track. The writing check also fails if a curated card is missing its genre, word target, time
-  limit or self-check list.
+  cards per level group in the eight exam languages for speaking, 6 and 4 for writing. The six general-only languages must
+  keep zero exam cards. All twelve activities must be present in all fourteen languages on the general track. The writing
+  check also fails if a curated card is missing its genre, word target, time limit or self-check list.
 - Writing cards carry `genre`, `word_min`/`word_max`, `write_minutes` and a 2–3 point `checklist`; the strip renders
   the word target and the time limit, plus the three `follow_ups` under a "Follow-up questions" heading after the
   draft. Genre and checklist stay in the data for other consumers and are not painted, because the prompt carries the

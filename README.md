@@ -78,6 +78,10 @@ The page mounts the shared directory from COSYlanguages with
 `<div data-daily-directory data-self="practice">`. Validate the prompts with
 `node scripts/validate-daily-prompts.js`.
 
+Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton teach the general course
+only. Their exam-track cards were removed on 2026-12-11, so each holds 700 curated
+general cards. The coverage scripts and `audit-daily-library.js` enforce that scope.
+
 ## Develop
 `python3 -m http.server 8000` and open http://localhost:8000/. Nothing to install.
 
