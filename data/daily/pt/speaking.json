@@ -792,9 +792,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Pegue num título de notícia que viu recentemente»: que causa é mais importante.",
-      "Em profundidade, em «Pegue num título de notícia que viu recentemente»: que consequência vê.",
-      "Em profundidade, em «Pegue num título de notícia que viu recentemente»: que prova o demonstra."
+      "Que verbo carrega a opinião?",
+      "Que fonte desaparece?",
+      "Que título alternativo escreveria?"
     ]
   },
   {
@@ -826,9 +826,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Apresente uma pequena proposta para um projeto que melhoraria o seu bairro»: qual é a mensagem principal.",
-      "Em profundidade, em «Apresente uma pequena proposta para um projeto que melhoraria o seu bairro»: que exemplo dará.",
-      "Em profundidade, em «Apresente uma pequena proposta para um projeto que melhoraria o seu bairro»: porque é importante."
+      "Que grupo mede o custo?",
+      "Que parceria evita duplicar?",
+      "Que sinal mostra sucesso?"
     ]
   },
   {
@@ -1000,9 +1000,9 @@
     "prep_seconds": 45,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Compare duas posições sobre o teletrabalho»: que dois lados vai comparar.",
-      "Em profundidade, em «Compare duas posições sobre o teletrabalho»: que lado é mais forte.",
-      "Em profundidade, em «Compare duas posições sobre o teletrabalho»: com que critério julga."
+      "Que evidência pesa no argumento?",
+      "Que perda é irreparável?",
+      "Que modelo híbrido propõe?"
     ]
   },
   {
@@ -1437,9 +1437,9 @@
     "prep_seconds": 90,
     "speak_seconds": 150,
     "follow_ups": [
-      "Em profundidade, em «É possível ser realmente objetivo quando se dão as notícias»: qual é a sua opinião.",
-      "Em profundidade, em «É possível ser realmente objetivo quando se dão as notícias»: qual é o argumento mais forte.",
-      "Em profundidade, em «É possível ser realmente objetivo quando se dão as notícias»: o que diria o adversário."
+      "Que escolha editorial revela o enquadramento?",
+      "Que voz ficou de fora?",
+      "Como corrigiria o texto?"
     ]
   },
   {
@@ -7748,9 +7748,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise os pressupostos do tema «a alimentação»»: que causa é mais importante.",
-      "Em profundidade, em «Analise os pressupostos do tema «a alimentação»»: que consequência vê.",
-      "Em profundidade, em «Analise os pressupostos do tema «a alimentação»»: que prova o demonstra."
+      "Que pressuposto económico falha?",
+      "Que hábito tomado como natural?",
+      "Que exceção o derruba?"
     ]
   },
   {
@@ -7764,9 +7764,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Descreva continuidades e ruturas no tema «o desporto»»: o que vai descrever.",
-      "Em profundidade, em «Descreva continuidades e ruturas no tema «o desporto»»: que detalhe se destaca.",
-      "Em profundidade, em «Descreva continuidades e ruturas no tema «o desporto»»: porque esse detalhe importa."
+      "Que rutura é só de imagem?",
+      "Que mudança é estrutural?",
+      "Que discurso esconde a realidade?"
     ]
   },
   {
@@ -7780,9 +7780,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Compare duas tradições de pensamento sobre o tema «a família»»: que dois lados vai comparar.",
-      "Em profundidade, em «Compare duas tradições de pensamento sobre o tema «a família»»: que lado é mais forte.",
-      "Em profundidade, em «Compare duas tradições de pensamento sobre o tema «a família»»: com que critério julga."
+      "Que valor liberal colide?",
+      "Que dever familiar perdura?",
+      "Que tradição reinventada?"
     ]
   },
   {
@@ -7796,9 +7796,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Debata: o tema «os amigos» é progresso ou retrocesso»: qual é a sua opinião.",
-      "Em profundidade, em «Debata: o tema «os amigos» é progresso ou retrocesso»: qual é o argumento mais forte.",
-      "Em profundidade, em «Debata: o tema «os amigos» é progresso ou retrocesso»: o que diria o adversário."
+      "Que terceira via existe?",
+      "Que custo cada lado evita?",
+      "Que fronteira é ilusória?"
     ]
   },
   {
@@ -7812,9 +7812,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Conte uma experiência sobre o tema «o trabalho» que abalou a sua visão»: o que aconteceu.",
-      "Em profundidade, em «Conte uma experiência sobre o tema «o trabalho» que abalou a sua visão»: quem estava consigo.",
-      "Em profundidade, em «Conte uma experiência sobre o tema «o trabalho» que abalou a sua visão»: como se sentiu."
+      "Que distinção entre vocação e emprego?",
+      "Que episódio a revelou?",
+      "Que certeza ficou abalada?"
     ]
   },
   {
@@ -7828,9 +7828,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Negocie sobre o tema «a escola» com partes de interesses opostos»: o que dirá ao interlocutor.",
-      "Em profundidade, em «Negocie sobre o tema «a escola» com partes de interesses opostos»: que pergunta fará.",
-      "Em profundidade, em «Negocie sobre o tema «a escola» com partes de interesses opostos»: como chegarão a acordo."
+      "Que concessão é mínima?",
+      "Que preço político?",
+      "Que garantia exige?"
     ]
   },
   {
@@ -7844,9 +7844,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe uma política pública sobre o tema «a formação»»: qual é o problema.",
-      "Em profundidade, em «Desenhe uma política pública sobre o tema «a formação»»: o que propõe.",
-      "Em profundidade, em «Desenhe uma política pública sobre o tema «a formação»»: qual é o primeiro passo."
+      "Que efeito perverso prevê?",
+      "Que grupo captura o benefício?",
+      "Que cláusula corrige?"
     ]
   },
   {
@@ -7860,9 +7860,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Formule três perguntas de investigação sobre o tema «os estudos»»: que pergunta fará.",
-      "Em profundidade, em «Formule três perguntas de investigação sobre o tema «os estudos»»: o que responderá.",
-      "Em profundidade, em «Formule três perguntas de investigação sobre o tema «os estudos»»: o que o surpreendeu."
+      "Que desenho compara coortes?",
+      "Que variável confunde?",
+      "Que pergunta é eticamente sensível?"
     ]
   },
   {
@@ -7876,9 +7876,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Elabore uma estratégia sobre o tema «o dinheiro»»: o que fará primeiro.",
-      "Em profundidade, em «Elabore uma estratégia sobre o tema «o dinheiro»»: do que precisará.",
-      "Em profundidade, em «Elabore uma estratégia sobre o tema «o dinheiro»»: como verificará o plano."
+      "Que valor entra em conflito?",
+      "Que sacrifício é aceitável?",
+      "Que limite moral?"
     ]
   },
   {
@@ -7892,9 +7892,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Apresente uma análise crítica sobre o tema «a habitação»»: qual é a mensagem principal.",
-      "Em profundidade, em «Apresente uma análise crítica sobre o tema «a habitação»»: que exemplo dará.",
-      "Em profundidade, em «Apresente uma análise crítica sobre o tema «a habitação»»: porque é importante."
+      "Que conclusão depende de dados?",
+      "Que serie temporal falta?",
+      "Que grupo distorce a média?"
     ]
   },
   {
@@ -7908,9 +7908,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Aponte três paradoxos sobre o tema «a cidade»»: qual é o tema principal.",
-      "Em profundidade, em «Aponte três paradoxos sobre o tema «a cidade»»: que outros pontos vê.",
-      "Em profundidade, em «Aponte três paradoxos sobre o tema «a cidade»»: que exemplo o mostra."
+      "Como a densidade pode isolar?",
+      "Porque mais oferta encarece?",
+      "Como a mobilidade exclui?"
     ]
   },
   {
@@ -7924,9 +7924,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Formule cinco teses sobre o tema «a aldeia»»: que ideias tem.",
-      "Em profundidade, em «Formule cinco teses sobre o tema «a aldeia»»: que ideia é mais prática.",
-      "Em profundidade, em «Formule cinco teses sobre o tema «a aldeia»»: quem beneficia."
+      "Que tese é falseável?",
+      "Que dados recolheria?",
+      "Que aldeia contraria?"
     ]
   },
   {
@@ -7940,9 +7940,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise os pressupostos do tema «o ambiente»»: que causa é mais importante.",
-      "Em profundidade, em «Analise os pressupostos do tema «o ambiente»»: que consequência vê.",
-      "Em profundidade, em «Analise os pressupostos do tema «o ambiente»»: que prova o demonstra."
+      "Que pressuposto do crescimento?",
+      "Que externalidade fica oculta?",
+      "Que exceção é real?"
     ]
   },
   {
@@ -7988,9 +7988,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Debata: o tema «as viagens» é progresso ou retrocesso»: qual é a sua opinião.",
-      "Em profundidade, em «Debata: o tema «as viagens» é progresso ou retrocesso»: qual é o argumento mais forte.",
-      "Em profundidade, em «Debata: o tema «as viagens» é progresso ou retrocesso»: o que diria o adversário."
+      "Que progresso é ilusório?",
+      "Que retrocesso tem valor?",
+      "Que terceiro caminho?"
     ]
   },
   {
@@ -8004,9 +8004,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Conte uma experiência sobre o tema «as férias» que abalou a sua visão»: o que aconteceu.",
-      "Em profundidade, em «Conte uma experiência sobre o tema «as férias» que abalou a sua visão»: quem estava consigo.",
-      "Em profundidade, em «Conte uma experiência sobre o tema «as férias» que abalou a sua visão»: como se sentiu."
+      "Que distinção entre descanso e fuga?",
+      "Que momento a revelou?",
+      "Que ilusão caiu?"
     ]
   },
   {
@@ -8020,9 +8020,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Negocie sobre o tema «o hotel» com partes de interesses opostos»: o que dirá ao interlocutor.",
-      "Em profundidade, em «Negocie sobre o tema «o hotel» com partes de interesses opostos»: que pergunta fará.",
-      "Em profundidade, em «Negocie sobre o tema «o hotel» com partes de interesses opostos»: como chegarão a acordo."
+      "Que concessão mínima?",
+      "Que preço aceita?",
+      "Que garantia pede?"
     ]
   },
   {
@@ -8036,9 +8036,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe uma política pública sobre o tema «os transportes»»: qual é o problema.",
-      "Em profundidade, em «Desenhe uma política pública sobre o tema «os transportes»»: o que propõe.",
-      "Em profundidade, em «Desenhe uma política pública sobre o tema «os transportes»»: qual é o primeiro passo."
+      "Que efeito perverso?",
+      "Que grupo captura?",
+      "Que emenda acrescenta?"
     ]
   },
   {
@@ -8052,9 +8052,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Formule três perguntas de investigação sobre o tema «a tecnologia»»: que pergunta fará.",
-      "Em profundidade, em «Formule três perguntas de investigação sobre o tema «a tecnologia»»: o que responderá.",
-      "Em profundidade, em «Formule três perguntas de investigação sobre o tema «a tecnologia»»: o que o surpreendeu."
+      "Que desenho estuda adoção?",
+      "Que fator de seleção?",
+      "Que risco ético?"
     ]
   },
   {
@@ -8068,9 +8068,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Elabore uma estratégia sobre o tema «a internet»»: o que fará primeiro.",
-      "Em profundidade, em «Elabore uma estratégia sobre o tema «a internet»»: do que precisará.",
-      "Em profundidade, em «Elabore uma estratégia sobre o tema «a internet»»: como verificará o plano."
+      "Que valor guia?",
+      "Que sacrifício exige?",
+      "Que princípio não cede?"
     ]
   },
   {
@@ -8084,9 +8084,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Apresente uma análise crítica sobre o tema «as redes sociais»»: qual é a mensagem principal.",
-      "Em profundidade, em «Apresente uma análise crítica sobre o tema «as redes sociais»»: que exemplo dará.",
-      "Em profundidade, em «Apresente uma análise crítica sobre o tema «as redes sociais»»: porque é importante."
+      "Que conclusão resiste?",
+      "Que prova é provisória?",
+      "Que grupo distorce?"
     ]
   },
   {
@@ -8100,9 +8100,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Aponte três paradoxos sobre o tema «o telemóvel»»: qual é o tema principal.",
-      "Em profundidade, em «Aponte três paradoxos sobre o tema «o telemóvel»»: que outros pontos vê.",
-      "Em profundidade, em «Aponte três paradoxos sobre o tema «o telemóvel»»: que exemplo o mostra."
+      "Porque estar sempre disponível cansa?",
+      "Como a memória terceirizada enfraquece?",
+      "Porque a escolha infinita paralisa?"
     ]
   },
   {
@@ -8116,9 +8116,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Formule cinco teses sobre o tema «a música»»: que ideias tem.",
-      "Em profundidade, em «Formule cinco teses sobre o tema «a música»»: que ideia é mais prática.",
-      "Em profundidade, em «Formule cinco teses sobre o tema «a música»»: quem beneficia."
+      "Que tese sobre streaming?",
+      "Que dados a testariam?",
+      "Que cena local a desmente?"
     ]
   },
   {
@@ -8132,9 +8132,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise os pressupostos do tema «o cinema»»: que causa é mais importante.",
-      "Em profundidade, em «Analise os pressupostos do tema «o cinema»»: que consequência vê.",
-      "Em profundidade, em «Analise os pressupostos do tema «o cinema»»: que prova o demonstra."
+      "Que pressuposto sobre atenção?",
+      "Que exceção o contraria?",
+      "Que hábito é naturalizado?"
     ]
   },
   {
@@ -8148,9 +8148,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Descreva continuidades e ruturas no tema «a televisão»»: o que vai descrever.",
-      "Em profundidade, em «Descreva continuidades e ruturas no tema «a televisão»»: que detalhe se destaca.",
-      "Em profundidade, em «Descreva continuidades e ruturas no tema «a televisão»»: porque esse detalhe importa."
+      "Que rutura é de formato?",
+      "Que continuidade é de poder?",
+      "Que discurso esconde?"
     ]
   },
   {
@@ -8164,9 +8164,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Compare duas tradições de pensamento sobre o tema «a leitura»»: que dois lados vai comparar.",
-      "Em profundidade, em «Compare duas tradições de pensamento sobre o tema «a leitura»»: que lado é mais forte.",
-      "Em profundidade, em «Compare duas tradições de pensamento sobre o tema «a leitura»»: com que critério julga."
+      "Que tradição utilitária?",
+      "Que tradição estética?",
+      "Que valor as separa?"
     ]
   },
   {
@@ -8180,9 +8180,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Debata: o tema «a cultura» é progresso ou retrocesso»: qual é a sua opinião.",
-      "Em profundidade, em «Debata: o tema «a cultura» é progresso ou retrocesso»: qual é o argumento mais forte.",
-      "Em profundidade, em «Debata: o tema «a cultura» é progresso ou retrocesso»: o que diria o adversário."
+      "Que terceira via?",
+      "Que custo evitado?",
+      "Que oposição é falsa?"
     ]
   },
   {
@@ -8196,9 +8196,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Conte uma experiência sobre o tema «as festas» que abalou a sua visão»: o que aconteceu.",
-      "Em profundidade, em «Conte uma experiência sobre o tema «as festas» que abalou a sua visão»: quem estava consigo.",
-      "Em profundidade, em «Conte uma experiência sobre o tema «as festas» que abalou a sua visão»: como se sentiu."
+      "Que diferença entre tradição e encenação?",
+      "Que ano a desmentiu?",
+      "Que saudade resta?"
     ]
   },
   {
@@ -8212,9 +8212,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Negocie sobre o tema «a comida» com partes de interesses opostos»: o que dirá ao interlocutor.",
-      "Em profundidade, em «Negocie sobre o tema «a comida» com partes de interesses opostos»: que pergunta fará.",
-      "Em profundidade, em «Negocie sobre o tema «a comida» com partes de interesses opostos»: como chegarão a acordo."
+      "Que prato cede?",
+      "Que memória se perde?",
+      "Que regra protege o anfitrião?"
     ]
   },
   {
@@ -8228,9 +8228,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Desenhe uma política pública sobre o tema «a cozinha»»: qual é o problema.",
-      "Em profundidade, em «Desenhe uma política pública sobre o tema «a cozinha»»: o que propõe.",
-      "Em profundidade, em «Desenhe uma política pública sobre o tema «a cozinha»»: qual é o primeiro passo."
+      "Que rotina muda?",
+      "Que fornecedor ganha?",
+      "Que travão necessário?"
     ]
   },
   {
@@ -8244,9 +8244,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Formule três perguntas de investigação sobre o tema «a roupa»»: que pergunta fará.",
-      "Em profundidade, em «Formule três perguntas de investigação sobre o tema «a roupa»»: o que responderá.",
-      "Em profundidade, em «Formule três perguntas de investigação sobre o tema «a roupa»»: o que o surpreendeu."
+      "Que método segue tendências?",
+      "Que idade pesa na amostra?",
+      "Que consentimento falta?"
     ]
   },
   {
@@ -8260,9 +8260,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Elabore uma estratégia sobre o tema «as compras»»: o que fará primeiro.",
-      "Em profundidade, em «Elabore uma estratégia sobre o tema «as compras»»: do que precisará.",
-      "Em profundidade, em «Elabore uma estratégia sobre o tema «as compras»»: como verificará o plano."
+      "Que compra revela o valor?",
+      "Que renúncia semanal?",
+      "Que publicidade recusa?"
     ]
   },
   {
@@ -8276,9 +8276,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Apresente uma análise crítica sobre o tema «o tempo livre»»: qual é a mensagem principal.",
-      "Em profundidade, em «Apresente uma análise crítica sobre o tema «o tempo livre»»: que exemplo dará.",
-      "Em profundidade, em «Apresente uma análise crítica sobre o tema «o tempo livre»»: porque é importante."
+      "Que conclusão é sólida?",
+      "Que prova é frágil?",
+      "Que voz falta na amostra?"
     ]
   },
   {
@@ -8292,9 +8292,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Aponte três paradoxos sobre o tema «o exercício»»: qual é o tema principal.",
-      "Em profundidade, em «Aponte três paradoxos sobre o tema «o exercício»»: que outros pontos vê.",
-      "Em profundidade, em «Aponte três paradoxos sobre o tema «o exercício»»: que exemplo o mostra."
+      "Porque o lazer vira obrigação?",
+      "Como a métrica destrói o prazer?",
+      "Porque o descanso culpa?"
     ]
   },
   {
@@ -8324,9 +8324,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Analise os pressupostos do tema «o stress»»: que causa é mais importante.",
-      "Em profundidade, em «Analise os pressupostos do tema «o stress»»: que consequência vê.",
-      "Em profundidade, em «Analise os pressupostos do tema «o stress»»: que prova o demonstra."
+      "Que pressuposto de produtividade?",
+      "Que externalidade oculta?",
+      "Que exceção real?"
     ]
   },
   {
@@ -8340,9 +8340,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Descreva continuidades e ruturas no tema «a amizade»»: o que vai descrever.",
-      "Em profundidade, em «Descreva continuidades e ruturas no tema «a amizade»»: que detalhe se destaca.",
-      "Em profundidade, em «Descreva continuidades e ruturas no tema «a amizade»»: porque esse detalhe importa."
+      "Que rutura é digital?",
+      "Que continuidade é humana?",
+      "Que lugar-comum esconde?"
     ]
   },
   {
@@ -8356,9 +8356,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Compare duas tradições de pensamento sobre o tema «o bairro»»: que dois lados vai comparar.",
-      "Em profundidade, em «Compare duas tradições de pensamento sobre o tema «o bairro»»: que lado é mais forte.",
-      "Em profundidade, em «Compare duas tradições de pensamento sobre o tema «o bairro»»: com que critério julga."
+      "Que tradição comunitária?",
+      "Que valor de mercado colide?",
+      "Que acordo de vizinhança?"
     ]
   },
   {
@@ -8372,9 +8372,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «Debata: o tema «o voluntariado» é progresso ou retrocesso»: qual é a sua opinião.",
-      "Em profundidade, em «Debata: o tema «o voluntariado» é progresso ou retrocesso»: qual é o argumento mais forte.",
-      "Em profundidade, em «Debata: o tema «o voluntariado» é progresso ou retrocesso»: o que diria o adversário."
+      "Que síntese supera os dois lados?",
+      "Que perda nenhum lado admite?",
+      "Que falsa escolha desmonta?"
     ]
   },
   {
@@ -8388,9 +8388,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «a política»: o que aconteceu.",
-      "Em profundidade, em «a política»: quem estava consigo.",
-      "Em profundidade, em «a política»: como se sentiu."
+      "Que distinção entre ideologia e interesse?",
+      "Que escândalo a revelou?",
+      "Que certeza caiu?"
     ]
   },
   {
@@ -8404,9 +8404,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «a educação»: o que dirá ao interlocutor.",
-      "Em profundidade, em «a educação»: que pergunta fará.",
-      "Em profundidade, em «a educação»: como chegarão a acordo."
+      "Que cedência é razoável?",
+      "Que custo nas urnas?",
+      "Que cláusula protege os alunos?"
     ]
   },
   {
@@ -8420,9 +8420,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «a língua»: qual é o problema.",
-      "Em profundidade, em «a língua»: o que propõe.",
-      "Em profundidade, em «a língua»: qual é o primeiro passo."
+      "Que consequência não prevista?",
+      "Que setor lucra?",
+      "Que emenda limita o dano?"
     ]
   },
   {
@@ -8436,9 +8436,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «a migração»: que pergunta fará.",
-      "Em profundidade, em «a migração»: o que responderá.",
-      "Em profundidade, em «a migração»: o que o surpreendeu."
+      "Que desenho compara trajetórias?",
+      "Que fator de autosseleção?",
+      "Que pergunta é sensível?"
     ]
   },
   {
@@ -8452,9 +8452,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Em profundidade, em «a diversidade»: o que fará primeiro.",
-      "Em profundidade, em «a diversidade»: do que precisará.",
-      "Em profundidade, em «a diversidade»: como verificará o plano."
+      "Que compromisso orienta?",
+      "Que renúncia orçamental?",
+      "Que direito não negocia?"
     ]
   },
   {
