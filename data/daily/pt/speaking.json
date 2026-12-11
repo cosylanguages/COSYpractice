@@ -1301,9 +1301,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Alguns acham que todos os alunos deviam aprender um ofício manual na escola no exame»: qual é a sua opinião.",
-      "Relativamente a «Alguns acham que todos os alunos deviam aprender um ofício manual na escola no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Alguns acham que todos os alunos deviam aprender um ofício manual na escola no exame»: o que diria o adversário."
+      "Que ofício escolheria?",
+      "Quantas horas por semana bastam?",
+      "Como avaliaria o resultado?"
     ]
   },
   {
@@ -4118,9 +4118,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a alimentação» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a alimentação» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a alimentação» no exame»: porque esse detalhe importa."
+      "Quem convidaria?",
+      "Que ingredientes compraria?",
+      "Onde seria a atividade?"
     ]
   },
   {
@@ -4135,9 +4135,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «o desporto» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «o desporto» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «o desporto» no exame»: o que diria o adversário."
+      "Que modalidade prática?",
+      "Quem devia pagar as aulas?",
+      "Como incluir quem não gosta?"
     ]
   },
   {
@@ -4152,9 +4152,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «a família» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «a família» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «a família» no exame»: porque é importante."
+      "Quem o influenciou?",
+      "Que tradição quer manter?",
+      "Como resolveu um conflito?"
     ]
   },
   {
@@ -4169,9 +4169,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «os amigos» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «os amigos» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «os amigos» no exame»: porque esse detalhe importa."
+      "Que atividade escolheria?",
+      "Como dividiria as tarefas?",
+      "Que imprevisto preveria?"
     ]
   },
   {
@@ -4186,9 +4186,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «o trabalho» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «o trabalho» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «o trabalho» no exame»: o que diria o adversário."
+      "Que horário prefere?",
+      "Como separa trabalho e casa?",
+      "O que tornaria o emprego melhor?"
     ]
   },
   {
@@ -4203,9 +4203,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «a escola» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «a escola» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «a escola» no exame»: porque é importante."
+      "Que aula acrescentaria?",
+      "Como era a sua turma?",
+      "Que apoio faltava?"
     ]
   },
   {
@@ -4220,9 +4220,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a formação» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a formação» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a formação» no exame»: porque esse detalhe importa."
+      "Que competência quer desenvolver?",
+      "Quem poderia ensinar?",
+      "Que orçamento seria realista?"
     ]
   },
   {
@@ -4237,9 +4237,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «os estudos» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «os estudos» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «os estudos» no exame»: o que diria o adversário."
+      "Estudar perto ou longe de casa?",
+      "Que curso recomenda?",
+      "Vale a pena estudar após os 40?"
     ]
   },
   {
@@ -4254,9 +4254,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «o dinheiro» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «o dinheiro» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «o dinheiro» no exame»: porque é importante."
+      "Como organiza o orçamento?",
+      "Que compra evitou?",
+      "O que ensinaria a um jovem?"
     ]
   },
   {
@@ -4271,9 +4271,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a habitação» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a habitação» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a habitação» no exame»: porque esse detalhe importa."
+      "Que problema resolveria?",
+      "Quem devia participar?",
+      "Que material seria necessário?"
     ]
   },
   {
@@ -4288,9 +4288,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «a cidade» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «a cidade» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «a cidade» no exame»: o que diria o adversário."
+      "Que transporte melhoraria?",
+      "Como proteger os espaços verdes?",
+      "Onde falta habitação?"
     ]
   },
   {
@@ -4305,9 +4305,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «a aldeia» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «a aldeia» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «a aldeia» no exame»: porque é importante."
+      "O que mais sente falta?",
+      "Que serviço devia voltar?",
+      "Como atrair gente nova?"
     ]
   },
   {
@@ -4322,9 +4322,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o ambiente» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o ambiente» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o ambiente» no exame»: porque esse detalhe importa."
+      "Que ação começaria amanhã?",
+      "Quem envolveria?",
+      "Como divulgaria?"
     ]
   },
   {
@@ -4373,9 +4373,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «as viagens» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «as viagens» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «as viagens» no exame»: porque esse detalhe importa."
+      "Que destino escolheria?",
+      "Como dividiria o orçamento?",
+      "Que documento verificar primeiro?"
     ]
   },
   {
@@ -4390,9 +4390,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «as férias» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «as férias» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «as férias» no exame»: o que diria o adversário."
+      "Que paisagem prefere?",
+      "Como evita multidões?",
+      "Vale a pena viajar fora de época?"
     ]
   },
   {
@@ -4424,9 +4424,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «os transportes» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «os transportes» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «os transportes» no exame»: porque esse detalhe importa."
+      "Que percurso testaria?",
+      "Que horário evitaria?",
+      "Como recolheria opiniões?"
     ]
   },
   {
@@ -4441,9 +4441,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «a tecnologia» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «a tecnologia» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «a tecnologia» no exame»: o que diria o adversário."
+      "Que invenção ajuda mais?",
+      "O que recusa usar?",
+      "Como ensinar quem tem medo?"
     ]
   },
   {
@@ -4458,9 +4458,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «a internet» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «a internet» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «a internet» no exame»: porque é importante."
+      "Para que usa mais?",
+      "Que site fechou?",
+      "Como verifica uma notícia?"
     ]
   },
   {
@@ -4475,9 +4475,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «as redes sociais» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «as redes sociais» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «as redes sociais» no exame»: porque esse detalhe importa."
+      "Que campanha criaria?",
+      "Que público quer alcançar?",
+      "Como mediria o interesse?"
     ]
   },
   {
@@ -4492,9 +4492,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «o telemóvel» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «o telemóvel» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «o telemóvel» no exame»: o que diria o adversário."
+      "Que limite define em casa?",
+      "Como usa o telemóvel no trabalho?",
+      "O que faria num fim de semana sem rede?"
     ]
   },
   {
@@ -4509,9 +4509,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «a música» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «a música» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «a música» no exame»: porque é importante."
+      "Que canção o marca?",
+      "Em que momento do dia?",
+      "Vale a pena pagar por streaming?"
     ]
   },
   {
@@ -4526,9 +4526,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o cinema» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o cinema» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o cinema» no exame»: porque esse detalhe importa."
+      "Que filme escolheria?",
+      "Onde seria a sessão?",
+      "Como convidaria o público?"
     ]
   },
   {
@@ -4543,9 +4543,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «a televisão» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «a televisão» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «a televisão» no exame»: o que diria o adversário."
+      "Que programa devia acabar?",
+      "Quanto tempo vê por dia?",
+      "Como escolhe o que ver?"
     ]
   },
   {
@@ -4560,9 +4560,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «a leitura» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «a leitura» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «a leitura» no exame»: porque é importante."
+      "Que livro ofereceu?",
+      "Lê no transporte?",
+      "Onde encontra tempo para ler?"
     ]
   },
   {
@@ -4577,9 +4577,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a cultura» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a cultura» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a cultura» no exame»: porque esse detalhe importa."
+      "Que exposição proporia?",
+      "Que artista convidaria?",
+      "Como tornaria o evento acessível?"
     ]
   },
   {
@@ -4594,9 +4594,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «as festas» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «as festas» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «as festas» no exame»: o que diria o adversário."
+      "Que festa tradicional prefere?",
+      "Como evita excessos?",
+      "Quem devia limpar depois?"
     ]
   },
   {
@@ -4611,9 +4611,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «a comida» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «a comida» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «a comida» no exame»: porque é importante."
+      "Que prato o representa?",
+      "Onde aprendeu a receita?",
+      "O que mudaria no menu?"
     ]
   },
   {
@@ -4628,9 +4628,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a cozinha» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a cozinha» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a cozinha» no exame»: porque esse detalhe importa."
+      "Que receita ensinaria?",
+      "Que equipamento falta?",
+      "Como organizaria os postos?"
     ]
   },
   {
@@ -4662,9 +4662,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «as compras» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «as compras» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «as compras» no exame»: porque é importante."
+      "O que compra online?",
+      "Como devolve um artigo?",
+      "Que loja sente falta?"
     ]
   },
   {
@@ -4679,9 +4679,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o tempo livre» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o tempo livre» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o tempo livre» no exame»: porque esse detalhe importa."
+      "Que atividade proporia?",
+      "Onde seria?",
+      "Como incluiria quem tem pouco tempo?"
     ]
   },
   {
@@ -4696,9 +4696,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «o exercício» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «o exercício» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «o exercício» no exame»: o que diria o adversário."
+      "Quantas vezes treina?",
+      "Que exercício evita?",
+      "Como motiva outra pessoa?"
     ]
   },
   {
@@ -4730,9 +4730,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o stress» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o stress» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o stress» no exame»: porque esse detalhe importa."
+      "Que causa mais pressão?",
+      "Que pausa recomendaria?",
+      "Quem devia ajudar?"
     ]
   },
   {
@@ -4747,9 +4747,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «a amizade» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «a amizade» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «a amizade» no exame»: o que diria o adversário."
+      "O que espera de um amigo?",
+      "Como lida com distância?",
+      "Que defeito perdoa?"
     ]
   },
   {
@@ -4764,9 +4764,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «o bairro» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «o bairro» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «o bairro» no exame»: porque é importante."
+      "O que há de bom na sua zona?",
+      "Que vizinho conhece melhor?",
+      "O que mudaria no trânsito?"
     ]
   },
   {
@@ -4781,9 +4781,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o voluntariado» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o voluntariado» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «o voluntariado» no exame»: porque esse detalhe importa."
+      "Que grupo ajudaria?",
+      "Quantas pessoas precisa?",
+      "Como conseguiria apoio?"
     ]
   },
   {
@@ -4798,9 +4798,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «a política» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «a política» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «a política» no exame»: o que diria o adversário."
+      "Como escolhe o voto?",
+      "Que tema pesa mais?",
+      "O que mudaria na comunicação?"
     ]
   },
   {
@@ -4815,9 +4815,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Apresente o tema «a educação» no exame»: qual é a mensagem principal.",
-      "Relativamente a «Apresente o tema «a educação» no exame»: que exemplo dará.",
-      "Relativamente a «Apresente o tema «a educação» no exame»: porque é importante."
+      "Que escola escolheria para um filho?",
+      "Que matéria falta?",
+      "Como avaliaria um professor?"
     ]
   },
   {
@@ -4832,9 +4832,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a língua» no exame»: o que vai descrever.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a língua» no exame»: que detalhe se destaca.",
-      "Relativamente a «Descreva como planearia uma atividade sobre o tema «a língua» no exame»: porque esse detalhe importa."
+      "Que atividade faria?",
+      "Que nível quer alcançar?",
+      "Como praticaria a fala?"
     ]
   },
   {
@@ -4849,9 +4849,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Relativamente a «Debata o tema «a migração» no exame»: qual é a sua opinião.",
-      "Relativamente a «Debata o tema «a migração» no exame»: qual é o argumento mais forte.",
-      "Relativamente a «Debata o tema «a migração» no exame»: o que diria o adversário."
+      "Que desafio é maior?",
+      "Que serviço devia existir?",
+      "Como aproximar comunidades?"
     ]
   },
   {
