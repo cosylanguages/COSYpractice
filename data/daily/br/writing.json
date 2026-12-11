@@ -76,9 +76,9 @@
       "Gwiritit doare-skrivañ ar gerioù pemdez."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Leunit ur follenn enskrivañ evit ur c'hentel brezhoneg»: petra eo ho soñj?",
-      "En ho testenn diwar-benn «Leunit ur follenn enskrivañ evit ur c'hentel brezhoneg»: petra a ginnigit?",
-      "En ho testenn diwar-benn «Leunit ur follenn enskrivañ evit ur c'hentel brezhoneg»: peseurt goulenn a rit?"
+      "Petra eo ho anv?",
+      "Pelec'h emaoc'h o chom?",
+      "Peseurt yezh a gomzit er gêr?"
     ],
     "activity": "inform"
   },
@@ -99,9 +99,9 @@
       "Gwiritit doare-skrivañ ar gerioù pemdez."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Skrivit ur gemennadenn d'ho amezeg»: petra eo ho soñj?",
-      "En ho testenn diwar-benn «Skrivit ur gemennadenn d'ho amezeg»: petra a ginnigit?",
-      "En ho testenn diwar-benn «Skrivit ur gemennadenn d'ho amezeg»: peseurt goulenn a rit?"
+      "Pegoulz ez it kuit?",
+      "Pelec'h e lakaas an alc'hwez?",
+      "Peseurt servij a c'houlennit?"
     ],
     "activity": "personal-message"
   },
@@ -122,9 +122,9 @@
       "Gwiritit doare-skrivañ ar gerioù pemdez."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «En ho vakañsoù emaoc'h»: petra eo ho soñj?",
-      "En ho testenn diwar-benn «En ho vakañsoù emaoc'h»: petra a ginnigit?",
-      "En ho testenn diwar-benn «En ho vakañsoù emaoc'h»: peseurt goulenn a rit?"
+      "Pelec'h oc'h o chom bremañ?",
+      "Penaos eo an oabl?",
+      "Petra a welit eno?"
     ],
     "activity": "personal-message"
   },
@@ -145,9 +145,9 @@
       "Gwiritit doare-skrivañ ar gerioù pemdez."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «En em ginnit e pemp frazenn»: petra eo ho soñj?",
-      "En ho testenn diwar-benn «En em ginnit e pemp frazenn»: petra a ginnigit?",
-      "En ho testenn diwar-benn «En em ginnit e pemp frazenn»: peseurt goulenn a rit?"
+      "Petra eo ho labour?",
+      "Pelec'h e vevit?",
+      "Petra a garit ober?"
     ],
     "activity": "describe"
   },
@@ -168,9 +168,9 @@
       "Gwiritit doare-skrivañ ar gerioù pemdez."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Skrivit ur bedadenn evit ho pennbloaz»: petra eo ho soñj?",
-      "En ho testenn diwar-benn «Skrivit ur bedadenn evit ho pennbloaz»: petra a ginnigit?",
-      "En ho testenn diwar-benn «Skrivit ur bedadenn evit ho pennbloaz»: peseurt goulenn a rit?"
+      "Pegoulz eo ar gouel?",
+      "Pelec'h e vo?",
+      "Petra a rankont degas?"
     ],
     "activity": "personal-message"
   },
@@ -191,9 +191,9 @@
       "Gwiritit doare-skrivañ ar gerioù pemdez."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Deskrivit ho tiegezh e pemp frazenn»: petra eo ho soñj?",
-      "En ho testenn diwar-benn «Deskrivit ho tiegezh e pemp frazenn»: petra a ginnigit?",
-      "En ho testenn diwar-benn «Deskrivit ho tiegezh e pemp frazenn»: peseurt goulenn a rit?"
+      "Piv zo en ho tiegezh?",
+      "Pelec'h emaint o chom?",
+      "Petra a reont er vuhez?"
     ],
     "activity": "describe"
   },
@@ -647,9 +647,9 @@
       "Gwiritit doare-skrivañ ar gerioù pemdez."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Deskrivit ho kambr e pemp frazenn»: petra a deskrivit?",
-      "En ho testenn diwar-benn «Deskrivit ho kambr e pemp frazenn»: peseurt munud a lakaot?",
-      "En ho testenn diwar-benn «Deskrivit ho kambr e pemp frazenn»: perak eo pouezus?"
+      "Petra zo en ho kambr?",
+      "Pelec'h emañ ar gwele?",
+      "Petra a blij deoc'h ar muiañ?"
     ]
   },
   {
@@ -670,9 +670,9 @@
       "Gwiritit doare-skrivañ ar gerioù pemdez."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Skrivit ur gemennadenn d'ur mignon evit kinnig en em gavout fenoz»: petra eo ho soñj?",
-      "En ho testenn diwar-benn «Skrivit ur gemennadenn d'ur mignon evit kinnig en em gavout fenoz»: petra a ginnigit?",
-      "En ho testenn diwar-benn «Skrivit ur gemennadenn d'ur mignon evit kinnig en em gavout fenoz»: peseurt goulenn a rit?"
+      "Da bet eur e kejoc'h?",
+      "Pelec'h e kejoc'h?",
+      "Petra a ginnigit da ober?"
     ]
   },
   {
@@ -693,9 +693,9 @@
       "Gwiritit doare-skrivañ ar gerioù pemdez."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Skrivit teir frazenn diwar-benn hiziv»: petra hoc'h eus komprenet?",
-      "En ho testenn diwar-benn «Skrivit teir frazenn diwar-benn hiziv»: petra hoc'h eus santet?",
-      "En ho testenn diwar-benn «Skrivit teir frazenn diwar-benn hiziv»: petra a zo cheñchet en ho sell?"
+      "Petra a rejoc'h?",
+      "Petra a zebroc'h da greisteiz?",
+      "Penaos emaoc'h o santout bremañ?"
     ]
   },
   {
@@ -716,9 +716,9 @@
       "Gwiritit doare-skrivañ ar gerioù pemdez."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Skrivit peder gourc'hemenn verr evit aozañ un tasad te»: petra eo ar paz kentañ?",
-      "En ho testenn diwar-benn «Skrivit peder gourc'hemenn verr evit aozañ un tasad te»: petra eo an eil paz?",
-      "En ho testenn diwar-benn «Skrivit peder gourc'hemenn verr evit aozañ un tasad te»: peseurt ali a ouzhpennit?"
+      "Petra a ranker ober da gentañ?",
+      "Pegement a amzer e vez?",
+      "Gant piv e tebrit an te?"
     ]
   },
   {
@@ -1061,9 +1061,9 @@
       "Implijet hoc'h eus gerioù liammañ evel koulskoude, neuze ha ouzhpenn-se."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «santé»»: petra a deskrivit?",
-      "En ho testenn diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «santé»»: peseurt munud a lakaot?",
-      "En ho testenn diwar-benn «Deskrivit ho pezh a-bezh war ar sujed «santé»»: perak eo pouezus?"
+      "Petra a rit evit ho yec'hed?",
+      "Pegoulz e kemerit ehan?",
+      "Peseurt alioù a roit d'un den?"
     ]
   },
   {
@@ -1084,9 +1084,9 @@
       "Implijet hoc'h eus gerioù liammañ evel koulskoude, neuze ha ouzhpenn-se."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Skrivit ur gontadenn verr war ar sujed «boued»»: petra a gontot?",
-      "En ho testenn diwar-benn «Skrivit ur gontadenn verr war ar sujed «boued»»: peseurt mare a lakaot war-wel?",
-      "En ho testenn diwar-benn «Skrivit ur gontadenn verr war ar sujed «boued»»: penaos e echouot?"
+      "Petra a zebras?",
+      "Petra a c'hoarvezas er gegin?",
+      "Petra a zeskoc'h diwar ar boued?"
     ]
   },
   {
@@ -1107,9 +1107,9 @@
       "Implijet hoc'h eus gerioù liammañ evel koulskoude, neuze ha ouzhpenn-se."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Skrivit un testenn verr war ar sujed «sport» evit ho klas»: peseurt keloù a roit?",
-      "En ho testenn diwar-benn «Skrivit un testenn verr war ar sujed «sport» evit ho klas»: da biv e skrivit?",
-      "En ho testenn diwar-benn «Skrivit un testenn verr war ar sujed «sport» evit ho klas»: peseurt skouer a ouzhpennit?"
+      "Peseurt sport a gomzit?",
+      "Pegoulz e c'hoarvezas?",
+      "Piv a c'hounezas?"
     ]
   },
   {
@@ -1130,9 +1130,9 @@
       "Implijet hoc'h eus gerioù liammañ evel koulskoude, neuze ha ouzhpenn-se."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Skrivit un testenn verr war ar sujed «familh»»: peseurt pozision a zifennit?",
-      "En ho testenn diwar-benn «Skrivit un testenn verr war ar sujed «familh»»: peseurt arguzenn a ziorroit?",
-      "En ho testenn diwar-benn «Skrivit un testenn verr war ar sujed «familh»»: peseurt enebadenn a respontit?"
+      "Perak eo pouezus ho familh?",
+      "Peseurt skouer a gemerit?",
+      "Petra a rit gant ho familh?"
     ]
   },
   {
@@ -1153,9 +1153,9 @@
       "Implijet hoc'h eus gerioù liammañ evel koulskoude, neuze ha ouzhpenn-se."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Displegit berr ar sujed «mignoned»»: peseurt abeg a zisplegit?",
-      "En ho testenn diwar-benn «Displegit berr ar sujed «mignoned»»: peseurt heuliad a ziskouezit?",
-      "En ho testenn diwar-benn «Displegit berr ar sujed «mignoned»»: peseurt skouer a implijit?"
+      "Peseurt mignon a gontit?",
+      "Perak eo pouezus ar vignoned?",
+      "Petra a ginnigit d'ur mignon?"
     ]
   },
   {
@@ -1176,9 +1176,9 @@
       "Implijet hoc'h eus gerioù liammañ evel koulskoude, neuze ha ouzhpenn-se."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Skrivit tri fazenn aes war ar sujed «labour»»: petra eo ar paz kentañ?",
-      "En ho testenn diwar-benn «Skrivit tri fazenn aes war ar sujed «labour»»: petra eo an eil paz?",
-      "En ho testenn diwar-benn «Skrivit tri fazenn aes war ar sujed «labour»»: peseurt ali a ouzhpennit?"
+      "Petra eo ar fazenn gentañ?",
+      "Petra eo an eil fazenn?",
+      "Petra eo an trede fazenn?"
     ]
   },
   {
@@ -1199,9 +1199,9 @@
       "Implijet hoc'h eus gerioù liammañ evel koulskoude, neuze ha ouzhpenn-se."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Diverrit berr ar pezh a ouzoc'h war ar sujed «skol»»: petra eo ar poent pennañ?",
-      "En ho testenn diwar-benn «Diverrit berr ar pezh a ouzoc'h war ar sujed «skol»»: petra eo ar gwander?",
-      "En ho testenn diwar-benn «Diverrit berr ar pezh a ouzoc'h war ar sujed «skol»»: petra eo ar c'hlotadur?"
+      "Petra a ouzoc'h war ar skol?",
+      "Perak eo pouezus ar skol?",
+      "Peseurt koun a zo ganeoc'h?"
     ]
   },
   {
@@ -1222,9 +1222,9 @@
       "Implijet hoc'h eus gerioù liammañ evel koulskoude, neuze ha ouzhpenn-se."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Skrivit ur soñj verr war ar sujed «deskadurezh»»: peseurt pozision a zifennit?",
-      "En ho testenn diwar-benn «Skrivit ur soñj verr war ar sujed «deskadurezh»»: peseurt arguzenn a ziorroit?",
-      "En ho testenn diwar-benn «Skrivit ur soñj verr war ar sujed «deskadurezh»»: peseurt enebadenn a respontit?"
+      "Petra a blij deoc'h en deskadurezh?",
+      "Petra ne blij ket deoc'h?",
+      "Petra a gemmfe deoc'h?"
     ]
   },
   {
@@ -1245,9 +1245,9 @@
       "Implijet hoc'h eus gerioù liammañ evel koulskoude, neuze ha ouzhpenn-se."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Skrivit ur gemennadenn d'ur mignon war ar sujed «studio»»: petra eo ho soñj?",
-      "En ho testenn diwar-benn «Skrivit ur gemennadenn d'ur mignon war ar sujed «studio»»: petra a ginnigit?",
-      "En ho testenn diwar-benn «Skrivit ur gemennadenn d'ur mignon war ar sujed «studio»»: peseurt goulenn a rit?"
+      "Peseurt goulenn a skrivit?",
+      "Petra a studiez?",
+      "Pegoulz e krogit gant ar studioù?"
     ]
   },
   {
@@ -1268,9 +1268,9 @@
       "Implijet hoc'h eus gerioù liammañ evel koulskoude, neuze ha ouzhpenn-se."
     ],
     "follow_ups": [
-      "En ho testenn diwar-benn «Skrivit ur gemennadenn ofisiel verr war ar sujed «arc'hant»»: petra eo ar goulenn?",
-      "En ho testenn diwar-benn «Skrivit ur gemennadenn ofisiel verr war ar sujed «arc'hant»»: penaos e justifit anezhañ?",
-      "En ho testenn diwar-benn «Skrivit ur gemennadenn ofisiel verr war ar sujed «arc'hant»»: peseurt disoc'h a c'hortozit?"
+      "Peseurt keloù a c'houlennit?",
+      "Piv a skrivit?",
+      "Pegoulz e c'hortozit respont?"
     ]
   },
   {
