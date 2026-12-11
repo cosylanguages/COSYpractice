@@ -370,9 +370,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Algunos dicen que el examen es la mejor forma de medir las capacidades en el examen»: cuál es tu opinión.",
-      "En cuanto a «Algunos dicen que el examen es la mejor forma de medir las capacidades en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «Algunos dicen que el examen es la mejor forma de medir las capacidades en el examen»: qué diría el contrario."
+      "¿Qué mide una prueba oral?",
+      "¿Qué ignora una nota?",
+      "¿Qué alternativa propones?"
     ]
   },
   {
@@ -424,9 +424,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describe una decisión de la que te arrepientes y explica qué harías de otra forma hoy en el examen»: qué vas a describir.",
-      "En cuanto a «Describe una decisión de la que te arrepientes y explica qué harías de otra forma hoy en el examen»: qué detalle destaca.",
-      "En cuanto a «Describe una decisión de la que te arrepientes y explica qué harías de otra forma hoy en el examen»: por qué ese detalle importa."
+      "¿Qué decisión lamentas?",
+      "¿Qué información faltaba?",
+      "¿Qué harías distinto?"
     ]
   },
   {
@@ -460,9 +460,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Cómo ha cambiado el teletrabajo lo que la gente espera de un empleo en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Cómo ha cambiado el teletrabajo lo que la gente espera de un empleo en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Cómo ha cambiado el teletrabajo lo que la gente espera de un empleo en el examen»: qué diría el contrario."
+      "¿Qué espera un joven hoy?",
+      "¿Qué perdió la oficina?",
+      "¿Qué ejemplo cercano?"
     ]
   },
   {
@@ -478,9 +478,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Debe un pueblo restaurar un edificio antiguo o construir un polideportivo en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Debe un pueblo restaurar un edificio antiguo o construir un polideportivo en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Debe un pueblo restaurar un edificio antiguo o construir un polideportivo en el examen»: qué diría el contrario."
+      "¿Qué valor tiene el edificio?",
+      "¿Qué necesita el deporte?",
+      "¿Qué coste comparas?"
     ]
   },
   {
@@ -1335,9 +1335,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Por qué algunas personas prefieren comprar por internet en lugar de en las tiendas, y qué efecto en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Por qué algunas personas prefieren comprar por internet en lugar de en las tiendas, y qué efecto en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Por qué algunas personas prefieren comprar por internet en lugar de en las tiendas, y qué efecto en el examen»: qué diría el contrario."
+      "¿Qué comodidad pesa?",
+      "¿Qué centro se vacía?",
+      "¿Qué comercio resiste?"
     ]
   },
   {
@@ -5603,9 +5603,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «la salud» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «la salud» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «la salud» en el examen»: por qué es importante."
+      "¿Qué causa sanitaria?",
+      "¿Qué consecuencia social?",
+      "¿Qué valoración haces?"
     ]
   },
   {
@@ -5620,9 +5620,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la alimentación» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la alimentación» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la alimentación» en el examen»: qué diría el contrario."
+      "¿Qué beneficio local?",
+      "¿Qué coste familiar?",
+      "¿Qué equilibrio defiendes?"
     ]
   },
   {
@@ -5637,9 +5637,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «el deporte» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «el deporte» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «el deporte» en el examen»: por qué ese detalle importa."
+      "¿Qué medida protege?",
+      "¿Qué riesgo de exclusión?",
+      "¿Qué límite fijas?"
     ]
   },
   {
@@ -5654,9 +5654,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «la familia» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «la familia» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «la familia» en el examen»: por qué es importante."
+      "¿Qué causa demográfica?",
+      "¿Qué consecuencia afectiva?",
+      "¿Qué juicio familiar?"
     ]
   },
   {
@@ -5671,9 +5671,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «los amigos» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «los amigos» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «los amigos» en el examen»: qué diría el contrario."
+      "¿Qué ventaja emocional?",
+      "¿Qué celos aparecen?",
+      "¿Qué espacio reservas?"
     ]
   },
   {
@@ -5688,9 +5688,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «el trabajo» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «el trabajo» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «el trabajo» en el examen»: por qué ese detalle importa."
+      "¿Qué medida laboral?",
+      "¿Qué riesgo empresarial?",
+      "¿Qué plazo pruebas?"
     ]
   },
   {
@@ -5705,9 +5705,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «la escuela» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «la escuela» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «la escuela» en el examen»: por qué es importante."
+      "¿Qué causa pedagógica?",
+      "¿Qué consecuencia cívica?",
+      "¿Qué juicio escolar?"
     ]
   },
   {
@@ -5722,9 +5722,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la formación» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la formación» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la formación» en el examen»: qué diría el contrario."
+      "¿Qué beneficio individual?",
+      "¿Qué coste público?",
+      "¿Qué reparto propones?"
     ]
   },
   {
@@ -5739,9 +5739,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «los estudios» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «los estudios» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «los estudios» en el examen»: por qué ese detalle importa."
+      "¿Qué acceso facilita?",
+      "¿Qué riesgo de deuda?",
+      "¿Qué criterio revisas?"
     ]
   },
   {
@@ -5756,9 +5756,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «el dinero» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «el dinero» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «el dinero» en el examen»: por qué es importante."
+      "¿Qué causa cultural?",
+      "¿Qué consecuencia familiar?",
+      "¿Qué juicio financiero?"
     ]
   },
   {
@@ -5773,9 +5773,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la vivienda» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la vivienda» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la vivienda» en el examen»: qué diría el contrario."
+      "¿Qué ventaja propietario?",
+      "¿Qué riesgo inquilino?",
+      "¿Qué pacto defiendes?"
     ]
   },
   {
@@ -5790,9 +5790,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «la ciudad» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «la ciudad» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «la ciudad» en el examen»: por qué ese detalle importa."
+      "¿Qué medida municipal?",
+      "¿Qué riesgo de expulsión?",
+      "¿Qué límite marcas?"
     ]
   },
   {
@@ -5807,9 +5807,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «el pueblo» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «el pueblo» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «el pueblo» en el examen»: por qué es importante."
+      "¿Qué causa del éxodo?",
+      "¿Qué consecuencia escolar?",
+      "¿Qué juicio rural?"
     ]
   },
   {
@@ -5824,9 +5824,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el medio ambiente» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el medio ambiente» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el medio ambiente» en el examen»: qué diría el contrario."
+      "¿Qué beneficio medible?",
+      "¿Qué coste industrial?",
+      "¿Qué acuerdo ambiental?"
     ]
   },
   {
@@ -5841,9 +5841,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «el tiempo» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «el tiempo» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «el tiempo» en el examen»: por qué ese detalle importa."
+      "¿Qué medida de horario?",
+      "¿Qué riesgo de productividad?",
+      "¿Qué plazo revisas?"
     ]
   },
   {
@@ -5858,9 +5858,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «el clima» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «el clima» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «el clima» en el examen»: por qué es importante."
+      "¿Qué causa extrema?",
+      "¿Qué consecuencia agrícola?",
+      "¿Qué juicio climático?"
     ]
   },
   {
@@ -5875,9 +5875,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «los viajes» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «los viajes» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «los viajes» en el examen»: qué diría el contrario."
+      "¿Qué beneficio cultural?",
+      "¿Qué coste ecológico?",
+      "¿Qué límite defiendes?"
     ]
   },
   {
@@ -5892,9 +5892,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «las vacaciones» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «las vacaciones» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «las vacaciones» en el examen»: por qué ese detalle importa."
+      "¿Qué medida protege al viajero?",
+      "¿Qué riesgo para el destino?",
+      "¿Qué revisión anual?"
     ]
   },
   {
@@ -5909,9 +5909,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «el hotel» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «el hotel» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «el hotel» en el examen»: por qué es importante."
+      "¿Qué causa de precios?",
+      "¿Qué consecuencia laboral?",
+      "¿Qué juicio hostelero?"
     ]
   },
   {
@@ -5926,9 +5926,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el transporte» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el transporte» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el transporte» en el examen»: qué diría el contrario."
+      "¿Qué ventaja ecológica?",
+      "¿Qué coste de acceso?",
+      "¿Qué prioridad transporte?"
     ]
   },
   {
@@ -5943,9 +5943,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «la tecnología» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «la tecnología» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «la tecnología» en el examen»: por qué ese detalle importa."
+      "¿Qué medida de seguridad?",
+      "¿Qué abuso de datos?",
+      "¿Qué auditoría exiges?"
     ]
   },
   {
@@ -5960,9 +5960,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «internet» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «internet» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «internet» en el examen»: por qué es importante."
+      "¿Qué causa de la brecha?",
+      "¿Qué consecuencia educativa?",
+      "¿Qué juicio digital?"
     ]
   },
   {
@@ -5977,9 +5977,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «las redes sociales» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «las redes sociales» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «las redes sociales» en el examen»: qué diría el contrario."
+      "¿Qué apoyo encuentran?",
+      "¿Qué daño de comparación?",
+      "¿Qué regla exiges?"
     ]
   },
   {
@@ -5994,9 +5994,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «el móvil» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «el móvil» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «el móvil» en el examen»: por qué ese detalle importa."
+      "¿Qué medida escolar?",
+      "¿Qué riesgo de distracción?",
+      "¿Qué excepción permites?"
     ]
   },
   {
@@ -6011,9 +6011,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «la música» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «la música» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «la música» en el examen»: por qué es importante."
+      "¿Qué causa de homogeneización?",
+      "¿Qué consecuencia para artistas?",
+      "¿Qué juicio musical?"
     ]
   },
   {
@@ -6045,9 +6045,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «la televisión» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «la televisión» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «la televisión» en el examen»: por qué ese detalle importa."
+      "¿Qué franja proteges?",
+      "¿Qué riesgo publicitario?",
+      "¿Qué protección infantil?"
     ]
   },
   {
@@ -6062,9 +6062,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «la lectura» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «la lectura» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «la lectura» en el examen»: por qué es importante."
+      "¿Qué causa de la caída lectora?",
+      "¿Qué efecto democrático?",
+      "¿Qué juicio lector?"
     ]
   },
   {
@@ -6079,9 +6079,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la cultura» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la cultura» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la cultura» en el examen»: qué diría el contrario."
+      "¿Qué acceso gana?",
+      "¿Qué tradición pierde?",
+      "¿Qué política defiendes?"
     ]
   },
   {
@@ -6096,9 +6096,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «las fiestas» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «las fiestas» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «las fiestas» en el examen»: por qué ese detalle importa."
+      "¿Qué medida de ruido?",
+      "¿Qué riesgo vecinal?",
+      "¿Qué horario pactas?"
     ]
   },
   {
@@ -6113,9 +6113,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «la comida» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «la comida» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «la comida» en el examen»: por qué es importante."
+      "¿Qué causa del derroche?",
+      "¿Qué consecuencia en el campo?",
+      "¿Qué juicio alimentario?"
     ]
   },
   {
@@ -6130,9 +6130,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la cocina» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la cocina» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «la cocina» en el examen»: qué diría el contrario."
+      "¿Qué saber local gana?",
+      "¿Qué higiene pierde?",
+      "¿Qué regla defiendes?"
     ]
   },
   {
@@ -6164,9 +6164,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «las compras» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «las compras» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «las compras» en el examen»: por qué es importante."
+      "¿Qué causa de la vuelta?",
+      "¿Qué consecuencia urbana?",
+      "¿Qué juicio comercial?"
     ]
   },
   {
@@ -6181,9 +6181,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el tiempo libre» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el tiempo libre» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el tiempo libre» en el examen»: qué diría el contrario."
+      "¿Qué derecho al ocio?",
+      "¿Qué culpa productiva?",
+      "¿Qué equilibrio propones?"
     ]
   },
   {
@@ -6198,9 +6198,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «el ejercicio» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «el ejercicio» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «el ejercicio» en el examen»: por qué ese detalle importa."
+      "¿Qué medida médica?",
+      "¿Qué sobrecarga muscular?",
+      "¿Qué seguimiento exiges?"
     ]
   },
   {
@@ -6215,9 +6215,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «el sueño» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «el sueño» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «el sueño» en el examen»: por qué es importante."
+      "¿Qué causa de insomnio?",
+      "¿Qué efecto en la concentración?",
+      "¿Qué juicio del descanso?"
     ]
   },
   {
@@ -6232,9 +6232,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el estrés» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el estrés» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el estrés» en el examen»: qué diría el contrario."
+      "¿Qué derecho a desconectar?",
+      "¿Qué coste empresarial?",
+      "¿Qué frontera laboral?"
     ]
   },
   {
@@ -6249,9 +6249,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Describa un escenario sobre el tema «la amistad» en el examen»: qué vas a describir.",
-      "En cuanto a «Describa un escenario sobre el tema «la amistad» en el examen»: qué detalle destaca.",
-      "En cuanto a «Describa un escenario sobre el tema «la amistad» en el examen»: por qué ese detalle importa."
+      "¿Qué medida en el aula?",
+      "¿Qué riesgo de aislamiento?",
+      "¿Qué apoyo comunitario?"
     ]
   },
   {
@@ -6266,9 +6266,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «Haga una breve presentación sobre el tema «el barrio» en el examen»: cuál es el mensaje principal.",
-      "En cuanto a «Haga una breve presentación sobre el tema «el barrio» en el examen»: qué ejemplo darás.",
-      "En cuanto a «Haga una breve presentación sobre el tema «el barrio» en el examen»: por qué es importante."
+      "¿Qué causa de segregación?",
+      "¿Qué consecuencia vecinal?",
+      "¿Qué juicio urbano?"
     ]
   },
   {
@@ -6283,9 +6283,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el voluntariado» en el examen»: cuál es tu opinión.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el voluntariado» en el examen»: cuál es el argumento más fuerte.",
-      "En cuanto a «¿Qué argumentos hay a favor y en contra del tema «el voluntariado» en el examen»: qué diría el contrario."
+      "¿Qué ayuda transforma?",
+      "¿Qué riesgo de sustitución?",
+      "¿Qué reconocimiento exiges?"
     ]
   },
   {
