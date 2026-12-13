@@ -166,19 +166,23 @@
   function fromVocabItem(item, lang) {
     if (!item) return null;
     var word = item.word || item.text;
-    var def = textOf(item.definitions && item.definitions[0]) || item.definition || item.subtext;
+    var level = item.level_code || item.level;
+    var views = item.cefr_views || {};
+    var view = views[level] || views[String(level || '').toUpperCase()] || views[Object.keys(views)[0]] || {};
+    var def = textOf(item.definitions && item.definitions[0]) || item.definition || item.subtext ||
+              textOf(view.definitions && view.definitions[0]);
     if (!word || !def) return null;
     var l = String(lang || item.lang || 'en').toLowerCase();
     return {
       id: l + ':vocab:' + String(item.id || word).toLowerCase(),
       kind: 'vocab',
       lang: l,
-      level: levelShort(item.level_code || item.level),
+      level: levelShort(level),
       theme: item.theme || item._raw_theme || null,
       domain: item.domain || null,
       term: String(word),
       definition: String(def),
-      example: textOf(item.examples && item.examples[0]) || null,
+      example: textOf(item.examples && item.examples[0]) || textOf(view.examples && view.examples[0]) || null,
       hint: item.usage_hint || null,
       emoji: item.emoji || null,
       transcription: item.transcription || null,
