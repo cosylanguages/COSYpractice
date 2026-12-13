@@ -357,4 +357,24 @@ test('stats counts buckets, due and starred', () => {
   assert.deepStrictEqual([st.total, st.new, st.learning, st.mastered, st.due, st.starred], [4, 2, 1, 1, 1, 1]);
 });
 
+test('fromVocabItem reads cefr_views definitions and examples (COSYdata 2026 schema)', () => {
+  const card = cards.fromVocabItem({
+    id: 'en:postcode:noun',
+    word: 'postcode',
+    level: 'A2',
+    level_code: 'A2',
+    theme: 'society',
+    cefr_views: {
+      A2: {
+        definitions: ['a group of letters and numbers added to a postal address'],
+        examples: ['Include your new postcode when updating your bank records.']
+      }
+    }
+  }, 'en');
+  assert.ok(card);
+  assert.strictEqual(card.definition, 'a group of letters and numbers added to a postal address');
+  assert.strictEqual(card.example, 'Include your new postcode when updating your bank records.');
+  assert.strictEqual(card.level, 'A2');
+});
+
 console.log('\n' + n + ' study core tests passed.');
