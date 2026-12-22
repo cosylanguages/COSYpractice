@@ -235,7 +235,7 @@
 
     function filterVocabulary(entries, { lang, level, theme, subTheme, category, room }) {
         const categoryToForm = {
-            'Vocabulary': ['noun', 'adjective', 'verb', 'adverb', 'phrase', 'idiom', 'preposition', 'postposition', 'particle', 'pronoun', 'determiner', 'number', 'conjunction', 'article', 'other'],
+            'Vocabulary': ['noun', 'adjective', 'verb', 'adverb', 'phrase', 'idiom', 'preposition', 'postposition', 'particle', 'pronoun', 'determiner', 'number', 'conjunction', 'article', 'other', 'numeral', 'interjection', 'clause'],
             'Grammar': ['verb', 'preposition', 'postposition', 'particle', 'conjunction', 'determiner', 'pronoun', 'adverb', 'article'],
             'Speaking': ['speaking'],
             'Pronunciation': ['pronunciation']
@@ -252,7 +252,10 @@
             if (levelId && levelId !== 'all') {
                 if (!entry.level || window.getLevelCode(entry.level) !== levelId) return false;
             }
-            if (category && targetForms && entry.form && !targetForms.includes(entry.form)) return false;
+            // COSYdata keeps the form in `form` for nouns and verbs but only in `pos` for adjectives,
+            // numerals and most function words, so read both or those entries bypass the filter.
+            const entryForm = entry.form || entry.pos;
+            if (category && targetForms && entryForm && !targetForms.includes(entryForm)) return false;
             if (theme && theme !== 'all' && !isThemeMatch(entry.theme, theme, entry)) return false;
             if (!isSubThemeMatch(entry, subTheme)) return false;
             if (room && room !== 'all') {
