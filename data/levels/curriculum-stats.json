@@ -43,12 +43,12 @@
     "general": [
       {
         "level": "A1",
-        "units": 23,
-        "lessons": 180,
-        "authored_lessons": 180,
+        "units": 24,
+        "lessons": 181,
+        "authored_lessons": 181,
         "draft_lessons": 0,
         "placeholder_lessons": 0,
-        "available_lessons": 180
+        "available_lessons": 181
       },
       {
         "level": "A2",
@@ -194,11 +194,11 @@
       {
         "level": "B1",
         "units": 24,
-        "lessons": 306,
-        "authored_lessons": 306,
+        "lessons": 303,
+        "authored_lessons": 303,
         "draft_lessons": 0,
         "placeholder_lessons": 0,
-        "available_lessons": 306
+        "available_lessons": 303
       },
       {
         "level": "B2",
