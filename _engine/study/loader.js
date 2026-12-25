@@ -2,7 +2,7 @@
  * _engine/study/loader.js
  *
  * Turns the data the site already loads into study cards.
- *   vocabulary  COSYdata, through the existing COSY.loadLanguageData() + gameUtils.getVocabPool()
+ *   vocabulary  COSYdictionary, through the existing COSY.loadLanguageData() + gameUtils.getVocabPool()
  *   grammar     COSYmanuals data/grammar/confusions_<lang>.json (point cards and "fix the sentence" cards)
  *
  * All outside access (window, fetch) is injected, so the loader runs unchanged in Node tests.

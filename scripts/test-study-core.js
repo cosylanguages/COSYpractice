@@ -357,7 +357,7 @@ test('stats counts buckets, due and starred', () => {
   assert.deepStrictEqual([st.total, st.new, st.learning, st.mastered, st.due, st.starred], [4, 2, 1, 1, 1, 1]);
 });
 
-test('fromVocabItem reads cefr_views definitions and examples (COSYdata 2026 schema)', () => {
+test('fromVocabItem reads cefr_views definitions and examples (COSYdictionary 2026 schema)', () => {
   const card = cards.fromVocabItem({
     id: 'en:postcode:noun',
     word: 'postcode',

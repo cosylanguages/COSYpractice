@@ -24,13 +24,13 @@ function serve() {
 
 const CORS = { 'access-control-allow-origin': '*' };
 
-/** Answer COSYdata and COSYmanuals from fixtures; refuse every other outside request. */
+/** Answer COSYdictionary and COSYmanuals from fixtures; refuse every other outside request. */
 async function stubNetwork(page, localOrigin) {
   await page.route(u => !u.href.startsWith(localOrigin), async r => {
     const url = r.request().url();
-    let m = url.match(/COSYdata\/(vocabulary\/[a-z]{2}\/.+?)(\?.*)?$/);
+    let m = url.match(/COSYdictionary\/(vocabulary\/[a-z]{2}\/.+?)(\?.*)?$/);
     if (m) {
-      const f = path.join(FIX, 'cosydata', m[1]);
+      const f = path.join(FIX, 'cosydictionary', m[1]);
       if (f.startsWith(FIX) && fs.existsSync(f)) return r.fulfill({ status: 200, contentType: 'application/json', headers: CORS, body: fs.readFileSync(f) });
       return r.fulfill({ status: 404, headers: CORS, body: '' });
     }

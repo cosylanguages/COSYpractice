@@ -14,20 +14,20 @@ Live at https://cosylanguages.github.io/COSYpractice/
 - `i18n/`: interface strings for the same 5 languages.
 
 ## Data & Content Integration
-Lesson content is dynamically integrated from **COSYdata** and **COSYplatform**:
-- `data/schemas/themes.json` is a vendored copy of **COSYdata** `schemas/themes.json`; `hub.js` loads it locally and falls back to a pinned COSYdata commit. `scripts/check-shared-themes.js` fails CI when the copy drifts. `vocabulary/<lang>/index.json` is still loaded from COSYdata at runtime.
-- `taxonomy/vocab-confusion-pairs.json`, `taxonomy/grammar-confusion-pairs.json` and `taxonomy/french-grammar-confusion-pairs.json` from **COSYdata**. `js/taxonomy.js` loads the vocabulary taxonomy at start-up; the grammar taxonomies are metadata for data tooling and future content, while the curated grammar banks in `data/` supply the questions. The vocabulary file supplies the 273 pair options in the category picker; a pair is selected as `pair:<id>` and `js/shared.js` filters the COSYdata vocabulary pool to the two terms.
+Lesson content is dynamically integrated from **COSYdictionary** and **COSYplatform**:
+- `data/schemas/themes.json` is a vendored copy of **COSYdictionary** `schemas/themes.json`; `hub.js` loads it locally and falls back to a pinned COSYdictionary commit. `scripts/check-shared-themes.js` fails CI when the copy drifts. `vocabulary/<lang>/index.json` is still loaded from COSYdictionary at runtime.
+- `taxonomy/vocab-confusion-pairs.json`, `taxonomy/grammar-confusion-pairs.json` and `taxonomy/french-grammar-confusion-pairs.json` from **COSYdictionary**. `js/taxonomy.js` loads the vocabulary taxonomy at start-up; the grammar taxonomies are metadata for data tooling and future content, while the curated grammar banks in `data/` supply the questions. The vocabulary file supplies the 273 pair options in the category picker; a pair is selected as `pair:<id>` and `js/shared.js` filters the COSYdictionary vocabulary pool to the two terms.
 - Grammar lessons and curriculum from **COSYplatform**; CCQ and phonology reference from **COSYmanuals** (loaded at runtime from `https://cosylanguages.github.io/COSYmanuals/data/grammar/reference/`)
 - The exercise engine and SRS store live in `_engine/`; shared practice helpers (speech, vocabulary filtering, theme matching) live in `js/shared.js`. They depend on practice runtime globals (`vocabularyData`, `getLevelCode`, theme helpers), so they stay practice-owned. COSYtools vendors the scheduler/store as `shared/vendor/practice-kit-*.js` and writes `cosy_study_v1` through a compatibility adapter in `shared/engines/srs-store.js`.
-- Vocabulary and grammar sessions are generated at runtime from COSYdata entries, plus the curated grammar banks in `data/grammar_confusion_pairs.js` and `data/french_grammar_confusion_pairs.js`. Greek B1 also has a committed lesson-aligned set in `data/greek_b1_lesson_exercises.js`.
+- Vocabulary and grammar sessions are generated at runtime from COSYdictionary entries, plus the curated grammar banks in `data/grammar_confusion_pairs.js` and `data/french_grammar_confusion_pairs.js`. Greek B1 also has a committed lesson-aligned set in `data/greek_b1_lesson_exercises.js`.
 
 ### Practice ownership
 Practice has three axes. COSYpractice owns the engine (scheduler, grading, session shape, progress store and item contract), not the knowledge itself:
-- **Word knowledge** — gender, number, plural, articles, agreement, vocabulary — belongs to COSYdata Word Lab.
+- **Word knowledge** — gender, number, plural, articles, agreement, vocabulary — belongs to COSYdictionary Word Lab.
 - **Form knowledge** — conjugation, declension, case government, verb + preposition, phrasal verbs and collocations — belongs to COSYtools Form Lab.
 - **Usage and skills** — speaking, writing, mixed review and the cross-course SRS — belongs to COSYpractice Practice Studio.
 
-A surface may reuse the engine without owning the data, and a data owner may ship a small drill without owning the scheduler. The canonical map is `COSYdata/docs/practice.md` and `COSYdata/taxonomy/practice-facets.json`.
+A surface may reuse the engine without owning the data, and a data owner may ship a small drill without owning the scheduler. The canonical map is `COSYdictionary/docs/practice.md` and `COSYdictionary/taxonomy/practice-facets.json`.
 
 ### Greek B1 lesson exercises
 `data/greek_b1_lesson_exercises.js` maps the 65 Greek B1 lessons to 260 practice
@@ -42,12 +42,12 @@ and validate it with `node scripts/test-greek-b1-exercises.js`.
 ### Repository boundaries
 | Content | Owner |
 |---|---|
-| Vocabulary, themes, word/verb of the day | COSYdata |
-| Vocabulary and grammar confusion-pair taxonomy | COSYdata (`taxonomy/*-confusion-pairs.json`) |
+| Vocabulary, themes, word/verb of the day | COSYdictionary |
+| Vocabulary and grammar confusion-pair taxonomy | COSYdictionary (`taxonomy/*-confusion-pairs.json`) |
 | Curriculum, grammar lessons | COSYplatform |
 | CCQ, phonology reference | COSYmanuals |
 | Daily speaking and writing prompts, practice engine, SRS store | COSYpractice |
-| Word knowledge drills (gender, number, plural, articles, agreement, vocabulary) | COSYdata Word Lab |
+| Word knowledge drills (gender, number, plural, articles, agreement, vocabulary) | COSYdictionary Word Lab |
 | Form knowledge drills (conjugation, declension, case government, verb + preposition, phrasal verb, collocation) | COSYtools Form Lab |
 | Shared fonts, design tokens, base CSS, logo | COSYlanguages |
 | Practice data and speech helpers | COSYpractice (`js/shared.js`); COSYtools vendors the scheduler/store; its form session UI stays local |
@@ -70,7 +70,7 @@ the page links out to them instead of copying their content.
 | Element | Owner |
 |---|---|
 | Speaking and writing prompts, Daily Challenge | COSYpractice (`data/daily/<lang>/`, `hub.js`) |
-| Word, verb, verb + preposition, phrasal verb and idiom of the day | [COSYdata](https://github.com/cosylanguages/COSYdata) |
+| Word, verb, verb + preposition, phrasal verb and idiom of the day | [COSYdictionary](https://github.com/cosylanguages/COSYdictionary) |
 | Fun fact and the hub daily strip | [COSYlanguages](https://github.com/cosylanguages/COSYlanguages) |
 | Cultural spotlights | [COSYevents](https://github.com/cosylanguages/COSYevents) |
 
@@ -89,14 +89,14 @@ general cards. The coverage scripts and `audit-daily-library.js` enforce that sc
 Never commit tokens or keys. Keep the site free of tracking. Prefer editing `practice-modern.css` over the legacy sheets.
 
 ## Notes
-- Vocabulary is loaded from COSYdata per request (own timeouts). A chosen level only loads that level's files; "all levels + all themes" loads a random sample of about 900 entries, so a session starts in a second or two instead of pulling every theme file.
-- Confusion-pair sessions use a `pair:<id>` theme. The picker shows the COSYdata taxonomy; selecting a pair sets the level to the pair's level and filters the loaded pool to `termA`/`termB`, so no per-pair drill file is needed. Only pairs marked `covered` (both terms present in COSYdata) are offered; the taxonomy keeps uncovered pairs for future vocabulary work. A pair's level sets the picker, but both terms stay in the session even when their COSYdata entries are tagged at different CEFR levels. Inflected pairs such as `person`/`people` or `relative`/`relatives` are expanded to the surface form the pair names, so the session quizzes the actual contrast.
+- Vocabulary is loaded from COSYdictionary per request (own timeouts). A chosen level only loads that level's files; "all levels + all themes" loads a random sample of about 900 entries, so a session starts in a second or two instead of pulling every theme file.
+- Confusion-pair sessions use a `pair:<id>` theme. The picker shows the COSYdictionary taxonomy; selecting a pair sets the level to the pair's level and filters the loaded pool to `termA`/`termB`, so no per-pair drill file is needed. Only pairs marked `covered` (both terms present in COSYdictionary) are offered; the taxonomy keeps uncovered pairs for future vocabulary work. A pair's level sets the picker, but both terms stay in the session even when their COSYdictionary entries are tagged at different CEFR levels. Inflected pairs such as `person`/`people` or `relative`/`relatives` are expanded to the surface form the pair names, so the session quizzes the actual contrast.
 - Phonology and CCQ reference files are fetched from COSYmanuals GitHub Pages; no local copy is bundled.
-- COSYdata stores definitions and examples as plain strings; the loader converts them to `{ text }` objects the engine expects.
+- COSYdictionary stores definitions and examples as plain strings; the loader converts them to `{ text }` objects the engine expects.
 - Interface language (`i18n/`): static text uses `data-i18n` / `data-translate-key`; engine text (session header, feedback, buttons) is translated at run time from `_phrases` and `_patterns` in each language file. To add a string, add it to all five files.
-- Exercise data covers 14 languages in COSYdata. The interface, setup pills and i18n cover five (en, fr, it, ru, el); `quickStart` can still launch the other nine from a URL.
+- Exercise data covers 14 languages in COSYdictionary. The interface, setup pills and i18n cover five (en, fr, it, ru, el); `quickStart` can still launch the other nine from a URL.
 - The course-progress store in `_engine/progress.js` keeps one record per existing course item in `localStorage`, with intervals of 0, 1, 3, 7, 14 and 30 days. The progress dashboard reads it; no account or backend is involved. New practice items use the canonical shared store below.
-- `_engine/study/scheduler.js` and `_engine/study/store.js` are the canonical shared SRS for practice items. COSYdata's Word Lab vendors a pinned copy under `shared/vendor/practice-kit/` and writes the same `cosy_study_v1` store, so one item is scheduled the same way on both surfaces. COSYtools form drills now write the same `cosy_study_v1` store through a compatibility adapter that migrates their old per-tool keys. Their cards use the COSYdata entry id plus facet when the tool dataset carries one; generated maps cover every form page and prefer the real COSYdata entry id, so phrase keys such as `avoir besoin` migrate to `fr:avoir-besoin-de:phrase` rather than a slug guess. COSYtools also generates a lexical snapshot from COSYdata for definitions, examples, transcription, relations, level and grammatical metadata; drill rules stay in COSYtools. Bump the pinned commit in COSYdata when these files change. The cross-repo ownership map is `COSYdata/docs/practice.md`.
+- `_engine/study/scheduler.js` and `_engine/study/store.js` are the canonical shared SRS for practice items. COSYdictionary's Word Lab vendors a pinned copy under `shared/vendor/practice-kit/` and writes the same `cosy_study_v1` store, so one item is scheduled the same way on both surfaces. COSYtools form drills now write the same `cosy_study_v1` store through a compatibility adapter that migrates their old per-tool keys. Their cards use the COSYdictionary entry id plus facet when the tool dataset carries one; generated maps cover every form page and prefer the real COSYdictionary entry id, so phrase keys such as `avoir besoin` migrate to `fr:avoir-besoin-de:phrase` rather than a slug guess. COSYtools also generates a lexical snapshot from COSYdictionary for definitions, examples, transcription, relations, level and grammatical metadata; drill rules stay in COSYtools. Bump the pinned commit in COSYdictionary when these files change. The cross-repo ownership map is `COSYdictionary/docs/practice.md`.
 - `cosy_srs_data` (`_engine/core.js`) and `cosy-progress-v1` (`_engine/progress.js`) are legacy stores. The study store imports `cosy_srs_data` once; the course dashboard still reads `cosy-progress-v1`. The study engine and Word Lab write `cosy_study_v1`; `_engine/core.js` still writes the legacy map for the old course practice and should be migrated. COSYtools uses `shared/engines/srs-store.js` as an adapter: it reads the old per-tool keys, imports or merges them into `cosy_study_v1`, and keeps the old keys as a rollback snapshot. Do not add a third key.
 
 ## License

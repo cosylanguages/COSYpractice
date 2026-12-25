@@ -268,7 +268,7 @@
     }
 
     // Cross-course progress for progress-dashboard.html. Items come from the
-    // COSYdata dictionary, so each answer is recorded under every `domain`
+    // COSYdictionary dictionary, so each answer is recorded under every `domain`
     // track it belongs to (general/professional/spoken/exam/travelling/
     // relocation) at its CEFR level.
     function getProgressStore() {

@@ -1,11 +1,11 @@
 # Study engine
 
-Flashcards, Learn, Review (spaced repetition), Test, Match and Write, built on COSY data.
+Flashcards, Learn, Review (spaced repetition), Test, Match and Write, built on COSY dictionary.
 The screen is `#study-section` on the home page. Code is in `_engine/study/`.
 
 ## Cards
 
-- **Vocabulary** comes from COSYdata through the page's own loaders (`COSY.loadLanguageData`, `gameUtils.getVocabPool`).
+- **Vocabulary** comes from COSYdictionary through the page's own loaders (`COSY.loadLanguageData`, `gameUtils.getVocabPool`).
 - **Grammar** comes from COSYmanuals `data/grammar/confusions_<lang>.json` (en, fr, it, ru, el).
   Each point becomes a grammar card; each `common_mistakes` entry becomes a "fix" card.
   The URL is pinned to a commit (`MANUALS_SHA` in `loader.js`). To update, change the SHA, the URL in

@@ -115,7 +115,7 @@
 
     // A pair can contrast a base form with an inflected form (person/people,
     // relative/relatives). Keep the surface form the pair names so the
-    // session can quiz it, without duplicating entries in COSYdata.
+    // session can quiz it, without duplicating entries in COSYdictionary.
     const expandPairEntries = (entries, pair) => {
         if (!pair) return entries;
         const terms = pairTerms(pair);
@@ -252,7 +252,7 @@
             if (levelId && levelId !== 'all') {
                 if (!entry.level || window.getLevelCode(entry.level) !== levelId) return false;
             }
-            // COSYdata keeps the form in `form` for nouns and verbs but only in `pos` for adjectives,
+            // COSYdictionary keeps the form in `form` for nouns and verbs but only in `pos` for adjectives,
             // numerals and most function words, so read both or those entries bypass the filter.
             const entryForm = entry.form || entry.pos;
             if (category && targetForms && entryForm && !targetForms.includes(entryForm)) return false;

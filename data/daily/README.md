@@ -179,10 +179,10 @@ hides course material; unset means both.
 - `level` is one exact CEFR tag (`A1`, `A2`, `B1`, `B2`, `C1` or `C2`). The daily strip on COSYlanguages picks among the prompts that
   match the learner's level, rotating by day of year.
 - **Consumers:** the daily strip (`COSYlanguages/js/daily-strip.js`), which reads `https://cosylanguages.github.io/COSYpractice/data/daily/<lang>/<type>.json`.
-  Until 2026-11 these files lived in COSYdata (`daily/<lang>/`); the strip still falls back to that location.
+  Until 2026-11 these files lived in COSYdictionary (`daily/<lang>/`); the strip still falls back to that location.
 - **The Daily Challenge on the Practice homepage** (`types/writing/daily_source.js`) also reads these files. Speaking and writing days
   take their prompt from here for the learner's language and level (curated prompts first); the vocabulary day shows the word of the day and
-  the grammar day the verb + preposition of the day (else the verb of the day) from the COSYdata calendars. The English `DAILY_BANK` in
+  the grammar day the verb + preposition of the day (else the verb of the day) from the COSYdictionary calendars. The English `DAILY_BANK` in
   `types/writing/daily_data.js` is only the fallback when a language has no data or the network fails. Test with `node scripts/test-daily-source.js`.
   The generic tips and micro-task wording are `daily.*` keys in `i18n/<lang>.json`.
-- COSYdata holds vocabulary only: idioms, words and other dictionary-backed slots are generated there.
+- COSYdictionary holds vocabulary only: idioms, words and other dictionary-backed slots are generated there.

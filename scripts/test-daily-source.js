@@ -142,7 +142,7 @@ const day = new Date(2026, 10, 18); // 18 Nov 2026
         const f = async (u) => { urls.push(u); return { ok: true, json: async () => ({ days: { '2026-11-18': { A1: { word: 'x' } } } }) }; };
         const d = await s.loadData('fr', 'vocabulary', day, f);
         assert.strictEqual(d.slot, 'word');
-        assert.ok(urls[0].endsWith('/COSYdata/daily/fr/calendar/word/2026-11.json'));
+        assert.ok(urls[0].endsWith('/COSYdictionary/daily/fr/calendar/word/2026-11.json'));
         assert.strictEqual(await s.loadData('fr', 'vocabulary', new Date(2026, 10, 19), f), null); // that date is not in the file
     });
 

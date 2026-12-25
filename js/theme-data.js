@@ -1,7 +1,7 @@
 /**
  * js/theme-data.js
  * Practice theme tree and grammar-topic fallbacks used by the setup filters.
- * The canonical taxonomy is COSYdata/schemas/themes.json, loaded at runtime;
+ * The canonical taxonomy is COSYdictionary/schemas/themes.json, loaded at runtime;
  * these maps only cover offline use and legacy URL parameters.
  */
 (function() {

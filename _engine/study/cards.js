@@ -162,7 +162,7 @@
     return String(x.text || x.definition || '');
   }
 
-  /** COSYdata vocabulary entry -> card, or null when the entry has no word or no meaning. */
+  /** COSYdictionary vocabulary entry -> card, or null when the entry has no word or no meaning. */
   function fromVocabItem(item, lang) {
     if (!item) return null;
     var word = item.word || item.text;

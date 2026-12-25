@@ -1,12 +1,12 @@
 /**
- * Loads the canonical vocabulary confusion-pair taxonomy from COSYdata.
+ * Loads the canonical vocabulary confusion-pair taxonomy from COSYdictionary.
  * The taxonomy holds metadata only; practice questions are generated from
- * COSYdata vocabulary entries at session time.
+ * COSYdictionary vocabulary entries at session time.
  */
 (function() {
     'use strict';
 
-    const BASE = 'https://cosylanguages.github.io/COSYdata/taxonomy/';
+    const BASE = 'https://cosylanguages.github.io/COSYdictionary/taxonomy/';
     const pending = new Map();
 
     function load(file, target) {

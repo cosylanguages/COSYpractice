@@ -82,25 +82,25 @@ jobs:
       - name: Check local asset references
         run: node scripts/check-local-refs.js
 
-      - name: Check out the canonical COSYdata taxonomy
+      - name: Check out the canonical COSYdictionary taxonomy
         uses: actions/checkout@v7
         with:
-          repository: cosylanguages/COSYdata
-          path: .cosy/COSYdata
+          repository: cosylanguages/COSYdictionary
+          path: .cosy/COSYdictionary
 
       - name: Check shared theme schema
         env:
-          COSYDATA_DIR: ${{ github.workspace }}/.cosy/COSYdata
+          COSYDICTIONARY_DIR: ${{ github.workspace }}/.cosy/COSYdictionary
         run: node scripts/check-shared-themes.js
 
-      - name: Audit practice theme coverage against COSYdata
+      - name: Audit practice theme coverage against COSYdictionary
         env:
-          COSYDATA_DIR: ${{ github.workspace }}/.cosy/COSYdata
+          COSYDICTIONARY_DIR: ${{ github.workspace }}/.cosy/COSYdictionary
         run: node scripts/audit-theme-coverage.js
 
       - name: Check grammar confusion-pair coverage
         env:
-          COSYDATA_DIR: ${{ github.workspace }}/.cosy/COSYdata
+          COSYDICTIONARY_DIR: ${{ github.workspace }}/.cosy/COSYdictionary
         run: node scripts/check-grammar-coverage.js
 
       - name: Check out the canonical COSYmanuals pages

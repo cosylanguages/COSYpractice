@@ -38,7 +38,7 @@
         label.textContent = (window.t && window.t(key)) || (isVocab ? 'Vocabulary category' : 'Theme');
     }
 
-    const COSYDATA_BASE = 'https://cosylanguages.github.io/COSYdata/';
+    const COSYDICTIONARY_BASE = 'https://cosylanguages.github.io/COSYdictionary/';
     const categoryCountsCache = new Map();
     let lastCategoryCounts = null;
     let categoryCountsToken = 0;
@@ -59,8 +59,8 @@
     async function fetchCategoryCounts(lang, level) {
         if (!window.COSY_THEME_HELPERS || !window.COSY_THEME_HELPERS.computeCounts) return null;
         const [indexData, themesIndex] = await Promise.all([
-            fetchJson(`${COSYDATA_BASE}vocabulary/${lang}/index.json`, 12000),
-            fetchJson(`${COSYDATA_BASE}vocabulary/${lang}/themes-index.json`, 12000)
+            fetchJson(`${COSYDICTIONARY_BASE}vocabulary/${lang}/index.json`, 12000),
+            fetchJson(`${COSYDICTIONARY_BASE}vocabulary/${lang}/themes-index.json`, 12000)
         ]);
         if (!indexData) return null;
         return window.COSY_THEME_HELPERS.computeCounts(indexData, themesIndex || {}, level);
@@ -431,7 +431,7 @@
                 });
             }
 
-            // Only pairs whose two terms exist in COSYdata can produce a session.
+            // Only pairs whose two terms exist in COSYdictionary can produce a session.
             const allPairs = selectedLang === 'en'
                 ? Object.values(window.COSY_VOCAB_CONFUSION_PAIRS || {}).flat().filter(p => p.covered !== false)
                 : [];
@@ -639,7 +639,7 @@
          *   - lang: Language code (e.g. 'en', 'fr', 'it', 'ru', 'el', 'es', 'de', 'pt', 'hy', 'ka', 'tt', 'ba', 'br')
          *   - cat: Category ('Vocabulary', 'Grammar', 'Speaking', 'Pronunciation' or 'vocab', 'grammar', etc.)
          *   - level: Level ID ('starter', 'elementary', 'intermediate', 'upper_intermediate', 'advanced', 'proficiency', 'all') or short code ('A1'-'C2')
-         *   - theme: Theme or COSYdata vocabulary category (e.g. 'all', 'work', 'work/professions_jobs',
+         *   - theme: Theme or COSYdictionary vocabulary category (e.g. 'all', 'work', 'work/professions_jobs',
          *     'actions', 'to_be', 'prepositions_place')
          *   - subtheme (optional): Sub-theme identifier (e.g. 'professions_jobs', 'pets')
          *
@@ -1209,10 +1209,10 @@
         window.cosyPractice.quickStart(lang, cat, level, theme, subtheme);
     }
 
-    async function loadCosydataThemes() {
+    async function loadCosydictionaryThemes() {
         const sources = [
             'data/schemas/themes.json',
-            'https://raw.githubusercontent.com/cosylanguages/COSYdata/d7f14f823cc664cdf9986fa85c15e1c07d9c99ac/schemas/themes.json'
+            'https://raw.githubusercontent.com/cosylanguages/COSYdictionary/d7f14f823cc664cdf9986fa85c15e1c07d9c99ac/schemas/themes.json'
         ];
         for (const source of sources) {
             try {
@@ -1232,7 +1232,7 @@
     document.addEventListener('DOMContentLoaded', async () => {
         initSetupUI();
         await Promise.all([
-            loadCosydataThemes(),
+            loadCosydictionaryThemes(),
             window.cosyLoadVocabConfusionPairs ? window.cosyLoadVocabConfusionPairs() : Promise.resolve(null)
         ]);
         updateThemes();

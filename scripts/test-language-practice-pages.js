@@ -17,7 +17,7 @@ test('each page links to its language and skill entry points', () => {
     assert.match(html, new RegExp(`index\\.html\\?lang=${code}&cat=vocabulary`));
     assert.match(html, new RegExp(`index\\.html\\?lang=${code}&cat=grammar`));
     assert.match(html, new RegExp(`index\\.html\\?lang=${code}&cat=speaking`));
-    assert.match(html, new RegExp(`COSYdata/vocabulary/${code}/`));
+    assert.match(html, new RegExp(`COSYdictionary/vocabulary/${code}/`));
     assert.match(html, new RegExp(`COSYtools/tools/${code}/`));
   }
 });
