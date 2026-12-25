@@ -74,7 +74,7 @@
         updateUI();
         renderWeekGrid();
 
-        // Prompts and words come from the COSY data in the learner's language. The interface language is only known
+        // Prompts and words come from the COSY dictionary in the learner's language. The interface language is only known
         // once the i18n file has loaded (it announces itself with cosyI18nReady), so wait for that instead of loading
         // English first and flashing it. Without the i18n script there is nothing to wait for.
         document.addEventListener('cosyI18nReady', loadDaily);

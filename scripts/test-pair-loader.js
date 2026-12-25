@@ -6,7 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 
-const BASE = 'https://cosylanguages.github.io/COSYdata/';
+const BASE = 'https://cosylanguages.github.io/COSYdictionary/';
 const responses = {
   [`${BASE}vocabulary/en/index.json`]: {
     'en:arrive:verb': 'a1/movement.json',

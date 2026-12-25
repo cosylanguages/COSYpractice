@@ -324,7 +324,7 @@
     async function loadSpeakingPhrases(lang) {
         window.speakingData = window.speakingData || {};
         if (window.speakingData[lang] && window.speakingData[lang].fluency && window.speakingData[lang].fluency.length) return;
-        const base = 'https://cosylanguages.github.io/COSYdata/functional-phrases/' + lang + '/';
+        const base = 'https://cosylanguages.github.io/COSYdictionary/functional-phrases/' + lang + '/';
         const getJ = async (u) => { try { const r = await fetch(u); return r.ok ? await r.json() : null; } catch (e) { return null; } };
         const idx = await getJ(base + 'index.json');
         const out = [];
@@ -352,7 +352,7 @@
             console.error("Centralized loader COSY.loadLanguageData not found.");
         }
 
-        // Speaking prompts come from COSYdata/functional-phrases (situational phrases by level)
+        // Speaking prompts come from COSYdictionary/functional-phrases (situational phrases by level)
         if (/^speaking$/i.test(cat || '')) await loadSpeakingPhrases(targetLang);
 
         // Load standalone app morphological datasets via adapter bridge

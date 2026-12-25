@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 
-// Card loader: COSYdata vocabulary through the page's own helpers, COSYmanuals grammar over fetch.
+// Card loader: COSYdictionary vocabulary through the page's own helpers, COSYmanuals grammar over fetch.
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');

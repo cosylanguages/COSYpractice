@@ -1,6 +1,6 @@
 /**
  * COSYpractice core: the small part of the old hub engine that practice sessions need.
- *  - vocabulary comes from COSYdata (remote); nothing is duplicated in this repo
+ *  - vocabulary comes from COSYdictionary (remote); nothing is duplicated in this repo
  *  - curriculum units come from COSYplatform (public JSON only)
  * Everything is exposed on window.COSY, as the practice scripts expect.
  */
@@ -38,7 +38,7 @@
     },
 
     async loadLanguageData(lang, levelId, theme, subTheme) {
-        const COSYDATA_BASE = 'https://cosylanguages.github.io/COSYdata/';
+        const COSYDICTIONARY_BASE = 'https://cosylanguages.github.io/COSYdictionary/';
         const pairTheme = typeof theme === 'string' && theme.startsWith('pair:');
         let pair = null;
         if (pairTheme) {
@@ -65,7 +65,7 @@
             window[key][lang] = window[key][lang] || [];
         });
 
-        // Vocabulary lives in COSYdata (index.json maps each entry to a theme file such as "a2/home/rooms.json").
+        // Vocabulary lives in COSYdictionary (index.json maps each entry to a theme file such as "a2/home/rooms.json").
         // Each request has its own timeout, a chosen level only loads that level's files, and "all levels"
         // loads random theme files in parallel batches until the pool is big enough for a session.
         async function getJSON(url, ms) {
@@ -86,7 +86,7 @@
             return item;
         }
         try {
-            const indexData = await getJSON(`${COSYDATA_BASE}vocabulary/${lang}/index.json`, 10000);
+            const indexData = await getJSON(`${COSYDICTIONARY_BASE}vocabulary/${lang}/index.json`, 10000);
             if (indexData) {
                 let themeFiles = [...new Set(Object.values(indexData))];
                 if (levelId && levelId !== 'all') {
@@ -100,7 +100,7 @@
                     const terms = [pair.termA, pair.termB, ...(pair.terms || [])]
                         .filter(Boolean)
                         .map(term => String(term).toLowerCase().trim());
-                    const flatIndex = await getJSON(`${COSYDATA_BASE}vocabulary/${lang}/flat-index.json`, 10000);
+                    const flatIndex = await getJSON(`${COSYDICTIONARY_BASE}vocabulary/${lang}/flat-index.json`, 10000);
                     const ids = new Set();
                     if (flatIndex) {
                         for (const term of terms) {
@@ -116,7 +116,7 @@
                 // A chosen category only needs the files that actually hold its entries
                 // (themes-index.json maps theme and theme/sub_theme -> entry ids).
                 if (category !== 'all') {
-                    const tIdx = await getJSON(`${COSYDATA_BASE}vocabulary/${lang}/themes-index.json`, 10000);
+                    const tIdx = await getJSON(`${COSYDICTIONARY_BASE}vocabulary/${lang}/themes-index.json`, 10000);
                     if (tIdx) {
                         const key = String(category).replace(/^group:/, '').toLowerCase().replace(/-/g, '_');
                         const ids = new Set();
@@ -147,7 +147,7 @@
                 const themeResults = [];
                 let loadedCount = 0;
                 for (let i = 0; i < themeFiles.length && loadedCount < TARGET_ITEMS; i += BATCH) {
-                    const batch = await Promise.all(themeFiles.slice(i, i + BATCH).map(tf => getJSON(`${COSYDATA_BASE}vocabulary/${lang}/${tf}`, 20000)));
+                    const batch = await Promise.all(themeFiles.slice(i, i + BATCH).map(tf => getJSON(`${COSYDICTIONARY_BASE}vocabulary/${lang}/${tf}`, 20000)));
                     batch.forEach(r => { if (r) { themeResults.push(r); loadedCount += Array.isArray(r) ? r.length : 1; } });
                 }
                 const seenIds = new Set(window.vocabularyData[lang].map(e => e.id || e.word));
@@ -207,10 +207,10 @@
                 }
             }
         } catch (err) {
-            console.warn(`[COSYdata] COSYdata fetch failed for ${lang}, falling back to local files:`, err);
+            console.warn(`[COSYdictionary] COSYdictionary fetch failed for ${lang}, falling back to local files:`, err);
         }
 
-        // No local copy of the vocabulary lives in this repo: COSYdata is the single source.
+        // No local copy of the vocabulary lives in this repo: COSYdictionary is the single source.
         return remoteEntries;
     },
 

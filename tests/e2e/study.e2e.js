@@ -5,7 +5,7 @@
  * Browser tests for the study screen. Needs Playwright and axe-core (CI installs both):
  *   npm i --no-save playwright axe-core && npx playwright install chromium
  *   node tests/e2e/study.e2e.js
- * No real network: the page is served locally and COSYdata / COSYmanuals come from tests/e2e/fixtures.
+ * No real network: the page is served locally and COSYdictionary / COSYmanuals come from tests/e2e/fixtures.
  */
 const fs = require('fs');
 const { chromium } = require('playwright');

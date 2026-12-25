@@ -1,5 +1,5 @@
 /**
- * Normalises COSYdata's historical theme names onto the canonical
+ * Normalises COSYdictionary's historical theme names onto the canonical
  * schemas/themes.json taxonomy used by the practice filter.
  *
  * The map is deliberately conservative: it renames known legacy themes and

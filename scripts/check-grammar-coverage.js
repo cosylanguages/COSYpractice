@@ -5,9 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 
-const root = process.env.COSYDATA_DIR;
+const root = process.env.COSYDICTIONARY_DIR;
 if (!root) {
-  console.log('COSYDATA_DIR is not set; skipping grammar coverage check.');
+  console.log('COSYDICTIONARY_DIR is not set; skipping grammar coverage check.');
   process.exit(0);
 }
 

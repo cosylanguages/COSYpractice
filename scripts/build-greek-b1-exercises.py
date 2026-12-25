@@ -4,7 +4,7 @@
 Each set has three vocabulary questions built from the lesson's own words and
 one grammar question from a curated B1 bank keyed by the lesson's grammar
 topic. Glosses live in data/greek_b1_lesson_glosses.json so the generated file
-does not need a COSYdata checkout at runtime. The generated file is committed;
+does not need a COSYdictionary checkout at runtime. The generated file is committed;
 rerun this script when the lessons or glosses change.
 """
 from __future__ import annotations

@@ -2,8 +2,8 @@
  * types/writing/daily_source.js
  * Chooses what today's Daily Challenge shows, from data the COSY sites already publish:
  *   speaking / writing days   prompts from data/daily/<lang>/{speaking,writing}.json (curated prompts win per exact level)
- *   vocabulary day            the word of the day from the COSYdata calendar
- *   grammar day               the verb + preposition of the day (else the verb of the day) from the COSYdata calendar
+ *   vocabulary day            the word of the day from the COSYdictionary calendar
+ *   grammar day               the verb + preposition of the day (else the verb of the day) from the COSYdictionary calendar
  * Anything missing falls back to the English DAILY_BANK in daily_data.js, so the page always shows a challenge.
  * Practice levels are 'a' (A1 beginner), 'b' (B1 intermediate), 'c' (C1 advanced).
  */
@@ -12,7 +12,7 @@
 
     var script = typeof document !== 'undefined' ? document.currentScript : null;
     var DATA_ROOT = script && script.src ? new URL('../../data/daily/', script.src).href : './data/daily/';
-    var CALENDAR_ROOT = 'https://cosylanguages.github.io/COSYdata/daily/';
+    var CALENDAR_ROOT = 'https://cosylanguages.github.io/COSYdictionary/daily/';
     var CAL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
     // Prompt levels, most wanted first. The Practice page has three learner choices, but

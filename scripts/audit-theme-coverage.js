@@ -2,22 +2,22 @@
 'use strict';
 
 /**
- * Preview the effect of the practice theme normaliser on a COSYdata checkout.
+ * Preview the effect of the practice theme normaliser on a COSYdictionary checkout.
  *
  * Usage:
- *   COSYDATA_DIR=/path/to/COSYdata node scripts/audit-theme-coverage.js
+ *   COSYDICTIONARY_DIR=/path/to/COSYdictionary node scripts/audit-theme-coverage.js
  */
 
 const fs = require('fs');
 const path = require('path');
 const helpers = require('../js/theme-aliases.js');
 
-const dataDir = process.env.COSYDATA_DIR || '/tmp/COSYdata';
+const dataDir = process.env.COSYDICTIONARY_DIR || '/tmp/COSYdictionary';
 const vocabularyDir = path.join(dataDir, 'vocabulary');
 const schemaPath = path.join(dataDir, 'schemas', 'themes.json');
 
 if (!fs.existsSync(vocabularyDir) || !fs.existsSync(schemaPath)) {
-  console.error(`COSYdata not found at ${dataDir}. Set COSYDATA_DIR to a checkout.`);
+  console.error(`COSYdictionary not found at ${dataDir}. Set COSYDICTIONARY_DIR to a checkout.`);
   process.exit(1);
 }
 
@@ -107,7 +107,7 @@ function pct(value, total) {
   return total ? `${(value / total * 100).toFixed(1)}%` : '—';
 }
 
-console.log(`COSYdata: ${dataDir}`);
+console.log(`COSYdictionary: ${dataDir}`);
 console.log('');
 console.log('| Language | Entries | Raw canonical | Raw legacy | Raw missing | Normalized themed | Uncategorised | Specific sub-theme | General sub-theme | No sub-theme |');
 console.log('|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|');

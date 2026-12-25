@@ -38,7 +38,7 @@ function page(language) {
   const { code, name, native, badge, grammar } = language;
   const base = `https://cosylanguages.github.io/COSYpractice/practice/${code}/`;
   const hub = `../../index.html?lang=${code}`;
-  const dictionary = `https://cosylanguages.github.io/COSYdata/vocabulary/${code}/`;
+  const dictionary = `https://cosylanguages.github.io/COSYdictionary/vocabulary/${code}/`;
   const tools = `https://cosylanguages.github.io/COSYtools/tools/${code}/`;
   return `<!DOCTYPE html>
 <html lang="en">
@@ -65,7 +65,7 @@ function page(language) {
   <main class="lp-main">
     <p class="lp-eyebrow">Practice · <span lang="${code}">${esc(native)}</span></p>
     <h1>Practise ${esc(name)}</h1>
-    <p class="lp-lede">Pick a skill, or start with today’s challenge. Your progress is shared across COSYdata, COSYtools and COSYpractice.</p>
+    <p class="lp-lede">Pick a skill, or start with today’s challenge. Your progress is shared across COSYdictionary, COSYtools and COSYpractice.</p>
 
     <section class="lp-grid" aria-label="Practice modes for ${esc(name)}">
       <a class="lp-card" href="${hub}&cat=vocabulary">
@@ -100,7 +100,7 @@ function page(language) {
         <p>See your streak, review queue and weak spots.</p>
         <span class="lp-go">Open progress →</span>
       </a>
-      <a class="lp-card" href="https://cosylanguages.github.io/COSYdata/products/word-lab/?lang=${code}">
+      <a class="lp-card" href="https://cosylanguages.github.io/COSYdictionary/products/word-lab/?lang=${code}">
         <span class="lp-badge" aria-hidden="true">${badge}</span>
         <h2>Word Lab</h2>
         <p>Drill the word knowledge this language has: gender, number, plurals and vocabulary.</p>
@@ -110,7 +110,7 @@ function page(language) {
 
     <section class="lp-note" aria-labelledby="lp-note-title">
       <h2 id="lp-note-title">Where each practice lives</h2>
-      <p>Word drills belong to COSYdata Word Lab, form drills to COSYtools Form Lab, and speaking and writing to COSYpractice. This page is the ${esc(name)} entry point for the skill practice.</p>
+      <p>Word drills belong to COSYdictionary Word Lab, form drills to COSYtools Form Lab, and speaking and writing to COSYpractice. This page is the ${esc(name)} entry point for the skill practice.</p>
       <p><a href="${tools}">Open the ${esc(name)} grammar tools</a> · <a href="${dictionary}">Open the ${esc(name)} dictionary</a></p>
     </section>
   </main>
